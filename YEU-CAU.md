@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.6 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.7 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -19,7 +19,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Thế giới | Chơi online nhiều người trong bản đồ chung. Chủ dự án đã rút lựa chọn chỉ chơi trong phòng riêng 2–4 người. |
 | Nền tảng | Đã duyệt phương án D của câu hỏi nền tảng. Game hướng tới Android, iPhone (iOS), máy tính Windows và trình duyệt web. Thứ tự triển khai chưa chốt. |
 | Cảm giác chơi | Xây dựng trải nghiệm sống và trưởng thành như một nhẫn giả. Mỗi đề xuất cần nêu rõ điều gì xuất phát từ phim, phần nào được thiết kế riêng để chơi online và lý do lựa chọn. |
-| Nội dung | Tra cứu Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Dùng hành trình nhẫn giả làm cơ sở xây dựng nhiệm vụ, sức mạnh và thế giới. |
+| Nội dung | AI tự tìm và đối chiếu tư liệu công khai về Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Ghi nguồn và những điểm còn chưa chắc chắn. Chủ dự án duyệt các lựa chọn thiết kế. |
 | Phát triển nhân vật | Đã đồng ý về hướng thiết kế với năm thuộc tính chakra cơ bản gồm Hỏa, Phong, Lôi, Thổ và Thủy. Nhân vật có thể học thêm thuộc tính, phối hợp nhẫn thuật, thể thuật, phân thân và thế thân. Người chơi không bị khóa vào một lớp nhân vật. |
 | Nhân vật và lời thoại | Tham khảo phim khi xây dựng vai trò, tính cách, quan hệ thầy trò và đồng đội, trang phục, biểu cảm, cách nói và phong cách chiến đấu. |
 | Hình ảnh | Bám phong cách bốn ảnh do chủ dự án gửi. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
@@ -45,11 +45,13 @@ Quy tắc đã duyệt cho game gồm ba bước.
 2. Thầy hướng dẫn giao nhiệm vụ thử giấy. Giấy cháy thành tro với Hỏa, tách đôi với Phong, nhăn lại với Lôi, vụn ra với Thổ và ướt với Thủy. Thử lại vẫn cho cùng kết quả.
 3. Nhân vật học các thuật cùng thuộc tính bẩm sinh dễ hơn và có thể rèn luyện thêm thuộc tính khác. Mức lợi thế cụ thể còn chờ duyệt.
 
-**Chờ duyệt · Ý tưởng 02.** Người chơi xác định gia tộc và xuất thân thế nào khi tạo nhân vật?
+**Đã duyệt · Ý tưởng 02, phương án A · Chọn làng rồi chọn gia tộc.** Khi tạo nhân vật, người chơi chọn làng xuất thân trước. Trò chơi hiện các gia tộc thuộc làng đó để người chơi tự chọn. Thiên hướng chakra vẫn được xác định riêng theo ý tưởng 01. Tên làng, tên gia tộc và danh sách có thể chọn ở bản đầu sẽ được duyệt riêng.
 
-- A. Chọn làng xuất thân, sau đó chọn một gia tộc trong làng. Người chơi khám phá từng làng trước khi chọn gia tộc.
-- B. Chọn gia tộc trước. Mỗi gia tộc có sẵn một làng xuất thân. Cách này rút ngắn bước tạo nhân vật.
-- C. Chọn làng, sau đó trò chơi chọn ngẫu nhiên một gia tộc trong làng. Cách này tạo bất ngờ nhưng người chơi ít chủ động hơn.
+**Chờ duyệt · Ý tưởng 03 · Gia tộc ảnh hưởng đến nhân vật ra sao?**
+
+- 3A. Gia tộc tạo khác biệt về thân thế, trang phục và lời thoại. Cách này dễ cân bằng nhưng ít tạo khác biệt trong chiến đấu.
+- 3B. Mỗi gia tộc có một bí thuật riêng mà người chơi học qua nhiệm vụ. Người chơi dễ so sánh các lựa chọn khi tạo nhân vật.
+- 3C. Mỗi gia tộc có một con đường phát triển phù hợp với truyền thống của mình. Có gia tộc sở hữu năng lực di truyền, có gia tộc dạy bí thuật, có gia tộc chuyên về kỹ năng thực chiến. Cách này đa dạng hơn nhưng cần kiểm thử kỹ để các lựa chọn đều hữu ích.
 
 Các chi tiết còn mở gồm vai trò của gia tộc, số thuộc tính tối đa mỗi nhân vật có thể học, điều kiện mở thuộc tính mới và giới hạn chiêu dùng cùng lúc.
 
@@ -84,6 +86,8 @@ Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhi�
 Đối chiếu từng nhóm với hoạt động của nhẫn giả trong phim và nhu cầu của người chơi trong thế giới chung. Danh sách này phục vụ khảo sát. Chủ dự án sẽ duyệt phạm vi phiên bản đầu.
 
 ### Phạm vi nghiên cứu và giới hạn
+
+[Tư liệu về làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md) ghi nguồn, ví dụ trong phim và cách áp dụng quyết định 2A. Các tên trong bảng chỉ dùng để đối chiếu.
 
 [Bảng đối chiếu đã có](tai-lieu/DOI-CHIEU.md) tổng hợp thông tin từ danh mục và tóm tắt của ba loạt truyền hình, 11 phim điện ảnh cùng tài liệu tham khảo về phim ngắn. Việc tra cứu không đồng nghĩa đã xem trọn từng tập. Các nhiệm vụ trong bảng thuộc bản thử trước đây.
 
@@ -126,9 +130,9 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn ngư�
 | Mục | Trạng thái |
 |---|---|
 | Giai đoạn và mục tiêu | 01 · Tổng hợp lại ý tưởng, bảo đảm đúng yêu cầu online nhiều người. Phỏng vấn vẫn đang mở. |
-| Kết quả và tệp thay đổi | Cập nhật `YEU-CAU.md` để áp dụng định hướng theo phim cho cả nội dung, nhân vật, hình ảnh, âm thanh và giao diện. Bảo toàn bản thử chơi đơn tại `ban-thu/` và nghiên cứu tại `tai-lieu/DOI-CHIEU.md`. |
+| Kết quả và tệp thay đổi | Ghi nhận 2A trong `YEU-CAU.md` và bổ sung `tai-lieu/LANG-VA-GIA-TOC.md`. Giữ nguyên bản thử chơi đơn. |
 | Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
 | Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
 | Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.6. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
-| Bước tiếp theo | Xin ý kiến về ý tưởng 02, cách chọn làng và gia tộc khi tạo nhân vật. Giữ nguyên quyết định về thiên hướng chakra ở ý tưởng 01. |
+| Phiên bản | Hồ sơ 0.7. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Bước tiếp theo | Xin ý kiến về ý tưởng 03, vai trò của gia tộc trong quá trình trưởng thành của nhân vật. |
