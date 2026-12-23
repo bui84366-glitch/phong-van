@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.1 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.2 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -17,10 +17,18 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Thế giới | Chơi online nhiều người trong bản đồ chung. Chủ dự án đã rút lựa chọn chỉ chơi trong phòng riêng 2–4 người. |
 | Cảm giác chơi | Dùng Ngọc Rồng Online làm mốc cho cách điều khiển, luyện nhân vật và tương tác giữa người chơi. Nghiên cứu từng cơ chế trước khi áp dụng. |
 | Nội dung | Tra cứu Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Dùng hành trình nhẫn giả làm cơ sở xây dựng nhiệm vụ, sức mạnh và thế giới. |
-| Phát triển nhân vật | Thiết kế theo logic của phim. Chưa chốt số hệ, cách chọn nhân vật, gia tộc hoặc cách học thuật. |
+| Phát triển nhân vật | Đã đồng ý về hướng thiết kế với năm thuộc tính chakra cơ bản gồm Hỏa, Phong, Lôi, Thổ và Thủy. Nhân vật có thể học thêm thuộc tính, phối hợp nhẫn thuật, thể thuật, phân thân và thế thân. Người chơi không bị khóa vào một lớp nhân vật. |
 | Hình ảnh | Bám phong cách bốn ảnh do chủ dự án gửi. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
 | Quyền sử dụng | Tìm hiểu cách Ngọc Rồng Online chuyển thể tác phẩm. Ghi rõ nguồn, giới hạn của thông tin và quyền sử dụng tư liệu dự kiến đưa vào game. |
 | Cách làm việc | Dùng tiếng Việt dễ hiểu. Phỏng vấn từng bước, giải thích lựa chọn cho người không chuyên. Chưa viết mã mới cho đến khi làm rõ yêu cầu, phạm vi và kế hoạch. |
+
+### Cách duyệt ý tưởng
+
+Mỗi lần AI đề xuất một quyết định về lối chơi, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
+
+Việc đồng ý với năm thuộc tính chưa quyết định cách nhận thuộc tính đầu tiên, số thuộc tính tối đa mỗi nhân vật có thể học, điều kiện mở thuộc tính mới hay giới hạn chiêu dùng cùng lúc.
+
+**Chờ duyệt · Cách nhận thuộc tính đầu tiên.** Đề xuất cho học viên dùng giấy thử chakra trong buổi học đầu. Trò chơi gợi ý một thuộc tính, sau đó người chơi có thể nhận gợi ý hoặc chọn thuộc tính khác. Cách này thêm một bước nhập môn và cho người chơi quyền quyết định. Hai phương án khác là tự chọn ngay khi tạo nhân vật hoặc để kết quả thử giấy quyết định thuộc tính đầu tiên.
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
@@ -44,7 +52,7 @@ Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhi�
 | Nhóm | Cần tìm hiểu và quyết định |
 |---|---|
 | Bản đồ chung | Làng, vùng luyện tập, di chuyển giữa các khu, cách tìm bạn cùng khu khi đông người. |
-| Nhân vật và chiến đấu | Tạo nhân vật, luyện sức mạnh, học thuật, nhiệm vụ thăng cấp, trang bị. Năm thuộc tính chakra là phương án để xem xét. |
+| Nhân vật và chiến đấu | Tạo nhân vật, luyện sức mạnh, cách học thêm thuộc tính, phối hợp các thuật, nhiệm vụ thăng cấp và trang bị. |
 | Hợp tác | Trò chuyện, kết bạn, lập đội, bang hội, đánh quái và săn trùm chung, chia vật phẩm và kinh nghiệm. |
 | Đối kháng | Thách đấu, thi đấu, điều kiện được tấn công và cách bảo vệ người mới. |
 | Kinh tế | Mua bán với nhân vật trong game, trao đổi giữa người chơi, cách phòng mất hoặc nhân đôi vật phẩm. |
@@ -99,5 +107,5 @@ Chưa chốt tên game, nền tảng, doanh thu, máy chủ, công nghệ, giớ
 | Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
 | Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
 | Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.1. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
-| Bước tiếp theo | Xác định thiết bị ưu tiên, sau đó đối chiếu các hoạt động online của NRO với trải nghiệm ninja mong muốn. |
+| Phiên bản | Hồ sơ 0.2. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Bước tiếp theo | Xin ý kiến về cách nhận thuộc tính chakra đầu tiên. Thiết bị ưu tiên và các hoạt động online cụ thể vẫn đang mở. |
