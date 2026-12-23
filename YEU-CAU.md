@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.8 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.9 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -55,7 +55,20 @@ Quy tắc đã duyệt cho game gồm ba bước.
 
 Thiên hướng chakra bẩm sinh vẫn được xác định riêng theo ý tưởng 01. Từng năng lực, điều kiện mở, ưu nhược điểm, số thuộc tính có thể học và giới hạn chiêu dùng cùng lúc còn chờ duyệt.
 
-**Chờ duyệt · Ý tưởng 04 · Khởi đầu tại Học viện ninja.** Theo [giới thiệu chính thức](https://naruto-official.com/en/about), hành trình từ học viên đến khi tốt nghiệp là một phần mở đầu của Naruto. Đề xuất cho game là để người chơi bắt đầu ở học viện của làng đã chọn, tập điều khiển chakra và kỹ năng cơ bản, rồi vượt bài thi thực hành để nhận băng trán và trở thành Hạ nhẫn. Cách này tạo cột mốc trưởng thành đầu tiên nhưng làm người chơi phải chờ thêm trước khi đi làm nhiệm vụ ngoài làng. Thời điểm thử giấy chakra sẽ được quyết định riêng.
+**Đã duyệt · Ý tưởng 04 · Khởi đầu tại Học viện ninja.** Hành trình từ học viên đến khi tốt nghiệp lấy cảm hứng từ [phần mở đầu Naruto](https://naruto-official.com/en/about). Sau khi chọn làng và gia tộc, người chơi nhập học tại học viện của làng đã chọn.
+
+1. Tập điều khiển chakra và rèn thể thuật cơ bản.
+2. Học thuật phân thân, biến thân và thế thân.
+3. Luyện phóng kunai và shuriken.
+4. Tham gia kỳ thi tốt nghiệp. Khi thi đỗ, người chơi nhận băng trán và trở thành Hạ nhẫn (Genin).
+5. Bắt đầu nhận nhiệm vụ với tư cách Hạ nhẫn.
+
+Thời điểm dùng giấy thử thiên hướng chakra, tiêu chí chấm thi và điều kiện thăng cấp tiếp theo còn chờ duyệt.
+
+**Chờ duyệt · Ý tưởng 05 · Tổ đội sau tốt nghiệp.** Lấy cảm hứng từ mô hình ba Hạ nhẫn cùng một thầy hướng dẫn trong phim. Đề xuất cho game là để ba người chơi lập đội, có một Thượng nhẫn (Jōnin) do game điều khiển hướng dẫn. Quy mô tổ đội áp dụng cho nhiệm vụ, thế giới chung vẫn có nhiều người chơi cùng hiện diện.
+
+- **5A.** Các vị trí Hạ nhẫn đều do người chơi thật đảm nhiệm. Cách này khuyến khích phối hợp nhưng người chơi phải chờ đủ đội khi ít người online.
+- **5B.** Ưu tiên người chơi thật. Khi thiếu người, cho phép dùng đồng đội do game điều khiển để lấp chỗ trống trong nhiệm vụ cốt truyện. Người chơi có thể tiếp tục hành trình khi bạn bè vắng mặt, nhưng cần cân bằng khả năng hỗ trợ của đồng đội máy.
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
@@ -101,7 +114,7 @@ Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Kh
 
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
 2. **Người chơi và quy mô.** Ai là nhóm đầu tiên và dự kiến có bao nhiêu người chơi cùng lúc?
-3. **Vai trò của người chơi.** Người chơi bắt đầu hành trình như thế nào, điều gì khiến nhân vật của họ khác nhau?
+3. **Vai trò của người chơi.** Sau khi tốt nghiệp, người chơi phối hợp với đồng đội như thế nào?
 4. **Trải nghiệm chung quan trọng nhất.** Trình bày các tình huống lấy cảm hứng từ phim để chủ dự án chọn những việc người chơi cần làm được cùng nhau ở bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
 
@@ -132,9 +145,9 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn ngư�
 | Mục | Trạng thái |
 |---|---|
 | Giai đoạn và mục tiêu | 01 · Tổng hợp lại ý tưởng, bảo đảm đúng yêu cầu online nhiều người. Phỏng vấn vẫn đang mở. |
-| Kết quả và tệp thay đổi | Ghi nhận hướng phát triển gia tộc theo phim trong `YEU-CAU.md` và `tai-lieu/LANG-VA-GIA-TOC.md`. Giữ nguyên bản thử chơi đơn. |
+| Kết quả và tệp thay đổi | Ghi nhận hành trình từ học viên đến Hạ nhẫn và tách đề xuất tổ đội chờ duyệt trong `YEU-CAU.md`. Giữ nguyên bản thử chơi đơn. |
 | Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
 | Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
 | Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.8. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
-| Bước tiếp theo | Xin ý kiến về ý tưởng 04, khởi đầu tại Học viện ninja. |
+| Phiên bản | Hồ sơ 0.9. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Bước tiếp theo | Xin ý kiến về ý tưởng 05, cách lập đội sau khi tốt nghiệp. |
