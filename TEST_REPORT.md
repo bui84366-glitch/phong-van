@@ -1,4 +1,15 @@
-# Kiểm thử thực tế · Hồ sơ 0.12 và đồng bộ 0.12.1
+# Kiểm thử thực tế · Hồ sơ 0.12 và đồng bộ 0.12.2
+
+## 0.12.2 · Bàn giao qua bản sao mới
+
+- **GitHub** — Kho riêng tư. Trước lượt cập nhật tài liệu, nhánh làm việc trên máy và từ xa đều ở `c2bf611`. Không có tệp sửa dở, tệp chưa theo dõi hoặc tệp bị bỏ qua trong thư mục dự án. Bản tải riêng từ GitHub qua kiểm tra Git, đủ 68 tệp, 32 hướng dẫn, sáu báo cáo và 198 liên kết nội bộ tại mốc đó. Toàn bộ 17 tệp trong ban-thu khớp `45ad900` và bản game tại máy ban đầu.
+- **Người tiếp nhận độc lập** — Chỉ đọc bản sao mới, xác định được giai đoạn 01, câu 07 về quy mô và đường dẫn chạy bản chơi đơn. Cần chọn đúng nhánh và có quyền đọc kho.
+- **Kiểm tra có thể lặp từ kho** — Node.js 24.22.3, hai bài trong [hướng dẫn](kiem-thu/README.md) đều thoát mã 0, 25/25 lượt hiện bảng thưởng và bài tình huống biên in PASS.
+- **Kiểm tra phụ trên máy ban đầu** — Ba bài ngoài kho dùng Playwright với Chromium, trỏ thư mục game trong vùng thử tạm tới ban-thu vừa tải. Bài âm thanh bật, tắt, khôi phục và giả lập ẩn trang thành công, có tín hiệu và không ghi nhận lỗi trang. Bài biểu tượng nhận ra 27 ảnh PNG 32×32 khác nhau. Bài đối thủ có 7 loại × 5 trạng thái × 8 khung đạt ngưỡng điểm ảnh hiển thị. Đây là kiểm tra tín hiệu và dữ liệu ảnh, chưa đánh giá chất lượng nghe nhìn bằng người chơi.
+- **Tư liệu** — Kiểm tra cấu trúc mục lục ở máy cũ cho thấy 9, 29 và 21 phần với dải số tập liên tục lần lượt từ 1 đến 220, 500 và 293. Chưa mở lại từng đường dẫn. Xem [danh mục ngoài kho](HANDOFF.md).
+- **Kết nối** — Đã đọc được hồ sơ Google Drive và hai tài khoản Figma. Lần gọi Figma đầu thiếu lựa chọn tài khoản, đã thử lại riêng từng kết nối thành công. UiProbe trả kết quả tìm kiếm trống theo tên dự án. Supabase trả danh sách dự án và Neon trả số lượng dự án. Không thử quyền ghi, không tạo máy chủ hoặc dùng dữ liệu người chơi. GitHub Actions vẫn có 0 quy trình.
+
+Các mục bên dưới giữ kết quả lịch sử tại thời điểm chạy. Dùng [trạng thái hiện hành](tai-lieu/KET-NOI.md) khi nhận việc.
 
 ## 0.12.1 · Kiểm tra đồng bộ từ GitHub
 
@@ -49,9 +60,9 @@ Một lượt nhập màu trắng viết hoa bị dịch vụ từ chối địn
 - Đã xuất bản sao sạch từ các tệp chuẩn bị commit qua `git checkout-index`. Kiểm tra đủ sáu tệp, 32 phần khai báo tên và mô tả, số 01–32 không trùng, từng nhóm tám vai trò trong bảng và các mục hướng dẫn. 197 liên kết nội bộ trỏ tới tệp hoặc thư mục có mặt. Cả hai bài Node cũng đạt trên bản sao này.
 - `git diff --cached --check` không báo lỗi. Rà một số mẫu khóa riêng và mã truy cập phổ biến trong văn bản không thấy trùng khớp. Đây là kiểm tra có giới hạn.
 
-## Chưa kiểm được
+## Giới hạn khi kiểm thử 0.12
 
-- **UI-01** bị chặn ở xác thực Figma và UiProbe. Chưa so thiết kế với trang web.
+- **UI-01** từng bị chặn ở xác thực Figma và UiProbe. Đã xác nhận đọc được ở 0.12.2. Chưa có khung thiết kế và trang web tương ứng để so sánh.
 - **NET-01** chưa chạy. Chưa có máy chủ, nhiều phiên, phân khu, tải đồng thời hoặc lưu xuyên thiết bị.
 - **HW-01** chưa chạy trên Android, iPhone hay Windows thật.
 - **Q01–Q06** mới là [tiêu chí kiểm thử của phiên bản dự kiến](tai-lieu/LUONG-CHOI.md). Chưa nghiệm thu chức năng mới.

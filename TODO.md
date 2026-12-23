@@ -1,13 +1,13 @@
-# Việc còn lại · 0.12.1
+# Việc còn lại · 0.12.2
 
 ## Ưu tiên trước mắt
 
 - [ ] **32 · Đồng bộ định kỳ.** Sau mỗi giai đoạn, xác nhận nhánh làm việc trên GitHub khớp máy. Trước khi đề xuất tích hợp vào main, xử lý riêng việc hai nhánh có lịch sử khởi tạo khác nhau.
-- [ ] **22 · Thiết kế.** Figma và UiProbe cần kết nối lại. Kiểm tra thông tin tài khoản và danh sách phép so sánh. Khi có khung Figma và trang tương ứng, mới chạy đối chiếu. Kiểm tra viền chữ và nền thực của hai thanh trạng thái.
-- [ ] **24 · Google Drive.** Chờ chủ dự án kết nối tài khoản trong ChatGPT. Xác nhận quyền và đúng thư mục riêng trước khi dùng. Chưa có tệp nào gửi lên Drive.
+- [ ] **22 · Thiết kế.** Khi bắt đầu thiết kế, xác nhận tài khoản Figma dùng để lưu. Khi có khung Figma và trang tương ứng được phép truy cập, mới chạy đối chiếu UiProbe. Kiểm tra viền chữ và nền thực của hai thanh trạng thái.
+- [ ] **24 · Ảnh tham chiếu.** Khi cần so trực tiếp, lấy lại bốn ảnh mẫu từ chủ dự án hoặc thư mục Drive được chỉ định. Tách ảnh mẫu gốc, ảnh AI thử nghiệm và ảnh đang chạy.
 - [ ] **01 · Câu hỏi sản phẩm 07.** Chốt số người chơi cùng lúc trong đợt thử toàn thế giới. Các khoảng đã nêu là 10–50, 100–300, 500–1.000 hoặc hơn 1.000. Chấp nhận một số khác. Chưa chọn thay chủ dự án.
 
-- [ ] **27 · Dữ liệu.** Kết nối Supabase hoặc Neon khi chủ dự án đã xác thực. Chưa tạo cơ sở dữ liệu, chưa kết nối dữ liệu thật. Đánh giá lựa chọn ở bước kiến trúc.
+- [ ] **27 · Dữ liệu.** Hai kết nối Supabase và Neon đã đọc được. Chỉ chọn nhà cung cấp khi có yêu cầu tải, ngân sách và phương án kiến trúc được duyệt. Chưa dùng dữ liệu thật.
 - [ ] **30 · GitHub Actions.** Chưa có quy trình tự động. Xác minh quyền và giới hạn miễn phí trước khi cấu hình ở bước kiểm thử tự động.
 
 ## Sau khi có quy mô
@@ -18,6 +18,9 @@
 4. **30, 32** kiểm tra lại, cập nhật sáu tệp, commit và đẩy sau mỗi giai đoạn. Ghi rõ phần chưa kiểm tra và trạng thái nhánh.
 
 ## Đã có trong mốc này
+
+- [x] Thử nhận dự án từ kho riêng, chạy hai bài Node và ghi các tệp chỉ có trên máy cũ.
+- [x] Xác minh lại Google Drive, Figma, UiProbe, Supabase và Neon. Đã đóng hai lỗi xác thực FIG-01 và UIP-01.
 
 - [x] Xác nhận kho riêng tư, đẩy nhánh và kiểm tra bản sao mới tải từ GitHub. GH-01 đã đóng.
 

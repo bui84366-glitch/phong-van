@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.12.2 · Kiểm tra tiếp nhận dự án
+
+- Cập nhật PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md và tai-lieu/KET-NOI.md sau khi xác minh năm kết nối và tải lại nhánh GitHub.
+- Phân biệt những tệp có thể lấy từ GitHub với ảnh tham chiếu và tệp thử ngoài kho. Bổ sung chỉ dẫn nhận việc cho phiên mới.
+- Chỉ cập nhật tài liệu. Giữ nguyên bản chơi đơn, không tự đưa tệp nháp vào game hoặc chuyển chúng lên dịch vụ khác.
+
 ## 0.12.1 · Kết nối GitHub
 
 - Nối origin tới kho riêng tư bui84366-glitch/phong-van. Đẩy lần đầu nhánh `codex/phoi-hop-game` ở commit `4961a93`, giữ nguyên main.

@@ -1,6 +1,6 @@
-# Tiến độ · Hồ sơ 0.12 · Đồng bộ 0.12.1
+# Tiến độ · Hồ sơ 0.12 · Đồng bộ 0.12.2
 
-**Giai đoạn 01 đang mở.** Mục tiêu là làm rõ cách nhiều người cùng sống, học và lập tổ trong một thế giới ninja 2D. Đợt này thiết lập cách phối hợp qua nhánh GitHub và kiểm tra những gì đã có.
+**Giai đoạn 01 đang mở.** Mục tiêu là làm rõ cách nhiều người cùng sống, học và lập tổ trong một thế giới ninja 2D. Đợt này kiểm tra kết nối và khả năng tiếp tục công việc từ một bản sao GitHub mới.
 
 | Nội dung | Kết quả |
 |---|---|
@@ -11,6 +11,8 @@
 | Kiểm thử | 25 lượt mô phỏng đạt bảng thưởng, có kiểm tra lưu qua hai lần tải lại và điều khiển trên hai kích thước giả lập. Hai mẫu màu cần kiểm lại. [Chi tiết](TEST_REPORT.md). |
 | Chưa có | Máy chủ, chơi chung, tài khoản, đồng bộ thiết bị, bản cài Android, iOS và Windows. Chưa phát hành. |
 | Git | Nhánh làm việc `codex/phoi-hop-game` tách từ `e195efa`. GitHub main vẫn ở `fb830c5`, chứa README khởi tạo. |
-| GitHub | Kho riêng tư bui84366-glitch/phong-van, nhánh [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game). Đã xác minh lần đẩy đầu tiên ở `4961a93` và đọc lại sáu tệp bằng kết nối GitHub. Nhánh mặc định vẫn là main. [Các kết nối](tai-lieu/KET-NOI.md). |
+| GitHub | Kho riêng tư [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game). Bản tải về ở mốc kiểm tra `c2bf611` có đủ 68 tệp, gồm 17 tệp của bản chơi đơn. Nhánh mặc định main chỉ có README khởi tạo. |
+| Kết nối | Google Drive, Figma, UiProbe, Supabase và Neon đã trả kết quả đọc thành công. Chưa chọn dịch vụ cơ sở dữ liệu hoặc tạo hạ tầng. Xem [kết nối](tai-lieu/KET-NOI.md). |
+| Bàn giao | Đủ để tiếp tục phân tích và chạy thử. Bốn ảnh mẫu gốc được mô tả trong hồ sơ. [Danh mục trong và ngoài kho](HANDOFF.md) ghi rõ giới hạn. |
 
 **Việc tiếp theo** — Tiếp tục làm việc trên nhánh đã đồng bộ. Quyết định sản phẩm kế tiếp là quy mô chơi cùng lúc của đợt thử đầu tiên. Chưa bước sang xây dựng sản phẩm mới. [Việc còn lại](TODO.md) · [Thay đổi](CHANGELOG.md) · [Lỗi](BUGS.md) · [Bàn giao](HANDOFF.md).

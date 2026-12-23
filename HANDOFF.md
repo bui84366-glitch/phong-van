@@ -1,6 +1,31 @@
-# Tiếp tục dự án · Mốc 0.12.1
+# Tiếp tục dự án · Mốc 0.12.2
 
 **Bắt đầu ở giai đoạn 01.** Chủ dự án dùng tiếng Việt, muốn được hỏi từng quyết định, chưa cho viết mã sản phẩm mới trước khi làm rõ yêu cầu, phạm vi và kế hoạch. Chưa có tên thương mại, ngày phát hành hay ngân sách đã chốt.
+
+## Tiếp nhận chỉ với GitHub
+
+**Lời nhắn gợi ý cho AI tiếp theo**
+
+> Mở kho riêng tư `bui84366-glitch/phong-van`, chọn nhánh `codex/phoi-hop-game` và đọc HANDOFF.md trước. Đối chiếu sáu báo cáo, AGENTS.md và YEU-CAU.md ở cùng một commit. Tóm tắt những gì đã duyệt rồi tiếp tục phỏng vấn bằng tiếng Việt từ quyết định còn mở đầu tiên. Không viết mã game trước khi rõ phạm vi và kế hoạch. Không tự gộp vào main.
+
+Quyền truy cập kho riêng, các tài khoản dịch vụ và bản lưu trên trình duyệt không đi theo tệp Markdown. Người tiếp nhận cần quyền đọc kho và chọn đúng nhánh. Nếu chỉ thấy dòng tên dự án trong README, kiểm tra lại nhánh trước khi kết luận mất dữ liệu.
+
+### Có thể lấy trực tiếp từ nhánh làm việc
+
+- [Bản thử](ban-thu/) gồm 17 tệp, có mã chơi đơn, hình, hai phông chữ và giấy phép. Âm thanh, biểu tượng và đối thủ được tạo bằng mã JavaScript. Xem [cách chạy và kiểm thử](kiem-thu/README.md). Hai bài Node nằm trong kho.
+- [Hồ sơ yêu cầu](YEU-CAU.md), [đối chiếu phim và game](tai-lieu/DOI-CHIEU.md), [làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md), [luồng chơi](tai-lieu/LUONG-CHOI.md), [32 vai trò](tai-lieu/BO-KY-NANG.md) và sáu báo cáo. Đây là điểm xuất phát để tiếp tục giai đoạn 01.
+
+### Ngoài kho tại lần rà soát 0.12.2
+
+| Mục | Phạm vi sử dụng |
+|---|---|
+| Bốn ảnh gốc do chủ dự án gửi | Mục 3 trong YEU-CAU.md mô tả phong cách. Chưa có bốn tệp gốc trong Git. Chỉ cần lấy lại khi cần đối chiếu trực tiếp. |
+| Hai ảnh AI chưa tích hợp | Cảnh làng hoa anh đào 1672×941 và bảng nhân vật chibi 1254×1254 ở máy ban đầu. Không dùng thay cho bốn ảnh gốc hoặc tự thay tài nguyên đang chạy. |
+| Mục lục nghiên cứu chi tiết | Tệp cục bộ `arcs.json` liệt kê 59 phần truyện. Nguồn chính và tổng hợp ba loạt phim đã có trong DOI-CHIEU.md. |
+| Bài kiểm phụ và ảnh chụp thử | `test_audio.py`, `icons.py`, `check-enemies.js` cùng một số ảnh và tệp tạm chỉ có trên máy ban đầu. Kết quả ở TEST_REPORT.md. Chưa thể chạy lại ba bài này chỉ bằng GitHub. |
+| Thẻ Git cục bộ | Mã commit `45ad900` đã có trong lịch sử trên GitHub, dù tên thẻ `prototype-0.1` chưa được đẩy. |
+
+Các mục trên không cần thiết để chạy bản chơi đơn hay tiếp tục phỏng vấn. Bản game online, máy chủ và tệp thiết kế Figma của dự án chưa được tạo trong đợt này.
 
 ## Cách tiếp tục trong phiên mới
 
