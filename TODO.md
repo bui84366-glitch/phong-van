@@ -1,11 +1,14 @@
-# Việc còn lại · 0.12
+# Việc còn lại · 0.12.1
 
 ## Ưu tiên trước mắt
 
-- [ ] **32 · GitHub.** Xác định kho riêng tư đúng dự án. Chủ dự án cần cho biết đường dẫn hoặc tạo kho trống vì kết nối bị từ chối quyền tạo. Đẩy nhánh làm việc khi đã xác minh. Chỉ đánh dấu xong sau khi đối chiếu mã commit từ xa.
+- [ ] **32 · Đồng bộ định kỳ.** Sau mỗi giai đoạn, xác nhận nhánh làm việc trên GitHub khớp máy. Trước khi đề xuất tích hợp vào main, xử lý riêng việc hai nhánh có lịch sử khởi tạo khác nhau.
 - [ ] **22 · Thiết kế.** Figma và UiProbe cần kết nối lại. Kiểm tra thông tin tài khoản và danh sách phép so sánh. Khi có khung Figma và trang tương ứng, mới chạy đối chiếu. Kiểm tra viền chữ và nền thực của hai thanh trạng thái.
-- [ ] **24 · Google Drive.** Chủ dự án kết nối ứng dụng nếu muốn lưu tài nguyên ở đó. Xác nhận quyền và đúng thư mục riêng trước khi dùng. Chưa có tệp nào gửi lên Drive.
+- [ ] **24 · Google Drive.** Chờ chủ dự án kết nối tài khoản trong ChatGPT. Xác nhận quyền và đúng thư mục riêng trước khi dùng. Chưa có tệp nào gửi lên Drive.
 - [ ] **01 · Câu hỏi sản phẩm 07.** Chốt số người chơi cùng lúc trong đợt thử toàn thế giới. Các khoảng đã nêu là 10–50, 100–300, 500–1.000 hoặc hơn 1.000. Chấp nhận một số khác. Chưa chọn thay chủ dự án.
+
+- [ ] **27 · Dữ liệu.** Kết nối Supabase hoặc Neon khi chủ dự án đã xác thực. Chưa tạo cơ sở dữ liệu, chưa kết nối dữ liệu thật. Đánh giá lựa chọn ở bước kiến trúc.
+- [ ] **30 · GitHub Actions.** Chưa có quy trình tự động. Xác minh quyền và giới hạn miễn phí trước khi cấu hình ở bước kiểm thử tự động.
 
 ## Sau khi có quy mô
 
@@ -15,6 +18,8 @@
 4. **30, 32** kiểm tra lại, cập nhật sáu tệp, commit và đẩy sau mỗi giai đoạn. Ghi rõ phần chưa kiểm tra và trạng thái nhánh.
 
 ## Đã có trong mốc này
+
+- [x] Xác nhận kho riêng tư, đẩy nhánh và kiểm tra bản sao mới tải từ GitHub. GH-01 đã đóng.
 
 - [x] Kiểm kê 32 hướng dẫn và phân công theo sáu chặng.
 - [x] Tách [điều kiện nghiệm thu mới](tai-lieu/LUONG-CHOI.md) khỏi [kiểm thử bản cũ](TEST_REPORT.md).

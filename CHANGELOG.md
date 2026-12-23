@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.12.1 · Kết nối GitHub
+
+- Nối origin tới kho riêng tư bui84366-glitch/phong-van. Đẩy lần đầu nhánh `codex/phoi-hop-game` ở commit `4961a93`, giữ nguyên main.
+- Cập nhật PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md và tai-lieu/KET-NOI.md. Ghi kết quả kiểm tra từ bản sao GitHub và cách chọn nhánh trong phiên ChatGPT tiếp theo.
+- Không thay đổi mã game, không cấu hình triển khai hoặc chạy dịch vụ trả phí.
+
 ## 0.12 · Giai đoạn 01 · Nhánh codex/phoi-hop-game
 
 - Thêm [README](README.md) và [AGENTS](AGENTS.md), điều chỉnh [YEU-CAU](YEU-CAU.md) để dùng GitHub sau mỗi giai đoạn, chỉ đẩy nhánh làm việc và ghi điều kiện xác nhận.

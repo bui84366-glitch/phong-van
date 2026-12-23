@@ -1,4 +1,18 @@
-# Kiểm thử thực tế · Mốc hồ sơ 0.12
+# Kiểm thử thực tế · Hồ sơ 0.12 và đồng bộ 0.12.1
+
+## 0.12.1 · Kiểm tra đồng bộ từ GitHub
+
+| Kiểm tra | Kết quả quan sát |
+|---|---|
+| Kho và nhánh | GitHub báo kho riêng tư cho phép ghi. Lần đẩy đầu vào `codex/phoi-hop-game` thành công. `git rev-parse HEAD` và `git ls-remote` cùng trả `4961a9323b5fc9ea507dc79d81494410c9f2a20d` cho mốc đó. Nhánh main giữ `fb830c5`. |
+| Đọc bằng kết nối ChatGPT | Đọc sáu tệp với nhánh chỉ định. Mã nội dung của cả sáu tệp khớp kết quả Git tại máy. |
+| Bản sao sạch | Tải riêng nhánh từ GitHub ở mốc đầu gồm 13 commit. Kiểm tra Git thành công. Đủ 32 vai trò, 197 liên kết nội bộ, sáu báo cáo và tám bản ghi kiểm thử hợp lệ. Thư mục ban-thu khớp `45ad900`. |
+| Chạy lại trên bản sao | Cả hai lệnh Node dưới đây đều thoát mã 0. Có 25/25 lượt đến bảng thưởng và bài tình huống biên trả PASS. Chưa chạy lại kiểm tra trình duyệt ở mốc đồng bộ. |
+| Kiểm tra trước khi đẩy | Rà theo mẫu tên tệp và thông tin nhạy cảm trên 14 commit gồm cả mốc README của main. Không phát hiện trùng mẫu. Chưa loại trừ được dữ liệu ẩn trong ảnh hay định dạng lạ. |
+| Các công cụ | Coding Agent trả sáu bước lập kế hoạch kiểm thử. Code Generator tạo lại khuôn khớp bản lưu. UX Prototype đo chữ trắng trên nền `#100f20` đạt 18,90 trên 1. Đây là phương án thử, chưa sửa thanh trạng thái. |
+| Phần chưa đạt | GitHub Actions có 0 quy trình. Lệnh đọc thiết lập quyền trả 403. Figma và UiProbe vẫn yêu cầu xác thực. Google Drive, Supabase và Neon chưa kết nối. Xem [trạng thái dịch vụ](tai-lieu/KET-NOI.md). |
+
+## 0.12 · Kiểm thử trước lần đẩy đầu tiên
 
 Phạm vi đã chạy gồm kiểm tra tài liệu, hai bài mô phỏng, thử bản web cũ và đo màu. Phiên bản game được thử là thư mục `ban-thu` trùng mốc `45ad900`. [Cách chạy lại](kiem-thu/README.md) · [Bản ghi tám ca](kiem-thu/ket-qua-0.12.json).
 
@@ -30,7 +44,7 @@ Một lượt nhập màu trắng viết hoa bị dịch vụ từ chối địn
 - Kiểm tra độc lập 32 tệp hướng dẫn với bảng phân công. Tên, số và liên kết khớp. Đã sửa điểm thiếu vai trò 13 ở chặng 1 và làm rõ phần kiểm tra khi mất kết nối.
 - Khuôn JSON Schema 2020-12 hợp lệ. Cả tám bản ghi có mã khác nhau và qua kiểm tra. Hai mẫu đối chứng thiếu bằng chứng hoặc sai trạng thái đều bị loại.
 - `git diff --exit-code 45ad900 -- ban-thu` trả 0. Cây 17 tệp có mã `c0d7a102ffbd27ee2818df7cffd4708614460e98`.
-- [Kết nối](tai-lieu/KET-NOI.md) ghi lại việc đọc GitHub thành công và lỗi tạo kho. Chưa thể đối chiếu mã commit từ xa.
+- [Kết nối](tai-lieu/KET-NOI.md) ghi lại việc đọc GitHub thành công và lỗi tạo kho. Việc đối chiếu commit từ xa đã được thực hiện tại mốc 0.12.1 ở trên.
 
 - Đã xuất bản sao sạch từ các tệp chuẩn bị commit qua `git checkout-index`. Kiểm tra đủ sáu tệp, 32 phần khai báo tên và mô tả, số 01–32 không trùng, từng nhóm tám vai trò trong bảng và các mục hướng dẫn. 197 liên kết nội bộ trỏ tới tệp hoặc thư mục có mặt. Cả hai bài Node cũng đạt trên bản sao này.
 - `git diff --cached --check` không báo lỗi. Rà một số mẫu khóa riêng và mã truy cập phổ biến trong văn bản không thấy trùng khớp. Đây là kiểm tra có giới hạn.
