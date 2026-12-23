@@ -1,6 +1,6 @@
 # Làng xuất thân và gia tộc
 
-**Quyết định 2A** · Chọn làng → Chọn gia tộc trong làng → Hoàn tất tạo nhân vật → Khám phá thiên hướng chakra khi thử giấy cùng thầy.
+**Quyết định 2A** · Chọn làng → Chọn gia tộc trong làng → Hoàn tất tạo nhân vật. Khám phá thiên hướng chakra khi thử giấy cùng thầy ở một thời điểm chưa chốt.
 
 Làng là cộng đồng mà nhẫn giả thuộc về. Gia tộc là dòng họ có lịch sử và truyền thống riêng. Thiên hướng chakra cho biết nhân vật dễ học thuộc tính nào. Trong game, hai người chọn cùng làng và gia tộc vẫn có thể nhận hai kết quả thử giấy khác nhau.
 
@@ -24,7 +24,7 @@ Trong tư liệu về Làng Lá, khả năng thị giác của Hyūga và cách 
 
 ## Nguồn đã đối chiếu
 
-- [Trang chính thức Naruto và Boruto](https://naruto-official.com/en/about) giới thiệu bối cảnh Làng Lá, học viện và các thế hệ nhẫn giả.
+- [Shippuden 369](https://naruto-official.com/en/anime/naruto2/list/01_813) mô tả hai tộc cùng lập làng. [Naruto 46](https://naruto-official.com/en/anime/naruto1/list/01_270) cho thấy tông gia và phân gia. [Naruto 130](https://naruto-official.com/en/anime/naruto1/list/01_354) nêu việc truyền dạy hỏa thuật trong gia đình. Điều này không tự chứng minh thuật ấy là huyết kế hay bí thuật độc quyền.
 - [Nhà xuất bản VIZ, Naruto tập truyện 65](https://www.viz.com/manga-books/manga/naruto-volume-65-0/product/3281) giới thiệu phần hồi tưởng về sự hình thành làng.
 - [Địa lý thế giới Naruto](https://it.wikipedia.org/wiki/Geografia_di_Naruto) và [bản đối chiếu tiếng Tây Ban Nha](https://es.wikipedia.org/wiki/Geograf%C3%ADa_de_Naruto) tổng hợp mối quan hệ giữa năm quốc gia và các làng.
 - [Danh mục nhân vật tiếng Anh](https://en.wikipedia.org/wiki/List_of_Naruto_characters), [tiếng Ý](https://it.wikipedia.org/wiki/Personaggi_di_Naruto) và [tiếng Pháp](https://fr.wikipedia.org/wiki/Personnages_de_Naruto) dùng để tra cứu quan hệ gia đình, liên hệ với làng và thuật đặc trưng.

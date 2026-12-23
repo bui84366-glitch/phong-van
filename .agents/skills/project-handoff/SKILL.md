@@ -12,7 +12,7 @@ Duy trì sáu tệp phối hợp và đồng bộ nhánh làm việc qua GitHub.
 ## Quy trình
 
 1. Kiểm tra nhánh, thay đổi chưa lưu, địa chỉ kho riêng tư và quyết định mới nhất. Đọc AGENTS.md ở gốc dự án.
-2. Đồng bộ PROJECT_STATUS, TODO, BUGS, CHANGELOG, TEST_REPORT và HANDOFF. Phân biệt kết quả kiểm chứng, việc chờ và phần cần người dùng.
+2. Cập nhật [nhật ký](../../../tai-lieu/NHAT-KY-CAU-HOI.md), lưu mọi tài nguyên được phép và phân loại bản gốc, bản dựng, phần thiếu. Đồng bộ PROJECT_STATUS, TODO, BUGS, CHANGELOG, TEST_REPORT và HANDOFF. Phân biệt kết quả kiểm chứng, việc chờ và phần cần người dùng.
 3. Soát tệp, bí mật và kết quả kiểm thử. Commit đúng phạm vi, chỉ đẩy nhánh làm việc khi đã xác định đúng kho riêng tư và quyền đồng bộ của chủ dự án. Nếu chưa rõ đích, giữ commit tại máy và báo vướng mắc. Không ép ghi, không gộp vào main.
 
 ## Tiêu chuẩn chất lượng
@@ -21,7 +21,7 @@ Bàn giao đủ cho phiên mới bắt đầu từ tệp. Chỉ xác nhận đ�
 
 ## Kiểm thử
 
-Đọc thử từ bản sao sạch, kiểm tra liên kết và sáu tệp. Đối chiếu git rev-parse HEAD với git ls-remote trên đúng nhánh hoặc ghi nguyên nhân chưa thể kiểm.
+Đọc thử từ bản sao sạch và bản giải nén. Chạy [kiểm tra bàn giao](../../../kiem-thu/README.md) cho nhật ký, tư liệu, 32 hướng dẫn và sáu tệp. Đối chiếu git rev-parse HEAD với git ls-remote trên đúng nhánh hoặc ghi nguyên nhân chưa thể kiểm.
 
 ## Phối hợp và bàn giao
 

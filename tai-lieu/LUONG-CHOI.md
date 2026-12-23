@@ -84,12 +84,12 @@ Ví dụ, 1.000 người đang chơi và 50 người xếp hàng vẫn chưa đ�
 
 **Vì sao sửa câu hỏi?** A và B trước đây nói về ưu tiên thử nghiệm. C trong cuộc trò chuyện mô tả cả hành trình đã duyệt ở 04–05. Một người có thể chọn thử trước một trong hai phần và vẫn muốn trải qua cả hai. Câu hỏi mới chỉ xét thời điểm bắt đầu phối hợp. Thứ tự xây bản thử nội bộ sẽ bàn khi lập kế hoạch.
 
-### Đối chiếu tóm tắt chính thức
+### Đối chiếu lại theo hai loạt được chọn ở mốc 0.15
 
 | Nguồn | Chi tiết trong phim | Cách vận dụng |
 |---|---|---|
-| [Boruto, tập 4](https://naruto-official.com/en/anime/boruto/list/01_948) | Thầy đề nghị hai nhóm trong lớp giải quyết bất đồng bằng một bài cướp cờ. | Có thể giao bài tập nhóm khi còn đi học. Chưa chọn cướp cờ làm tính năng. |
-| [Boruto, tập 36](https://naruto-official.com/en/anime/boruto/list/01_980) và [tập 38](https://naruto-official.com/en/anime/boruto/list/01_982) | Học viên trải qua kỳ thi. Khi đã là Hạ nhẫn, các bạn được xếp thành tổ ba người. | Phân biệt nhóm tập theo tiết học với tổ sau tốt nghiệp. |
+| [Naruto 26](https://naruto-official.com/en/anime/naruto1/list/01_250) và [158](https://naruto-official.com/en/anime/naruto1/list/01_382) | Ba bạn làm báo trường. Cũng nhóm đó tham gia bài sinh tồn dưới sự hướng dẫn của một Hạ nhẫn. | Cho phép bài tập nhóm trước tốt nghiệp. Chưa chốt nội dung, số bạn hay người hướng dẫn trong game. |
+| [Shippuden 452](https://naruto-official.com/en/anime/naruto2/list/01_896) và [453](https://naruto-official.com/en/anime/naruto2/list/01_897) | Từ học viện đến tốt nghiệp, người học trở thành Hạ nhẫn và gia nhập tổ có ba thành viên cùng thầy Thượng nhẫn. | Tách việc hợp tác trên lớp khỏi việc lập tổ chính thức. |
 | [Naruto, tập 3](https://naruto-official.com/en/anime/naruto1/list/01_227) và [tập 5](https://naruto-official.com/en/anime/naruto1/list/01_229) | Các bạn cùng lớp được xếp tổ và học giá trị của phối hợp qua bài thử của thầy. | Giữ quyết định 5B. Thầy hướng dẫn đứng ngoài ba vị trí Hạ nhẫn. |
 
 Đây là căn cứ cho trình tự và vai trò. Cơ chế ghép người online, kết nối lại và lưu kết quả là thiết kế riêng của game.
@@ -101,4 +101,4 @@ Ví dụ, 1.000 người đang chơi và 50 người xếp hàng vẫn chưa đ�
 3. Một bạn rớt mạng trong bài. Khi trở lại, kiểm tra nhân vật không bị nhân đôi và một kết quả không được ghi hai lần. Việc người còn lại chờ, ghép bạn khác hay tập riêng còn mở.
 4. Chỉ sau khi thi đỗ mới xét tổ ba Hạ nhẫn và một thầy. Quy tắc bổ sung AI chỉ áp dụng trong phạm vi đã duyệt ở 05.
 
-**Câu 10 · Chưa duyệt.** Khi chưa có bạn cùng tập, học viên có được tự luyện trong lúc chờ ghép bạn không? Đề xuất cho phép tự luyện để tránh phải đứng chờ. Bài chung vẫn cần bạn và được tính riêng. Cách này cần lưu riêng tiến độ cá nhân và kết quả nhóm.
+**Câu 10 · Chưa duyệt.** [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) có bài tập nhóm và [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có tự luyện. Phim không quy định việc chờ ghép người trực tuyến. Khi chưa có bạn cùng tập, học viên có được tự luyện trong lúc chờ ghép bạn không? Đề xuất cho phép tự luyện để tránh phải đứng chờ. Bài chung vẫn cần bạn và được tính riêng. Cách này cần lưu riêng tiến độ cá nhân và kết quả nhóm.

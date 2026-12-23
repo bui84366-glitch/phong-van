@@ -1,12 +1,12 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.14 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.15 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
 ## 1. Ý tưởng của chủ dự án
 
-Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ngọc Rồng Online đưa người chơi vào thế giới lấy cảm hứng từ phim. Tôi muốn áp dụng cách tiếp cận đó cho hành trình trưởng thành của một nhẫn giả, lấy cảm hứng từ toàn bộ các phần Naruto. Nhiều người chơi thật phải có thể gặp nhau trong cùng thế giới.
+Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ngọc Rồng Online đưa người chơi vào thế giới lấy cảm hứng từ phim. Tôi muốn áp dụng cách tiếp cận đó cho hành trình trưởng thành của một nhẫn giả, lấy cảm hứng từ Naruto và Naruto Shippuden. Loại Boruto khỏi nghiên cứu và thiết kế, bao gồm cả bản điện ảnh. Nhiều người chơi thật phải có thể gặp nhau trong cùng thế giới.
 
 **Nguyên tắc thiết kế quan trọng nhất** là xuất phát từ thế giới và logic của phim Naruto khi thiết kế từng tính năng. Ngọc Rồng Online là ví dụ về cách chuyển thể Dragon Ball thành game. Không có cơ chế nào của Ngọc Rồng Online mặc nhiên bắt buộc. AI có thể đề xuất thay đổi, thay thế hoặc bỏ một cơ chế để phù hợp với phim và cần xin chủ dự án duyệt trước khi triển khai.
 
@@ -19,7 +19,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Thế giới | Chơi online nhiều người trong bản đồ chung. Chủ dự án đã rút lựa chọn chỉ chơi trong phòng riêng 2–4 người. |
 | Nền tảng | Đã duyệt phương án D của câu hỏi nền tảng. Game hướng tới Android, iPhone (iOS), máy tính Windows và trình duyệt web. Thứ tự triển khai chưa chốt. |
 | Cảm giác chơi | Xây dựng trải nghiệm sống và trưởng thành như một nhẫn giả. Mỗi đề xuất cần nêu rõ điều gì xuất phát từ phim, phần nào được thiết kế riêng để chơi online và lý do lựa chọn. |
-| Nội dung | AI tự tìm và đối chiếu tư liệu công khai về Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Ghi nguồn và những điểm còn chưa chắc chắn. Chủ dự án duyệt các lựa chọn thiết kế. |
+| Nội dung | AI tự tìm và đối chiếu tư liệu công khai về Naruto, Naruto Shippuden cùng các phim điện ảnh và ngoại truyện trong phạm vi hai loạt này. Ghi nguồn và những điểm còn chưa chắc chắn. Chủ dự án duyệt các lựa chọn thiết kế. |
 | Phát triển nhân vật | Đã đồng ý về hướng thiết kế với năm thuộc tính chakra cơ bản gồm Hỏa, Phong, Lôi, Thổ và Thủy. Nhân vật có thể học thêm thuộc tính, phối hợp nhẫn thuật, thể thuật, phân thân và thế thân. Người chơi không bị khóa vào một lớp nhân vật. |
 | Nhân vật và lời thoại | Tham khảo phim khi xây dựng vai trò, tính cách, quan hệ thầy trò và đồng đội, trang phục, biểu cảm, cách nói và phong cách chiến đấu. |
 | Hình ảnh | Bám phong cách bốn ảnh do chủ dự án gửi. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
@@ -31,7 +31,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 
 ### Cách duyệt ý tưởng
 
-Mỗi lần AI đề xuất một quyết định về nội dung, lối chơi, hình ảnh hoặc âm thanh, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
+Thực hiện [quy trình ghi nhật ký câu hỏi](tai-lieu/NHAT-KY-CAU-HOI.md). Tất cả câu hỏi và phần làm tiếp đều bám phạm vi đã chốt. Xem [căn cứ và chỗ còn khác phim](tai-lieu/DOI-CHIEU.md) trước khi đặt câu hỏi. Mỗi lần AI đề xuất một quyết định về nội dung, lối chơi, hình ảnh hoặc âm thanh, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
 
 Ví dụ minh họa cho ý tưởng 01 là khi giấy thử chakra tách đôi, người chơi nhìn thấy đường cắt, nghe một tiếng gió ngắn rồi đọc được kết quả Phong. Cách dàn dựng này còn chờ duyệt. Ưu tiên nhân vật, hình ảnh và âm thanh sáng tác riêng. Nếu cần dùng nhân vật cụ thể, cảnh quay hoặc bản thu từ phim, chủ dự án cung cấp tư liệu tương ứng để xem xét chuyển thể và kiểm tra quyền sử dụng trước khi phát hành.
 
@@ -75,7 +75,7 @@ Thời điểm dùng giấy thử thiên hướng chakra, tiêu chí chấm thi 
 
 Phạm vi bổ sung đồng đội AI đã duyệt chỉ gồm nhiệm vụ cốt truyện. Các hoạt động khác sẽ được xem xét riêng.
 
-**Đã duyệt hướng theo phim · Ý tưởng 06 · Hợp tác giữa các làng.** Phương án 6C phù hợp nhất với yêu cầu này. Trong [Naruto Shippuden, tập 8–9](https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1#Episodes), Làng Lá nhận tin khẩn từ Làng Cát và cử đội cứu viện. Nhẫn giả hai làng cùng tham gia nhiệm vụ.
+**Đã duyệt hướng theo phim · Ý tưởng 06 · Hợp tác giữa các làng.** Phương án 6C phù hợp nhất với yêu cầu này. Trong [Naruto Shippuden, tập 9](https://naruto-official.com/en/anime/naruto2/list/01_453), Làng Lá nhận tin khẩn từ Làng Cát và cử đội cứu viện. Nhẫn giả hai làng cùng tham gia nhiệm vụ.
 
 Áp dụng vào game theo mục đích của từng nhiệm vụ.
 
@@ -91,9 +91,9 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 
 ### 09 · Phối hợp ở học viện · Đã chốt hướng theo phim
 
-Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trong bài tập do thầy giao trước khi tốt nghiệp. Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chỉ tồn tại trong bài đó. Sau khi thi đỗ, ba Hạ nhẫn mới lập tổ chính thức với một thầy Thượng nhẫn theo 5B.
+Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trong bài tập có người hướng dẫn trước khi tốt nghiệp, như [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382). Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi thi đỗ, ba Hạ nhẫn mới lập tổ chính thức với một thầy Thượng nhẫn theo 5B.
 
-Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách xử lý khi thiếu bạn hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
+Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách xử lý khi thiếu bạn hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
@@ -129,9 +129,7 @@ Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhi�
 
 [Tư liệu về làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md) ghi nguồn, ví dụ trong phim và cách áp dụng quyết định 2A và 3C. Các tên trong bảng chỉ dùng để đối chiếu.
 
-[Bảng đối chiếu đã có](tai-lieu/DOI-CHIEU.md) tổng hợp thông tin từ danh mục và tóm tắt của ba loạt truyền hình, 11 phim điện ảnh cùng tài liệu tham khảo về phim ngắn. Việc tra cứu không đồng nghĩa đã xem trọn từng tập. Các nhiệm vụ trong bảng thuộc bản thử trước đây.
-
-[TeaMobi](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi) và [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) mô tả cách chơi, nhưng không công bố danh sách thay đổi nhằm tránh bản quyền. Không thể suy ra giấy phép từ những mô tả này. Đổi tên hay vẽ lại bằng pixel không tự động giải quyết quyền chuyển thể. Khi thiết kế, dùng cơ chế phổ biến, nhân vật và nội dung gốc hoặc tư liệu phù hợp do chủ dự án cung cấp. Cần kiểm tra quyền sử dụng trước khi phát hành.
+[Đối chiếu hiện hành](tai-lieu/DOI-CHIEU.md) liên kết [38 phần truyện và 720 tập](tai-lieu/NGHIEN-CUU-TV.md), [10 phim điện ảnh và tư liệu bổ trợ](tai-lieu/PHIM-VA-NGOAI-TRUYEN.md) và [nghiên cứu NRO](tai-lieu/NRO.md). Đây là công việc tra cứu, chưa xem toàn bộ phim hoặc chơi thử trực tiếp NRO. Chưa xác minh giấy phép chuyển thể. Đổi tên hay vẽ lại bằng pixel chưa đủ để xác nhận quyền sử dụng. Ưu tiên nội dung gốc và tài nguyên phù hợp được cung cấp.
 
 ## 5. Những quyết định còn mở
 
@@ -161,7 +159,7 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối 
 - AI hỗ trợ quản lý sản phẩm, phân tích yêu cầu, kiến trúc, trải nghiệm và giao diện, phát triển, kiểm thử, tối ưu, quản lý tài liệu. Giải thích rõ phần chủ dự án cần tự thao tác.
 - Giữ nguyên mục tiêu. Ghi rõ đề xuất, lý do, chi phí và rủi ro trước khi thêm, bỏ hoặc thay đổi chức năng. Ưu tiên cách làm đơn giản và bền vững.
 - Làm từng bước nhỏ, kiểm tra sau mỗi bước. Dùng dữ liệu mẫu trước khi kết nối thật. Phân biệt thiết kế, mô phỏng, bản chạy thật và bản phát hành. Không dùng tính năng giả để nghiệm thu bản hoàn thiện.
-- Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
+- Lưu từng câu hỏi, lựa chọn, câu trả lời, đính chính và tư liệu theo [quy trình](AGENTS.md), kể cả khi câu còn chờ. Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
 - Chủ dự án đã cho phép và yêu cầu cập nhật sáu tệp, commit và đẩy nhánh làm việc vào đúng kho GitHub riêng tư sau mỗi giai đoạn. Không tự gộp vào main. Nếu chưa có kho đích hoặc thiếu quyền, lưu commit tại máy và báo rõ. Xem [quy trình](AGENTS.md).
 - Cập nhật tiến độ, lỗi, cách xử lý, bằng chứng kiểm thử và quyết định quan trọng vào tệp để người khác tiếp tục được. Không báo hoàn thành khi chưa kiểm chứng. Tận dụng phần đã đạt yêu cầu sau khi đối chiếu với phạm vi mới.
 - Báo cáo sau mỗi giai đoạn cần ghi mục tiêu, công việc, kết quả, tệp thay đổi, chức năng, kiểm thử, lỗi đã phát hiện và đã sửa, lỗi còn lại, phần chưa kiểm tra, phiên bản, Git, GitHub, việc tiếp theo và quyết định cần xác nhận.
@@ -170,4 +168,4 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối 
 
 Đọc [tiến độ](PROJECT_STATUS.md), [việc còn lại](TODO.md), [lỗi](BUGS.md), [thay đổi](CHANGELOG.md), [kiểm thử](TEST_REPORT.md) và [bàn giao](HANDOFF.md) trên cùng một nhánh. Dùng [bảng 32 kỹ năng](tai-lieu/BO-KY-NANG.md) để chọn người phụ trách.
 
-Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](tai-lieu/LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.
+Bản thử cũ chỉ dùng đối chiếu và kiểm thử hồi quy. Loại nhiệm vụ chính 11–12 và ngoại truyện 11 khỏi cơ sở thiết kế theo yêu cầu mới. Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](tai-lieu/LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.

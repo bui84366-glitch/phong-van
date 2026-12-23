@@ -40,3 +40,32 @@ Dùng hồ sơ trình duyệt thử riêng, tránh thay đổi tiến độ đan
 ## Ghi nhận kết quả
 
 Mỗi mục của [bản ghi](ket-qua-0.12.json) đối chiếu với [khuôn dữ liệu](game-test-record.schema.json). Sáu trường gồm mã ca, phiên bản, phạm vi, kết quả, bằng chứng và giới hạn. Dùng pass cho đạt, fail cho không đạt, blocked cho bị chặn, not_run cho chưa chạy. Báo cáo đọc bằng tiếng Việt ở [TEST_REPORT](../TEST_REPORT.md). Khuôn chỉ kiểm tra cấu trúc, không chứng minh ca đã chạy.
+
+## Kiểm tra gói bàn giao ngoại tuyến
+
+Sau khi tải nhánh làm việc hoặc giải nén ZIP, kiểm tra thư mục ẩn `.agents/skills/` vẫn nằm trong gói. Từ gốc dự án, chạy lệnh này với Python 3.8 trở lên. Khi dùng ZIP chỉ cần thư viện chuẩn, không cần Git hay kết nối mạng.
+
+```sh
+python3 kiem-thu/kiem-tra-ban-giao.py
+```
+
+Lệnh trả mã 0 và in PASS khi có đủ sáu báo cáo, ba tài liệu gốc, 17 tệp bản thử và bốn PNG dựng lại đúng kích thước. Lệnh còn đối chiếu 32 kỹ năng với bảng phân công, kiểm tra các đường dẫn Markdown trực tiếp trong kho, [38 phần truyện](../tai-lieu/arcs.json) phủ liên tục 220 và 500 tập, [720 tập](../tai-lieu/tap-phim.json) có số thứ tự và URL nguồn không trùng, cùng [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md). Nhật ký cần các mục đánh số liên tiếp từ 01, ít nhất tới 10, mỗi mục có câu hỏi, trả lời, trạng thái và căn cứ. Khi chưa có quyết định, ghi rõ đang chờ trong trường tương ứng.
+
+Nếu thấy FAIL, kiểm tra mục được báo rồi chạy lại. Bài này chỉ đọc đầu tệp PNG và đích tệp hoặc thư mục trong liên kết. Chưa kiểm tra điểm ảnh, neo trong trang, nguồn mạng, tính đúng của câu trả lời hay khả năng chạy game.
+
+### Kiểm kê tệp mỗi lần bàn giao
+
+Tệp `kiem-thu/danh-muc.sha256` ghi từng tệp Git, trừ chính danh mục. Kiểm tra mặc định ở trên so từng tệp với mã đã lưu. Trong bản ZIP đã giải nén chỉ cần Python. Nếu ở trong kho có thư mục .git, lệnh dùng thêm Git để so danh sách theo dõi. Thay đổi xuống dòng cũng có thể làm khác mã. Dùng bản ZIP từ commit để đối chiếu trước khi kết luận mất tệp.
+
+**Khi nhận bản sao** — Luôn chạy kiểm tra mặc định trước. Nếu thiếu hoặc sai tệp, đối chiếu với commit bàn giao và khôi phục đúng bản. Không lập lại danh mục để che lỗi.
+
+**Khi đóng mốc mới** — Rà tệp chưa theo dõi và bị bỏ qua, lưu riêng bản gốc được phép cùng nguồn gốc, ghi rõ phần thiếu. Dùng `git add` cho từng đường dẫn cần bàn giao, kiểm tra danh sách và nội dung đã chọn. Từ gốc kho, sau khi không còn thay đổi ngoài phần đã chọn trên tệp đang được Git theo dõi, chạy các lệnh sau.
+
+```sh
+python3 kiem-thu/kiem-tra-ban-giao.py --lap-danh-muc
+git add kiem-thu/danh-muc.sha256
+git diff --cached --check
+python3 kiem-thu/kiem-tra-ban-giao.py
+```
+
+Lập ZIP bằng `git archive` từ đúng commit, giữ thư mục ẩn .agents. Thử lại lệnh mặc định sau khi giải nén và so với bản Git. Danh mục giúp nhận biết thiếu hoặc đổi nội dung kể từ lúc lập. Không chứng minh nguồn gốc, không phát hiện điều chưa từng được ghi và không thay thế bản sao lưu.

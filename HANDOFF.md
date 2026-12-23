@@ -1,16 +1,24 @@
-# Tiếp tục dự án · Mốc 0.14
+# Tiếp tục dự án · Mốc 0.15
 
 **Bắt đầu ở giai đoạn 01.** Chủ dự án dùng tiếng Việt, muốn được hỏi từng quyết định, chưa cho viết mã sản phẩm mới trước khi làm rõ yêu cầu, phạm vi và kế hoạch. Chưa có tên thương mại, ngày phát hành hay ngân sách đã chốt.
 
-## Điểm tiếp tục
+## Lời nhắn cho AI tiếp nhận
 
-Ngày 23/12/2026, chủ dự án chốt câu 07 và 08. Đợt thử đầu tiên mở tự do cho mọi người, mục tiêu hơn 1.000 người chơi cùng lúc trên toàn thế giới game. Chưa thử tải hoặc mở máy chủ. Câu 09 đã chốt hướng theo phim. Có thể phối hợp trong bài học trước khi lập tổ chính thức sau tốt nghiệp. Xem [nguồn và tình huống mẫu](tai-lieu/LUONG-CHOI.md). Câu 10 còn mở về việc thiếu bạn trong bài tập chung. Chưa quyết định mật độ từng khu, chi phí hay cách đăng nhập.
+> Mở kho riêng tư `bui84366-glitch/phong-van`, nhánh `codex/phoi-hop-game`. Đọc HANDOFF.md, AGENTS.md và tai-lieu/NHAT-KY-CAU-HOI.md trước khi hỏi. Chỉ nghiên cứu Naruto, Naruto Shippuden và tác phẩm bổ trợ thuộc hai loạt trên. Không nghiên cứu hoặc dùng Boruto, kể cả phim điện ảnh. Mọi phần tiếp theo và mọi câu hỏi đều phải bám logic phim. Tham khảo Ngọc Rồng Online về cách làm game. Tự tìm chứng cứ trước, nêu rõ chi tiết phim, phần sáng tạo và vấn đề kỹ thuật. Mỗi lần hỏi một quyết định bằng tiếng Việt. Lưu đầy đủ câu hỏi, lựa chọn, phản hồi, đính chính, nguồn, tài nguyên và kết quả kiểm tra. Không suy diễn im lặng là đồng ý, không viết mã game khi phạm vi và kế hoạch chưa rõ. Đồng bộ đúng nhánh riêng, không tự gộp main.
 
-## Tiếp nhận chỉ với GitHub
+## Điểm tiếp tục · 0.15
 
-**Lời nhắn gợi ý cho AI tiếp theo**
+- **01–06** — [Nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) phục dựng từ Git. D là lựa chọn bốn nền tảng. Làng rồi gia tộc, thiên hướng độc lập, học viện, tổ sau tốt nghiệp và quyền tham gia tùy nhiệm vụ.
+- **07–08** — Mục tiêu đợt thử mở cho tất cả mọi người là hơn 1.000 người thật đồng thời trên toàn thế giới. Chưa đo tải hoặc mở máy chủ.
+- **09** — Có thể phối hợp trong bài tập tại học viện. [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) minh họa nhóm tập sinh tồn. [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho thấy tổ sau khi đỗ. Không phục hồi căn cứ cũ hoặc mặc định có bài cướp cờ.
+- **10 đang chờ** — Có cho học viên tự luyện trong lúc chờ ghép bạn? Đây là lựa chọn cho game online. Chưa áp dụng luật bù AI ở lớp. Chỉ tiếp tục từ đây nếu [TODO](TODO.md) và phản hồi mới nhất chưa thay đổi.
+- **Bản chạy** — Chơi đơn, cho chọn và đổi hệ, nhận băng trán trước buổi luyện. Không dùng bản cũ để nghiệm thu luật online. Nhiệm vụ chính 11–12 và ngoại truyện 11 nằm ngoài phạm vi tham khảo mới.
 
-> Mở kho riêng tư `bui84366-glitch/phong-van`, chọn nhánh `codex/phoi-hop-game` và đọc HANDOFF.md trước. Đối chiếu sáu báo cáo, AGENTS.md và YEU-CAU.md ở cùng một commit. Tóm tắt những gì đã duyệt rồi tiếp tục phỏng vấn bằng tiếng Việt từ quyết định còn mở đầu tiên. Không viết mã game trước khi rõ phạm vi và kế hoạch. Không tự gộp vào main.
+### Tư liệu hiện hành và cách tránh mất dữ liệu
+
+1. Xem [đối chiếu từng quyết định](tai-lieu/DOI-CHIEU.md), [truyền hình](tai-lieu/NGHIEN-CUU-TV.md), [điện ảnh và ngoại truyện](tai-lieu/PHIM-VA-NGOAI-TRUYEN.md), [NRO](tai-lieu/NRO.md). Kết quả dựa trên danh mục và tóm tắt, chưa xem trọn phim. Mốc 0.15 thay phạm vi nguồn cũ. Không dùng lại chỉ mục ở 0.14.
+2. Từ gốc bản tải về, chạy `python3 kiem-thu/kiem-tra-ban-giao.py`. Giữ thư mục ẩn .agents. Nếu sai, so với commit bàn giao trước khi chỉnh. [32 vai trò](tai-lieu/BO-KY-NANG.md) là tệp hướng dẫn. [Dịch vụ](tai-lieu/KET-NOI.md) có quyền truy cập riêng theo từng phiên.
+3. Khi đóng mốc, ghi nhật ký và phần còn thiếu, cập nhật sáu báo cáo, lưu tệp được phép, kiểm tra phần chưa theo dõi và [lập danh mục](kiem-thu/README.md). So commit từ xa với máy rồi kiểm lại gói ZIP đã giải nén. Nhánh main chỉ có README khởi tạo.
 
 Quyền truy cập kho riêng, các tài khoản dịch vụ và bản lưu trên trình duyệt không đi theo tệp Markdown. Người tiếp nhận cần quyền đọc kho và chọn đúng nhánh. Nếu chỉ thấy dòng tên dự án trong README, kiểm tra lại nhánh trước khi kết luận mất dữ liệu.
 
@@ -19,17 +27,17 @@ Quyền truy cập kho riêng, các tài khoản dịch vụ và bản lưu trê
 - [Bản thử](ban-thu/) gồm 17 tệp, có mã chơi đơn, hình, hai phông chữ và giấy phép. Âm thanh, biểu tượng và đối thủ được tạo bằng mã JavaScript. Xem [cách chạy và kiểm thử](kiem-thu/README.md). Hai bài Node và [ba bài kiểm tra tài nguyên](kiem-thu/test-assets.py) đều có trong kho.
 - [Hồ sơ yêu cầu](YEU-CAU.md), [đối chiếu phim và game](tai-lieu/DOI-CHIEU.md), [làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md), [luồng chơi](tai-lieu/LUONG-CHOI.md), [32 vai trò](tai-lieu/BO-KY-NANG.md) và sáu báo cáo. Đây là điểm xuất phát để tiếp tục giai đoạn 01.
 
-### Tư liệu bổ sung tại 0.14
+### Tài nguyên có trong gói hiện hành
 
 | Phần bàn giao | Đã có trong kho | Giới hạn |
 |---|---|---|
 | Hình ảnh | [Bốn bản dựng lại](tai-lieu/anh-dung-lai/README.md) theo bốn mẫu đã xem trong cuộc trò chuyện. Hai hình làng và nhân vật đồng thời thay vai trò của hai bản thử cũ. | Chưa có tệp gốc để sao chép nguyên bản hoặc xác nhận khớp từng điểm ảnh. Không chép đè lên tài nguyên game. |
-| Nghiên cứu | [arcs.json](tai-lieu/arcs.json) gồm 9, 29 và 21 phần theo danh mục chính thức. | Dựng lại mục lục. Chưa so được cấu trúc với tệp trên máy cũ. |
+| Nghiên cứu | [arcs.json](tai-lieu/arcs.json) gồm 9 và 29 phần. [tap-phim.json](tai-lieu/tap-phim.json) ghi số, tên và nguồn của 720 tập. | Dựng lại mục lục. Chưa so được cấu trúc với tệp trên máy cũ. |
 | Kiểm tra | [Cách chạy](kiem-thu/README.md) ba phép kiểm trong một tệp thay cho `test_audio.py`, `icons.py` và `check-enemies.js`. | Dùng Chromium với dữ liệu thử. Không có mã gốc hay ảnh chụp từ máy cũ để so sánh. |
 
-### Kiểm kê khi nhận lại từ 31f296d
+### Tài nguyên bản chơi đơn giữ từ 31f296d
 
-Đủ 68 tệp gồm 9 tài liệu ở gốc, 32 hướng dẫn, 5 tài liệu chuyên đề, 5 tệp kiểm thử và 17 tệp bản chơi đơn. Trong bản chơi đơn có HTML, CSS, 8 tệp JavaScript và 7 tài nguyên sau.
+Trong bản chơi đơn có HTML, CSS, 8 tệp JavaScript và 7 tài nguyên sau.
 
 | Tệp trong ban-thu/assets | Nội dung đã kiểm tra |
 |---|---|
@@ -59,4 +67,4 @@ Mã commit `45ad900` có trong lịch sử trên GitHub. Tên thẻ `prototype-0
 - Làng trước gia tộc. Thiên hướng ngẫu nhiên một lần, giữ kín đến thử giấy, có thể học thêm hệ. Chưa chọn thời điểm thử.
 - Tổ có ba Hạ nhẫn và một thầy. Đồng đội AI bổ sung chỉ trong cốt truyện. Nội bộ và liên làng là điều kiện riêng. Xem [bảng tình huống](tai-lieu/LUONG-CHOI.md).
 - `ban-thu/` là bản web chơi đơn tham chiếu, dữ liệu `phongvan-save-v1` trong trình duyệt. Không di chuyển hoặc xóa dữ liệu người dùng. Sử dụng mã `45ad900` để kiểm tra bản cũ trong bản sao mới. Thẻ prototype-0.1 chỉ có trên máy ban đầu.
-- Mốc này không yêu cầu gói tư liệu riêng. Sáu tệp trên cùng nhánh là đầu mối phối hợp. Muốn AI khác đọc trực tiếp, công cụ đó cần quyền đọc kho và phải chọn đúng nhánh.
+- Sáu báo cáo, nhật ký và danh mục trên cùng nhánh là đầu mối phối hợp. Muốn AI khác đọc trực tiếp, công cụ đó cần quyền đọc kho và phải chọn đúng nhánh.

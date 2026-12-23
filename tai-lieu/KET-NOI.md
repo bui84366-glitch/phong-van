@@ -1,5 +1,19 @@
 # Kết nối phục vụ từng chặng
 
+## Kiểm tra lại ở mốc 0.15 · 23/12/2026
+
+**[32 vai trò](BO-KY-NANG.md) có đủ 32 tệp hướng dẫn cục bộ.** Đã so số, tên và đường dẫn từng tệp. Đây là tài liệu phân công, không cần kết nối mạng để đọc. Việc có tệp không kích hoạt 32 dịch vụ, cấp quyền hay tạo 32 tác nhân chạy nền.
+
+| Dịch vụ hoặc công cụ | Phạm vi đã kiểm tra |
+|---|---|
+| GitHub | Tài khoản kết nối đúng chủ kho riêng tư, có quyền đọc và đẩy nhánh. Chỉ dùng nhánh làm việc. |
+| Figma | Hai liên kết đều trả kết quả kiểm tra tài khoản sau khi thử lại. Chưa ghi thiết kế, chưa chọn tài khoản lưu. |
+| Google Drive, Supabase, Neon | Danh mục tiện ích trong phiên này báo chưa cài và không có công cụ tương ứng để gọi. Chưa xác nhận truy cập hiện tại. |
+| UiProbe, Coding Agent, Code Generator, UX Prototype | Không thấy công cụ đúng tên trong phiên. Không suy ra đã ngắt dịch vụ bên ngoài. |
+| Công cụ cục bộ | Python, Node.js, Playwright và Chromium chạy được kiểm tra. Chưa dùng dịch vụ trả phí hoặc triển khai hạ tầng. |
+
+## Lịch sử trước đây
+
 **Kết quả ở mốc 0.12.2**. Công cụ đã cài vẫn có thể cần đăng nhập lại. Không ghi khóa truy cập trong tài liệu. Kiểm tra trạng thái ở phiên đang dùng trước khi thao tác.
 
 | Công cụ | Ưu tiên | Kết quả thực tế | Khi dùng tiếp |

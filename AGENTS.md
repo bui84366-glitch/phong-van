@@ -1,5 +1,13 @@
 # Quy tắc làm việc của dự án ninja online
 
+## Chỉ đạo của chủ dự án từ mốc 0.15
+
+- Mọi câu hỏi, đề xuất và phần làm tiếp đều phải bám logic **Naruto và Naruto Shippuden**. Không nghiên cứu, dùng ví dụ hay lấy tài nguyên từ **Boruto**, kể cả phim điện ảnh. Quy định này thay phạm vi rộng hơn trong lịch sử Git. Phân biệt mạch chính, ngoại truyện, phim điện ảnh và tình huống giả định.
+- Đọc [nhật ký câu hỏi](tai-lieu/NHAT-KY-CAU-HOI.md), [đối chiếu](tai-lieu/DOI-CHIEU.md) và [nghiên cứu NRO](tai-lieu/NRO.md) trước khi đề xuất. Tự tra trước khi hỏi. Dẫn tập hoặc nguồn phù hợp, chỉ rõ chi tiết nào từ phim, bài học nào từ game, phần nào là lựa chọn riêng của Phong Vân. Với tải, chi phí, lưu dữ liệu hay ghép người, trình bày căn cứ kỹ thuật. Không gán câu trả lời cho phim.
+- Ghi ngay từng câu và phương án, ngày, phản hồi, tình trạng, nguồn và phần tác động. Giữ nguyên đính chính và câu đang chờ. Không hỏi lại lựa chọn đã chốt. Nếu không có nguyên văn, ghi là phục dựng. Áp dụng cả khi câu hỏi thay đổi giữa chừng.
+- Kiểm kê ảnh gốc, bản dựng, mã, tư liệu và kiểm thử. Chép tệp được phép lưu vào đúng thư mục dự án. Khi chỉ thấy ảnh trong chat, ghi rõ giới hạn. Không xem tệp tạm, đường dẫn máy cũ hoặc trí nhớ của trợ lý là bản bàn giao.
+- Sau mỗi mốc, cập nhật sáu báo cáo và [danh mục kiểm tra](kiem-thu/README.md). Rà tệp chưa theo dõi, tệp bị bỏ qua và tệp nhạy cảm trước khi đưa vào Git. Kiểm đầu ra trên bản sao sạch bằng `python3 kiem-thu/kiem-tra-ban-giao.py`. Lập ZIP từ commit đã xác minh, gồm thư mục ẩn .agents, giải nén và kiểm lại. Báo rõ tệp thiếu hoặc chưa đồng bộ. Không đưa mật khẩu, mã truy cập hay thư mục .git vào ZIP.
+
 Áp dụng cho mọi công việc trong thư mục này. Viết báo cáo tiếng Việt dễ hiểu. Mục tiêu là game nhập vai ninja 2D có nhiều người trong cùng thế giới, hướng tới Android, iPhone, Windows và web.
 
 ## Khi nhận việc

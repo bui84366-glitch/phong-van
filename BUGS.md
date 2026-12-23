@@ -1,4 +1,11 @@
-# Lỗi và trở ngại · 0.14
+# Lỗi và trở ngại · 0.15
+
+## Rà soát 0.15
+
+- **DOC-04 · Đã xử lý.** Căn cứ cũ của 09 và mục lục 0.14 vượt phạm vi mới. Đã thay bằng Naruto 26, 158 và Shippuden 452–453, giới hạn hai chỉ mục ở 220 + 500 tập. Lịch sử Git vẫn giữ dấu vết thay đổi.
+- **DOC-05 · Đã giảm rủi ro.** Hồ sơ phân tán khiến AI sau có thể bỏ sót phương án bị sửa hoặc tài nguyên cục bộ. Đã thêm nhật ký, danh mục SHA-256 và kiểm tra ngoại tuyến. Chưa có bản chép nguyên văn 01–06 hay tệp ảnh gốc. Không thể phát hiện bằng mã những gì chưa từng được lưu.
+- **Khác biệt phạm vi.** [Bản cũ](tai-lieu/DOI-CHIEU.md) cho đổi hệ và tăng hạng theo bước truyện. Giữ trạng thái tham chiếu, không tự sửa sản phẩm. GH-02 và UX-01 vẫn mở. GitHub Actions hiện có 0 quy trình. Chưa xác minh lại quyền quản trị.
+- **Nguồn ngoài.** Hai trang NRO trả 403, dùng các nguồn thay thế đã ghi trong [nghiên cứu](tai-lieu/NRO.md). Chưa đủ thông tin về mọi luật ghép người, giao dịch và tải máy chủ.
 
 ## Rà soát 0.14
 

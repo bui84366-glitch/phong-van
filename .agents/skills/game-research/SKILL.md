@@ -11,7 +11,7 @@ Kiểm chứng tư liệu về phim và game tham khảo để đưa ra lựa ch
 
 ## Quy trình
 
-1. Đọc bảng đối chiếu và ghi câu hỏi cụ thể, chẳng hạn khi nào một đội có thể giúp làng khác.
+1. Chỉ nghiên cứu Naruto, Naruto Shippuden và tác phẩm liên quan trong [phạm vi cho phép](../../../AGENTS.md). Loại Boruto. Tham khảo NRO về cách tổ chức game. Đọc bảng đối chiếu và ghi câu hỏi cụ thể, chẳng hạn khi nào một đội có thể giúp làng khác.
 2. Ưu tiên nguồn chính thức. Ghi URL, tập hoặc mục, ngày truy cập thực và phần đã đọc. Đánh dấu nguồn tóm tắt.
 3. Tách chi tiết có nguồn, cách chuyển thành cơ chế online và phần còn tranh luận. Không suy ra giấy phép từ việc một trò chơi đang lưu hành.
 

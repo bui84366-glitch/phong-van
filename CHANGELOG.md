@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.15 · Chốt phạm vi phim và bổ sung kiểm tra bàn giao
+
+- Cập nhật AGENTS.md, README.md, YEU-CAU.md, sáu báo cáo và hướng dẫn vai trò 01, 02, 32. Lưu [nhật ký 01–10](tai-lieu/NHAT-KY-CAU-HOI.md) gồm cả đính chính. Câu 10 chưa duyệt.
+- Thay phạm vi ba loạt của 0.14 bằng Naruto và Shippuden. Sửa arcs.json, thêm tap-phim.json, nghiên cứu truyền hình, điện ảnh, ngoại truyện và NRO. Rà lại DOI-CHIEU, LANG-VA-GIA-TOC, LUONG-CHOI và KET-NOI. Câu 09 dùng lại căn cứ thuộc đúng hai loạt.
+- Thêm bài kiểm tra bàn giao, danh mục SHA-256 và hướng dẫn trong kiem-thu. Giữ nguyên mã và tài nguyên bản chơi đơn. Không gộp nhánh, chưa triển khai online.
+
 ## 0.14 · Dựng lại tư liệu và làm rõ thời điểm phối hợp
 
 - Ghi quyết định 09 vào YEU-CAU.md và tai-lieu/LUONG-CHOI.md. Dẫn nguồn cho sự khác nhau giữa bài chung ở học viện và tổ chính thức sau tốt nghiệp.

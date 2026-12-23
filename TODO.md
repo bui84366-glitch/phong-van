@@ -1,6 +1,8 @@
-# Việc còn lại · 0.14
+# Việc còn lại · 0.15
 
 ## Ưu tiên trước mắt
+
+- [ ] **01, 02, 32 · Mỗi lần hỏi.** Đọc [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md), kiểm chứng bằng Naruto hoặc Shippuden. Không dùng Boruto. Tách phần NRO và luật game. Lưu câu hỏi và phản hồi ngay cả khi mới có đề xuất. Kiểm tra gói sau khi chốt mốc.
 
 - [ ] **01 · Câu 10.** Chốt cách học viên tiếp tục khi thiếu bạn trong [bài tập chung](tai-lieu/LUONG-CHOI.md). Đề xuất cho tự luyện trong lúc chờ ghép bạn, chưa tự tính hoàn thành bài chung. Chờ chủ dự án duyệt.
 
@@ -18,10 +20,15 @@
 3. **01, 04, 25–27, 31** đề xuất bản chơi đầu, kiểm chứng hai phiên thật và phương án đo tải. Phản biện chi phí và khả năng làm bản iOS. Xin quyết định về kế hoạch và công nghệ trước khi lập trình.
 4. **30, 32** kiểm tra lại, cập nhật sáu tệp, commit và đẩy sau mỗi giai đoạn. Ghi rõ phần chưa kiểm tra và trạng thái nhánh.
 
-## Đã có trong mốc 0.14
+## Đã có trong mốc 0.15
+
+- [x] Đối chiếu 01–10 và bản cũ. Thay căn cứ câu 09. Kiểm mục lục 38 phần, 720 tập và nghiên cứu NRO, phim điện ảnh, ngoại truyện.
+- [x] Đối chiếu đủ 32 vai trò, tách trạng thái công cụ. Thêm [kiểm tra bàn giao](kiem-thu/README.md) cho kho và bản giải nén.
+
+## Lịch sử 0.14 · Phạm vi nghiên cứu đã được thay ở 0.15
 
 - [x] **09.** Phối hợp theo bài của thầy từ học viện. Tổ chính thức sau tốt nghiệp.
-- [x] Lưu bốn ảnh dựng lại và mục lục nghiên cứu 59 phần. Viết lại ba bài kiểm tra tài nguyên, có hướng dẫn chạy.
+- [x] Lưu bốn ảnh dựng lại và mục lục nghiên cứu tại thời điểm đó. Viết lại ba bài kiểm tra tài nguyên, có hướng dẫn chạy.
 
 ## Đã có trong mốc 0.13
 

@@ -1,6 +1,8 @@
 # Dự án game ninja online 2D
 
-**Giai đoạn 01 · Hồ sơ 0.14 · Đang làm rõ phạm vi**
+**Phạm vi hiện hành** — Naruto và Naruto Shippuden. Không nghiên cứu Boruto. Ngọc Rồng Online (NRO) là nguồn tham khảo cách tổ chức game. Đọc [bàn giao](HANDOFF.md) và [nhật ký 01–10](tai-lieu/NHAT-KY-CAU-HOI.md) trước khi hỏi tiếp.
+
+**Giai đoạn 01 · Hồ sơ 0.15 · Đang làm rõ phạm vi**
 
 Người chơi chọn làng và gia tộc, học làm nhẫn giả, khám phá thiên hướng chakra và lập tổ trong một thế giới chung. Tên dự án trên máy là `Phong-Van`. Tên game phát hành còn chờ chọn.
 
@@ -21,4 +23,10 @@ Chọn đúng nhánh làm việc trong kho riêng. Bắt đầu ở [HANDOFF.md]
 
 Thư mục [ban-thu](ban-thu/) chứa bản chạy trên trình duyệt lưu tại máy từ mốc `45ad900`. Có thể [kiểm tra lại tại máy](kiem-thu/README.md). Phần chọn hệ của bản này khác quyết định mới. Chưa có máy chủ online hoặc bản cài điện thoại.
 
-Nguồn tham khảo gồm [bảng đối chiếu](tai-lieu/DOI-CHIEU.md) và [nghiên cứu làng, gia tộc](tai-lieu/LANG-VA-GIA-TOC.md).
+## Tư liệu và kiểm tra bàn giao
+
+- [Đánh giá từng quyết định và bản cũ](tai-lieu/DOI-CHIEU.md) · [Làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md)
+- [38 phần truyền hình](tai-lieu/NGHIEN-CUU-TV.md) · [720 tập](tai-lieu/tap-phim.json) · [Điện ảnh và ngoại truyện](tai-lieu/PHIM-VA-NGOAI-TRUYEN.md) · [Ngọc Rồng Online](tai-lieu/NRO.md)
+- [32 hướng dẫn vai trò](tai-lieu/BO-KY-NANG.md) · [Trạng thái dịch vụ](tai-lieu/KET-NOI.md)
+
+Sau khi tải về, chạy `python3 kiem-thu/kiem-tra-ban-giao.py` để kiểm tra ngoại tuyến, kể cả khi vừa giải nén ZIP.

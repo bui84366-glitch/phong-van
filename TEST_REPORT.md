@@ -1,4 +1,21 @@
-# Kiểm thử thực tế · Hồ sơ 0.14
+# Kiểm thử thực tế · Hồ sơ 0.15
+
+## 0.15 · Nguồn và bàn giao ngày 23/12/2026
+
+**Đầu vào** — Nhánh `codex/phoi-hop-game` từ `43fa56a`. Các mục 0.14 trở xuống là kết quả lịch sử, không phải phạm vi nghiên cứu đang dùng.
+
+| Hạng mục | Kiểm tra và giới hạn |
+|---|---|
+| Tư liệu | [Chỉ mục](tai-lieu/tap-phim.json) có 720 tập đúng thứ tự, không trùng URL, thuộc 38 phần. Đối chiếu tiêu đề 48 trang tập ở lượt nghiên cứu truyền hình. Tóm tắt được chọn theo chủ đề. Kiểm tra thêm các nguồn của 10 phim, 9 phim ngắn và tập đặc biệt, cùng 9 nhóm cơ chế NRO. Chưa xem trọn từng tập hoặc thử chơi NRO. |
+| Nguồn không đọc được ngay | Môi trường thiếu bs4. Đổi sang thư viện chuẩn. Hai lượt đọc bổ sung Wikipedia bằng urllib trả 403. Đối chiếu với bản HTML đã đọc được bằng curl của các mùa Naruto 1, 4 và Shippuden 3. Phần giới hạn NRO ghi tại [báo cáo](tai-lieu/NRO.md). |
+| Nhật ký và câu 09 | Đọc lịch sử các quyết định 01–06, các mốc `31e3407`, `43fa56a` và phản hồi hiện tại. Tập 158 nói về luyện tập, Shippuden 453 nói về tổ sau tốt nghiệp. Không dùng để suy ra quyền chờ ghép ở câu 10. |
+| Tệp | [Kiểm tra ngoại tuyến](kiem-thu/README.md) đối chiếu 32 hướng dẫn, tài nguyên, đường dẫn, 10 mục nhật ký, hai chỉ mục và SHA-256. Bản sao tạm đã phát hiện 13 mẫu lỗi cấu trúc, gồm thiếu tệp, sai kích thước ảnh, thiếu câu, trùng URL và sai khoảng tập. |
+| Bản cũ | Node.js 24.22.3. Hai lệnh trong kiem-thu đạt 25/25 lượt đến bảng thưởng và PASS tình huống biên. Đọc `rank()` với `stage` 0–12 xác nhận bước 4 còn Hạ nhẫn, bước 5 lên Trung nhẫn. Chromium 156.0.8078.79 đạt 32 biểu tượng, 280 lượt vẽ và tín hiệu âm thanh. `git diff --exit-code 45ad900 -- ban-thu` trả 0. |
+| Dịch vụ | Đọc được GitHub, nhánh và danh sách 0 quy trình. Một liên kết Figma yêu cầu xác thực lại, đã thử lại thành công trên cả hai. [Kết nối](tai-lieu/KET-NOI.md) ghi đúng phạm vi. Không thử ghi Figma. |
+
+**Thử ZIP** — Trước khi tạo danh mục, lệnh báo đúng tệp thiếu. Đã tạo danh mục cho 81 tệp, cộng chính danh mục thành 82 tệp. Xuất bản sao thử từ nội dung chuẩn bị commit, giải nén và so từng byte. Thử lần lượt sửa HANDOFF.md, làm thiếu ảnh làng, rút ngắn danh mục, lặp số câu và trùng URL tập. Cả năm lần đều báo lỗi đúng nhóm. Khôi phục xong kiểm tra đạt. Đã rà từ khóa trên tóm tắt của hai loạt, gồm học viện, huyết kế và thăng hạng. Dùng kết quả để tìm tập đối chiếu, không lấy tần suất từ khóa làm luật chơi.
+
+Chưa thử tải, thiết bị di động thật, độ tương phản trên cảnh thực tế hay khả năng chơi nhiều người. Bài kiểm tra bàn giao không đánh giá tính hợp lý của phim hoặc thẩm định giấy phép.
 
 ## 0.14 · Đối chiếu và kiểm tra lại ngày 23/12/2026
 
