@@ -63,6 +63,21 @@ Việc một người không đủ điều kiện nhận nhiệm vụ không là
 - **Chọn Go hay Node.js** sau khi chốt số người cùng lúc, số người thường gặp trong một khu và ngân sách. Đề xuất thử Node.js trước vì có sẵn môi trường kiểm thử JavaScript. Đo độ trễ của nhóm đông và chi phí trước khi cân nhắc Go. Không vận hành cả hai chỉ để so tên công nghệ.
 - **Tình huống ưu tiên đề xuất** là hai máy vào cùng khu, cùng tham gia một nhiệm vụ hợp lệ. Một máy mất kết nối rồi trở lại. Đối chiếu tiến độ và phần thưởng chỉ được ghi một lần. Cách này kiểm tra rủi ro online sớm, đổi lại ít thời gian làm thêm bản đồ trong mốc đầu.
 
-## Điều cần hỏi tiếp
+## Đợt thử mở · Quyết định 07 và 08
 
-Đợt thử đầu tiên cần bao nhiêu người cùng online trong toàn thế giới? Tách con số này khỏi số người nhìn thấy ở một khu và ba chỗ Hạ nhẫn trong tổ. Chưa có căn cứ để báo chi phí hay ngày mở máy chủ.
+Mọi người đều có thể tham gia đợt thử đầu tiên. Mục tiêu hơn 1.000 người chơi đồng thời tính trên toàn thế giới. Một tổ vẫn có ba Hạ nhẫn và một thầy. Chưa chốt số người hiển thị trong một khu.
+
+**Đề xuất kiểm chứng sau khi duyệt kế hoạch.** Chưa có máy chủ để đo. Trước tiên dùng hai thiết bị thật để kiểm tra việc gặp nhau và khôi phục tiến độ. Sau đó mới tăng dần tải trên môi trường thử riêng. Ghi tách biệt người thật và phiên mô phỏng.
+
+| Tình huống | Kiểm tra | Bằng chứng cần thu |
+|---|---|---|
+| Nhiều người vào cùng lúc | Theo dõi từ lúc xin vào tới lúc điều khiển được nhân vật tại học viện | Số lượt xin vào mỗi giây, số thành công, thời gian chờ của 95% lượt nhanh nhất, tỷ lệ lỗi |
+| Cùng tổng số người, phân bố khác nhau | So sánh người chơi rải ở nhiều làng với cùng tập trung ở sân trường. Thử cả mốc 1.000 và trên 1.000 | Số người thực sự đang chơi, số người nhìn thấy, độ trễ di chuyển, khung hình trên điện thoại, băng thông và chi phí |
+| Mất mạng khi hoàn thành nhiệm vụ | Một thành viên trở lại khi tổ đã xong nhiệm vụ. Gửi lại yêu cầu nhận thưởng | Chỉ một nhân vật hiện diện, cùng kết quả, mỗi phần thưởng hợp lệ ghi đúng một lần |
+| Vượt sức chứa đã đo | Thử thêm người vào trong khi các tổ đang làm nhiệm vụ | Theo dõi số người chờ riêng, lỗi và tiến độ của người đang chơi. Trình phương án xử lý quá tải trước khi áp dụng |
+
+Ví dụ, 1.000 người đang chơi và 50 người xếp hàng vẫn chưa đạt mục tiêu. 1.001 phiên mô phỏng chỉ chứng minh kết quả kỹ thuật trong điều kiện đã đo. Cần duyệt thời gian duy trì, ngưỡng trễ, tỷ lệ lỗi và ngân sách trước khi đánh giá khả năng mở thử.
+
+## Câu 09 · Trải nghiệm chung đầu tiên
+
+Đề xuất để hai học viên cùng vào sân tập, thấy nhau di chuyển và phối hợp luyện tập. Cách này kiểm tra được trải nghiệm gặp nhau sớm, nhưng chưa thử luật lập tổ sau tốt nghiệp. Phương án khác là thử một nhiệm vụ theo tổ Hạ nhẫn với dữ liệu mẫu đã tốt nghiệp. Cách này kiểm tra được chia thưởng và kết nối lại, cần chuẩn bị thêm luật nhiệm vụ. Chờ chủ dự án chọn trước khi đưa vào phạm vi.

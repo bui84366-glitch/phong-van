@@ -1,6 +1,10 @@
-# Tiếp tục dự án · Mốc 0.12.2
+# Tiếp tục dự án · Mốc 0.13
 
 **Bắt đầu ở giai đoạn 01.** Chủ dự án dùng tiếng Việt, muốn được hỏi từng quyết định, chưa cho viết mã sản phẩm mới trước khi làm rõ yêu cầu, phạm vi và kế hoạch. Chưa có tên thương mại, ngày phát hành hay ngân sách đã chốt.
+
+## Điểm tiếp tục
+
+Ngày 23/12/2026, chủ dự án chốt câu 07 và 08. Đợt thử đầu tiên mở tự do cho mọi người, mục tiêu hơn 1.000 người chơi cùng lúc trên toàn thế giới game. Chưa thử tải hoặc mở máy chủ. Tiếp tục từ [câu 09](tai-lieu/LUONG-CHOI.md) về hoạt động chung đầu tiên. Chưa quyết định mật độ từng khu, chi phí hay cách đăng nhập.
 
 ## Tiếp nhận chỉ với GitHub
 
@@ -15,7 +19,21 @@ Quyền truy cập kho riêng, các tài khoản dịch vụ và bản lưu trê
 - [Bản thử](ban-thu/) gồm 17 tệp, có mã chơi đơn, hình, hai phông chữ và giấy phép. Âm thanh, biểu tượng và đối thủ được tạo bằng mã JavaScript. Xem [cách chạy và kiểm thử](kiem-thu/README.md). Hai bài Node nằm trong kho.
 - [Hồ sơ yêu cầu](YEU-CAU.md), [đối chiếu phim và game](tai-lieu/DOI-CHIEU.md), [làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md), [luồng chơi](tai-lieu/LUONG-CHOI.md), [32 vai trò](tai-lieu/BO-KY-NANG.md) và sáu báo cáo. Đây là điểm xuất phát để tiếp tục giai đoạn 01.
 
-### Ngoài kho tại lần rà soát 0.12.2
+### Kiểm kê khi nhận lại từ 31f296d
+
+Đủ 68 tệp gồm 9 tài liệu ở gốc, 32 hướng dẫn, 5 tài liệu chuyên đề, 5 tệp kiểm thử và 17 tệp bản chơi đơn. Trong bản chơi đơn có HTML, CSS, 8 tệp JavaScript và 7 tài nguyên sau.
+
+| Tệp trong ban-thu/assets | Nội dung đã kiểm tra |
+|---|---|
+| hero.png | 1448 × 1086, có kênh trong suốt |
+| village.png | 1672 × 941, cảnh làng đang dùng |
+| land.png và moon.png | Mỗi ảnh 1182 × 1330 |
+| Bold.ttf và Medium.ttf | Be Vietnam Pro ExtraBold 800 và SemiBold 600 theo thông tin bên trong. Khi thay phông cần đối chiếu độ đậm thực tế. |
+| OFL.txt | Giấy phép SIL Open Font License 1.1 của phông chữ. Quyền sử dụng hình ảnh khi phát hành cần được kiểm tra riêng. |
+
+Cả bốn ảnh và hai phông đã tải trong Chromium. Kích thước giống nhau chưa chứng minh hai ảnh là cùng tệp. Xem [kết quả kiểm thử](TEST_REPORT.md).
+
+### Ngoài kho theo mốc 0.12.2, chưa có trong bản sao 0.13
 
 | Mục | Phạm vi sử dụng |
 |---|---|
@@ -33,7 +51,7 @@ Các mục trên không cần thiết để chạy bản chơi đơn hay tiếp 
 2. Khi dùng máy mới, có thể chạy `git clone --branch codex/phoi-hop-game https://github.com/bui84366-glitch/phong-van.git`. Nếu đã có bản làm việc, kiểm tra thay đổi chưa lưu và lịch sử trước khi cập nhật. GitHub main ở `fb830c5` chỉ có README. Nhánh làm việc có lịch sử riêng. Không tự gộp nhánh hay ép ghi.
 3. Sau kiểm thử và commit, trên đúng nhánh sạch chạy `git push -u origin HEAD:refs/heads/codex/phoi-hop-game`. Đối chiếu `git ls-remote origin refs/heads/codex/phoi-hop-game` với `git rev-parse HEAD`. Chủ dự án cho phép đẩy nhánh làm việc. Không tự gộp vào main, không phát hành. Cập nhật trạng thái kết nối và sáu tệp khi có tiến triển.
 4. Dùng [bảng chọn kỹ năng](tai-lieu/BO-KY-NANG.md). Chỉ giao những phần đang cần. Xem [kết nối](tai-lieu/KET-NOI.md) trước khi dùng công cụ. Không tự bật dịch vụ trả phí.
-5. Nếu câu 07 chưa có đáp án, hỏi số người cùng chơi trong đợt thử đầu. Không hỏi lại bốn nền tảng hay thay MMO bằng phòng riêng. Sau đó làm rõ lần lượt phạm vi và kế hoạch.
+5. Hỏi câu 09 nếu chưa có đáp án. Giữ các quyết định 07 và 08. Không hỏi lại bốn nền tảng hay thay MMO bằng phòng riêng. Sau đó làm rõ lần lượt phạm vi và kế hoạch.
 
 ## Những điểm dễ làm sai
 

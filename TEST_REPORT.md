@@ -1,4 +1,22 @@
-# Kiểm thử thực tế · Hồ sơ 0.12 và đồng bộ 0.12.2
+# Kiểm thử thực tế · Hồ sơ 0.13
+
+## 0.13 · Kiểm tra bản nhận từ GitHub ngày 23/12/2026
+
+**Đầu vào** — Kho riêng tư, nhánh `codex/phoi-hop-game` tại `31f296d`. Cây `ban-thu` khớp `45ad900` theo `git diff --exit-code 45ad900 -- ban-thu`. Dùng dữ liệu thử cục bộ.
+
+| Phạm vi | Cách kiểm tra và kết quả |
+|---|---|
+| Git và hồ sơ | `git fsck --full` đạt. Đủ 68 tệp có nội dung, 32 số và tên hướng dẫn khớp bảng, 209 lượt liên kết Markdown nội bộ dạng liên kết trực tiếp có đích tại thời điểm nhận. Tám mã ca khác nhau, các bản ghi đạt JSON Schema. Không kiểm lại toàn bộ nguồn ngoài. |
+| Dữ liệu và mô phỏng | Node.js 24.22.3. Đọc data.js thấy 5 khu, 12 nhiệm vụ chính, 11 phụ, 7 loại đối thủ. Cả 8 tệp JS qua `node --check`. Chạy [hai lệnh Node](kiem-thu/README.md) theo thứ tự tình huống biên rồi chiến đấu. PASS và 25/25 lượt tới bảng thưởng. |
+| Tài nguyên | Pillow giải mã 4 PNG. FontTools đọc tên và độ đậm, cả hai phông có đủ ký tự trong chuỗi “Nhẫn Giả Phong Vân Học viện Thủy”. [Danh mục](HANDOFF.md). |
+| Web | Playwright và Chromium 156.0.8078.79, hồ sơ mới từng lượt, 1366×768, 390×844 và 844×390. Cả ba tải 4 ảnh và 2 phông, mở và đóng Hành trang và Hồ sơ. Chiều rộng nội dung ban đầu khớp khung. Không ghi nhận lỗi trang, yêu cầu thất bại hay HTTP từ 400 trở lên. |
+| Biểu tượng và đối thủ | Ở 1366×768, gọi pixelIcon với toàn bộ 32 tên trong bảng sprites của icons.js. Giải mã được 32 ảnh khác nhau 32×32. Bài cũ chỉ báo 27 ảnh, không có mã gốc để so cách chọn. Dùng drawEnemy vẽ 7 loại × 5 trạng thái × 8 thời điểm trên canvas 200×200, chiều cao 55. Cả 280 lượt có ít nhất 565 điểm ảnh với alpha khác 0. Không yêu cầu các khung phải khác nhau. |
+| Âm thanh | Nhấn nút bật, tắt, bật. AudioContext lần lượt chạy, tạm dừng và chạy lại. Tải lại vẫn hiện nút “Tắt âm thanh”. Chưa đánh giá chất lượng nghe. |
+| Trở ngại | Lần đầu môi trường chặn mở cổng cục bộ. Chạy lại trên 127.0.0.1 với quyền phù hợp thành công. GitHub Actions có 0 quy trình, đọc thiết lập quyền trả 403. Không thay đổi cấu hình. |
+
+Các kiểm tra bổ sung dùng công cụ tạm tại máy. Không khôi phục ba bài ngoài kho. Chưa chạy lại toàn bộ nhiệm vụ trên trình duyệt, thử trên máy thật, đo tương phản hay xác minh dịch vụ ngoài GitHub. Các kết quả cũ bên dưới giữ nguyên theo từng mốc.
+
+**Đối chiếu thiết kế trên giấy** — Hai Hạ nhẫn thuộc hai làng hợp lệ có thể nhận nhiệm vụ truyện liên làng và bổ sung một Hạ nhẫn AI. Ngoài truyện không tự bù. Thầy thuộc vị trí riêng. Chỉ hai người thật được đếm vào mục tiêu đồng thời. Chưa chạy Q01–Q06 hay thử tải. Xem [kịch bản đề xuất](tai-lieu/LUONG-CHOI.md).
 
 ## 0.12.2 · Bàn giao qua bản sao mới
 

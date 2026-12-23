@@ -1,8 +1,10 @@
 # Dự án game ninja online 2D
 
-**Giai đoạn 01 · Hồ sơ 0.12 · Đang làm rõ phạm vi**
+**Giai đoạn 01 · Hồ sơ 0.13 · Đang làm rõ phạm vi**
 
 Người chơi chọn làng và gia tộc, học làm nhẫn giả, khám phá thiên hướng chakra và lập tổ trong một thế giới chung. Tên dự án trên máy là `Phong-Van`. Tên game phát hành còn chờ chọn.
+
+Mục tiêu đợt thử online đầu tiên là mở tự do cho tất cả mọi người và có hơn 1.000 người chơi cùng lúc trên toàn thế giới game. Bản web hiện có chỉ chơi đơn.
 
 ## Đọc trong ba phút
 

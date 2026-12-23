@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.12 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.13 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -84,6 +84,11 @@ Phạm vi bổ sung đồng đội AI đã duyệt chỉ gồm nhiệm vụ cố
 
 Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm vụ cụ thể vẫn chờ duyệt. Quy tắc này chỉ xác định ai có thể nhận nhiệm vụ cùng nhau. Thế giới online chung và cơ chế bổ sung đồng đội AI cho cốt truyện theo 5B vẫn được giữ nguyên.
 
+### Đợt thử online đầu tiên · Đã duyệt ngày 23/12/2026
+
+- **07 · Quy mô.** Mục tiêu hơn 1.000 người chơi thật cùng lúc trong toàn thế giới, cộng tất cả các làng. Đếm mỗi người đang chơi một lần, loại trừ AI, người đang chờ và phiên cũ khi kết nối lại. Đây là mục tiêu thiết kế. Chưa đo tải, chưa chốt mức tối đa hoặc số người hiện cùng màn hình.
+- **08 · Người tham gia.** Mở tự do cho tất cả mọi người, không giới hạn theo danh sách mời. Cách đăng nhập, xử lý khi đông và thời điểm mở thử sẽ duyệt riêng. Quyết định này không cấp phép phát hành ngay hoặc đổi kho riêng tư sang công khai.
+
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
 | Ảnh | Chi tiết cần đối chiếu khi thiết kế |
@@ -127,12 +132,12 @@ Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhi�
 Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Không yêu cầu chủ dự án tự viết đặc tả kỹ thuật.
 
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
-2. **Người chơi và quy mô.** Ai là nhóm đầu tiên và dự kiến có bao nhiêu người chơi cùng lúc?
+2. **Mật độ trong một khu.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](tai-lieu/LUONG-CHOI.md).
 3. **Nhiệm vụ đầu tiên.** Nhiệm vụ nội bộ và liên làng nào sẽ có mặt trong bản chơi thử?
 4. **Trải nghiệm chung quan trọng nhất.** Trình bày các tình huống lấy cảm hứng từ phim để chủ dự án chọn những việc người chơi cần làm được cùng nhau ở bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
 
-Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn người chơi hoặc ngày phát hành.
+Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối đa hoặc ngày phát hành.
 
 ## 6. Quy trình 24 giai đoạn
 

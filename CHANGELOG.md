@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.13 · Tiếp nhận Phong Vân và chốt hai yêu cầu đợt thử
+
+- Cập nhật README.md, YEU-CAU.md và tai-lieu/LUONG-CHOI.md theo quyết định 07 và 08. Thêm các tình huống kiểm tra khi đông người và hai lựa chọn cho câu 09.
+- Cập nhật sáu báo cáo PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md và HANDOFF.md. Bổ sung kích thước ảnh, thông tin phông, phạm vi kiểm thử và tài nguyên cần tìm lại.
+- Chỉ thay đổi tài liệu. Giữ nguyên mã, hình ảnh, dữ liệu và hai bài kiểm thử trong kho. Chưa mở thử, chưa chọn công nghệ hay cấu hình hạ tầng.
+
 ## 0.12.2 · Kiểm tra tiếp nhận dự án
 
 - Cập nhật PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md và tai-lieu/KET-NOI.md sau khi xác minh năm kết nối và tải lại nhánh GitHub.

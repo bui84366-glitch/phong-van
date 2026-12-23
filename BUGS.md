@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.12.2
+# Lỗi và trở ngại · 0.13
+
+## Rà soát 0.13
+
+GH-02 vẫn tái hiện với quyền hiện tại. UX-01 chưa đo lại trên nền thực. Hai phông có tên tệp dễ gây nhầm khi thay thế, đã ghi tên và độ đậm thực trong [bàn giao](HANDOFF.md). Trình duyệt tải được cả hai. Chưa phát hiện lỗi game mới trong phạm vi đã thử, chưa sửa mã sản phẩm.
 
 ## Đang mở
 
