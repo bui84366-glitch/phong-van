@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.5 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.6 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -9,6 +9,8 @@ Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết 
 Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ngọc Rồng Online đưa người chơi vào thế giới lấy cảm hứng từ phim. Tôi muốn áp dụng cách tiếp cận đó cho hành trình trưởng thành của một nhẫn giả, lấy cảm hứng từ toàn bộ các phần Naruto. Nhiều người chơi thật phải có thể gặp nhau trong cùng thế giới.
 
 **Nguyên tắc thiết kế quan trọng nhất** là xuất phát từ thế giới và logic của phim Naruto khi thiết kế từng tính năng. Ngọc Rồng Online là ví dụ về cách chuyển thể Dragon Ball thành game. Không có cơ chế nào của Ngọc Rồng Online mặc nhiên bắt buộc. AI có thể đề xuất thay đổi, thay thế hoặc bỏ một cơ chế để phù hợp với phim và cần xin chủ dự án duyệt trước khi triển khai.
+
+**Phạm vi áp dụng** bao gồm toàn bộ trải nghiệm người chơi. Dùng các phần phim làm căn cứ cho nội dung, hành vi nhân vật, nhịp hành động và âm thanh. Dùng bốn ảnh mẫu của chủ dự án làm chuẩn thể hiện thế giới đó bằng pixel art 2D và nhân vật chibi.
 
 ## 2. Những yêu cầu đã xác nhận
 
@@ -19,13 +21,19 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Cảm giác chơi | Xây dựng trải nghiệm sống và trưởng thành như một nhẫn giả. Mỗi đề xuất cần nêu rõ điều gì xuất phát từ phim, phần nào được thiết kế riêng để chơi online và lý do lựa chọn. |
 | Nội dung | Tra cứu Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Dùng hành trình nhẫn giả làm cơ sở xây dựng nhiệm vụ, sức mạnh và thế giới. |
 | Phát triển nhân vật | Đã đồng ý về hướng thiết kế với năm thuộc tính chakra cơ bản gồm Hỏa, Phong, Lôi, Thổ và Thủy. Nhân vật có thể học thêm thuộc tính, phối hợp nhẫn thuật, thể thuật, phân thân và thế thân. Người chơi không bị khóa vào một lớp nhân vật. |
+| Nhân vật và lời thoại | Tham khảo phim khi xây dựng vai trò, tính cách, quan hệ thầy trò và đồng đội, trang phục, biểu cảm, cách nói và phong cách chiến đấu. |
 | Hình ảnh | Bám phong cách bốn ảnh do chủ dự án gửi. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
+| Chuyển động và hiệu ứng | Đối chiếu tư thế di chuyển, kết ấn, thi triển thuật, né tránh và phản ứng trúng đòn với logic của phim. Mỗi thuật cần có dấu hiệu hình ảnh và âm thanh nhất quán. |
+| Âm thanh | Tham khảo không khí và nhịp cảm xúc trong phim khi thiết kế nhạc nền, tiếng môi trường, bước chân, vũ khí và nhẫn thuật. Nếu có lồng tiếng, áp dụng cùng nguyên tắc cho diễn xuất giọng nói. |
+| Giao diện và vật phẩm | Thiết kế bản đồ, biểu tượng, trang bị, túi đồ và sổ nhiệm vụ theo thế giới nhẫn giả. Giữ thông tin dễ đọc trên điện thoại và máy tính. |
 | Quyền sử dụng | Tìm hiểu cách Ngọc Rồng Online chuyển thể tác phẩm. Ghi rõ nguồn, giới hạn của thông tin và quyền sử dụng tư liệu dự kiến đưa vào game. |
 | Cách làm việc | Dùng tiếng Việt dễ hiểu. Phỏng vấn từng bước, giải thích lựa chọn cho người không chuyên. Chưa viết mã mới cho đến khi làm rõ yêu cầu, phạm vi và kế hoạch. |
 
 ### Cách duyệt ý tưởng
 
-Mỗi lần AI đề xuất một quyết định về lối chơi, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
+Mỗi lần AI đề xuất một quyết định về nội dung, lối chơi, hình ảnh hoặc âm thanh, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
+
+Ví dụ minh họa cho ý tưởng 01 là khi giấy thử chakra tách đôi, người chơi nhìn thấy đường cắt, nghe một tiếng gió ngắn rồi đọc được kết quả Phong. Cách dàn dựng này còn chờ duyệt. Ưu tiên nhân vật, hình ảnh và âm thanh sáng tác riêng. Nếu cần dùng nhân vật cụ thể, cảnh quay hoặc bản thu từ phim, chủ dự án cung cấp tư liệu tương ứng để xem xét chuyển thể và kiểm tra quyền sử dụng trước khi phát hành.
 
 **Đính chính hồ sơ 0.3.** Câu trả lời D áp dụng cho câu hỏi nền tảng. Chủ dự án chưa duyệt việc để gia tộc và xuất thân quyết định thuộc tính chakra.
 
@@ -118,9 +126,9 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn ngư�
 | Mục | Trạng thái |
 |---|---|
 | Giai đoạn và mục tiêu | 01 · Tổng hợp lại ý tưởng, bảo đảm đúng yêu cầu online nhiều người. Phỏng vấn vẫn đang mở. |
-| Kết quả và tệp thay đổi | Tạo `YEU-CAU.md`. Bảo toàn bản thử chơi đơn tại `ban-thu/` và nghiên cứu tại `tai-lieu/DOI-CHIEU.md`. |
+| Kết quả và tệp thay đổi | Cập nhật `YEU-CAU.md` để áp dụng định hướng theo phim cho cả nội dung, nhân vật, hình ảnh, âm thanh và giao diện. Bảo toàn bản thử chơi đơn tại `ban-thu/` và nghiên cứu tại `tai-lieu/DOI-CHIEU.md`. |
 | Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
 | Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
 | Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.5. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Phiên bản | Hồ sơ 0.6. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
 | Bước tiếp theo | Xin ý kiến về ý tưởng 02, cách chọn làng và gia tộc khi tạo nhân vật. Giữ nguyên quyết định về thiên hướng chakra ở ý tưởng 01. |
