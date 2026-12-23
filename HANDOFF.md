@@ -1,10 +1,10 @@
-# Tiếp tục dự án · Mốc 0.13
+# Tiếp tục dự án · Mốc 0.14
 
 **Bắt đầu ở giai đoạn 01.** Chủ dự án dùng tiếng Việt, muốn được hỏi từng quyết định, chưa cho viết mã sản phẩm mới trước khi làm rõ yêu cầu, phạm vi và kế hoạch. Chưa có tên thương mại, ngày phát hành hay ngân sách đã chốt.
 
 ## Điểm tiếp tục
 
-Ngày 23/12/2026, chủ dự án chốt câu 07 và 08. Đợt thử đầu tiên mở tự do cho mọi người, mục tiêu hơn 1.000 người chơi cùng lúc trên toàn thế giới game. Chưa thử tải hoặc mở máy chủ. Tiếp tục từ [câu 09](tai-lieu/LUONG-CHOI.md) về hoạt động chung đầu tiên. Chưa quyết định mật độ từng khu, chi phí hay cách đăng nhập.
+Ngày 23/12/2026, chủ dự án chốt câu 07 và 08. Đợt thử đầu tiên mở tự do cho mọi người, mục tiêu hơn 1.000 người chơi cùng lúc trên toàn thế giới game. Chưa thử tải hoặc mở máy chủ. Câu 09 đã chốt hướng theo phim. Có thể phối hợp trong bài học trước khi lập tổ chính thức sau tốt nghiệp. Xem [nguồn và tình huống mẫu](tai-lieu/LUONG-CHOI.md). Câu 10 còn mở về việc thiếu bạn trong bài tập chung. Chưa quyết định mật độ từng khu, chi phí hay cách đăng nhập.
 
 ## Tiếp nhận chỉ với GitHub
 
@@ -16,8 +16,16 @@ Quyền truy cập kho riêng, các tài khoản dịch vụ và bản lưu trê
 
 ### Có thể lấy trực tiếp từ nhánh làm việc
 
-- [Bản thử](ban-thu/) gồm 17 tệp, có mã chơi đơn, hình, hai phông chữ và giấy phép. Âm thanh, biểu tượng và đối thủ được tạo bằng mã JavaScript. Xem [cách chạy và kiểm thử](kiem-thu/README.md). Hai bài Node nằm trong kho.
+- [Bản thử](ban-thu/) gồm 17 tệp, có mã chơi đơn, hình, hai phông chữ và giấy phép. Âm thanh, biểu tượng và đối thủ được tạo bằng mã JavaScript. Xem [cách chạy và kiểm thử](kiem-thu/README.md). Hai bài Node và [ba bài kiểm tra tài nguyên](kiem-thu/test-assets.py) đều có trong kho.
 - [Hồ sơ yêu cầu](YEU-CAU.md), [đối chiếu phim và game](tai-lieu/DOI-CHIEU.md), [làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md), [luồng chơi](tai-lieu/LUONG-CHOI.md), [32 vai trò](tai-lieu/BO-KY-NANG.md) và sáu báo cáo. Đây là điểm xuất phát để tiếp tục giai đoạn 01.
+
+### Tư liệu bổ sung tại 0.14
+
+| Phần bàn giao | Đã có trong kho | Giới hạn |
+|---|---|---|
+| Hình ảnh | [Bốn bản dựng lại](tai-lieu/anh-dung-lai/README.md) theo bốn mẫu đã xem trong cuộc trò chuyện. Hai hình làng và nhân vật đồng thời thay vai trò của hai bản thử cũ. | Chưa có tệp gốc để sao chép nguyên bản hoặc xác nhận khớp từng điểm ảnh. Không chép đè lên tài nguyên game. |
+| Nghiên cứu | [arcs.json](tai-lieu/arcs.json) gồm 9, 29 và 21 phần theo danh mục chính thức. | Dựng lại mục lục. Chưa so được cấu trúc với tệp trên máy cũ. |
+| Kiểm tra | [Cách chạy](kiem-thu/README.md) ba phép kiểm trong một tệp thay cho `test_audio.py`, `icons.py` và `check-enemies.js`. | Dùng Chromium với dữ liệu thử. Không có mã gốc hay ảnh chụp từ máy cũ để so sánh. |
 
 ### Kiểm kê khi nhận lại từ 31f296d
 
@@ -33,17 +41,9 @@ Quyền truy cập kho riêng, các tài khoản dịch vụ và bản lưu trê
 
 Cả bốn ảnh và hai phông đã tải trong Chromium. Kích thước giống nhau chưa chứng minh hai ảnh là cùng tệp. Xem [kết quả kiểm thử](TEST_REPORT.md).
 
-### Ngoài kho theo mốc 0.12.2, chưa có trong bản sao 0.13
+### Giới hạn khác
 
-| Mục | Phạm vi sử dụng |
-|---|---|
-| Bốn ảnh gốc do chủ dự án gửi | Mục 3 trong YEU-CAU.md mô tả phong cách. Chưa có bốn tệp gốc trong Git. Chỉ cần lấy lại khi cần đối chiếu trực tiếp. |
-| Hai ảnh AI chưa tích hợp | Cảnh làng hoa anh đào 1672×941 và bảng nhân vật chibi 1254×1254 ở máy ban đầu. Không dùng thay cho bốn ảnh gốc hoặc tự thay tài nguyên đang chạy. |
-| Mục lục nghiên cứu chi tiết | Tệp cục bộ `arcs.json` liệt kê 59 phần truyện. Nguồn chính và tổng hợp ba loạt phim đã có trong DOI-CHIEU.md. |
-| Bài kiểm phụ và ảnh chụp thử | `test_audio.py`, `icons.py`, `check-enemies.js` cùng một số ảnh và tệp tạm chỉ có trên máy ban đầu. Kết quả ở TEST_REPORT.md. Chưa thể chạy lại ba bài này chỉ bằng GitHub. |
-| Thẻ Git cục bộ | Mã commit `45ad900` đã có trong lịch sử trên GitHub, dù tên thẻ `prototype-0.1` chưa được đẩy. |
-
-Các mục trên không cần thiết để chạy bản chơi đơn hay tiếp tục phỏng vấn. Bản game online, máy chủ và tệp thiết kế Figma của dự án chưa được tạo trong đợt này.
+Mã commit `45ad900` có trong lịch sử trên GitHub. Tên thẻ `prototype-0.1` chỉ có trên máy ban đầu. Chưa có máy chủ online hoặc tệp thiết kế Figma của dự án.
 
 ## Cách tiếp tục trong phiên mới
 
@@ -51,7 +51,7 @@ Các mục trên không cần thiết để chạy bản chơi đơn hay tiếp 
 2. Khi dùng máy mới, có thể chạy `git clone --branch codex/phoi-hop-game https://github.com/bui84366-glitch/phong-van.git`. Nếu đã có bản làm việc, kiểm tra thay đổi chưa lưu và lịch sử trước khi cập nhật. GitHub main ở `fb830c5` chỉ có README. Nhánh làm việc có lịch sử riêng. Không tự gộp nhánh hay ép ghi.
 3. Sau kiểm thử và commit, trên đúng nhánh sạch chạy `git push -u origin HEAD:refs/heads/codex/phoi-hop-game`. Đối chiếu `git ls-remote origin refs/heads/codex/phoi-hop-game` với `git rev-parse HEAD`. Chủ dự án cho phép đẩy nhánh làm việc. Không tự gộp vào main, không phát hành. Cập nhật trạng thái kết nối và sáu tệp khi có tiến triển.
 4. Dùng [bảng chọn kỹ năng](tai-lieu/BO-KY-NANG.md). Chỉ giao những phần đang cần. Xem [kết nối](tai-lieu/KET-NOI.md) trước khi dùng công cụ. Không tự bật dịch vụ trả phí.
-5. Hỏi câu 09 nếu chưa có đáp án. Giữ các quyết định 07 và 08. Không hỏi lại bốn nền tảng hay thay MMO bằng phòng riêng. Sau đó làm rõ lần lượt phạm vi và kế hoạch.
+5. Xem [việc còn lại](TODO.md) trước khi hỏi câu 10. Giữ các quyết định 07–09. Không hỏi lại bốn nền tảng hay thay MMO bằng phòng riêng. Sau đó làm rõ lần lượt phạm vi và kế hoạch.
 
 ## Những điểm dễ làm sai
 

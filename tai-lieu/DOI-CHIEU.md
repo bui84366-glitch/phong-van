@@ -12,6 +12,8 @@ Nhẫn Giả Phong Vân giữ cách điều khiển trực tiếp, luyện chiê
 
 ## Ba loạt phim và 12 nhiệm vụ chính
 
+[Mục lục 59 phần truyện](arcs.json) dựng lại từ danh mục chính thức tiếng Anh và tiếng Nhật. Naruto có 9 phần, Shippuden 29 và Boruto 21. Tập 221–720 trên danh mục Shippuden tương ứng tập 1–500 khi tính riêng loạt đó. Mỗi mục giữ cả hai cách đánh số và đường dẫn nguồn. Năm tập dùng để đối chiếu việc học và lập tổ được ghi tại [quyết định 09](LUONG-CHOI.md).
+
 Ba loạt phim có tổng cộng **1.013 tập** trong danh mục truyền hình. Bảng dưới đây dựa trên [phần giới thiệu chính thức](https://naruto-official.com/en/about), danh mục các phần truyện và tóm tắt phim. Mình chưa xem từng tập.
 
 | Loạt phim | Chủ đề tham khảo | Hành trình trong game |

@@ -1,0 +1,509 @@
+{
+  "description": "Mục lục các phần truyện truyền hình dựng lại cho Phong Vân. Các số tập đầu và cuối đều được tính.",
+  "checked_on": "2026-12-23",
+  "source": "NARUTO OFFICIAL SITE · ANIME · danh mục phần truyện tiếng Anh và tiếng Nhật",
+  "method": "Giữ cách chia phần của trang chính thức. Đã so mã phần và khoảng tập giữa hai bản ngôn ngữ của cùng nhà xuất bản. Tên gốc tiếng Anh theo danh mục, liên kết theo mã phần.",
+  "numbering": "start và end tính từ tập 1 trong mỗi loạt. source_start và source_end theo trang chính thức. Với Shippuden, lấy số nguồn trừ 220 để ra tập trong loạt.",
+  "limits": "Không có bản cũ để xác nhận trùng khớp từng trường. Chỉ kiểm kê mục lục, không xác nhận đã xem hết các tập hoặc có quyền chuyển thể. Không gồm phim điện ảnh và OVA.",
+  "series": [
+    {
+      "title": "Naruto",
+      "source_en": "https://naruto-official.com/en/anime/naruto1",
+      "source_ja": "https://naruto-official.com/anime/naruto1",
+      "episode_count": 220,
+      "arc_count": 9,
+      "arcs": [
+        {
+          "name": "Land of Waves",
+          "start": 1,
+          "end": 26,
+          "source_start": 1,
+          "source_end": 26,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=land_of_waves"
+        },
+        {
+          "name": "Chunin Exams",
+          "start": 27,
+          "end": 52,
+          "source_start": 27,
+          "source_end": 52,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=chunin_exams"
+        },
+        {
+          "name": "Destruction of the Hidden Leaf Village",
+          "start": 53,
+          "end": 80,
+          "source_start": 53,
+          "source_end": 80,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=destruction_of_the_hidden_leaf_village"
+        },
+        {
+          "name": "Search for Tsunade",
+          "start": 81,
+          "end": 106,
+          "source_start": 81,
+          "source_end": 106,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=search_for_tsunade"
+        },
+        {
+          "name": "Sasuke Retrieval",
+          "start": 107,
+          "end": 135,
+          "source_start": 107,
+          "source_end": 135,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=sasuke_retrieval"
+        },
+        {
+          "name": "Pursuit",
+          "start": 136,
+          "end": 160,
+          "source_start": 136,
+          "source_end": 160,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=pursuit"
+        },
+        {
+          "name": "Conspiracy",
+          "start": 161,
+          "end": 186,
+          "source_start": 161,
+          "source_end": 186,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=conspiracy"
+        },
+        {
+          "name": "Crisis",
+          "start": 187,
+          "end": 212,
+          "source_start": 187,
+          "source_end": 212,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=crisis"
+        },
+        {
+          "name": "Departure",
+          "start": 213,
+          "end": 220,
+          "source_start": 213,
+          "source_end": 220,
+          "url": "https://naruto-official.com/en/anime/naruto1/list?episode=departure"
+        }
+      ]
+    },
+    {
+      "title": "Naruto Shippuden",
+      "source_en": "https://naruto-official.com/en/anime/naruto2",
+      "source_ja": "https://naruto-official.com/anime/naruto2",
+      "episode_count": 500,
+      "arc_count": 29,
+      "arcs": [
+        {
+          "name": "Kazekage Rescue",
+          "start": 1,
+          "end": 32,
+          "source_start": 221,
+          "source_end": 252,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=kazekage_rescue"
+        },
+        {
+          "name": "Long-Awaited Reunion",
+          "start": 33,
+          "end": 53,
+          "source_start": 253,
+          "source_end": 273,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=long-awaited_reunion"
+        },
+        {
+          "name": "Guardian Shinobi Twelve",
+          "start": 54,
+          "end": 71,
+          "source_start": 274,
+          "source_end": 291,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=guardian_shinobi_twelve"
+        },
+        {
+          "name": "Immortal Devastators: Hidan and Kakuzu",
+          "start": 72,
+          "end": 88,
+          "source_start": 292,
+          "source_end": 308,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=immortal_devastators_hidan_and_kakuzu"
+        },
+        {
+          "name": "Three-Tails' Appearance",
+          "start": 89,
+          "end": 112,
+          "source_start": 309,
+          "source_end": 332,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=three-tails_appearance"
+        },
+        {
+          "name": "Master's Prophecy and Vengeance",
+          "start": 113,
+          "end": 143,
+          "source_start": 333,
+          "source_end": 363,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=masters_prophecy_and_vengeance"
+        },
+        {
+          "name": "Six-Tails Unleashed",
+          "start": 144,
+          "end": 151,
+          "source_start": 364,
+          "source_end": 371,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=six-tails_unleashed"
+        },
+        {
+          "name": "Two Saviors",
+          "start": 152,
+          "end": 175,
+          "source_start": 372,
+          "source_end": 395,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=two_saviors"
+        },
+        {
+          "name": "Past Arc: The Locus of the Leaf",
+          "start": 176,
+          "end": 196,
+          "source_start": 396,
+          "source_end": 416,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=past_arc_the_locus_of_the_leaf"
+        },
+        {
+          "name": "The Five Kage Assemble",
+          "start": 197,
+          "end": 221,
+          "source_start": 417,
+          "source_end": 441,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_five_kage_assemble"
+        },
+        {
+          "name": "Paradise Life on a Boat",
+          "start": 222,
+          "end": 242,
+          "source_start": 442,
+          "source_end": 462,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=paradise_life_on_a_boat"
+        },
+        {
+          "name": "Nine-Tails Taming and Karmic Encounters",
+          "start": 243,
+          "end": 275,
+          "source_start": 463,
+          "source_end": 495,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=nine-tails_taming_and_karmic_encounters"
+        },
+        {
+          "name": "The Seven Ninja Swordsmen",
+          "start": 276,
+          "end": 289,
+          "source_start": 496,
+          "source_end": 509,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_seven_ninja_swordsmen"
+        },
+        {
+          "name": "Power",
+          "start": 290,
+          "end": 295,
+          "source_start": 510,
+          "source_end": 515,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=power"
+        },
+        {
+          "name": "The Great Ninja War: Assailants From Afar",
+          "start": 296,
+          "end": 320,
+          "source_start": 516,
+          "source_end": 540,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_great_ninja_war_assailants_from_afar"
+        },
+        {
+          "name": "The Great Ninja War: Sasuke and Itachi",
+          "start": 321,
+          "end": 348,
+          "source_start": 541,
+          "source_end": 568,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_great_ninja_war_sasuke_and_itachi"
+        },
+        {
+          "name": "Kakashi: Shadow of the Anbu Black Ops",
+          "start": 349,
+          "end": 361,
+          "source_start": 569,
+          "source_end": 581,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=kakashi_shadow_of_the_anbu_black_ops"
+        },
+        {
+          "name": "The Great Ninja War: Team 7 Returns",
+          "start": 362,
+          "end": 372,
+          "source_start": 582,
+          "source_end": 592,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_great_ninja_war_team_7_returns"
+        },
+        {
+          "name": "The Great Ninja War: Obito Uchiha",
+          "start": 373,
+          "end": 393,
+          "source_start": 593,
+          "source_end": 613,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_great_ninja_war_obito_uchiha"
+        },
+        {
+          "name": "In Naruto's Footsteps: The Friends' Paths",
+          "start": 394,
+          "end": 413,
+          "source_start": 614,
+          "source_end": 633,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=in_naruto_footsteps_the_friends_paths"
+        },
+        {
+          "name": "Infinite Tsukuyomi: The Invocation",
+          "start": 414,
+          "end": 431,
+          "source_start": 634,
+          "source_end": 651,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=infinite_tsukuyomi_the_invocation"
+        },
+        {
+          "name": "Jiraiya Shinobi Handbook: The Tale of Naruto the Hero",
+          "start": 432,
+          "end": 450,
+          "source_start": 652,
+          "source_end": 670,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=jiraiya_shinobi_handbook_the_tale_of_naruto_the_hero"
+        },
+        {
+          "name": "Itachi's Story: Daylight / Midnight",
+          "start": 451,
+          "end": 458,
+          "source_start": 671,
+          "source_end": 678,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=itachis_story_daylight_midnight"
+        },
+        {
+          "name": "The Origins of Ninshu: The Two Souls, Indra and Ashura",
+          "start": 459,
+          "end": 469,
+          "source_start": 679,
+          "source_end": 689,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_origins_of_ninshu_the_two_souls%2C_indra_and_ashura"
+        },
+        {
+          "name": "Naruto and Sasuke",
+          "start": 470,
+          "end": 479,
+          "source_start": 690,
+          "source_end": 699,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=naruto_and_sasuke"
+        },
+        {
+          "name": "Nostalgic Days",
+          "start": 480,
+          "end": 483,
+          "source_start": 700,
+          "source_end": 703,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=nostalgic_days"
+        },
+        {
+          "name": "Sasuke Shinden: Book of Sunrise",
+          "start": 484,
+          "end": 488,
+          "source_start": 704,
+          "source_end": 708,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=sasuke_shinden_book_of_sunrise"
+        },
+        {
+          "name": "Shikamaru Hiden: A Cloud Drifting in Silent Darkness",
+          "start": 489,
+          "end": 493,
+          "source_start": 709,
+          "source_end": 713,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=shikamaru_hiden_a_cloud_drifting_in_silent_darkness"
+        },
+        {
+          "name": "The Perfect Day for a Wedding",
+          "start": 494,
+          "end": 500,
+          "source_start": 714,
+          "source_end": 720,
+          "url": "https://naruto-official.com/en/anime/naruto2/list?episode=the_perfect_day_for_a_wedding"
+        }
+      ]
+    },
+    {
+      "title": "Boruto: Naruto Next Generations",
+      "source_en": "https://naruto-official.com/en/anime/boruto",
+      "source_ja": "https://naruto-official.com/anime/boruto",
+      "episode_count": 293,
+      "arc_count": 21,
+      "arcs": [
+        {
+          "name": "Academy Entrance",
+          "start": 1,
+          "end": 15,
+          "source_start": 1,
+          "source_end": 15,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=academy_entrance"
+        },
+        {
+          "name": "Sarada Uchiha",
+          "start": 16,
+          "end": 24,
+          "source_start": 16,
+          "source_end": 24,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=sarada_uchiha"
+        },
+        {
+          "name": "Field Trip",
+          "start": 25,
+          "end": 32,
+          "source_start": 25,
+          "source_end": 32,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=field_trip"
+        },
+        {
+          "name": "Academy Graduation",
+          "start": 33,
+          "end": 39,
+          "source_start": 33,
+          "source_end": 39,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=academy_graduation"
+        },
+        {
+          "name": "Byakuya Gang",
+          "start": 40,
+          "end": 50,
+          "source_start": 40,
+          "source_end": 50,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=byakuya_gang"
+        },
+        {
+          "name": "Chunin Exams",
+          "start": 51,
+          "end": 70,
+          "source_start": 51,
+          "source_end": 70,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=chunin_exams"
+        },
+        {
+          "name": "Mitsuki's Disappearance",
+          "start": 71,
+          "end": 92,
+          "source_start": 71,
+          "source_end": 92,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=mitsuki%27s_disappearance"
+        },
+        {
+          "name": "Naruto Shinden",
+          "start": 93,
+          "end": 105,
+          "source_start": 93,
+          "source_end": 105,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=naruto_shinden"
+        },
+        {
+          "name": "Konoha Shinden: The Steam Ninja Scrolls",
+          "start": 106,
+          "end": 115,
+          "source_start": 106,
+          "source_end": 115,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=konoha_shinden_the_steam_ninja_scrolls"
+        },
+        {
+          "name": "Time Slip",
+          "start": 116,
+          "end": 136,
+          "source_start": 116,
+          "source_end": 136,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=time_slip"
+        },
+        {
+          "name": "Mujina Gang",
+          "start": 137,
+          "end": 156,
+          "source_start": 137,
+          "source_end": 156,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=mujina_gang"
+        },
+        {
+          "name": "Kara Actuation",
+          "start": 157,
+          "end": 176,
+          "source_start": 157,
+          "source_end": 176,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=kara_actuation"
+        },
+        {
+          "name": "Vessel",
+          "start": 177,
+          "end": 192,
+          "source_start": 177,
+          "source_end": 192,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=vessel"
+        },
+        {
+          "name": "Kawaki: Kara Clash",
+          "start": 193,
+          "end": 205,
+          "source_start": 193,
+          "source_end": 205,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=kawaki_kara_clash"
+        },
+        {
+          "name": "Kawaki: Otsutsuki Awakening",
+          "start": 206,
+          "end": 220,
+          "source_start": 206,
+          "source_end": 220,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=kawaki_otsutsuki_awakening"
+        },
+        {
+          "name": "Chunin Re-Examination",
+          "start": 221,
+          "end": 232,
+          "source_start": 221,
+          "source_end": 232,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=chunin_re-examination"
+        },
+        {
+          "name": "Great Sea Battle of the Hidden Mist Village",
+          "start": 233,
+          "end": 260,
+          "source_start": 233,
+          "source_end": 260,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=great_sea_battle_of_the_hidden_mist_village"
+        },
+        {
+          "name": "Kawaki & Himawari at the Ninja Academy",
+          "start": 261,
+          "end": 273,
+          "source_start": 261,
+          "source_end": 273,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=kawaki_and_himawari_at_the_academy"
+        },
+        {
+          "name": "Labyrinth Game",
+          "start": 274,
+          "end": 281,
+          "source_start": 274,
+          "source_end": 281,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=labyrinth_game"
+        },
+        {
+          "name": "Sasuke's Story",
+          "start": 282,
+          "end": 286,
+          "source_start": 282,
+          "source_end": 286,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=sasuke_retsuden"
+        },
+        {
+          "name": "Code's Assault",
+          "start": 287,
+          "end": 293,
+          "source_start": 287,
+          "source_end": 293,
+          "url": "https://naruto-official.com/en/anime/boruto/list?episode=code_shuraihen"
+        }
+      ]
+    }
+  ]
+}

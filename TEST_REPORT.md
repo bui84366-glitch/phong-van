@@ -1,4 +1,19 @@
-# Kiểm thử thực tế · Hồ sơ 0.13
+# Kiểm thử thực tế · Hồ sơ 0.14
+
+## 0.14 · Đối chiếu và kiểm tra lại ngày 23/12/2026
+
+Nền kiểm tra là `31e3407` cộng các tệp của mốc này. Bản chơi đơn vẫn khớp `45ad900`. [Hướng dẫn chạy](kiem-thu/README.md).
+
+| Phạm vi | Cách thử và kết quả |
+|---|---|
+| Ảnh đối chiếu | Giải mã đủ 4 PNG. Cảnh làng 1672 × 941, ba ảnh vuông 1254 × 1254. Đã xem bố cục và đối chiếu với bốn mẫu trong cuộc trò chuyện. Không có tệp gốc để so từng điểm ảnh. |
+| Nghiên cứu | So mã và khoảng tập của 59 phần trong hai bản ngôn ngữ trên cùng trang chính thức. Kiểm tra thứ tự, không trống hay lặp số tập trong từng loạt. Tổng 220 + 500 + 293 = 1.013. Kiểm tra trực tiếp năm trang tóm tắt dẫn ở [câu 09](tai-lieu/LUONG-CHOI.md). Chưa kiểm từng liên kết của toàn bộ mục lục. |
+| Câu 09 | Đối chiếu trên giấy với 04, 05 và 06. Học viên làm bài chung chưa thành Hạ nhẫn. Tổ ba người và thầy chỉ hình thành sau khi đỗ. Các ca thiếu bạn và mất kết nối còn cần luật chơi. |
+| Mô phỏng | Node.js 24.22.3. `node kiem-thu/test-battle.js` đạt 25/25 lượt tới bảng thưởng. `node kiem-thu/test-battle-edges.js` trả PASS. |
+| Tài nguyên bản chơi đơn | Python 3.12.14, Playwright 1.62.0, Chromium 156.0.8078.79, hồ sơ mới 1366 × 768. `python3 kiem-thu/test-assets.py` đạt 32 biểu tượng 32 × 32 khác nhau, 280 lượt vẽ có ít nhất 565 điểm ảnh hiện và tín hiệu Web Audio khi bật. Giả lập ẩn, hiện và tải lại ở cả hai trạng thái âm thanh đều đạt. |
+| Đối chứng | Trên bản sao tạm, lần lượt làm trống biểu tượng, bỏ vẽ đối thủ và chặn bật tiếng. Bài kiểm tra phát hiện cả ba lỗi dự kiến. Sau khi trả lại bản gốc, cả ba ca đều đạt. |
+
+Chưa đánh giá cảm nhận hình và tiếng trên thiết bị thật. Bài tự động kiểm tra tài nguyên đang chạy, độc lập với bốn ảnh mới. Không có kết quả thử tải hoặc chơi nhiều người.
 
 ## 0.13 · Kiểm tra bản nhận từ GitHub ngày 23/12/2026
 

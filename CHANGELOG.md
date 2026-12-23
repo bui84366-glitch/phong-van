@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.14 · Dựng lại tư liệu và làm rõ thời điểm phối hợp
+
+- Ghi quyết định 09 vào YEU-CAU.md và tai-lieu/LUONG-CHOI.md. Dẫn nguồn cho sự khác nhau giữa bài chung ở học viện và tổ chính thức sau tốt nghiệp.
+- Bổ sung tai-lieu/anh-dung-lai/ với bốn PNG và hướng dẫn đối chiếu. Dựng lại tai-lieu/arcs.json và liên kết từ tai-lieu/DOI-CHIEU.md.
+- Thêm kiem-thu/test-assets.py, hướng dẫn trong kiem-thu/README.md, cập nhật README.md ở gốc và sáu báo cáo. Giữ nguyên ban-thu/. Chưa triển khai tính năng online.
+
 ## 0.13 · Tiếp nhận Phong Vân và chốt hai yêu cầu đợt thử
 
 - Cập nhật README.md, YEU-CAU.md và tai-lieu/LUONG-CHOI.md theo quyết định 07 và 08. Thêm các tình huống kiểm tra khi đông người và hai lựa chọn cho câu 09.

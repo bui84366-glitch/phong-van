@@ -1,17 +1,17 @@
 # Từ nhập học tới nhiệm vụ chung
 
 **Bản thiết kế để thảo luận · 01**
-Các số 01–06 dưới đây trỏ đến quyết định trong [hồ sơ yêu cầu](../YEU-CAU.md). Chưa có chương trình online để chạy các ca này. Mã A, B là tên tạm cho dữ liệu mẫu.
+Các mã Q01–Q06 dưới đây kiểm tra sáu quyết định đầu trong [hồ sơ yêu cầu](../YEU-CAU.md). Chưa có chương trình online để chạy các ca này. Mã A, B là tên tạm cho dữ liệu mẫu.
 
 ## Người chơi trải nghiệm gì?
 
-Người chơi chọn làng, sau đó chọn một gia tộc thuộc làng ấy. Khi nhân vật được tạo, hệ thống xác định thiên hướng một lần và giữ kín. Người chơi rèn các kỹ năng ở học viện, thi tốt nghiệp rồi cùng hai Hạ nhẫn khác nhận nhiệm vụ dưới sự dẫn dắt của một thầy. Tùy nhiệm vụ, tổ có thể nhận trợ giúp từ làng khác.
+Người chơi chọn làng, sau đó chọn một gia tộc thuộc làng ấy. Khi nhân vật được tạo, hệ thống xác định thiên hướng một lần và giữ kín. Người chơi tự luyện và phối hợp trong bài chung ở học viện, thi tốt nghiệp rồi cùng hai Hạ nhẫn khác nhận nhiệm vụ dưới sự dẫn dắt của một thầy. Tùy nhiệm vụ, tổ có thể nhận trợ giúp từ làng khác.
 
 ```mermaid
 flowchart TD
     village["Chọn làng"] --> clan["Chọn gia tộc thuộc làng"]
     clan --> create["Tạo nhân vật một lần"]
-    create --> academy["Học viện của làng"]
+    create --> academy["Học viện · Tự luyện và làm bài chung"]
     create -.-> secret["Lưu kín một thiên hướng"]
     secret -.-> paper["Thầy giao thử giấy • thời điểm chờ duyệt"]
     paper --> discover["Khám phá thiên hướng, có thể học thêm hệ"]
@@ -78,6 +78,27 @@ Mọi người đều có thể tham gia đợt thử đầu tiên. Mục tiêu 
 
 Ví dụ, 1.000 người đang chơi và 50 người xếp hàng vẫn chưa đạt mục tiêu. 1.001 phiên mô phỏng chỉ chứng minh kết quả kỹ thuật trong điều kiện đã đo. Cần duyệt thời gian duy trì, ngưỡng trễ, tỷ lệ lỗi và ngân sách trước khi đánh giá khả năng mở thử.
 
-## Câu 09 · Trải nghiệm chung đầu tiên
+## Câu 09 · Khi nào bắt đầu phối hợp?
 
-Đề xuất để hai học viên cùng vào sân tập, thấy nhau di chuyển và phối hợp luyện tập. Cách này kiểm tra được trải nghiệm gặp nhau sớm, nhưng chưa thử luật lập tổ sau tốt nghiệp. Phương án khác là thử một nhiệm vụ theo tổ Hạ nhẫn với dữ liệu mẫu đã tốt nghiệp. Cách này kiểm tra được chia thưởng và kết nối lại, cần chuẩn bị thêm luật nhiệm vụ. Chờ chủ dự án chọn trước khi đưa vào phạm vi.
+**Kết luận ngày 23/12/2026** — Chủ dự án chọn hướng “Làm giống phim”. Học viên có bài tập cá nhân và có thể cùng thực hiện bài chung của lớp. Tổ Hạ nhẫn chính thức chỉ hình thành sau khi tốt nghiệp.
+
+**Vì sao sửa câu hỏi?** A và B trước đây nói về ưu tiên thử nghiệm. C trong cuộc trò chuyện mô tả cả hành trình đã duyệt ở 04–05. Một người có thể chọn thử trước một trong hai phần và vẫn muốn trải qua cả hai. Câu hỏi mới chỉ xét thời điểm bắt đầu phối hợp. Thứ tự xây bản thử nội bộ sẽ bàn khi lập kế hoạch.
+
+### Đối chiếu tóm tắt chính thức
+
+| Nguồn | Chi tiết trong phim | Cách vận dụng |
+|---|---|---|
+| [Boruto, tập 4](https://naruto-official.com/en/anime/boruto/list/01_948) | Thầy đề nghị hai nhóm trong lớp giải quyết bất đồng bằng một bài cướp cờ. | Có thể giao bài tập nhóm khi còn đi học. Chưa chọn cướp cờ làm tính năng. |
+| [Boruto, tập 36](https://naruto-official.com/en/anime/boruto/list/01_980) và [tập 38](https://naruto-official.com/en/anime/boruto/list/01_982) | Học viên trải qua kỳ thi. Khi đã là Hạ nhẫn, các bạn được xếp thành tổ ba người. | Phân biệt nhóm tập theo tiết học với tổ sau tốt nghiệp. |
+| [Naruto, tập 3](https://naruto-official.com/en/anime/naruto1/list/01_227) và [tập 5](https://naruto-official.com/en/anime/naruto1/list/01_229) | Các bạn cùng lớp được xếp tổ và học giá trị của phối hợp qua bài thử của thầy. | Giữ quyết định 5B. Thầy hướng dẫn đứng ngoài ba vị trí Hạ nhẫn. |
+
+Đây là căn cứ cho trình tự và vai trò. Cơ chế ghép người online, kết nối lại và lưu kết quả là thiết kế riêng của game.
+
+### Tình huống kiểm tra trên giấy
+
+1. Hai học viên ở cùng sân tự luyện. Cùng nhìn thấy nhau chưa đồng nghĩa cùng hoàn thành bài.
+2. Thầy giao bài chung. Hai bạn có thể phối hợp mà chưa cần tổ Hạ nhẫn. Kết thúc bài không tự cấp băng trán hay giữ nhóm thành tổ chính thức.
+3. Một bạn rớt mạng trong bài. Khi trở lại, kiểm tra nhân vật không bị nhân đôi và một kết quả không được ghi hai lần. Việc người còn lại chờ, ghép bạn khác hay tập riêng còn mở.
+4. Chỉ sau khi thi đỗ mới xét tổ ba Hạ nhẫn và một thầy. Quy tắc bổ sung AI chỉ áp dụng trong phạm vi đã duyệt ở 05.
+
+**Câu 10 · Chưa duyệt.** Khi chưa có bạn cùng tập, học viên có được tự luyện trong lúc chờ ghép bạn không? Đề xuất cho phép tự luyện để tránh phải đứng chờ. Bài chung vẫn cần bạn và được tính riêng. Cách này cần lưu riêng tiến độ cá nhân và kết quả nhóm.

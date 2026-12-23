@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.13 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.14 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -89,6 +89,12 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 - **07 · Quy mô.** Mục tiêu hơn 1.000 người chơi thật cùng lúc trong toàn thế giới, cộng tất cả các làng. Đếm mỗi người đang chơi một lần, loại trừ AI, người đang chờ và phiên cũ khi kết nối lại. Đây là mục tiêu thiết kế. Chưa đo tải, chưa chốt mức tối đa hoặc số người hiện cùng màn hình.
 - **08 · Người tham gia.** Mở tự do cho tất cả mọi người, không giới hạn theo danh sách mời. Cách đăng nhập, xử lý khi đông và thời điểm mở thử sẽ duyệt riêng. Quyết định này không cấp phép phát hành ngay hoặc đổi kho riêng tư sang công khai.
 
+### 09 · Phối hợp ở học viện · Đã chốt hướng theo phim
+
+Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trong bài tập do thầy giao trước khi tốt nghiệp. Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chỉ tồn tại trong bài đó. Sau khi thi đỗ, ba Hạ nhẫn mới lập tổ chính thức với một thầy Thượng nhẫn theo 5B.
+
+Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách xử lý khi thiếu bạn hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
+
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
 | Ảnh | Chi tiết cần đối chiếu khi thiết kế |
@@ -98,7 +104,7 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 | Nhân vật | Nhẫn giả tóc xanh đậm buộc cao, khăn đỏ, dáng chibi. Có tư thế đứng, chạy, nhảy, vung kiếm, kết ấn, bị thương. Thầy, người bán hàng, thú, mộc nhân và quái có hình dáng riêng. |
 | Biểu tượng | Chân dung, túi da, bản đồ, cuộn nhiệm vụ, chiêu thức có vệt sáng, đồ hồi phục, vũ khí, tiền và giáp. Cần nhận ra được từng món ở kích thước nút bấm. |
 
-Đây là mô tả phong cách. Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
+Đã đối chiếu trực tiếp bốn mẫu được gửi lại ngày 23/12/2026. Xem [bốn ảnh dựng lại và giới hạn sử dụng](tai-lieu/anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
 
 ## 4. Vấn đề cần giải quyết trước khi lập trình
 
@@ -134,7 +140,7 @@ Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Kh
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
 2. **Mật độ trong một khu.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](tai-lieu/LUONG-CHOI.md).
 3. **Nhiệm vụ đầu tiên.** Nhiệm vụ nội bộ và liên làng nào sẽ có mặt trong bản chơi thử?
-4. **Trải nghiệm chung quan trọng nhất.** Trình bày các tình huống lấy cảm hứng từ phim để chủ dự án chọn những việc người chơi cần làm được cùng nhau ở bản đầu.
+4. **Bài tập chung tại học viện.** Khi thiếu bạn cùng tập, học viên có thể tiếp tục phần nào? Chưa chọn cách ghép bạn, cách tính hoàn thành hoặc bài thi cho bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
 
 Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối đa hoặc ngày phát hành.

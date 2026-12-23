@@ -1,4 +1,10 @@
-# Lỗi và trở ngại · 0.13
+# Lỗi và trở ngại · 0.14
+
+## Rà soát 0.14
+
+- **DOC-03 · Đã sửa.** Câu 09 trộn thứ tự thử nghiệm với hành trình đã duyệt, đồng thời số phương án trong hồ sơ và cuộc trò chuyện khác nhau. Đã ghi một kết luận thống nhất theo phim tại [mục 09](YEU-CAU.md) và [luồng chơi](tai-lieu/LUONG-CHOI.md).
+- **Bàn giao.** Bản sao GitHub trước đây thiếu ba bài kiểm tra tài nguyên. Đã viết lại và chạy từ kho. Không có các tệp gốc trên máy cũ để so từng dòng. [Ảnh dựng lại](tai-lieu/anh-dung-lai/README.md) dùng để đối chiếu. Bảng nhân vật nền trắng không thể thay trực tiếp cho bảng trong suốt đang chạy.
+- Không thay mã game. GH-02 và UX-01 vẫn mở, chưa kiểm tra lại ở mốc này.
 
 ## Rà soát 0.13
 

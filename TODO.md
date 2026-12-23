@@ -1,22 +1,27 @@
-# Việc còn lại · 0.13
+# Việc còn lại · 0.14
 
 ## Ưu tiên trước mắt
 
-- [ ] **01 · Câu 09.** Chọn trải nghiệm chung cần thử trước. Xem [hai phương án](tai-lieu/LUONG-CHOI.md). Ghi lựa chọn vào hồ sơ trước khi lập kế hoạch.
+- [ ] **01 · Câu 10.** Chốt cách học viên tiếp tục khi thiếu bạn trong [bài tập chung](tai-lieu/LUONG-CHOI.md). Đề xuất cho tự luyện trong lúc chờ ghép bạn, chưa tự tính hoàn thành bài chung. Chờ chủ dự án duyệt.
 
 - [ ] **32 · Đồng bộ định kỳ.** Sau mỗi giai đoạn, xác nhận nhánh làm việc trên GitHub khớp máy. Trước khi đề xuất tích hợp vào main, xử lý riêng việc hai nhánh có lịch sử khởi tạo khác nhau.
 - [ ] **22 · Thiết kế.** Khi bắt đầu thiết kế, xác nhận tài khoản Figma dùng để lưu. Khi có khung Figma và trang tương ứng được phép truy cập, mới chạy đối chiếu UiProbe. Kiểm tra viền chữ và nền thực của hai thanh trạng thái.
-- [ ] **24 · Ảnh tham chiếu.** Khi cần so trực tiếp, lấy lại bốn ảnh mẫu từ chủ dự án hoặc thư mục Drive được chỉ định. Tách ảnh mẫu gốc, ảnh AI thử nghiệm và ảnh đang chạy.
+- [ ] **24 · Ảnh tham chiếu.** Khi cần tệp nguyên gốc, lưu riêng tệp đính kèm nếu có. Kiểm tra quyền trước khi phát hành. Phân biệt dải vải đỏ của học viên với băng trán được trao sau thi đỗ.
 
 - [ ] **27 · Dữ liệu.** Ở mốc 0.12.2 đã đọc được thông tin Supabase và Neon. Chỉ chọn nhà cung cấp khi có yêu cầu tải, ngân sách và phương án kiến trúc được duyệt. Chưa dùng dữ liệu thật.
 - [ ] **30 · GitHub Actions.** Chưa có quy trình tự động. Xác minh quyền và giới hạn miễn phí trước khi cấu hình ở bước kiểm thử tự động.
 
-## Sau khi chọn trải nghiệm chung
+## Các bước sau đó
 
 1. **01, 02, 03** làm rõ số người hiện cùng khu, vòng chơi đầu tiên, thứ tự bốn nền tảng, mục tiêu chi phí và thời gian. Hỏi lần lượt. Bổ sung nguồn cho các điểm còn hở.
 2. **03, 05, 06, 13, 28** chốt phạm vi làng, gia tộc, lợi thế thiên hướng, mốc thử giấy và điều kiện tốt nghiệp. Trình nhiệm vụ nội bộ và liên làng để duyệt. Không đưa mọi cơ chế của bản cũ hoặc game tham khảo vào sản phẩm.
 3. **01, 04, 25–27, 31** đề xuất bản chơi đầu, kiểm chứng hai phiên thật và phương án đo tải. Phản biện chi phí và khả năng làm bản iOS. Xin quyết định về kế hoạch và công nghệ trước khi lập trình.
 4. **30, 32** kiểm tra lại, cập nhật sáu tệp, commit và đẩy sau mỗi giai đoạn. Ghi rõ phần chưa kiểm tra và trạng thái nhánh.
+
+## Đã có trong mốc 0.14
+
+- [x] **09.** Phối hợp theo bài của thầy từ học viện. Tổ chính thức sau tốt nghiệp.
+- [x] Lưu bốn ảnh dựng lại và mục lục nghiên cứu 59 phần. Viết lại ba bài kiểm tra tài nguyên, có hướng dẫn chạy.
 
 ## Đã có trong mốc 0.13
 

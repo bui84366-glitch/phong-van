@@ -10,7 +10,25 @@ git diff --exit-code 45ad900 -- ban-thu
 
 Bài thứ nhất in 25 lượt đạt bảng thưởng và dừng bằng lỗi nếu một lượt không đạt. Bài thứ hai kiểm tra các tình huống biên và in PASS khi vượt qua. Bản sao hai bài thử có sẵn chỉ đổi đường dẫn đọc tệp sang `ban-thu/`. Chúng nạp trực tiếp ba tệp cục bộ data, game và tick để mô phỏng. Chỉ chạy trên mã đã tin cậy. Đặt lại trạng thái bằng cách chạy tiến trình mới.
 
-## Kiểm tra trình duyệt
+## Ba bài kiểm tra tài nguyên
+
+[test-assets.py](test-assets.py) viết lại ba phép kiểm từng nằm ngoài kho. Cần Python 3, Playwright và Chromium. Nếu chưa có, có thể cài trong môi trường Python riêng. Bỏ qua lệnh cài Chromium nếu đã có lệnh `chromium` trên máy.
+
+```sh
+python3 -m pip install playwright
+python3 -m playwright install chromium
+python3 kiem-thu/test-assets.py
+```
+
+Bài thử tự mở máy chủ tạm chỉ trên `127.0.0.1`, dùng hồ sơ Chromium mới ở 1366×768 rồi đóng. Khi đạt, cả ba dòng đều có PASS và lệnh trả mã 0. Lỗi trang, tài nguyên tải thất bại hoặc HTTP từ 400 trở lên cũng khiến bài thử thất bại.
+
+| Mã | Phép kiểm | Giới hạn |
+|---|---|---|
+| ICON | Giải mã 32 PNG do pixelIcon tạo, kiểm kích thước 32×32, có điểm ảnh hiển thị và không trùng nhau. | Danh sách tên cố định theo bản chơi đơn. Chưa đánh giá mức dễ nhận biết. |
+| ENEMY | Vẽ 7 loại × 5 trạng thái × 8 thời điểm ở chiều cao 55 trên canvas 200×200. Mỗi lượt cần ít nhất 500 điểm ảnh có alpha khác 0, đặt thấp hơn mức tối thiểu 565 đã đo ở mốc 0.13. | Trạng thái gục dùng một tư thế cố định. 280 lượt vẽ có thể có khung lặp. |
+| AUDIO | Đo tín hiệu Web Audio ở nhánh song song với đầu ra. Thử bật, giả lập ẩn rồi hiện trang, tải lại khi bật và sau khi tắt. | Chỉ kiểm tra tín hiệu và trạng thái trình duyệt. Chưa đánh giá chất lượng âm thanh, loa hay chế độ chạy nền trên điện thoại. |
+
+## Kiểm tra trình duyệt bằng tay
 
 Dùng hồ sơ trình duyệt thử riêng, tránh thay đổi tiến độ đang chơi. Từ thư mục gốc, mở máy chủ nội bộ với `python3 -m http.server 4173 --bind 127.0.0.1 --directory ban-thu`, vào `http://127.0.0.1:4173/`. Dừng máy chủ bằng Ctrl+C sau khi thử. Có thể dùng cổng trống khác.
 
