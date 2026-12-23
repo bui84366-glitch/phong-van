@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.3 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.4 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -15,6 +15,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Nội dung | Yêu cầu |
 |---|---|
 | Thế giới | Chơi online nhiều người trong bản đồ chung. Chủ dự án đã rút lựa chọn chỉ chơi trong phòng riêng 2–4 người. |
+| Nền tảng | Đã duyệt phương án D của câu hỏi nền tảng. Game hướng tới Android, iPhone (iOS), máy tính Windows và trình duyệt web. Thứ tự triển khai chưa chốt. |
 | Cảm giác chơi | Dùng Ngọc Rồng Online làm mốc cho cách điều khiển, luyện nhân vật và tương tác giữa người chơi. Nghiên cứu từng cơ chế trước khi áp dụng. |
 | Nội dung | Tra cứu Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Dùng hành trình nhẫn giả làm cơ sở xây dựng nhiệm vụ, sức mạnh và thế giới. |
 | Phát triển nhân vật | Đã đồng ý về hướng thiết kế với năm thuộc tính chakra cơ bản gồm Hỏa, Phong, Lôi, Thổ và Thủy. Nhân vật có thể học thêm thuộc tính, phối hợp nhẫn thuật, thể thuật, phân thân và thế thân. Người chơi không bị khóa vào một lớp nhân vật. |
@@ -26,7 +27,13 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 
 Mỗi lần AI đề xuất một quyết định về lối chơi, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
 
-**Đã duyệt · Ý tưởng 01, phương án D.** Thuộc tính chakra ban đầu phụ thuộc vào gia tộc và xuất thân của nhân vật. Nhân vật vẫn có thể học thêm thuộc tính khác trong quá trình rèn luyện.
+**Đính chính hồ sơ 0.3.** Câu trả lời D áp dụng cho câu hỏi nền tảng. Chủ dự án chưa duyệt việc để gia tộc và xuất thân quyết định thuộc tính chakra.
+
+**Ý tưởng 01 · Khám phá thiên hướng chakra theo phim.** Trong [Naruto Shippuden, tập 55, Wind](https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_3#Episodes), nhẫn giả truyền chakra vào giấy thử để biết mình có thiên hướng tự nhiên nào. Giấy cho biết một đặc điểm vốn có của người sử dụng.
+
+Đề xuất cho game là để người chơi khám phá thiên hướng của nhân vật trong một bài tập với thầy hướng dẫn. Giấy cháy thành tro với Hỏa, tách đôi với Phong, nhăn lại với Lôi, vụn ra với Thổ và ướt với Thủy. Nhân vật có thể luyện thêm thuộc tính khác về sau.
+
+**Chờ duyệt · Cách xác định thiên hướng bẩm sinh trong game.** Đề xuất để hệ thống chọn ngẫu nhiên một lần khi tạo nhân vật, lưu kết quả và chỉ tiết lộ khi thử giấy. Thử lại vẫn cho cùng kết quả. Người chơi có trải nghiệm khám phá nhưng có thể không nhận được thuộc tính yêu thích. Việc chọn ngẫu nhiên là đề xuất thiết kế game.
 
 **Chờ duyệt · Ý tưởng 02.** Người chơi xác định gia tộc và xuất thân thế nào khi tạo nhân vật?
 
@@ -34,7 +41,7 @@ Mỗi lần AI đề xuất một quyết định về lối chơi, AI cần gi�
 - B. Chọn gia tộc trước. Mỗi gia tộc có sẵn một làng xuất thân. Cách này rút ngắn bước tạo nhân vật.
 - C. Chọn làng, sau đó trò chơi chọn ngẫu nhiên một gia tộc trong làng. Cách này tạo bất ngờ nhưng người chơi ít chủ động hơn.
 
-Các chi tiết còn mở gồm quan hệ giữa từng gia tộc và thuộc tính, số thuộc tính tối đa mỗi nhân vật có thể học, điều kiện mở thuộc tính mới và giới hạn chiêu dùng cùng lúc.
+Các chi tiết còn mở gồm vai trò của gia tộc, số thuộc tính tối đa mỗi nhân vật có thể học, điều kiện mở thuộc tính mới và giới hạn chiêu dùng cùng lúc.
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
@@ -76,13 +83,13 @@ Chủ dự án đã chọn Ngọc Rồng Online làm chuẩn tổng thể. Danh 
 
 Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Không yêu cầu chủ dự án tự viết đặc tả kỹ thuật.
 
-1. **Thiết bị chơi thử đầu tiên.** Ưu tiên điện thoại, máy tính hay cả hai? Câu trả lời sẽ định hướng cách vào game và điều khiển.
+1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
 2. **Người chơi và quy mô.** Ai là nhóm đầu tiên và dự kiến có bao nhiêu người chơi cùng lúc?
 3. **Vai trò của người chơi.** Người chơi bắt đầu hành trình như thế nào, điều gì khiến nhân vật của họ khác nhau?
 4. **Trải nghiệm chung quan trọng nhất.** Sau khi nghiên cứu NRO, trình bày các tình huống cụ thể để chủ dự án chọn những việc bắt buộc làm được ở bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
 
-Chưa chốt tên game, nền tảng, doanh thu, máy chủ, công nghệ, giới hạn người chơi hoặc ngày phát hành.
+Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn người chơi hoặc ngày phát hành.
 
 ## 6. Quy trình 24 giai đoạn
 
@@ -113,5 +120,5 @@ Chưa chốt tên game, nền tảng, doanh thu, máy chủ, công nghệ, giớ
 | Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
 | Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
 | Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.3. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
-| Bước tiếp theo | Xin ý kiến về cách xác định gia tộc và xuất thân khi tạo nhân vật. Thiết bị ưu tiên và các hoạt động online cụ thể vẫn đang mở. |
+| Phiên bản | Hồ sơ 0.4. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Bước tiếp theo | Xin ý kiến về cách game xác định thiên hướng chakra bẩm sinh. Ý tưởng 02 về làng và gia tộc vẫn chờ duyệt. |
