@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "SIM-01",
+    "version": "45ad900",
+    "scope": "simulation",
+    "result": "pass",
+    "evidence": "25/25 lượt đến bảng thưởng.",
+    "limitations": "12 chính, 11 phụ, 2 phụ lặp. Có giả lập."
+  },
+  {
+    "case_id": "SIM-02",
+    "version": "45ad900",
+    "scope": "simulation",
+    "result": "pass",
+    "evidence": "Hai bài Node chạy cả hai thứ tự. Ca biên trả PASS.",
+    "limitations": "Không kiểm tra giao diện thật hoặc âm thanh."
+  },
+  {
+    "case_id": "WEB-01",
+    "version": "45ad900",
+    "scope": "browser",
+    "result": "pass",
+    "evidence": "Tải lại trước và sau nhận thưởng. Trạng thái nhân vật vẫn khớp với bản lưu, giữ Thủy, 1370 vàng, 22 ngọc và 55 KN.",
+    "limitations": "Hồ sơ trình duyệt sạch trên cùng máy."
+  },
+  {
+    "case_id": "WEB-02",
+    "version": "45ad900",
+    "scope": "browser",
+    "result": "pass",
+    "evidence": "Mở và đóng hành trang, hồ sơ ở 390×844 và 844×390.",
+    "limitations": "Giả lập cảm ứng bằng Chromium."
+  },
+  {
+    "case_id": "UX-01",
+    "version": "0.12",
+    "scope": "design",
+    "result": "fail",
+    "evidence": "Hai cặp chữ trắng trên đỏ và trên xanh đạt lần lượt 3,17 và 1,94, dưới 4,5 cho chữ thường.",
+    "limitations": "Chỉ thử màu phẳng. Chưa kết luận về cả thanh có nền chuyển màu và viền."
+  },
+  {
+    "case_id": "NET-01",
+    "version": "0.12",
+    "scope": "online",
+    "result": "not_run",
+    "evidence": "Chưa có bản online để thử hai phiên cùng khu.",
+    "limitations": "Không suy ra kết quả từ bản cũ."
+  },
+  {
+    "case_id": "UI-01",
+    "version": "0.12",
+    "scope": "design",
+    "result": "blocked",
+    "evidence": "Figma và UiProbe yêu cầu xác thực lại.",
+    "limitations": "Chưa có cặp khung và trang được đối chiếu."
+  },
+  {
+    "case_id": "HW-01",
+    "version": "0.12",
+    "scope": "device",
+    "result": "not_run",
+    "evidence": "Chưa chạy trên thiết bị Android, iPhone hoặc máy Windows thật.",
+    "limitations": "Mô phỏng kích thước chưa chứng minh hỗ trợ nền tảng."
+  }
+]

@@ -1,0 +1,47 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "GameTestRecord",
+    "type": "object",
+    "properties": {
+        "case_id": {
+            "type": "string"
+        },
+        "version": {
+            "type": "string"
+        },
+        "scope": {
+            "type": "string",
+            "enum": [
+                "design",
+                "simulation",
+                "browser",
+                "online",
+                "device"
+            ]
+        },
+        "result": {
+            "type": "string",
+            "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_run"
+            ]
+        },
+        "evidence": {
+            "type": "string"
+        },
+        "limitations": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "case_id",
+        "version",
+        "scope",
+        "result",
+        "evidence",
+        "limitations"
+    ],
+    "additionalProperties": false
+}

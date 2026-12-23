@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.11 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.12 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -141,7 +141,7 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn ngư�
 | 01–04 | 01 Phân tích ý tưởng và vấn đề thực tế. 02 Nghiên cứu sản phẩm tham khảo và nhu cầu. 03 Phỏng vấn làm rõ. 04 Chốt bản đầu tối thiểu có thể chơi được và chức năng. |
 | 05–08 | 05 Lập kế hoạch và phản biện. 06 Chọn công nghệ và kiến trúc. 07 Lập tài liệu và quy tắc. 08 Thiết kế hành trình người chơi và sơ đồ màn hình. |
 | 09–12 | 09 Chốt phong cách và bộ quy tắc giao diện. 10 Làm bản mẫu tương tác. 11 Kiểm tra và chỉnh trải nghiệm. 12 Dựng giao diện với dữ liệu mẫu. |
-| 13–16 | 13 Quản lý phiên bản bằng Git và chỉ đồng bộ GitHub khi được phép. 14 Thiết kế dữ liệu và lưu trữ. 15 Xây máy chủ và luật chơi. 16 Kết nối dữ liệu thật. |
+| 13–16 | 13 Quản lý Git và đồng bộ nhánh làm việc trên GitHub theo mục 7. 14 Thiết kế dữ liệu và lưu trữ. 15 Xây máy chủ và luật chơi. 16 Kết nối dữ liệu thật. |
 | 17–20 | 17 Đăng nhập và phân quyền nếu cần. 18 Tích hợp dịch vụ hoặc AI nếu cần. 19 Kiểm thử chức năng và giao diện. 20 Kiểm thử tự động và độc lập. |
 | 21–24 | 21 Sửa lỗi và kiểm tra lại các phần liên quan. 22 Tối ưu hiệu năng và bảo mật. 23 Đóng gói, chuẩn bị phát hành. 24 Triển khai khi được phép, bàn giao và bảo trì. |
 
@@ -150,18 +150,13 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn ngư�
 - AI hỗ trợ quản lý sản phẩm, phân tích yêu cầu, kiến trúc, trải nghiệm và giao diện, phát triển, kiểm thử, tối ưu, quản lý tài liệu. Giải thích rõ phần chủ dự án cần tự thao tác.
 - Giữ nguyên mục tiêu. Ghi rõ đề xuất, lý do, chi phí và rủi ro trước khi thêm, bỏ hoặc thay đổi chức năng. Ưu tiên cách làm đơn giản và bền vững.
 - Làm từng bước nhỏ, kiểm tra sau mỗi bước. Dùng dữ liệu mẫu trước khi kết nối thật. Phân biệt thiết kế, mô phỏng, bản chạy thật và bản phát hành. Không dùng tính năng giả để nghiệm thu bản hoàn thiện.
-- Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự đồng bộ GitHub, phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
+- Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
+- Chủ dự án đã cho phép và yêu cầu cập nhật sáu tệp, commit và đẩy nhánh làm việc vào đúng kho GitHub riêng tư sau mỗi giai đoạn. Không tự gộp vào main. Nếu chưa có kho đích hoặc thiếu quyền, lưu commit tại máy và báo rõ. Xem [quy trình](AGENTS.md).
 - Cập nhật tiến độ, lỗi, cách xử lý, bằng chứng kiểm thử và quyết định quan trọng vào tệp để người khác tiếp tục được. Không báo hoàn thành khi chưa kiểm chứng. Tận dụng phần đã đạt yêu cầu sau khi đối chiếu với phạm vi mới.
 - Báo cáo sau mỗi giai đoạn cần ghi mục tiêu, công việc, kết quả, tệp thay đổi, chức năng, kiểm thử, lỗi đã phát hiện và đã sửa, lỗi còn lại, phần chưa kiểm tra, phiên bản, Git, GitHub, việc tiếp theo và quyết định cần xác nhận.
 
 ## 8. Báo cáo hiện tại
 
-| Mục | Trạng thái |
-|---|---|
-| Giai đoạn và mục tiêu | 01 · Tổng hợp lại ý tưởng, bảo đảm đúng yêu cầu online nhiều người. Phỏng vấn vẫn đang mở. |
-| Kết quả và tệp thay đổi | Ghi nhận hướng hợp tác giữa các làng theo phim trong `YEU-CAU.md`, kèm nguồn đối chiếu và ví dụ. Giữ nguyên bản thử chơi đơn. |
-| Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
-| Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
-| Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.11. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
-| Bước tiếp theo | Làm rõ số người dự kiến chơi cùng lúc trong đợt thử online đầu tiên để ước lượng chi phí máy chủ và lập kế hoạch kiểm thử. |
+Đọc [tiến độ](PROJECT_STATUS.md), [việc còn lại](TODO.md), [lỗi](BUGS.md), [thay đổi](CHANGELOG.md), [kiểm thử](TEST_REPORT.md) và [bàn giao](HANDOFF.md) trên cùng một nhánh. Dùng [bảng 32 kỹ năng](tai-lieu/BO-KY-NANG.md) để chọn người phụ trách.
+
+Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](tai-lieu/LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.

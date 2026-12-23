@@ -1,0 +1,43 @@
+# Kiểm thử thực tế · Mốc hồ sơ 0.12
+
+Phạm vi đã chạy gồm kiểm tra tài liệu, hai bài mô phỏng, thử bản web cũ và đo màu. Phiên bản game được thử là thư mục `ban-thu` trùng mốc `45ad900`. [Cách chạy lại](kiem-thu/README.md) · [Bản ghi tám ca](kiem-thu/ket-qua-0.12.json).
+
+## Chạy bản thử cũ
+
+| Mã | Môi trường và cách kiểm | Kết quả quan sát |
+|---|---|---|
+| SIM-01 | Node.js 24.22.3 · `node kiem-thu/test-battle.js` | Đạt 25/25 lượt đến bảng thưởng. Có 12 nhiệm vụ chính, 11 phụ và 2 lượt phụ lặp với bước thời gian 0,04 giây. |
+| SIM-02 | `node kiem-thu/test-battle-edges.js` | PASS cho các kiểm tra di chuyển, nhảy, cổng, chọn mục tiêu, gục, hồi sinh, hết giờ, nhặt đồ, vào lại khu và sử dụng 11 vị trí kỹ năng theo bài thử. |
+| WEB-01 | Playwright và Chromium 156.0.8078.79 chạy không cửa sổ, hồ sơ mới, máy chủ nội bộ, 1366×768 | Mở sổ, gặp thầy Ren, chọn Thủy, nhận băng trán, hoàn thành Buổi tập đầu tiên 5/5. Tải lại trước nhận thưởng vẫn thấy bảng thưởng. Sau khi nhận và tải lại lần hai giữ hệ Thủy, bước 2, 1.370 vàng, 22 ngọc, 55 kinh nghiệm. Trạng thái nhân vật khớp dữ liệu đã lưu cả hai lần. |
+| WEB-02 | Cùng trình duyệt, giả lập cảm ứng 390×844 và 844×390 | Mở và đóng Hành trang, Hồ sơ đều đạt. Không tràn ngang. Hồ sơ trên màn ngang cuộn được theo chiều dọc. Không thấy lỗi trang, console hoặc yêu cầu HTTP trong lượt này. |
+| UX-01 | UX Prototype đo bốn cặp màu phẳng từ game.css | Hai cặp dưới 4,5 trên 1 cho chữ thường. Chi tiết ở bảng dưới. |
+
+Hai bài Node đã được kiểm tra độc lập bằng bản gốc trỏ tới đúng thư mục game và chạy lại theo thứ tự ngược từ kho. Các bài dùng số ngẫu nhiên có thể lặp, giả lập giao diện, âm thanh, thao tác nhảy và lựa chọn hệ. Kết quả không đo cân bằng, chất lượng âm thanh hay thời gian thực của người chơi. Kiểm tra tải lại trang thuộc WEB-01.
+
+## Đo tương phản
+
+| Chữ | Nền | Tỷ lệ | Mốc chữ thường 4,5 trên 1 |
+|---|---|---|---|
+| Kem `#fff5d8` | `#323950` | 10,51 trên 1 | Đạt |
+| Vàng `#ffda63` | `#323950` | 8,42 trên 1 | Đạt |
+| Trắng `#ffffff` | Đỏ `#ff5355` | 3,17 trên 1 | Chưa đạt |
+| Trắng `#ffffff` | Xanh `#31c8ff` | 1,94 trên 1 | Chưa đạt |
+
+Một lượt nhập màu trắng viết hoa bị dịch vụ từ chối định dạng, đã chạy lại với chữ thường. Chưa đo ảnh sau khi ghép nền, viền chữ và các lớp chuyển màu. Không kết luận chung về khả năng tiếp cận.
+
+## Hồ sơ và công cụ
+
+- Kiểm tra độc lập 32 tệp hướng dẫn với bảng phân công. Tên, số và liên kết khớp. Đã sửa điểm thiếu vai trò 13 ở chặng 1 và làm rõ phần kiểm tra khi mất kết nối.
+- Khuôn JSON Schema 2020-12 hợp lệ. Cả tám bản ghi có mã khác nhau và qua kiểm tra. Hai mẫu đối chứng thiếu bằng chứng hoặc sai trạng thái đều bị loại.
+- `git diff --exit-code 45ad900 -- ban-thu` trả 0. Cây 17 tệp có mã `c0d7a102ffbd27ee2818df7cffd4708614460e98`.
+- [Kết nối](tai-lieu/KET-NOI.md) ghi lại việc đọc GitHub thành công và lỗi tạo kho. Chưa thể đối chiếu mã commit từ xa.
+
+- Đã xuất bản sao sạch từ các tệp chuẩn bị commit qua `git checkout-index`. Kiểm tra đủ sáu tệp, 32 phần khai báo tên và mô tả, số 01–32 không trùng, từng nhóm tám vai trò trong bảng và các mục hướng dẫn. 197 liên kết nội bộ trỏ tới tệp hoặc thư mục có mặt. Cả hai bài Node cũng đạt trên bản sao này.
+- `git diff --cached --check` không báo lỗi. Rà một số mẫu khóa riêng và mã truy cập phổ biến trong văn bản không thấy trùng khớp. Đây là kiểm tra có giới hạn.
+
+## Chưa kiểm được
+
+- **UI-01** bị chặn ở xác thực Figma và UiProbe. Chưa so thiết kế với trang web.
+- **NET-01** chưa chạy. Chưa có máy chủ, nhiều phiên, phân khu, tải đồng thời hoặc lưu xuyên thiết bị.
+- **HW-01** chưa chạy trên Android, iPhone hay Windows thật.
+- **Q01–Q06** mới là [tiêu chí kiểm thử của phiên bản dự kiến](tai-lieu/LUONG-CHOI.md). Chưa nghiệm thu chức năng mới.
