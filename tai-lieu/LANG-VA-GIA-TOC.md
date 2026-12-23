@@ -16,9 +16,9 @@ Các tên dưới đây phục vụ nghiên cứu. Danh sách mở cho người 
 | Lôi Quốc | Làng Mây · Kumo | Yotsuki | Nguồn tổng hợp có nhắc tới gia tộc này. Chưa đủ căn cứ để gán cùng một bí thuật cho mọi thành viên. |
 | Thổ Quốc | Làng Đá · Iwa | Kamizuru | Có trong tuyến truyện tìm bọ ở anime Naruto, tập 148–151. Cần ghi rõ nguồn anime khi đối chiếu. |
 
-## Điều rút ra cho thiết kế
+## Quyết định 3C · Phát triển năng lực theo truyền thống gia tộc
 
-Một kỹ thuật phổ biến trong dòng họ có thể được truyền dạy qua nhiều thế hệ. Huyết kế giới hạn lại gắn với đặc điểm di truyền. Chẳng hạn, trong tư liệu về Làng Lá, khả năng thị giác của Hyūga và cách Aburame phối hợp với côn trùng là hai dạng đặc trưng khác nhau. Vì vậy, cần quyết định riêng cách nhân vật tiếp cận năng lực của gia tộc.
+Trong tư liệu về Làng Lá, khả năng thị giác của Hyūga và cách Aburame phối hợp với côn trùng minh họa sự khác biệt giữa huyết kế giới hạn và bí thuật truyền dạy. Khi thiết kế từng gia tộc, cần ghi rõ phần nào do di truyền, phần nào được truyền dạy và kỹ năng nào đến từ thực hành. Chủ dự án đã duyệt nguyên tắc này. Các kỹ năng cụ thể sẽ được đối chiếu với phim và trình duyệt riêng.
 
 **Ví dụ chờ duyệt cho 3C.** Hai học viên cùng có thiên hướng Phong. Một người được thầy trong tộc dạy cách điều khiển côn trùng trinh sát. Người kia luyện cách quan sát và nhận ra điểm yếu của đối phương. Cả hai vẫn học được thuật Phong. Khi chơi cùng nhau, một người có thể tìm mục tiêu, người kia giúp cả đội chọn lúc ra đòn. Đây là ví dụ thiết kế, chưa phải kỹ năng đã chốt.
 

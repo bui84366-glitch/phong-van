@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.7 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.8 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -47,13 +47,15 @@ Quy tắc đã duyệt cho game gồm ba bước.
 
 **Đã duyệt · Ý tưởng 02, phương án A · Chọn làng rồi chọn gia tộc.** Khi tạo nhân vật, người chơi chọn làng xuất thân trước. Trò chơi hiện các gia tộc thuộc làng đó để người chơi tự chọn. Thiên hướng chakra vẫn được xác định riêng theo ý tưởng 01. Tên làng, tên gia tộc và danh sách có thể chọn ở bản đầu sẽ được duyệt riêng.
 
-**Chờ duyệt · Ý tưởng 03 · Gia tộc ảnh hưởng đến nhân vật ra sao?**
+**Đã duyệt · Ý tưởng 03, phương án C · Năng lực gia tộc dựa theo phim Naruto.** Mỗi gia tộc có con đường phát triển phù hợp với truyền thống được mô tả trong phim. Khi thiết kế từng gia tộc, cần phân biệt ba nguồn năng lực.
 
-- 3A. Gia tộc tạo khác biệt về thân thế, trang phục và lời thoại. Cách này dễ cân bằng nhưng ít tạo khác biệt trong chiến đấu.
-- 3B. Mỗi gia tộc có một bí thuật riêng mà người chơi học qua nhiệm vụ. Người chơi dễ so sánh các lựa chọn khi tạo nhân vật.
-- 3C. Mỗi gia tộc có một con đường phát triển phù hợp với truyền thống của mình. Có gia tộc sở hữu năng lực di truyền, có gia tộc dạy bí thuật, có gia tộc chuyên về kỹ năng thực chiến. Cách này đa dạng hơn nhưng cần kiểm thử kỹ để các lựa chọn đều hữu ích.
+- **Huyết kế giới hạn** gắn với di truyền. Điều kiện biểu hiện, thức tỉnh hoặc làm chủ tùy từng năng lực trong phim.
+- **Bí thuật gia tộc** được truyền dạy và rèn luyện theo truyền thống của gia tộc.
+- **Kỹ năng chuyên môn** phát triển qua thực hành, chẳng hạn như thể thuật, trinh sát hoặc sử dụng nhẫn cụ.
 
-Các chi tiết còn mở gồm vai trò của gia tộc, số thuộc tính tối đa mỗi nhân vật có thể học, điều kiện mở thuộc tính mới và giới hạn chiêu dùng cùng lúc.
+Thiên hướng chakra bẩm sinh vẫn được xác định riêng theo ý tưởng 01. Từng năng lực, điều kiện mở, ưu nhược điểm, số thuộc tính có thể học và giới hạn chiêu dùng cùng lúc còn chờ duyệt.
+
+**Chờ duyệt · Ý tưởng 04 · Khởi đầu tại Học viện ninja.** Theo [giới thiệu chính thức](https://naruto-official.com/en/about), hành trình từ học viên đến khi tốt nghiệp là một phần mở đầu của Naruto. Đề xuất cho game là để người chơi bắt đầu ở học viện của làng đã chọn, tập điều khiển chakra và kỹ năng cơ bản, rồi vượt bài thi thực hành để nhận băng trán và trở thành Hạ nhẫn. Cách này tạo cột mốc trưởng thành đầu tiên nhưng làm người chơi phải chờ thêm trước khi đi làm nhiệm vụ ngoài làng. Thời điểm thử giấy chakra sẽ được quyết định riêng.
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
@@ -87,7 +89,7 @@ Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhi�
 
 ### Phạm vi nghiên cứu và giới hạn
 
-[Tư liệu về làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md) ghi nguồn, ví dụ trong phim và cách áp dụng quyết định 2A. Các tên trong bảng chỉ dùng để đối chiếu.
+[Tư liệu về làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md) ghi nguồn, ví dụ trong phim và cách áp dụng quyết định 2A và 3C. Các tên trong bảng chỉ dùng để đối chiếu.
 
 [Bảng đối chiếu đã có](tai-lieu/DOI-CHIEU.md) tổng hợp thông tin từ danh mục và tóm tắt của ba loạt truyền hình, 11 phim điện ảnh cùng tài liệu tham khảo về phim ngắn. Việc tra cứu không đồng nghĩa đã xem trọn từng tập. Các nhiệm vụ trong bảng thuộc bản thử trước đây.
 
@@ -130,9 +132,9 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, giới hạn ngư�
 | Mục | Trạng thái |
 |---|---|
 | Giai đoạn và mục tiêu | 01 · Tổng hợp lại ý tưởng, bảo đảm đúng yêu cầu online nhiều người. Phỏng vấn vẫn đang mở. |
-| Kết quả và tệp thay đổi | Ghi nhận 2A trong `YEU-CAU.md` và bổ sung `tai-lieu/LANG-VA-GIA-TOC.md`. Giữ nguyên bản thử chơi đơn. |
+| Kết quả và tệp thay đổi | Ghi nhận hướng phát triển gia tộc theo phim trong `YEU-CAU.md` và `tai-lieu/LANG-VA-GIA-TOC.md`. Giữ nguyên bản thử chơi đơn. |
 | Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
 | Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
 | Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
-| Phiên bản | Hồ sơ 0.7. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
-| Bước tiếp theo | Xin ý kiến về ý tưởng 03, vai trò của gia tộc trong quá trình trưởng thành của nhân vật. |
+| Phiên bản | Hồ sơ 0.8. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Bước tiếp theo | Xin ý kiến về ý tưởng 04, khởi đầu tại Học viện ninja. |
