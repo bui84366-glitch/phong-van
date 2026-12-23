@@ -1,0 +1,103 @@
+# Game nhập vai ninja online nhiều người
+
+**Hồ sơ yêu cầu 0.1 · Giai đoạn 01 · Đang làm rõ phạm vi**
+
+Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
+
+## 1. Ý tưởng của chủ dự án
+
+Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ngọc Rồng Online đưa người chơi vào thế giới lấy cảm hứng từ phim. Tôi muốn áp dụng cách tiếp cận đó cho hành trình trưởng thành của một nhẫn giả, lấy cảm hứng từ toàn bộ các phần Naruto. Nhiều người chơi thật phải có thể gặp nhau trong cùng thế giới.
+
+**Nguyên tắc thiết kế quan trọng nhất** là khi một cơ chế của Ngọc Rồng Online không hợp với thế giới ninja, hãy điều chỉnh cơ chế đó cho phù hợp với phim. Ví dụ, ba hành tinh trong Ngọc Rồng Online không phải lý do để chia nhẫn giả thành đúng ba hệ.
+
+## 2. Những yêu cầu đã xác nhận
+
+| Nội dung | Yêu cầu |
+|---|---|
+| Thế giới | Chơi online nhiều người trong bản đồ chung. Chủ dự án đã rút lựa chọn chỉ chơi trong phòng riêng 2–4 người. |
+| Cảm giác chơi | Dùng Ngọc Rồng Online làm mốc cho cách điều khiển, luyện nhân vật và tương tác giữa người chơi. Nghiên cứu từng cơ chế trước khi áp dụng. |
+| Nội dung | Tra cứu Naruto, Naruto Shippuden, Boruto, các phim điện ảnh và ngoại truyện. Dùng hành trình nhẫn giả làm cơ sở xây dựng nhiệm vụ, sức mạnh và thế giới. |
+| Phát triển nhân vật | Thiết kế theo logic của phim. Chưa chốt số hệ, cách chọn nhân vật, gia tộc hoặc cách học thuật. |
+| Hình ảnh | Bám phong cách bốn ảnh do chủ dự án gửi. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
+| Quyền sử dụng | Tìm hiểu cách Ngọc Rồng Online chuyển thể tác phẩm. Ghi rõ nguồn, giới hạn của thông tin và quyền sử dụng tư liệu dự kiến đưa vào game. |
+| Cách làm việc | Dùng tiếng Việt dễ hiểu. Phỏng vấn từng bước, giải thích lựa chọn cho người không chuyên. Chưa viết mã mới cho đến khi làm rõ yêu cầu, phạm vi và kế hoạch. |
+
+## 3. Bốn ảnh mẫu cần giữ làm chuẩn
+
+| Ảnh | Chi tiết cần đối chiếu khi thiết kế |
+|---|---|
+| Làng ban ngày | Hoa anh đào bên trái, quán gỗ có đèn lồng, làng và thác nước xa dần theo từng lớp, cổng đỏ bên phải, đường ngang sáng và rõ. |
+| Rừng và cảnh đêm | Rừng trúc xanh, cầu đỏ, tượng cáo, thác nước. Cảnh đêm có trăng đỏ, núi xanh tím, cổng lớn và lá phong đỏ. |
+| Nhân vật | Nhẫn giả tóc xanh đậm buộc cao, khăn đỏ, dáng chibi. Có tư thế đứng, chạy, nhảy, vung kiếm, kết ấn, bị thương. Thầy, người bán hàng, thú, mộc nhân và quái có hình dáng riêng. |
+| Biểu tượng | Chân dung, túi da, bản đồ, cuộn nhiệm vụ, chiêu thức có vệt sáng, đồ hồi phục, vũ khí, tiền và giáp. Cần nhận ra được từng món ở kích thước nút bấm. |
+
+Đây là mô tả phong cách. Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
+
+## 4. Vấn đề cần giải quyết trước khi lập trình
+
+**Làm sao để người chơi thấy mình đang sống trong một thế giới ninja có những người khác cùng tham gia?** Ví dụ để thảo luận là hai người tự vào cùng làng, nhìn thấy nhau di chuyển, rủ nhau nhận nhiệm vụ và cùng đánh một kẻ địch. Khi một người mất mạng rồi trở lại, cả hai vẫn thấy cùng kết quả trận đấu và phần thưởng được ghi nhận đúng.
+
+Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhiều nhân vật và game online thực sự. Đây là ví dụ kiểm chứng ý tưởng, chưa phải danh sách chức năng được duyệt.
+
+### Những nhóm tính năng cần khảo sát theo Ngọc Rồng Online
+
+| Nhóm | Cần tìm hiểu và quyết định |
+|---|---|
+| Bản đồ chung | Làng, vùng luyện tập, di chuyển giữa các khu, cách tìm bạn cùng khu khi đông người. |
+| Nhân vật và chiến đấu | Tạo nhân vật, luyện sức mạnh, học thuật, nhiệm vụ thăng cấp, trang bị. Năm thuộc tính chakra là phương án để xem xét. |
+| Hợp tác | Trò chuyện, kết bạn, lập đội, bang hội, đánh quái và săn trùm chung, chia vật phẩm và kinh nghiệm. |
+| Đối kháng | Thách đấu, thi đấu, điều kiện được tấn công và cách bảo vệ người mới. |
+| Kinh tế | Mua bán với nhân vật trong game, trao đổi giữa người chơi, cách phòng mất hoặc nhân đôi vật phẩm. |
+| Tài khoản | Cách vào game, lưu nhân vật, khôi phục tiến độ khi đổi máy hoặc mất kết nối. |
+
+Chủ dự án đã chọn Ngọc Rồng Online làm chuẩn tổng thể. Danh sách trên cần được đối chiếu và xếp thứ tự ưu tiên. Chưa có quyết định đưa toàn bộ vào phiên bản đầu hoặc loại bỏ nhóm nào.
+
+### Phạm vi nghiên cứu và giới hạn
+
+[Bảng đối chiếu đã có](tai-lieu/DOI-CHIEU.md) tổng hợp thông tin từ danh mục và tóm tắt của ba loạt truyền hình, 11 phim điện ảnh cùng tài liệu tham khảo về phim ngắn. Việc tra cứu không đồng nghĩa đã xem trọn từng tập. Các nhiệm vụ trong bảng thuộc bản thử trước đây.
+
+[TeaMobi](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi) và [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) mô tả cách chơi, nhưng không công bố danh sách thay đổi nhằm tránh bản quyền. Không thể suy ra giấy phép từ những mô tả này. Đổi tên hay vẽ lại bằng pixel không tự động giải quyết quyền chuyển thể. Khi thiết kế, dùng cơ chế phổ biến, nhân vật và nội dung gốc hoặc tư liệu phù hợp do chủ dự án cung cấp. Cần kiểm tra quyền sử dụng trước khi phát hành.
+
+## 5. Những quyết định còn mở
+
+Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Không yêu cầu chủ dự án tự viết đặc tả kỹ thuật.
+
+1. **Thiết bị chơi thử đầu tiên.** Ưu tiên điện thoại, máy tính hay cả hai? Câu trả lời sẽ định hướng cách vào game và điều khiển.
+2. **Người chơi và quy mô.** Ai là nhóm đầu tiên và dự kiến có bao nhiêu người chơi cùng lúc?
+3. **Vai trò của người chơi.** Người chơi bắt đầu hành trình như thế nào, điều gì khiến nhân vật của họ khác nhau?
+4. **Trải nghiệm chung quan trọng nhất.** Sau khi nghiên cứu NRO, trình bày các tình huống cụ thể để chủ dự án chọn những việc bắt buộc làm được ở bản đầu.
+5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
+
+Chưa chốt tên game, nền tảng, doanh thu, máy chủ, công nghệ, giới hạn người chơi hoặc ngày phát hành.
+
+## 6. Quy trình 24 giai đoạn
+
+| Giai đoạn | Công việc theo thứ tự |
+|---|---|
+| 01–04 | 01 Phân tích ý tưởng và vấn đề thực tế. 02 Nghiên cứu sản phẩm tham khảo và nhu cầu. 03 Phỏng vấn làm rõ. 04 Chốt bản đầu tối thiểu có thể chơi được và chức năng. |
+| 05–08 | 05 Lập kế hoạch và phản biện. 06 Chọn công nghệ và kiến trúc. 07 Lập tài liệu và quy tắc. 08 Thiết kế hành trình người chơi và sơ đồ màn hình. |
+| 09–12 | 09 Chốt phong cách và bộ quy tắc giao diện. 10 Làm bản mẫu tương tác. 11 Kiểm tra và chỉnh trải nghiệm. 12 Dựng giao diện với dữ liệu mẫu. |
+| 13–16 | 13 Quản lý phiên bản bằng Git và chỉ đồng bộ GitHub khi được phép. 14 Thiết kế dữ liệu và lưu trữ. 15 Xây máy chủ và luật chơi. 16 Kết nối dữ liệu thật. |
+| 17–20 | 17 Đăng nhập và phân quyền nếu cần. 18 Tích hợp dịch vụ hoặc AI nếu cần. 19 Kiểm thử chức năng và giao diện. 20 Kiểm thử tự động và độc lập. |
+| 21–24 | 21 Sửa lỗi và kiểm tra lại các phần liên quan. 22 Tối ưu hiệu năng và bảo mật. 23 Đóng gói, chuẩn bị phát hành. 24 Triển khai khi được phép, bàn giao và bảo trì. |
+
+## 7. Quy tắc làm việc và bàn giao
+
+- AI hỗ trợ quản lý sản phẩm, phân tích yêu cầu, kiến trúc, trải nghiệm và giao diện, phát triển, kiểm thử, tối ưu, quản lý tài liệu. Giải thích rõ phần chủ dự án cần tự thao tác.
+- Giữ nguyên mục tiêu. Ghi rõ đề xuất, lý do, chi phí và rủi ro trước khi thêm, bỏ hoặc thay đổi chức năng. Ưu tiên cách làm đơn giản và bền vững.
+- Làm từng bước nhỏ, kiểm tra sau mỗi bước. Dùng dữ liệu mẫu trước khi kết nối thật. Phân biệt thiết kế, mô phỏng, bản chạy thật và bản phát hành. Không dùng tính năng giả để nghiệm thu bản hoàn thiện.
+- Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự đồng bộ GitHub, phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
+- Cập nhật tiến độ, lỗi, cách xử lý, bằng chứng kiểm thử và quyết định quan trọng vào tệp để người khác tiếp tục được. Không báo hoàn thành khi chưa kiểm chứng. Tận dụng phần đã đạt yêu cầu sau khi đối chiếu với phạm vi mới.
+- Báo cáo sau mỗi giai đoạn cần ghi mục tiêu, công việc, kết quả, tệp thay đổi, chức năng, kiểm thử, lỗi đã phát hiện và đã sửa, lỗi còn lại, phần chưa kiểm tra, phiên bản, Git, GitHub, việc tiếp theo và quyết định cần xác nhận.
+
+## 8. Báo cáo hiện tại
+
+| Mục | Trạng thái |
+|---|---|
+| Giai đoạn và mục tiêu | 01 · Tổng hợp lại ý tưởng, bảo đảm đúng yêu cầu online nhiều người. Phỏng vấn vẫn đang mở. |
+| Kết quả và tệp thay đổi | Tạo `YEU-CAU.md`. Bảo toàn bản thử chơi đơn tại `ban-thu/` và nghiên cứu tại `tai-lieu/DOI-CHIEU.md`. |
+| Chức năng | Chưa viết thêm mã. Tên Nhẫn Giả Phong Vân, Kaito, 12 nhiệm vụ, 11 ngoại truyện và 5 khu vực là lựa chọn của bản thử cũ. Chúng chưa ràng buộc sản phẩm mới. |
+| Kiểm tra | Đã so sánh bản sao với thư mục game cũ. Nội dung trùng khớp. Chưa có bản online nhiều người để kiểm tra đồng bộ, lưu dữ liệu máy chủ hay tải đồng thời. |
+| Vấn đề và xử lý | Đã sửa nhầm lẫn về phòng riêng 2–4 người trong yêu cầu. Bản cũ chỉ chơi đơn và lưu trong trình duyệt. Chưa sửa mã hay xác nhận tích hợp các ảnh mẫu mới. |
+| Phiên bản | Hồ sơ 0.1. Bản thử cũ được giữ bằng thẻ Git `prototype-0.1`, mã `45ad900`. Git cục bộ trên nhánh `main`. Chưa đồng bộ GitHub hoặc phát hành. |
+| Bước tiếp theo | Xác định thiết bị ưu tiên, sau đó đối chiếu các hoạt động online của NRO với trải nghiệm ninja mong muốn. |
