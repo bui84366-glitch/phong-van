@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.8 · 25/12/2026
+
+Bổ sung Chakra · Tụ tay, tỏa thân, dồn chân và xả trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.7 · 25/12/2026
 
 Bổ sung Sửa cụm khói, tàn lửa và nhánh điện trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.

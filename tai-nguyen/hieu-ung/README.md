@@ -63,3 +63,7 @@ Sóng có mào bọt trắng, thân nhiều lớp và giọt rơi theo quỹ đ�
 ### Sửa cụm khói, tàn lửa và nhánh điện · 0.37.7
 
 Thay các vòng hạt đều nhau bằng khối khói có chung đường bao, bung nhanh và tan dần. Tàn bay chậm lại, nhỏ dần. Lôi tách nhánh nhỏ khỏi đường chính và giữ dáng tia chính qua hai khung để dễ nhìn.
+
+### Chakra · Tụ tay, tỏa thân, dồn chân và xả · 0.37.8
+
+Đặt lớp tỏa phía sau người, lấy điểm neo tay theo tư thế và xoay lớp chân theo vách. Dừng khi nhân vật rời chỗ bám, chấm dứt tụ lực hoặc bị ngắt. Xả không tự gây trúng.

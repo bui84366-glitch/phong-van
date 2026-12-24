@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.7
+# Lỗi và trở ngại · 0.37.8
+
+## 0.37.8 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Chakra · Tụ tay, tỏa thân, dồn chân và xả. Chưa đối chiếu trong trận thật.
 
 ## 0.37.7 · 25/12/2026
 

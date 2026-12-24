@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.7
+# Tiếp quản Phong Vân · 0.37.8
+
+## 0.37.8 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Chakra · Tụ tay, tỏa thân, dồn chân và xả. Mốc trước 0.37.7. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.7 · 25/12/2026
 

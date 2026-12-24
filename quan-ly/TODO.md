@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.7
+# Việc tiếp theo · 0.37.8
+
+## 0.37.8 · 25/12/2026
+
+Tiếp tục với dấu ảo thuật và y thuật.
 
 ## 0.37.7 · 25/12/2026
 

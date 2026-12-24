@@ -643,6 +643,58 @@ window.PVFX = {
       ],
       "at": "Dưới chân",
       "note": "Một lần mỗi bước khi đang chạy trên nước."
+    },
+    "tu-tay": {
+      "label": "Tụ trong lòng tay",
+      "group": "Chakra",
+      "src": "sheets/tu-tay.png",
+      "durationMs": 720,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Hai tay",
+      "note": "Các đốm hút vào tâm. Dừng ngay khi nhả hoặc bị ngắt."
+    },
+    "toa-than": {
+      "label": "Chakra tỏa thân",
+      "group": "Chakra",
+      "src": "sheets/toa-than.png",
+      "durationMs": 840,
+      "loop": true,
+      "anchor": [
+        64,
+        66
+      ],
+      "at": "Giữa thân",
+      "note": "Đặt sau người để không che mặt hoặc động tác kết ấn."
+    },
+    "don-chan": {
+      "label": "Chakra bám chân",
+      "group": "Chakra",
+      "src": "sheets/don-chan.png",
+      "durationMs": 540,
+      "loop": true,
+      "anchor": [
+        64,
+        89
+      ],
+      "at": "Dưới chân",
+      "note": "Xoay theo mặt tựa khi leo. Gỡ khi rời chỗ bám."
+    },
+    "giai-phong": {
+      "label": "Giải phóng",
+      "group": "Chakra",
+      "src": "sheets/giai-phong.png",
+      "durationMs": 320,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm thi triển",
+      "note": "Vành tách khỏi người khi xả. Không coi là đòn trúng."
     }
   }
 };

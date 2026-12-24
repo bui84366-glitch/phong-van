@@ -536,6 +536,44 @@ clip('gon-nuoc','Gợn dưới chân','Di chuyển',510,false,foot,'Một lần 
 
 
 
+
+// Bốn điểm tập trung chakra. Các vòng lặp dùng thời gian tuần hoàn i/12.
+clip('tu-tay','Tụ trong lòng tay',CK,720,true,'Hai tay','Các đốm hút vào tâm. Dừng ngay khi nhả hoặc bị ngắt.',(c,t,i)=>{
+  const a=phase(i);glow(c,64,64,56,ice);
+  for(let j=0;j<7;j++){
+    const u=((i+5*j)%12)/12,r=51-34*u,b=a+j*tau/7;
+    sweep(c,64,64,r,r,b-u,b+.73,6,[sea,teal,white]);
+    spark(c,64+r*cos(b+.73),64+r*sin(b+.73),4+3*u,pale);
+  }
+  oval(c,64,64,15,15,sea);oval(c,64,64,12,12,teal,null);
+  spark(c,64,64,14+4*sin(a),white);
+});
+clip('toa-than','Chakra tỏa thân',CK,840,true,'Giữa thân','Đặt sau người để không che mặt hoặc động tác kết ấn.',(c,t,i)=>{
+  const a=phase(i);
+  for(let j=0;j<2;j++)sweep(c,64,66,42,54,a+j*PI,a+j*PI+2.89,11,[sea,ice,pale,white]);
+  for(let h of [-1,1])for(let j=0;j<4;j++){
+    const u=((i+j*3)%12)/12,x=64+h*(29+10*sin(u*PI)+5*sin(a+j));
+    blade(c,x,14+82*(1-u),-PI/2+h*.24,15+7*sin(j+a),4,[sea,ice]);spark(c,x,14+82*(1-u),4,pale);
+  }
+},[64,66]);
+clip('don-chan','Chakra bám chân',CK,540,true,foot,'Xoay theo mặt tựa khi leo. Gỡ khi rời chỗ bám.',(c,t,i)=>{
+  const a=phase(i);glow(c,64,82,40,teal);
+  for(let j=0;j<3;j++){
+    const u=((i+j*4)%12)/12;
+    for(let h of [0,PI])sweep(c,64,88-21*u,19+30*u,9+4*u,a+h,a+h+2.8,6,[sea,teal,pale]);
+  }
+  for(let j=0;j<6;j++){
+    const u=((i+2*j)%12)/12;
+    spark(c,31+j*13,86-41*u,3+4*(1-u),pale);
+  }
+},[64,89]);
+clip('giai-phong','Giải phóng',CK,320,false,'Tâm thi triển','Vành tách khỏi người khi xả. Không coi là đòn trúng.',(c,t)=>{
+  burst(c,t,8,[sea,pale],.36);
+  for(let j=0;j<4;j++){
+    const a=j*PI/2+t;
+    sweep(c,64,64,10+46*sqrt(t),10+46*sqrt(t),a,a+1.4,12-8*t,[sea,teal,white]);
+  }
+});
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');
