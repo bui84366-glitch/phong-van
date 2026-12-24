@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40
+# Tiếp quản Phong Vân · 0.40.1
+
+## 0.40.1 · 25/12/2026
+
+Lọc Dấu thuật tại [trình xem](../tai-nguyen/hieu-ung/index.html). Mốc 88eaead đã kiểm GitHub. Nguồn dựng cần đủ các tệp cjs đi cùng.
 
 ## 0.40 · 25/12/2026
 

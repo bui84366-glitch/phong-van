@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40
+# Kiểm tra bàn giao · 0.40.1
+
+## 0.40.1 · 25/12/2026
+
+Node kiểm 76 bảng và 912 khung mới. So sáu khung mỗi hình trên nền sáng tối. Kiểm 11 dấu trạng thái và đủ 128 mã. Gói 0.40 đạt 857 mã. Chưa kiểm độ nhạy chớp trong trận.
 
 ## 0.40 · 25/12/2026
 

@@ -916,6 +916,84 @@ window.PVFX = {
       ],
       "at": "Tâm mục tiêu",
       "note": "Mắt xích thu dần từ hai phía, móc vàng chốt lại ở tâm."
+    },
+    "cau-xoay": {
+      "label": "Cầu xoáy",
+      "group": "Dấu thuật",
+      "src": "sheets/cau-xoay.png",
+      "durationMs": 640,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Lòng bàn tay",
+      "note": "Hai vòng xoay chéo, lõi và dải ngoài ngược chiều. Dừng khi xả hoặc hủy."
+    },
+    "cau-xoay-lon": {
+      "label": "Cầu xoáy lớn",
+      "group": "Dấu thuật",
+      "src": "sheets/cau-xoay-lon.png",
+      "durationMs": 980,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Lòng bàn tay",
+      "note": "Hai vòng xoay chéo, lõi và dải ngoài ngược chiều. Dừng khi xả hoặc hủy."
+    },
+    "ngan-chim": {
+      "label": "Tia điện tụ tay",
+      "group": "Dấu thuật",
+      "src": "sheets/ngan-chim.png",
+      "durationMs": 540,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Lòng bàn tay",
+      "note": "Tua điện xuất phát từ tay. Tia ngang dài nhất hướng về phía ra đòn."
+    },
+    "ao-set": {
+      "label": "Giáp điện",
+      "group": "Dấu thuật",
+      "src": "sheets/ao-set.png",
+      "durationMs": 970,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Thân người",
+      "note": "Hai đường gấp ở vai và tia ngắn từ khuỷu. Chừa vùng đầu và bàn chân."
+    },
+    "truyen-chakra": {
+      "label": "Truyền chakra",
+      "group": "Dấu thuật",
+      "src": "sheets/truyen-chakra.png",
+      "durationMs": 870,
+      "loop": true,
+      "anchor": [
+        12,
+        64
+      ],
+      "at": "Tay người truyền",
+      "note": "Đặt đầu trái ở tay người truyền. Xoay tới tay nhận, dừng ngay khi ngắt liên kết."
+    },
+    "kim-nuoc": {
+      "label": "Nghìn kim nước",
+      "group": "Dấu thuật",
+      "src": "sheets/kim-nuoc.png",
+      "durationMs": 630,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Dải kim nước thu về tâm. Tiếng chạm chỉ đến từ kết quả trúng đích."
     }
   }
 };

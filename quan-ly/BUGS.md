@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.40
+# Lỗi và trở ngại · 0.40.1
+
+## 0.40.1 · 25/12/2026
+
+FX-02 · Tụ tay từng dùng chung cho đòn xoáy, sét và truyền lực. Đã phân biệt hình, điểm neo và độ lớn. Chưa xác minh vị trí tay trong chuyển động thật hoặc toàn bộ căn cứ phim.
 
 ## 0.40 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.1 · 25/12/2026
+
+Thêm tu-thuat.cjs và sáu bảng PNG, danh mục và chỉ dẫn. Không sửa thông số chiến đấu.
+
 ## 0.40 · 25/12/2026
 
 Thêm vat-lieu.cjs và sáu bảng PNG. Cập nhật bộ xuất, danh mục, ánh xạ, căn cứ và yêu cầu. Giữ 64 bảng trước nguyên vẹn.

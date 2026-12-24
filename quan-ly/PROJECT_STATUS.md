@@ -1,4 +1,8 @@
-# Tiến độ 0.40 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.1 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.1 · 25/12/2026
+
+76 bảng mới và 22 cũ. Thêm 72 khung cho tay, thân và mục tiêu. Chưa tích hợp.
 
 ## 0.40 · 25/12/2026
 

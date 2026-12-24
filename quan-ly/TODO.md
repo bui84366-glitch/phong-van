@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40
+# Việc tiếp theo · 0.40.1
+
+## 0.40.1 · 25/12/2026
+
+So hình cùng âm ở 128 mã. Cần thử điều kiện trúng và hụt. Rà chặng chính và nhánh tùy chọn theo bản đã viết lại.
 
 ## 0.40 · 25/12/2026
 
