@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.39.2
+# Kiểm tra bàn giao · 0.39.3
+
+## 0.39.3 · 25/12/2026
+
+Đã nghe 16 bản tạo, 16 bản cắt và ba tiếng sau chỉnh. Chưa đánh giá tải thực tế. ZIP mốc trước đạt 819 mã.
 
 ## 0.39.2 · 25/12/2026
 

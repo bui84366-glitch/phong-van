@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.39.2
+# Việc tiếp theo · 0.39.3
+
+## 0.39.3 · 25/12/2026
+
+Nối mã thuật với tiếng sau khi phân biệt lúc xuất chiêu, đánh trúng, tạo trạng thái và bị hủy.
 
 ## 0.39.2 · 25/12/2026
 

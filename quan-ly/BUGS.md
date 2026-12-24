@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.39.2
+# Lỗi và trở ngại · 0.39.3
+
+## 0.39.3 · 25/12/2026
+
+AUD-02 · Đã phối thêm tàn sau lửa bùng. Nổ gốc quá ngắn nên ghép sét và đá rơi, bước nước thêm đuôi văng nhỏ. Cần nghe trên thiết bị thật.
 
 ## 0.39.2 · 25/12/2026
 

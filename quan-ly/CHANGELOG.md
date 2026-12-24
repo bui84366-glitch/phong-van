@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.39.3 · 25/12/2026
+
+Thêm 16 hiệu ứng, năm phản ứng giấy, tài liệu nguồn và tiêu chí thử âm chồng. Nguồn mới từ Sound và phối các bản tạo trong phiên.
+
 ## 0.39.2 · 25/12/2026
 
 Bổ sung bốn WAV stereo và tài liệu dẫn nguồn cho hai loạt phim, NRO. Chỉ dùng nhạc gốc do Sound tạo. Không thay luật hoặc thêm giọng.

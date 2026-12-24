@@ -37,3 +37,10 @@ Bốn bản riêng do Sound tạo cho dự án. Bản xuất WAV stereo 48 kHz, 
 | [Sau mưa](nhac/sau-mua.wav) | Sau trận cuối P34, chờ tiếng đòn cuối tan rồi mới để sáo và dây vào, nhường khoảng lặng lúc làm hòa. | Một lần | 28 giây | −25,2 LUFS |
 
 Ba vòng lặp đã cắt theo chu kỳ đo trên chính bản tạo và trộn chéo đoạn đuôi với đầu. Dùng tệp gốc ở đây để gắn vòng lặp, không dùng bản nghe MP3 có thể bị đệm. Thử chuyển cảnh bằng cách hạ dần bản cũ rồi nâng bản mới trong khoảng 0,6–1 giây. Đổi mục tiêu thường trong cùng cảnh vẫn giữ vị trí nhạc. Nếu người chơi tắt nhạc, không bật lại khi vào bản đồ khác. Đây là đoạn nhạc mẫu để thử phối, chưa xác nhận nghe lặp lâu có gây mệt.
+
+## Chiêu mạnh, chuyển động và thử giấy · 0.39.3
+
+- **Khu vực rộng** dùng [lửa bùng](tieng/lua-lon.wav), [sóng](tieng/song.wav), [gió lớn](tieng/gio-lon.wav), [sét](tieng/set.wav) hoặc [đá lăn](tieng/da-lan.wav). Một lần cho cả vùng, không cộng âm lượng theo số người trúng.
+- **Dấu hiệu** dùng [tụ sức](tieng/suc.wav) trước xả, [nổ](tieng/no.wav) khi bùa kích hoạt và [phá ấn](tieng/pha-an.wav) khi giải. Âm nổ kết hợp tiếng trầm, tiếng sét và mảnh đá. Lửa lớn có phần bùng và tiếng tàn nhỏ dần.
+- **Bài giấy** sau khi mở giấy và xác nhận lựa chọn, chỉ phát một trong [cháy](tieng/giay-chay.wav), [cắt đôi](tieng/giay-cat.wav), [nhăn](tieng/giay-nhan.wav), [vụn](tieng/giay-vun.wav), [ướt](tieng/giay-uot.wav). Luôn đi kèm hình và chữ. Theo [quyết định mới](../../game/QUYET-DINH.md), người chơi chọn hệ đầu, không dùng quy tắc bốc ngẫu nhiên cũ.
+- **Địa hình** thêm [bước đá](tieng/buoc-da.wav), [bước nước](tieng/nuoc-chan.wav) và [lá](tieng/la.wav). Chạy mặt nước lấy nhịp chân, không phát một tiếng cho mỗi vòng gợn.

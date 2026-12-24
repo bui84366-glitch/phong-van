@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.39.2
+# Tiếp quản Phong Vân · 0.39.3
+
+## 0.39.3 · 25/12/2026
+
+Đọc [nguồn âm thanh](../tai-nguyen/am-thanh/NGUON.md) cùng thư viện. Nhạc đã kiểm GitHub ở 9d8dfde.
 
 ## 0.39.2 · 25/12/2026
 
