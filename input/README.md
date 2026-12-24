@@ -6,6 +6,9 @@
 |---|---|---|
 | Đề bài 24 giai đoạn, 30 nguyên tắc, mẫu báo cáo và đính chính | [Trao đổi kèm ZIP](TRO-CHUYEN.md) | [Tiến độ từng giai đoạn](../quan-ly/PROJECT_STATUS.md) |
 | Quá trình nhận dự án, lời đáp và chỉ đạo sau câu 10 | [Cuộc trao đổi](CHAT-2026-12-23.md) | [Nhật ký 01–11](../tai-lieu/NHAT-KY-CAU-HOI.md) |
+| 106 câu hỏi đáp và lời nhắn về cách chơi | [Đoạn chat làm game](CHAT-2026-12-24-LAM-GAME.md) | [Quyết định của game](../game/QUYET-DINH.md) |
+| Lời nhắn trong bốn đoạn chat cũ, trước khi có kho | [Các đoạn chat cũ](CHAT-2026-12-23-DOAN-CU.md) | [Mảnh rời của nhân vật](../tai-nguyen/tram-gio-23-12/README.md) |
+| Số đo và bảng số của NRO, đối chiếu với phim | [Đối chiếu ngày 23/12](DOI-CHIEU-NRO-23-12.md) | [Nghiên cứu NRO](../tai-lieu/NRO.md) |
 | Bốn ảnh nhìn thấy trong tin nhắn | [Bảng nhận diện](anh-mau/README.md) | [Bốn bản dựng tham khảo](../tai-lieu/anh-dung-lai/README.md) |
 | N · Nghiên cứu phim và NRO | [Gói 01–20](Naruto_NRO_Nghien_cuu_01-20.zip) · 23 văn bản, 2 CSV | [Đối chiếu](../tai-lieu/DOI-CHIEU.md) và [NRO](../tai-lieu/NRO.md) |
 | R · Tài liệu sản xuất game | [Gói V1–V11](RY_AI_Game_Studio_V1-V11.zip) · 11 văn bản, 1 CSV | [32 hướng dẫn](../tai-lieu/BO-KY-NANG.md) và [kiểm thử](../kiem-thu/README.md) |

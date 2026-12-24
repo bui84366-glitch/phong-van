@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.36 · 25/12/2026
+
+Thêm `tai-nguyen/DE-XUAT-CHATGPT.md`, `tai-nguyen/tram-gio-23-12/`, hai công cụ `tach_nen_xanh.py` và `ghep_nhap.py`, `input/CHAT-2026-12-24-LAM-GAME.md`, `input/CHAT-2026-12-23-DOAN-CU.md`, `input/DOI-CHIEU-NRO-23-12.md`. Bỏ `tai-nguyen/chatgpt-24-12/pixel-teacher-atlas-scarf-fix.png` vì trùng `bang-goc/hai-thay.png`. Không đổi mã game.
+
 ## 0.35 · 25/12/2026
 
 Thêm `tai-nguyen/chatgpt-24-12/` (11 ảnh từ thư viện ChatGPT, một tờ xem nhanh từ đoạn chat). Không đổi mã game.

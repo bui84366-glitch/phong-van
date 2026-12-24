@@ -1,4 +1,4 @@
-# Phong Van · 698 files
+# Phong Van · 709 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -567,9 +567,12 @@ f37d4695c3024884bd78e299111a343ca52a6a39e6241b479fd8be0b400b9f77  game/luat/suc-
 1077e7a5184514e662d728248f3b83ae3b25d42eb14ae8448cb8a531c379ba58  game/luat/thu.js
 079c6947e0ab435eb29290b6cb8dc9b3a90a97591344c3e16a5121a5f59001b4  game/luat/thuat.js
 4563ff774f1f62c88785dd5d5240445c0286a2ea0c6bcc29dcd0050d32e5f69b  game/luat/tran.js
-dabf78b71784f78d9776c755f4f962a4775f1dc09a5b8a44de039a82fbefd984  input/CHAT-2026-12-23.md
+aad03a67bebaa1e88eb71e589f2e223515b229b90bdf63768ff4176ca3e55845  input/CHAT-2026-12-23-DOAN-CU.md
+6c18f738f08fad1748de3b4364543cea2eed73d6547a9acf2a5cf9e3d59658e5  input/CHAT-2026-12-23.md
+0acfc82fa3dd453a03e30095604a9e0919db437636641c535aef1f4bace19fac  input/CHAT-2026-12-24-LAM-GAME.md
+d6eb2b9dd0109ad17a26b3709501b2b5744d0883bbd82cce0f6c7d2c90132cd0  input/DOI-CHIEU-NRO-23-12.md
 52c36595ab201772e28c8372452504c0d2d364cd33719d8a8d3fb9f031848cf2  input/Naruto_NRO_Nghien_cuu_01-20.zip
-f04eb07c24866176d4f4cfd92ddbd93443a9adfce6996e1859e02951f9cc7884  input/README.md
+d9ead7ea369da693ff383e7c804d8ab44b3601101fc3289cf3386a4ebeee0831  input/README.md
 a2aa0acf1996bbfcab5b634319ff77a6c52863ee0ad9267546a4acf0d290e3af  input/RY_AI_Game_Studio_V1-V11.zip
 a812c65a1adc4a5e857aa7ebc1348a55b1ec317760b48b2937aa89ce0db4039c  input/TRO-CHUYEN.md
 cee0775b730bda6e9c5cfbe6e388f113556d27a39bcccf20c924d6e1236556e0  input/anh-mau/README.md
@@ -586,13 +589,13 @@ ec753ba552a57128fd0471074d0a9d3d7b9ee56df6653a85743e4e1d7d81e652  kiem-thu/test-
 816ed415c2fb1bd7defe7effb6c3eada028dcc8084ab12174bda1a0ac2f83566  kiem-thu/test-battle-edges.js
 7d18088de9002f04573365e19449be9a314fb356b0a0f93b2e2f43425f31642b  kiem-thu/test-battle.js
 bf9ecaaf7d315fae794f4ae4da96098ddd1f82a30427aaf2e3affc405d725c44  kiem-thu/test_audio.py
-3f9fd552198aa7cb029b034e860745b2492e7c88543e19a4b4b043c4ee06ceca  quan-ly/BUGS.md
-b4c7fb8abae152684ecbbfde530c47fbb86b8c26e865bedc75870352538c50b4  quan-ly/CHANGELOG.md
-2201627647bab64fcc41ffc57abe6eaab1a7969db932b11b0f4364f93334c197  quan-ly/HANDOFF.md
-9a393770a978e93a1adb30e4d2f4a86cc137fb7726c589e156ee0a43c7b2d951  quan-ly/PROJECT_STATUS.md
+6cff8d8a7b6dbd3434cdf8a990674f694b59389a681f5635db05e741d4207b2d  quan-ly/BUGS.md
+fcbf4d271e4c133fc377584c445a3d894bcc5ad1a7e476d2668bdd438da5f764  quan-ly/CHANGELOG.md
+db3b2a0ecb56056bde861a0a9a72b87427ff37acc46dc3c876c5b99798aaa6e4  quan-ly/HANDOFF.md
+a2f96541a4b27655e590b43ee2c1dbf4bf5763b5ea3ee0781426a2f70a8ade24  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-4b283d05e250aab4ba6008c113734f281f4e1ecdddecfbe96cbb784cf6f06dc9  quan-ly/TEST_REPORT.md
-f98153f63ed2ff437a08a05ec65280902904a88c52dba3618bd44eac66782b81  quan-ly/TODO.md
+cfe6853001d252263e64d77f64d332562e0a0c908afc59aa688ad504fced497d  quan-ly/TEST_REPORT.md
+e370b5b93f99b69a0db19e5eb075257a36476a4be0c73ea28e82752c7db7bb0e  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -621,8 +624,9 @@ dc879075d9f03eb637af9279d4b640f6aa9b99e31d3c86f4c508e58956f0995f  tai-lieu/anh-d
 989df9bb99b408eed947d8b7b33c5afe724e948c20d94deb26413f11df1d9954  tai-lieu/anh-dung-lai/rung-dem.png
 2b89436502069ac7b210b731c9595169ed60e6be0b08610c3716d85d59435ea8  tai-lieu/arcs.json
 92fbc30cc8b717cdd4636a218ca6c884a7142f107b0db2a4d7ab339b0924b0ea  tai-lieu/tap-phim.json
+07877d4ee269296a71420ac1fffc4b3c6fe289e370e3971fddfb86e29072e033  tai-nguyen/DE-XUAT-CHATGPT.md
 e4d9dd1a9f7453a186d8453a677c5f72cd0655fcfebade250e68186730818e05  tai-nguyen/DOI-CHIEU.md
-674cf0ffe186317e3b6cef74d6d265497c154a19469ce11bcfb5f2e25aada4ea  tai-nguyen/README.md
+a96bdb52b178a8c90a5af007da856f25970b17386b4b199f9d6a4b2b09b09873  tai-nguyen/README.md
 9ddb7c89a3ba0412a69acae56c0acf29d960bb43b733a00150b642426fcf9a5a  tai-nguyen/anh-chup/battle.png
 2c993fbd1634c0d53cdef55753d0201edfef5be2f0194e9085416fa3e7cb841c  tai-nguyen/anh-chup/choose.png
 6c81847502d047b9f9795c4d4149ce8142dd0f0de80be1435a01674c9a37eb81  tai-nguyen/anh-chup/enemy-view.png
@@ -654,7 +658,7 @@ ab5ff0e83974fa337ea98e8ac66a51f8920e9168556d6f20e946c2677d8978ae  tai-nguyen/can
 15d855dd880a321329ef59765effaa2783f464488007f3b3751de63669d24c63  tai-nguyen/canh/san-tap-song.png
 23efd1e5f94692bfa3e2ca964bcf1e01eb8eec5548eb8f574fa6860f7a520741  tai-nguyen/canh/thanh-pho-mua.png
 85c645f0574d292cb29a17ee07e7e800bd00d896ebd2b97a8d2ca3b7687c8874  tai-nguyen/chatgpt-24-12/16-pose-pixel-fighter-sheet.png
-cb0c447cf20bd0c57852f61cca47b4fbc20b5e814c37e523e982232b4b3f16f5  tai-nguyen/chatgpt-24-12/README.md
+53093847c0b43bcf714a90297ce1b7a02c62854b1d8556700ab107cbd562094b  tai-nguyen/chatgpt-24-12/README.md
 9f180c821e1cf7098945fa18b2872b258365fe6f6f86baf092da52250a80098c  tai-nguyen/chatgpt-24-12/bamboo-staff-moon-lantern-sprites.png
 96fe43d308682b5a0cab357f273431a22c5081dabca9e12ceed30095c6af9018  tai-nguyen/chatgpt-24-12/chunky-pixel-art-16-sprite-atlas.png
 598fc4edd7c49000b1235ed9aece9ee3cd945372519d8324563d43753c165c7e  tai-nguyen/chatgpt-24-12/four-by-four-fantasy-attack-sprite-sheet.png
@@ -664,10 +668,11 @@ d592a44cf8566b1d595a8ad85f335c2653e05692b75016de658efb71119d2509  tai-nguyen/cha
 cdfcc145e2ebefb83fb974a035847372cd6a0f97848cb1aa803963ffad32c381  tai-nguyen/chatgpt-24-12/moon-lantern-girl-and-shadow-tiger.png
 11f2356b892e85a7ba63b8081a1cf90158d8ab9486df10caa0185a5cf4cf33c9  tai-nguyen/chatgpt-24-12/phong-van-academy-golden-walkway.png
 f3613b15e478b3c009ce201e941de240b10e74f93de2822748d0de0c3aa88967  tai-nguyen/chatgpt-24-12/phong-van-village-sprite-atlas.png
-3631a32cf64dc54c3783a9df49c51d22a80957a8fb4697d890103f13d2622621  tai-nguyen/chatgpt-24-12/pixel-teacher-atlas-scarf-fix.png
 d3b245fd198b9fb9497d5825457330b39fa7a583c3476d47448fd284b9fca529  tai-nguyen/chatgpt-24-12/to-xem-nhanh-doan-chat.jpg
-84367c412e2c9ad4dacb4baca675d34059f9f9320c2039e1b093f0b9a92158eb  tai-nguyen/cong-cu/README.md
+238acb57deeaeba06927a98b13ead396c6f49049992a36924efd9183f1275b52  tai-nguyen/cong-cu/README.md
 6caa3ade2a8400b833560a15271b294e18f45739e7454ae18c96a2d49b07525a  tai-nguyen/cong-cu/cat_bang.py
+51a3de2ba2e64da762e2c643d4f9b5625bab0c928f1c47c2297e74f06096133f  tai-nguyen/cong-cu/ghep_nhap.py
+6387f8c4c27868bf6ec6fc4b67d0abb5b6973c1cd94ad9662ea6cd5dd775c214  tai-nguyen/cong-cu/tach_nen_xanh.py
 46cf8dcdd5ede1cf057fa3f4bcf1c277d3998317a7ad17d4e74459f523368d72  tai-nguyen/cong-cu/tim_trung.py
 448c5fcbbdcaca5fc6dd4c1e539d923f02d34df3d09a402681f402fe40b3fcd5  tai-nguyen/cong-cu/to_duyet.py
 37c68f577a519a086f68da095a1c02e3d6a720fbf7021501c97fe635e20928f0  tai-nguyen/gemini-24-12/README.md
@@ -697,3 +702,9 @@ ad7eaa6a1b1b21b3f66f9eb198cd0f8e629bf579944d03e81335d09013d8ff64  tai-nguyen/nha
 30a70425ecad9e55969e68860852300a9b3bde4facf57f28be4b37563f6d89f9  tai-nguyen/thu-nghiem/ho-tong-rung-truc.png
 b1d12fbfd4775bdde914b79ac93e7d7fe108da5651fc26e79ec7db00537ad732  tai-nguyen/thu-nghiem/lang-hoa-anh-dao.png
 b789d273c660bb539f4c2440502f552eb2a6b41663bfbf9d861652f03b3c400e  tai-nguyen/thu-nghiem/nhan-vat-chibi.png
+0757a2456931f6e66cf61aef342db7ad37a000a599857fa3ed93d40a8456fa75  tai-nguyen/tram-gio-23-12/README.md
+9dcadf768b5b076b85cf1542b3bc73b4b898e8107aa40c9f16abe11ccee04548  tai-nguyen/tram-gio-23-12/bo-phan-nam.png
+2fb77ebda9c13874d263d0e21f95ec557febf3b2d4b3fba41b9941a0d15efcdb  tai-nguyen/tram-gio-23-12/bo-phan-nu.png
+561e9ae38edfc81b9f9f9ade0030b91ba91b21fe7c068bcd823e81efee68b413  tai-nguyen/tram-gio-23-12/canh-lang.png
+f0702a784c6c3664bbf1ce20944fb9312a1cdadf5cdab276acbab42ab481228e  tai-nguyen/tram-gio-23-12/ghep-thu-nam.png
+e05509692717f05842bc91816034732c6543c55da3b8c4d2811865d31b952972  tai-nguyen/tram-gio-23-12/nhan-vat.png

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.35
+# Lỗi và trở ngại · 0.36
+
+## 0.36 · 25/12/2026
+
+TN-01 còn mở: bảy ảnh gốc, phần sau mốc 05 và bảng CSV vẫn nằm trong đoạn chat ChatGPT không tải được. LUAT-01 · Thế thân có bốn ấn trong `game/luat/luat.js` nhưng năm ấn trong `thuat.js`. LUAT-02 · `luat.js` còn ba làng, `lang.js` đã có năm.
 
 ## 0.35 · 25/12/2026
 

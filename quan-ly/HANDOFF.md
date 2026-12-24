@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.35
+# Tiếp quản Phong Vân · 0.36
+
+## 0.36 · 25/12/2026
+
+Chủ dự án nhắn không hỏi thêm nữa. Điều chưa rõ thì tự chọn theo [quyết định của game](../game/QUYET-DINH.md) rồi ghi lại, xem [phần tạm chọn](../tai-nguyen/DE-XUAT-CHATGPT.md). Nhân vật ghép từ mảnh rời: xem [mẫu chia mảnh và cách ráp](../tai-nguyen/tram-gio-23-12/README.md) trước khi vẽ. Lời chủ dự án ở mọi đoạn chat nằm trong [input](../input/README.md).
 
 ## 0.35 · 25/12/2026
 

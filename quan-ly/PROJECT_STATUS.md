@@ -1,4 +1,8 @@
-# Tiến độ 0.35 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.36 · Giai đoạn 01 · 25/12/2026
+
+## 0.36 · 25/12/2026
+
+Giai đoạn 01. Đã đưa vào kho câu trả lời của ChatGPT về bộ tài nguyên, 106 câu hỏi đáp của đoạn làm game, lời chủ dự án trong bốn đoạn chat cũ và bảng mảnh rời của nhân vật nam, nữ. Bỏ thêm một ảnh trùng. Chưa có hình nào được chủ dự án duyệt, chưa ghép vào game.
 
 ## 0.35 · 25/12/2026
 

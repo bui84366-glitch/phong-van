@@ -1,12 +1,14 @@
 # Công cụ làm hình
 
-Chạy từ gốc dự án với Python 3, cần `pillow`, `numpy`, `scipy`. Ba công cụ không sửa hay xoá hình gốc.
+Chạy từ gốc dự án với Python 3, cần `pillow`, `numpy`, `scipy`. Các công cụ không sửa hay xoá hình gốc.
 
 | Tệp | Việc |
 |---|---|
 | [cat_bang.py](cat_bang.py) | Cắt bảng nền trắng thành từng hình nền trong, giữ nguyên cỡ, đặt chân vào cùng một điểm. |
 | [to_duyet.py](to_duyet.py) | Ghép nhiều hình thành một tờ để xem nhanh. Tham số: tệp ra, số cột, cỡ ô, các ảnh. |
 | [tim_trung.py](tim_trung.py) | Tìm tệp trùng trong kho. Kèm tên tệp thì cho biết tệp đó đã có trong kho chưa. Chạy trước khi thêm ảnh mới. |
+| [tach_nen_xanh.py](tach_nen_xanh.py) | Bỏ nền xanh lá, cắt từng mảnh rời của nhân vật. |
+| [ghep_nhap.py](ghep_nhap.py) | Bản nháp ráp nhân vật từ mảnh rời, thử mười tư thế. Mới chạy với [bản nam ngày 23/12](../tram-gio-23-12/README.md). |
 
 Lệnh đã cắt [16 tư thế học viên](../nhan-vat/hoc-vien/) từ [bảng gốc](../bang-goc/hoc-vien-16.png). Số trong `lo` là các khe hở trắng giữa tay, chân và tóc cần làm trong. Riêng `nem` về sau đã tách phi tiêu ra `phi-tieu.png`.
 

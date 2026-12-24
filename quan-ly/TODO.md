@@ -1,4 +1,12 @@
-# Việc tiếp theo · 0.35
+# Việc tiếp theo · 0.36
+
+## 0.36 · 25/12/2026
+
+1. Lập danh sách hình, hiệu ứng, âm thanh từ `game/luat/`, dùng [đề xuất của ChatGPT](../tai-nguyen/DE-XUAT-CHATGPT.md) làm gợi ý.
+2. Vẽ ba hình thử theo mẫu 2: học viên đứng, bốn người khác dáng, sân học viện. Đạt rồi mới vẽ cả bộ.
+3. Vẽ lại mảnh rời của nhân vật theo mẫu 2, tách tóc và băng trán khỏi đầu, rồi ráp bằng [công cụ đã có](../tai-nguyen/cong-cu/README.md).
+4. Khi đoạn chat ChatGPT “Kiểm tra khả năng đọc repository” tải lại được, lấy bảy ảnh gốc, phần sau mốc 05 và bảng CSV.
+5. Đoạn làm game thống nhất số ấn của thế thân và số làng trong `luat.js`.
 
 ## 0.35 · 25/12/2026
 

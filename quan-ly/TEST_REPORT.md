@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.35
+# Kiểm tra bàn giao · 0.36
+
+## 0.36 · 25/12/2026
+
+Trên Windows. Câu trả lời của ChatGPT lấy đủ 45.096 ký tự và ba lời nhắc vẽ, khớp độ dài đọc trên trang. Ba con số ChatGPT nêu đã kiểm lại trong `game/luat/`. Tách nền và ráp lại nhân vật nam bằng công cụ vừa lưu, ra đúng hình cũ, không lệch điểm ảnh nào. So các bảng hình gần giống nhau theo từng ô: chỉ một bảng trùng thật, năm cặp còn lại có tư thế hoặc nét khác nên giữ. Kiểm bàn giao đạt trước khi đẩy. Chưa thử hình nào trong game.
 
 ## 0.35 · 25/12/2026
 

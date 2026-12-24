@@ -4,11 +4,15 @@
 
 **Gói thêm ngày 24/12/2026** · [Bộ tài nguyên ChatGPT](../bo-tai-nguyen/README.md) gồm hình, atlas, hiệu ứng và âm thanh. [Sáu ảnh Gemini](gemini-24-12/README.md) gồm cảnh, nhân vật và vật phẩm. Cả hai chưa thử trong game.
 
-[11 ảnh ChatGPT lấy thêm ngày 25/12](chatgpt-24-12/README.md) chưa được duyệt.
+[10 ảnh ChatGPT lấy thêm ngày 25/12](chatgpt-24-12/README.md) chưa được duyệt.
+
+[Mảnh rời của nhân vật nam và nữ](tram-gio-23-12/README.md) từ đoạn chat cũ ngày 23/12. Dùng làm mẫu chia mảnh cho nhân vật thay đồ được, còn phải vẽ lại theo mẫu 2.
+
+**Cần vẽ những gì** · [Đề xuất của ChatGPT](DE-XUAT-CHATGPT.md) sau khi đọc tài liệu trong kho, kèm phần đã cũ và phần tạm chọn.
 
 **Chưa đạt.** Ngày 24/12 chủ dự án xem các hình ở trang này và nói chưa hình nào đạt. Chỉ dùng làm hình tạm. Hình mới phải theo mẫu 2 và theo [quyết định của game](../game/QUYET-DINH.md): nhân vật ghép từ từng bộ phận, đồ mặc nhìn thấy trên người.
 
-**Công cụ** · [Cắt bảng, ghép tờ duyệt, tìm tệp trùng](cong-cu/README.md).
+**Công cụ** · [Cắt bảng, ghép tờ duyệt, tìm tệp trùng, tách nền xanh, ráp nhân vật](cong-cu/README.md).
 
 **Sửa mẫu 0.26–0.28** · [So sân học viện, lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
 
