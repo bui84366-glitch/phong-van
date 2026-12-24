@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.39.1
+# Việc tiếp theo · 0.39.2
+
+## 0.39.2 · 25/12/2026
+
+Kiểm thử chuyển vùng, bật tắt riêng, nhạc dưới âm báo và đòn chạm. Hoàn tất năm hệ mạnh, phản ứng giấy và bảng âm thanh theo mã thuật.
 
 ## 0.39.1 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.39.1
+# Tiếp quản Phong Vân · 0.39.2
+
+## 0.39.2 · 25/12/2026
+
+Nghe [bốn bản nhạc và chỉ dẫn phát](../tai-nguyen/am-thanh/README.md). Đọc [phạm vi tra cứu](../tai-nguyen/am-thanh/NGUON.md). Giữ quy tắc không có giọng.
 
 ## 0.39.1 · 25/12/2026
 

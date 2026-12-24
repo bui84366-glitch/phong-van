@@ -1,5 +1,7 @@
 # Âm thanh Phong Vân
 
+[Căn cứ từ phim và NRO](NGUON.md) · [Nghe nhạc](nhac/) · [Hiệu ứng](tieng/)
+
 **Tài nguyên rời để thử.** Giữ quyết định [không dùng giọng nói](../../game/QUYET-DINH.md). Chưa nối với vòng chơi. Bản web cũ vẫn dùng âm thanh riêng. Không phát cả hai bộ cho cùng sự kiện.
 
 ## Học viện và cận chiến · 0.39
@@ -22,3 +24,16 @@
 | [Hồi](tieng/hoi.wav) · [Ảo thuật](tieng/ao.wav) · [Khiên](tieng/chan.wav) | Hồi phục sáng, ảo thuật hút nhanh, khiên có cạnh kim loại. Hồi chỉ xác nhận khi có hiệu lực. |
 | [Dây](tieng/day.wav) · [Khóa](tieng/khoa.wav) · [Độc](tieng/doc.wav) | Dây siết, khóa đóng, bọt tan. Chọn đúng sự kiện. Không phát lại theo mỗi lần trừ máu. |
 | [Chuông](tieng/chuong.wav) · [Cảnh báo](tieng/canh-bao.wav) | Một tiếng lan nhẹ khi hoàn tất. Một cụm gõ gấp báo nguy, kèm dấu chỉ vùng cần tránh. Không dùng chung với tiếng bấm nút. |
+
+## Nhạc không lời · 0.39.2
+
+Bốn bản riêng do Sound tạo cho dự án. Bản xuất WAV stereo 48 kHz, 16 bit. Cột mức là âm lượng trung bình đo theo EBU R128. Số âm càng gần 0 thì nghe càng lớn. Khi thử trong trận, bắt đầu với nhạc giảm thêm 5 dB. Để dấu báo và tiếng chạm nổi lên rồi điều chỉnh theo loa thật.
+
+| Bản | Lúc dùng đề xuất | Phát | Độ dài | Mức |
+|---|---|---|---:|---:|
+| [Sân nắng](nhac/san-nang.wav) | Học viện, trở về làng. Tiếng sáo xen khoảng nghỉ để nghe bước chân, chuông và thông báo. | Lặp cả tệp | 21,818 giây | −23,5 LUFS |
+| [Vượt đèo](nhac/vuot-deo.wav) | Luyện ngoài làng, chạy bản đồ và đụng độ nhỏ. Nhịp gõ ngắn giữ bước đều. | Lặp cả tệp | 28 giây | −23,9 LUFS |
+| [Trận bão](nhac/tran-bao.wav) | Giao chiến với trùm. Trống trầm và dây ngắt ngắn tạo sức ép. Vào một lần khi bắt đầu trận, không khởi động lại theo mỗi đòn. | Lặp cả tệp | 25,455 giây | −24,0 LUFS |
+| [Sau mưa](nhac/sau-mua.wav) | Sau trận cuối P34, chờ tiếng đòn cuối tan rồi mới để sáo và dây vào, nhường khoảng lặng lúc làm hòa. | Một lần | 28 giây | −25,2 LUFS |
+
+Ba vòng lặp đã cắt theo chu kỳ đo trên chính bản tạo và trộn chéo đoạn đuôi với đầu. Dùng tệp gốc ở đây để gắn vòng lặp, không dùng bản nghe MP3 có thể bị đệm. Thử chuyển cảnh bằng cách hạ dần bản cũ rồi nâng bản mới trong khoảng 0,6–1 giây. Đổi mục tiêu thường trong cùng cảnh vẫn giữ vị trí nhạc. Nếu người chơi tắt nhạc, không bật lại khi vào bản đồ khác. Đây là đoạn nhạc mẫu để thử phối, chưa xác nhận nghe lặp lâu có gây mệt.

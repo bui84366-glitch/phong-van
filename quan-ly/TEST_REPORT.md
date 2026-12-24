@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.39.1
+# Kiểm tra bàn giao · 0.39.2
+
+## 0.39.2 · 25/12/2026
+
+Đã nghe đoạn chuyển cuối về đầu mỗi vòng. FFmpeg EBU R128 đo −23,5 đến −25,2 LUFS, đỉnh thực cao nhất −7,4 dB. Số mẫu mỗi kênh của ba vòng theo thứ tự bảng là 1.047.273, 1.344.000 và 1.221.818. ZIP mốc trước đạt 814 mã.
 
 ## 0.39.1 · 25/12/2026
 

@@ -1,4 +1,4 @@
-# Phong Van · 814 files
+# Phong Van · 819 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -591,13 +591,13 @@ ec753ba552a57128fd0471074d0a9d3d7b9ee56df6653a85743e4e1d7d81e652  kiem-thu/test-
 816ed415c2fb1bd7defe7effb6c3eada028dcc8084ab12174bda1a0ac2f83566  kiem-thu/test-battle-edges.js
 7d18088de9002f04573365e19449be9a314fb356b0a0f93b2e2f43425f31642b  kiem-thu/test-battle.js
 bf9ecaaf7d315fae794f4ae4da96098ddd1f82a30427aaf2e3affc405d725c44  kiem-thu/test_audio.py
-0360eafc525b89f9d8c9bbe4d8d7ec1e9baae4c288c8cf21b762a4129842d037  quan-ly/BUGS.md
-e43d309ff0313660f45a8379d047165458bd8dfc610d29f1fc0509fed6c6c93c  quan-ly/CHANGELOG.md
-01167b9f7582bee9639b8f95f3769a1861afe3bfd1f0e38e6baa60022132907f  quan-ly/HANDOFF.md
-845cc527b99a21a1d5a472f8dc0d3d01e75125fa5b384379310d9bae33e1c276  quan-ly/PROJECT_STATUS.md
+69b402177841b8209cde50157b7335be2436e2b85149e89c931b91e6bddb10d1  quan-ly/BUGS.md
+7530c3cdbbcd170bbe7e3a61e59a26085b2bac7f79a9d3f91f0ca57f35888f42  quan-ly/CHANGELOG.md
+56d078722ac4c719b354b5afdcfb42c87cb9b2ee83c18fc5022f58ef9e1c9df0  quan-ly/HANDOFF.md
+0b302d639c837bbc03727906384fbcd89c46bcf997557ef9fd3f590547b23f48  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-84da1458f32a8c7d6fca026af6ce9f190d185dc5481af26c27a67e9e2677cc91  quan-ly/TEST_REPORT.md
-ae7bb431e05b8d5e5686ad509c100c29356c617387c838602d765cd4180d8cde  quan-ly/TODO.md
+8cae530d7d32a04e661849ac3475a429bd0914e777d36ddcc2c4556e81235372  quan-ly/TEST_REPORT.md
+8f78db778d6bea195d55be870a3f902b57bcc95bee1728da227917a2cfc6ea9f  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -629,7 +629,12 @@ dc879075d9f03eb637af9279d4b640f6aa9b99e31d3c86f4c508e58956f0995f  tai-lieu/anh-d
 07877d4ee269296a71420ac1fffc4b3c6fe289e370e3971fddfb86e29072e033  tai-nguyen/DE-XUAT-CHATGPT.md
 e4d9dd1a9f7453a186d8453a677c5f72cd0655fcfebade250e68186730818e05  tai-nguyen/DOI-CHIEU.md
 2388bc52faeb56c97d42a705ffaa3f2f460fb3445f78ee962dc8c791fea63cfc  tai-nguyen/README.md
-a07f9618f92b88336864a091c979022609742708926be94c1e5a6d4c66d5d80e  tai-nguyen/am-thanh/README.md
+fa39692d754dd5210384414560319c06177c4c3a9264b368ee0502c707869572  tai-nguyen/am-thanh/NGUON.md
+4aae7234ee19c7f25f855ff633d8ca1fbada1c1345520bb6bf6540b239c28bac  tai-nguyen/am-thanh/README.md
+99c5d5caf0105a01a400b9a76be03dd26c0752cfe114956d681c415a9cf270bb  tai-nguyen/am-thanh/nhac/san-nang.wav
+409b6a0387395dfb4f9d32cc825f6c79c20e0e690cbec8e9376fcedd2b6816d8  tai-nguyen/am-thanh/nhac/sau-mua.wav
+e38c42f60e9b9f671171a7cfc85054d7b4ffdbed5467087734e6a2faf13fadff  tai-nguyen/am-thanh/nhac/tran-bao.wav
+16bbce1025f013170ef9b8022d6cc221261d46c9bca4a5d8800c22e8da68a643  tai-nguyen/am-thanh/nhac/vuot-deo.wav
 5a6515aa8741ad0aecf52443c8852b0ee1af083c2511f426e3c0fc765779bc43  tai-nguyen/am-thanh/tieng/ao.wav
 f7ae69737747b280b032265eaddfda019af93e582727db29f5a50ba97b93a7b0  tai-nguyen/am-thanh/tieng/ban-tay.wav
 ce4473e82868e7ab3cb213c67996d784dbcf35a45310824b7531eba05cbd65d1  tai-nguyen/am-thanh/tieng/buoc-chan.wav

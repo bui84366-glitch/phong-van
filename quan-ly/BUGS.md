@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.39.1
+# Lỗi và trở ngại · 0.39.2
+
+## 0.39.2 · 25/12/2026
+
+AUD-03 · Xuất lần đầu làm ngắn vòng nhạc do phần chồng bị trừ hai lần. Đã ghép phần dư vào đầu đúng chu kỳ, kiểm lại ba vòng. Cần đo cảm giác lặp trong buổi chơi dài.
 
 ## 0.39.1 · 25/12/2026
 

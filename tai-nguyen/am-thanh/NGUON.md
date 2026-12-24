@@ -1,0 +1,17 @@
+# Từ âm thanh phim đến âm thanh trong trận
+
+Đối chiếu ngày 25/12/2026 giờ Việt Nam. Chỉ tra thông tin công khai, danh mục, tài liệu và tóm tắt. Không tải, cắt hay dựng lại bản nhạc phim hoặc nhạc game thương mại. Không có bằng chứng đã xem trọn từng tập hoặc nghe trực tiếp ứng dụng NRO. Các tệp nghe trong [thư viện](README.md) được tạo riêng bằng Sound.
+
+## Điều phim gợi ý
+
+- [TV Tokyo, Naruto](https://www.tv-tokyo.co.jp/anime/naruto2002/stuff2.html) ghi riêng chủ đề đầu phim, cuối phim và nhạc nền do Musashi Project và Toshio Masuda phụ trách. [TV Tokyo, Shippuden](https://www.tv-tokyo.co.jp/anime/naruto/staff/) ghi Yasuharu Takanashi và YAIBA, có mục phụ trách âm thanh riêng. [Aniplex](https://www.aniplex.co.jp/naruto/cd/02.html) tách danh mục nhạc nền khỏi [tuyển tập chủ đề](https://www.aniplex.co.jp/naruto/cd/). Điều áp dụng là chia vai trò từng đoạn, không để bản cao trào chạy suốt khi luyện quái.
+- [Naruto 5](https://naruto-official.com/en/anime/naruto1/list/01_229) đặt phối hợp trên hành động đơn lẻ. [Tập 48](https://naruto-official.com/en/anime/naruto1/list/01_272) có đối đầu thể thuật. Dùng tiếng bước, vung, chạm ngắn và khoảng dừng. Tiếng thầy gọi lớp là chuông kèm chữ, học viên vẫn hiểu khi tắt tiếng.
+- [Tập 67](https://naruto-official.com/en/anime/naruto1/list/01_291), [75](https://naruto-official.com/en/anime/naruto1/list/01_299), [88](https://naruto-official.com/en/anime/naruto1/list/01_312) và [95](https://naruto-official.com/en/anime/naruto1/list/01_319) cho các tình huống tung thuật, hao sức, tập trung và chữa thương. Gợi ý phân biệt tụ lực, xả, không đủ lực và hồi phục. Không giả âm thanh nguyên tác.
+- [Shippuden 55](https://naruto-official.com/en/anime/naruto2/list/01_499) và [56](https://naruto-official.com/en/anime/naruto2/list/01_500) là lúc luyện tập và phát hiện hệ Phong. [Tập 88](https://naruto-official.com/en/anime/naruto2/list/01_532) có thuật tan trước khi đến đích. Vì thế tiếng phóng và tiếng trúng là hai sự kiện. Vị trí thử giấy trong Phong Vân theo [thiết kế hiện hành](../../game/HANH-TRINH.md).
+- [Shippuden 478](https://naruto-official.com/en/anime/naruto2/list/01_922) và [500](https://naruto-official.com/en/anime/naruto2/list/01_944) cho hai bối cảnh sau xung đột và sự gắn bó với thầy. Chọn ngừng nhịp chiến đấu trước cảnh hòa giải. Tên bản, nhịp chuyển, nhạc cụ và cách phát đều là lựa chọn thử cho Phong Vân. Không gán chúng cho nhạc phim.
+
+## NRO cho biết gì về âm nhạc?
+
+[Google Play tiếng Việt](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi), [bản tiếng Anh](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=en) và [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) mô tả nhập vai, trực tiếp điều khiển và cùng luyện tập. [Tin hoạt động nhóm](https://gomobi.vn/home/tin-tuc-4.html) và [tăng cấp vật phẩm](https://gomobi.vn/home/tin-tuc-6.html) cho thấy nhiều hành động có thể lặp. Từ đó ưu tiên tiếng thao tác ngắn, tiếng của chính mình nổi hơn tiếng người đứng cạnh và nhạc không khởi động lại mỗi lần đổi mục tiêu.
+
+Không thấy danh sách nhạc nền, tên người làm nhạc, quy tắc tắt tiếng hoặc tệp hiệu ứng chính thức trên các trang đã mở. [Trang chủ](https://ngocrongonline.com/trang-chu) và [diễn đàn](https://forum.ngocrongonline.com/app/dien-dan-0) trả HTTP 403. Chưa đủ chứng cứ để nói NRO có hay không có nhạc ở từng phiên bản. Quy tắc không giọng là [lựa chọn của chủ dự án](../../game/QUYET-DINH.md). Nếu cần hiện tên thuật, ưu tiên chữ và hình ở người thi triển. Không tạo câu hô.

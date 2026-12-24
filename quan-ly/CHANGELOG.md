@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.39.2 · 25/12/2026
+
+Bổ sung bốn WAV stereo và tài liệu dẫn nguồn cho hai loạt phim, NRO. Chỉ dùng nhạc gốc do Sound tạo. Không thay luật hoặc thêm giọng.
+
 ## 0.39.1 · 25/12/2026
 
 Thêm 16 WAV cho năm hệ, trạng thái và thông báo. Không sửa hình, luật thuật hay dữ liệu người chơi.
