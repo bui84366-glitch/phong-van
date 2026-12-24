@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.19 · Tự luyện khi thiếu bạn
+
+- Sau khi tải lại c2607c8, ghi nguyên văn lựa chọn 10 tại nhật ký và cuộc trao đổi. Đồng bộ AGENTS, hồ sơ yêu cầu, luồng chơi, đối chiếu, NRO, bảng vai trò, sáu báo cáo và danh mục. Giữ các lựa chọn cũ làm lịch sử. Chưa thay mã hay tài nguyên game.
+
 ## 0.18.1 · Bổ sung lịch sử và kiểm chứng nguồn
 
 - Thêm [chat](ban-giao/CHAT-2026-12-23.md) và [ZIP 0.15](ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.

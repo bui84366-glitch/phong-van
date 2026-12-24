@@ -101,4 +101,10 @@ Ví dụ, 1.000 người đang chơi và 50 người xếp hàng vẫn chưa đ�
 3. Một bạn rớt mạng trong bài. Khi trở lại, kiểm tra nhân vật không bị nhân đôi và một kết quả không được ghi hai lần. Việc người còn lại chờ, ghép bạn khác hay tập riêng còn mở.
 4. Chỉ sau khi thi đỗ mới xét tổ ba Hạ nhẫn và một thầy. Quy tắc bổ sung AI chỉ áp dụng trong phạm vi đã duyệt ở 05.
 
-**Câu 10 · Chưa duyệt.** [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) có bài tập nhóm và [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có tự luyện. Phim không quy định việc chờ ghép người trực tuyến. Khi chưa có bạn cùng tập, học viên có được tự luyện trong lúc chờ ghép bạn không? Đề xuất cho phép tự luyện để tránh phải đứng chờ. Bài chung vẫn cần bạn và được tính riêng. Cách này cần lưu riêng tiến độ cá nhân và kết quả nhóm.
+**Câu 10 · Đã duyệt ngày 24/12/2026.** [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) có bài tập nhóm và [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có tự luyện. Chủ dự án chọn cho học viên tự luyện trong khi chờ bạn. Phim không đặt quy tắc chờ trực tuyến.
+
+| Tình huống | Điều kiểm được trên giấy | Còn phải làm rõ |
+|---|---|---|
+| A tới trước, chưa có ai cùng tập | A có thể tự luyện. Thiếu bạn không khóa quyền này. | Bài cụ thể và cách ghi nhận kết quả. |
+| B tới khi A đang luyện | Chưa thể suy ra A đồng ý dừng bài. Hai người vẫn là học viên. | Thời điểm chuyển bài và cách thể hiện lời mời. |
+| B mất mạng sau khi bài chung đã bắt đầu | Trường hợp này nằm ngoài câu 10. | Cách tiếp tục buổi tập và giữ tiến độ khi B trở lại. |

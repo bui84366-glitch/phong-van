@@ -1,8 +1,8 @@
 # Game nhập vai ninja online nhiều người
 
-**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
+**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–10. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
 
-**Hồ sơ yêu cầu 0.18 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.19 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -95,7 +95,11 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 
 Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trong bài tập có người hướng dẫn trước khi tốt nghiệp, như [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382). Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi thi đỗ, ba Hạ nhẫn mới lập tổ chính thức với một thầy Thượng nhẫn theo 5B.
 
-Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách xử lý khi thiếu bạn hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
+Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách bắt đầu bài chung hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
+
+### 10 · Tự luyện trong lúc chờ · Đã duyệt ngày 24/12/2026
+
+Học viên chưa có bạn cùng tập được phép tự luyện trong lúc chờ. Quyết định này không chốt cách ghép nhóm, khi nào chuyển bài, kinh nghiệm, phần thưởng hay cách tính hoàn thành. Không tự thêm đồng đội AI vào lớp. [Lời đáp](tai-lieu/NHAT-KY-CAU-HOI.md).
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
@@ -120,14 +124,14 @@ Một người mới vào đúng làng khi chưa có bạn cùng trình độ. M
 
 [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) mô tả bài tập sinh tồn có người hướng dẫn. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) cho thấy một người tự luyện trong rừng. [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) phân biệt tốt nghiệp và gia nhập tổ. Ba tình huống này không quy định cách xếp hàng online. [NRO](tai-lieu/NRO.md) cho thấy giá trị của việc người chơi tự điều khiển nhân vật và nhận biết mục tiêu, chưa xác nhận luật chờ bạn tương tự.
 
-| Lựa chọn đang cân nhắc | Lợi ích | Điều cần kiểm |
+| Hai hướng đã so sánh | Lợi ích | Điều cần kiểm |
 |---|---|---|
-| Cho tự luyện trong lúc chờ | Người đến sớm tiếp tục tập thao tác đã học. | Người chơi có nhận ra lúc bạn đến và hiểu bài chung vẫn chưa hoàn thành không? |
-| Chờ đủ bạn mới tập tiếp | Cả nhóm có thể nghe hướng dẫn và bắt đầu cùng lúc. | Người đến đầu có bị kẹt ở giờ ít người hoặc bỏ buổi học không? |
+| **Đã chọn** · Cho tự luyện trong lúc chờ | Người đến sớm tiếp tục tập thao tác đã học. | Người chơi có nhận ra lúc bạn đến và hiểu bài chung vẫn chưa hoàn thành không? |
+| Đã bỏ · Chờ đủ bạn mới tập tiếp | Cả nhóm có thể nghe hướng dẫn và bắt đầu cùng lúc. | Người đến đầu có bị kẹt ở giờ ít người hoặc bỏ buổi học không? |
 
-**Đề xuất để duyệt** cho tự luyện trong khi chờ. Chỉ xét quyền luyện, chưa quyết định số người, cách mời, tính điểm hay phần thưởng. Quy tắc 5B về đồng đội AI sau tốt nghiệp không tự áp dụng cho học viện.
+**Quyết định 10** cho tự luyện trong khi chờ. Chỉ xét quyền luyện, chưa quyết định số người, cách mời, tính điểm hay phần thưởng. Quy tắc 5B về đồng đội AI sau tốt nghiệp không tự áp dụng cho học viện.
 
-**Cách kiểm sau khi được duyệt** dùng ba tình huống với dữ liệu mẫu. Một người đến trước, bạn đến trong lúc đang luyện, rồi một người mất kết nối. Quan sát người chơi có biết việc nào làm được ngay, khi nào có thể phối hợp và phần nào đã được ghi nhận. Ghi thời gian chờ thực tế và dấu hiệu nhầm bài. Chưa chạy thử hay chốt ngưỡng đạt.
+**Cách kiểm khi được phép làm bản mẫu** dùng ba tình huống với dữ liệu mẫu. Một người đến trước, bạn đến trong lúc đang luyện, rồi một người mất kết nối. Quan sát người chơi có biết việc nào làm được ngay, khi nào có thể phối hợp và phần nào đã được ghi nhận. Ghi thời gian chờ thực tế và dấu hiệu nhầm bài. Chưa chạy thử hay chốt ngưỡng đạt.
 
 [Bảng hình](tai-lieu/anh-mau/README.md) cho thấy tư thế kết ấn và mộc nhân phù hợp để minh họa việc tự luyện. Chưa có căn cứ từ ảnh để gán cho mộc nhân khả năng thay thế đồng đội hay dùng cổng đỏ làm lối ghép nhóm.
 
@@ -157,7 +161,7 @@ Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Kh
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
 2. **Mật độ trong một khu.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](tai-lieu/LUONG-CHOI.md).
 3. **Nhiệm vụ đầu tiên.** Nhiệm vụ nội bộ và liên làng nào sẽ có mặt trong bản chơi thử?
-4. **Bài tập chung tại học viện.** Khi thiếu bạn cùng tập, học viên có thể tiếp tục phần nào? Chưa chọn cách ghép bạn, cách tính hoàn thành hoặc bài thi cho bản đầu.
+4. **Bài tập chung tại học viện.** Học viên được tự luyện khi chờ. Khi bạn tới thì chuyển sang bài chung thế nào? Chưa chọn cách ghép bạn, cách tính hoàn thành hoặc bài thi cho bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
 
 Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối đa hoặc ngày phát hành.

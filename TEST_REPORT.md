@@ -1,4 +1,8 @@
-# Kiểm thử thực tế · Hồ sơ 0.18.1
+# Kiểm thử thực tế · Hồ sơ 0.19
+
+## 0.19 · Xác minh bàn giao và phạm vi câu 10
+
+Tải lại c2607c8 từ nhánh riêng. 94 tệp trong Git, bản tải và ZIP 0.18.1 đồng nhất. Cả bản tải và ZIP qua 399 liên kết, 93 mã kiểm, mô phỏng chiến đấu và tình huống biên trên Node. Đã kiểm nội dung câu trả lời 10 với hai phương án. Bài kiểm tra game cũ không thể xác nhận việc tự luyện trong lúc chờ người thật.
 
 ## 0.18.1 · Đối chiếu dữ liệu lịch sử
 

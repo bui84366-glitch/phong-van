@@ -1,6 +1,6 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.18 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.19 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Mức độ đầy đủ.** Các mục trước 07 được phục dựng từ lịch sử Git, có mã để truy lại nội dung. Chưa có bản trò chuyện nguyên văn của các mốc ấy. Từ 07 có lời chủ dự án trong phiên này. Chỉ phần ghi “nguyên văn” là trích trực tiếp. Bản nháp, ví dụ, lựa chọn gợi ý và câu hỏi chưa trả lời không có giá trị phê duyệt.
 
@@ -107,9 +107,14 @@
 
 **Câu hỏi** — Đã trình “Mình đề xuất học viên có thể tự luyện trong lúc chờ ghép bạn. Khi đủ người, thầy bắt đầu bài tập phối hợp. Bài tập cá nhân và bài tập chung được tính kết quả riêng.” Lý do đưa ra là tránh phải đứng chờ và giữ tinh thần đồng đội. Câu hỏi nguyên văn “Bạn đồng ý phương án này không?”
 
-**Trả lời** — Chưa có. Yêu cầu rà nguồn, lưu trữ và kiểm tra công cụ là chỉ đạo quy trình, không phải duyệt câu 10.
+Đề xuất trên tạm dừng trong đợt rà hồ sơ. Ngày 24/12/2026, sau khi xác minh c2607c8, đã tách quyền tự luyện ra khỏi cách chấm bài. Hỏi nguyên văn “Câu 10. Khi chưa có bạn cùng tập ở học viện, bạn có muốn cho học viên tự luyện trong lúc chờ không? Câu này chỉ quyết định quyền tự luyện, chưa chốt điểm thưởng hay cách ghép bạn.”
 
-**Trạng thái** — Đã tạm dừng ở đợt chuẩn bị. Ngày 24/12/2026, sau tin gửi bốn ảnh và yêu cầu làm đề bài đầu tiên, tiếp tục phân tích. Chưa có quyết định. Câu trình lại là “Khi chưa có bạn cùng tập ở học viện, bạn có muốn cho học viên tự luyện trong lúc chờ không?” Có thể cho phép tự luyện hoặc yêu cầu chờ. Đề xuất cho phép tự luyện. Điều kiện bắt đầu bài và ghi nhận kết quả tách riêng nếu cần. Không tự động dùng AI.
+- Cho tự luyện trong lúc chờ
+- Chờ đủ bạn mới tập tiếp
+
+**Trả lời** — Nguyên văn “Cho tự luyện trong lúc chờ”.
+
+**Trạng thái** — Đã duyệt ngày 24/12/2026. Chỉ duyệt quyền tự luyện khi chờ. Chưa chọn cách ghép, chuyển bài, tính điểm, tính hoàn thành hoặc phần thưởng. Không áp dụng 5B cho học viện. Cập nhật [hồ sơ](../YEU-CAU.md), [luồng chơi](LUONG-CHOI.md) và [đối chiếu](DOI-CHIEU.md).
 
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
 
@@ -134,3 +139,5 @@ Lượt sau 0b726cf, chủ dự án yêu cầu “Đọc lain tất cả yêu c�
 ## Tiếp nhận sau 0.18 · 24/12/2026
 
 “Kiểmtra gihub đọc lại và áp dụng tiếp tục làm”. Xem [lịch sử còn truy cập được](../ban-giao/CHAT-2026-12-23.md) và [đề bài](nguon-0.16/TRO-CHUYEN.md). Tiếp tục phân tích sau khi đã đồng bộ. Chỉ đạo này không trả lời câu 10.
+
+**Sau câu 10** — “Từ cầu 1 đến giờ phần nào chưa làm giống phim naruto thì sửa để làm giống”. Rà lại toàn bộ 01–10, giữ lịch sử và tách phần có căn cứ trong phim khỏi luật game.

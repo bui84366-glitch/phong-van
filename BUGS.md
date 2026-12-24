@@ -1,4 +1,6 @@
-# Lỗi và trở ngại · 0.18.1
+# Lỗi và trở ngại · 0.19
+
+**0.19** · Đã sửa trạng thái câu 10 trong hồ sơ đang dùng. Quyết định cho tự luyện giải quyết một phần nguy cơ đứng chờ. Chưa biết thời gian chờ thực tế hoặc việc chuyển sang bài chung có gây gián đoạn hay không.
 
 **0.18.1** · Đã bổ sung bản ZIP 0.15 và phần chat còn đọc được vào nhánh mới. Còn thiếu nguyên văn hỏi đáp 01–06 trên máy cũ, bốn ảnh mẫu dạng tệp, hai ảnh thử và các tệp cũ trong [bàn giao](HANDOFF.md). Bốn bản dựng không chứng minh đã tìm thấy các bản gốc.
 

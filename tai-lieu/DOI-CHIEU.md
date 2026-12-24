@@ -22,7 +22,7 @@
 | 07 · Hơn 1.000 người | Chủ dự án, `31e3407` | Mục tiêu toàn thế giới game. Không có số tương ứng trong phim hoặc kết quả tải để xác nhận đã đạt. |
 | 08 · Thử mở | Chủ dự án, `31e3407` | Quyết định vận hành. Chưa mở dịch vụ. Không đồng nghĩa mọi nhân vật được nhận mọi nhiệm vụ. |
 | 09 · Phối hợp trước tốt nghiệp | Naruto [26](https://naruto-official.com/en/anime/naruto1/list/01_250) và [158](https://naruto-official.com/en/anime/naruto1/list/01_382), Shippuden [453](https://naruto-official.com/en/anime/naruto2/list/01_897) | Học viên có thể làm bài chung dưới sự hướng dẫn. Tổ chính thức có sau tốt nghiệp. Giữ kết luận này bằng nguồn mới. Bỏ ví dụ cướp cờ trước đây. |
-| 10 · Thiếu bạn tập | Naruto [158](https://naruto-official.com/en/anime/naruto1/list/01_382), Shippuden [480](https://naruto-official.com/en/anime/naruto2/list/01_924) | Có tiền lệ tập nhóm và tự luyện riêng. Không có quy tắc hàng đợi online trong các tập này. Phương án tự luyện trong lúc chờ vẫn chưa được duyệt. |
+| 10 · Thiếu bạn tập | Naruto [158](https://naruto-official.com/en/anime/naruto1/list/01_382), Shippuden [480](https://naruto-official.com/en/anime/naruto2/list/01_924) | Có tiền lệ tập nhóm và tự luyện riêng. Không có quy tắc hàng đợi online trong các tập này. Chủ dự án đã duyệt tự luyện khi chờ bạn. Cách tính kết quả còn mở. |
 
 ## Đối chiếu mã và nội dung cũ
 

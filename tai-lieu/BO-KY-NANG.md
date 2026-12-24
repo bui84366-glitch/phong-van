@@ -27,7 +27,7 @@ Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thi�
 |---|---|---|---|
 | 01 | [Game Director](../.agents/skills/game-director/SKILL.md) | Điều phối một mốc phát triển, chọn vai trò và phân công tệp. | Chỉ kiểm kê và bàn giao. Không mở câu 11. |
 | 02 | [Game Research](../.agents/skills/game-research/SKILL.md) | Kiểm chứng tư liệu về phim và game tham khảo để đưa ra lựa chọn có căn cứ. | Đã đối chiếu tập, nhân vật và nguồn NRO. |
-| 03 | [Game Design](../.agents/skills/game-design/SKILL.md) | Chuyển ý tưởng đã duyệt thành luật chơi có thể nghiệm thu. | Giữ nguyên quyết định 01–09. Tạm dừng 10. |
+| 03 | [Game Design](../.agents/skills/game-design/SKILL.md) | Chuyển ý tưởng đã duyệt thành luật chơi có thể nghiệm thu. | Đã chốt 01–10. Tự luyện trong lúc chờ chưa quyết định cách tính kết quả. |
 | 04 | [Game Architecture](../.agents/skills/game-architecture/SKILL.md) | Xác định phần việc của máy người chơi, máy chủ, nơi lưu và giao diện giữa chúng. | Chưa chọn công nghệ. Ngăn hiểu nhầm danh sách công nghệ trong ZIP là quyết định. |
 | 05 | [World Building](../.agents/skills/world-building/SKILL.md) | Tổ chức làng, gia tộc, học viện, địa danh và tuyến truyện gốc. | Giữ làng trước gia tộc. Chưa chốt danh sách được chơi. |
 | 06 | [Progression Design](../.agents/skills/progression-design/SKILL.md) | Lập lộ trình học viên, Hạ nhẫn, học nhẫn thuật và phát triển gia tộc. | Bản cũ tự tăng hạng theo tiến độ truyện. |

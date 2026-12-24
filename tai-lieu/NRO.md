@@ -59,5 +59,5 @@ Trong gói 01–20, `Naruto_NRO/01.md` nêu những hệ thống cần khảo s�
 ### Ứng dụng khi lập kế hoạch cho sân tập
 
 1. **Điểm hẹn dễ nhớ.** Thử cho học viên nhận và trả bài tại cùng một thầy. Khi đổi bài, kiểm tra xem người chơi có biết cần tới đâu, ai đang chờ và điều kiện nào còn thiếu. Đây là cách vận dụng quan sát về điểm đổi quà cố định.
-2. **Phân biệt tiến độ.** Trong tình huống người đầu tiên tới sân, hiển thị riêng bài cá nhân và bài chung. Quyền tự luyện khi chờ bạn vẫn cần [quyết định 10](NHAT-KY-CAU-HOI.md). Không dùng thông tin về đệ tử để tự cho AI vào lớp.
+2. **Phân biệt tiến độ.** Trong tình huống người đầu tiên tới sân, hiển thị riêng bài cá nhân và bài chung. Đã duyệt quyền tự luyện khi chờ bạn ở [quyết định 10](NHAT-KY-CAU-HOI.md). Cách báo tiến độ là đề xuất. Không dùng thông tin về đệ tử để tự cho AI vào lớp.
 3. **Đo thời gian theo hành động.** Gói V1–V11 giả định mười bước trong 20 phút đầu. Khi được duyệt thử, ghi riêng thời gian tìm thầy, hiểu mục tiêu, thực hiện thao tác, chờ bạn và nhận phản hồi. Nếu mất nhiều thời gian, xem vướng ở chỉ dẫn hay thiếu bạn trước khi đổi độ khó. Chưa có căn cứ bắt buộc người chơi phải gặp trùm, nâng trang bị hay mở bản đồ mới trong 20 phút.
