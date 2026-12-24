@@ -2,14 +2,24 @@
 const { test } = require('node:test'), a = require('node:assert');
 const M = require('../luat/suc-manh.js');
 
-test('21 chặng chính cộng lại khoảng 180 giờ, tức 6 tháng nếu chơi 1 giờ mỗi ngày', () => {
-  a.equal(M.CHANG.length, 21);
+test('Học viện và 21 chặng chính cộng lại khoảng 185 giờ, hơn 6 tháng nếu chơi 1 giờ mỗi ngày', () => {
+  a.equal(M.CHANG.length, 22);
   const gio = M.CHANG.reduce((t, c) => t + c.gio, 0);
   a.ok(gio >= 180 && gio <= 200, 'đang là ' + gio);
 });
-test('sức mạnh cuối chặng luôn tăng, từ 10 nghìn tới 1 tỷ', () => {
-  for (let i = 1; i < 21; i++) a.ok(M.CHANG[i].sm > M.CHANG[i - 1].sm * 1.5 && M.CHANG[i].sm < M.CHANG[i - 1].sm * 2.7, M.CHANG[i].id);
-  a.equal(M.CHANG[0].sm, 10e3); a.equal(M.CHANG[20].sm, 1e9);
+test('Học viện dài khoảng 7 giờ, tức một tuần', () => {
+  a.equal(M.CHANG[0].id, 'HV'); a.equal(M.CHANG[0].gio, 7);
+});
+test('sức mạnh cuối chặng luôn tăng, từ 20 nghìn tới 1 tỷ', () => {
+  for (let i = 1; i < 22; i++) a.ok(M.CHANG[i].sm > M.CHANG[i - 1].sm * 1.4 && M.CHANG[i].sm < M.CHANG[i - 1].sm * 2.7, M.CHANG[i].id);
+  a.equal(M.CHANG[0].sm, 20e3); a.equal(M.CHANG[21].sm, 1e9);
+});
+test('bốn hạn của đường phản làng rơi đúng cuối P05, P11, P13, P17', () => {
+  const sm = id => M.CHANG.find(c => c.id === id).sm;
+  a.deepEqual(['P05', 'P11', 'P13', 'P17'].map(sm), [170e3, 460e3, 1.3e6, 3.9e6]);
+});
+test('truyện chỉ là một phần, hơn ba phần tư sức mạnh đến từ quái, việc và boss như NRO', () => {
+  for (const c of M.CHANG) { const d = M.diem(c.id), goc = M.CHANG[M.CHANG.indexOf(c) - 1]?.sm || 1000; a.ok(d.truyen * M.NHIP.buocTruyen <= .22 * (c.sm - goc), c.id); a.ok(d.quai * M.NHIP.quaiMoiGio * c.gio >= .45 * (c.sm - goc), c.id); }
 });
 test('giá cộng một chỉ số tăng đều theo số lần đã cộng', () => {
   a.equal(M.gia(0), 20); a.equal(M.gia(1), 30); a.equal(M.gia(10), 120);
@@ -22,7 +32,7 @@ test('tính nhanh được số lần cộng tối đa, không bao giờ quá ti
   }
 });
 test('chỉ số mở dần theo chặng để người mới không bị ngợp', () => {
-  a.deepEqual(M.dangMo('P01'), ['hp', 'ck', 'sd']);
+  a.deepEqual(M.dangMo('HV'), ['hp', 'ck', 'sd']); a.deepEqual(M.dangMo('P01'), ['hp', 'ck', 'sd']);
   a.deepEqual(M.dangMo('P02'), ['hp', 'ck', 'sd', 'yc']);
   a.deepEqual(M.dangMo('P04'), ['hp', 'ck', 'sd', 'yc', 'nt']);
 });
@@ -57,17 +67,17 @@ test('chơi đúng nhịp thì tới cuối mỗi chặng đạt đúng mức s�
   for (const c of M.CHANG) { const d = M.diem(c.id); sm += d.quai * M.NHIP.quaiMoiGio * c.gio + d.truyen * M.NHIP.buocTruyen + d.viec * M.NHIP.viecMoiGio * c.gio + d.trum; a.ok(Math.abs(sm / c.sm - 1) < .02, c.id + ' ' + sm); }
 });
 test('sang chặng mới, hạ một con quái luôn được nhiều điểm hơn chặng cũ', () => {
-  for (let i = 1; i < 21; i++) a.ok(M.diem(M.CHANG[i].id).quai > M.diem(M.CHANG[i - 1].id).quai, M.CHANG[i].id);
+  for (let i = 1; i < 22; i++) a.ok(M.diem(M.CHANG[i].id).quai > M.diem(M.CHANG[i - 1].id).quai, M.CHANG[i].id);
 });
-test('tháng đầu, mỗi giờ chơi cộng được ít nhất 12 lần chỉ số', () => {
+test('tháng đầu, mỗi giờ chơi cộng được ít nhất 7 lần chỉ số', () => {
   let sm = 1000, gio = 0;
   for (const c of M.CHANG) for (let h = 0; h < c.gio && gio < 30; h++, gio++) {
     const them = (c.sm - (M.CHANG[M.CHANG.indexOf(c) - 1]?.sm || 1000)) / c.gio, lan = M.soLanCong(sm + them) - M.soLanCong(sm);
-    a.ok(lan >= 12, `giờ ${gio + 1}: ${lan}`); sm += them;
+    a.ok(lan >= 7, `giờ ${gio + 1}: ${lan}`); sm += them;
   }
 });
-test('giờ đầu trong ngày được đủ điểm, chơi thêm được ít hơn', () => {
-  a.equal(M.heSoNgay(0), 1); a.equal(M.heSoNgay(59), 1); a.equal(M.heSoNgay(61), .6);
+test('ăn no thì luyện đủ điểm trong một giờ, đói thì được ít hơn tới khi ăn mì', () => {
+  a.equal(M.heSoNo(0), 1); a.equal(M.heSoNo(59), 1); a.equal(M.heSoNo(61), .6);
 });
 test('gục thì chỉ mất một ít tiềm năng chưa cộng, học viên không mất', () => {
   a.equal(M.matKhiGuc({ hang: 'hoc-vien', tn: 5000, sm: 3000 }), 0);

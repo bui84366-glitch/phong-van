@@ -20,7 +20,9 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Tên gia tộc và nhân vật | **Gia tộc tên phim, người tên riêng** | Chọn được Hyūga, Nara. Thầy, bạn, kẻ địch mang tên riêng, vai trò như phim. |
 | Tên thuật, danh hiệu, tên nhóm | **Danh hiệu theo phim, thuật tiếng Việt** | Giữ Hokage, Kazekage, Akatsuki, Sharingan. Thuật đọc bằng tiếng Việt: Cầu Xoáy, Ngàn Chim, Phân Thân Bóng. |
 | Được chọn gì lúc tạo nhân vật | **Giống NRO và dựa trên phim** | Đặt tên, chọn làng, gia tộc, nam hoặc nữ, một trong ba kiểu tóc. Dấu gia tộc hiện trên người. |
-| Mấy làng để chọn | **Đủ 5 làng ngay từ đầu** | Mười lăm gia tộc, mỗi làng ba. |
+| Mấy làng để chọn | **Đủ 5 làng ngay từ đầu** | |
+| Làng Lá có những gia tộc nào | **Giống phim** | Sáu tộc: Hyūga, Nara, Akimichi, Inuzuka, Yamanaka, Aburame. Bốn làng kia mỗi làng ba tộc, cả thảy mười tám. |
+| Mở game thấy gì trước | **Đêm Cửu Vĩ đánh làng** | Điều khiển Hokage Đệ Tứ hai phút, rồi mới tạo nhân vật của mình. |
 | Người chơi là ai trong truyện | **Tham khảo NRO** | Một ninja mới của riêng mình, đi qua đúng các sự kiện phim. Nhân vật phim là thầy, bạn, người giao việc và boss. |
 
 Đã báo chủ dự án: dùng tên phim có rủi ro bản quyền khi phát hành. Mọi tên nằm ở một chỗ trong mã để đổi được nhanh. Hình luôn là thiết kế riêng.
@@ -43,10 +45,18 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Câu hỏi | Chủ dự án chọn | Nghĩa là |
 |---|---|---|
 | Đánh nhau | Chọn mục tiêu và đánh như NRO, tự né và tự dùng thế thân như phim | |
+| Ra đòn thường | **Giữ nút là đánh liên tục, tự né bằng tay** | Boss giơ tay sắp đánh thì tự bấm né. |
+| Mỗi người mang mấy thuật | **Năm ô, đổi được khi không đánh** | |
 | Mạnh lên | Cộng tiềm năng như NRO, thuật mới phải học thầy | |
+| Có chia nghề không | **Giống phim** | Không chia nghề. Khác nhau ở gia tộc, hệ chakra và năm thuật đang mang. |
+| Vũ khí | **Tay không, vũ khí hiện lúc ra chiêu** | |
+| Nâng thuật | **Chỉ tốn tiềm năng và đủ sức mạnh như NRO** | Mỗi thuật bảy cấp. |
+| Biến hình | **Giống phim** | Ai trong phim có thì mới có: Tám Cổng cho người luyện thể thuật, Hiền Nhân, Ấn Nguyền, Sharingan, dạng cuối của gia tộc, sức vĩ thú. |
+| Di chuyển | **Giống phim** | Nhảy cao, chạy trên cây và mặt nước, dịch chuyển nhanh, sau này cưỡi thú. Không ai bay tự do như NRO. |
 | Tự ghép ra thuật riêng | **Không, chỉ học thuật có sẵn** (lúc đầu chọn có, sau đó chọn lại) | Khác nhau ở gia tộc, hệ chakra, thú triệu hồi và cách ghép năm ô thuật. |
 | Tự động đánh quái | **Giống NRO, mua bằng ngọc mới được** | Món “tự động luyện tập” bán theo giờ. |
 | Gục trong trận thì mất gì | **Lấy cả hai cách đầu** | Bạn cùng tổ cứu được trong 15 giây. Không kịp thì tỉnh ở nhà thương, mất đồ đã dùng, luyện chậm hơn 5 phút và mất một ít tiềm năng. |
+| Trả ngọc để đứng dậy ngay | **Có, mọi lúc như NRO** | Kể cả khi đấu người và tranh đất. |
 | Đánh nhau giữa người chơi | **Cả ba cách** | Đeo cờ thì luyện nhanh hơn nhưng bị đánh. Vài vùng xa ai vào cũng có thể bị đánh. Chỗ khác chỉ đấu khi cả hai đồng ý. Học viên không bao giờ bị đánh. |
 | Máu me | **Không máu, gục thì tan trong khói** | |
 | Hô tên thuật | **Xem NRO làm thế nào rồi làm theo** | |
@@ -57,6 +67,7 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 |---|---|---|
 | Boss truyện xuất hiện ở đâu | **Chỉ bản đồ chung như NRO** | Cả khu cùng đánh, xuất hiện theo giờ. |
 | Boss chết ai được đồ | **Cú cuối lấy hết như NRO** | Đồ thuộc về người đánh cú cuối. Nhiệm vụ truyện thì ai góp sức cũng được tính, để không ai bị kẹt. |
+| Boss ra lúc nào | **Bất ngờ hết như NRO** | Báo lên màn hình cả game khi boss ra và khi có người hạ. |
 | Boss khó tới đâu | **Khó theo phim và giống NRO** | Vừa cần đủ sức mạnh, vừa cần biết mánh của từng boss. |
 | Loại quái | **Giống NRO và theo phim** | Thú rừng, thú khổng lồ, cướp, ninja địch, rối gỗ, bản sao, lính hồi sinh. |
 
@@ -64,6 +75,12 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 
 | Câu hỏi | Chủ dự án chọn | Nghĩa là |
 |---|---|---|
+| Kiểu nhiệm vụ | **Xen kẽ NRO và phim** | Hạ quái, nhặt đồ như NRO, rồi tới một cảnh của phim. |
+| Năm làng có chung truyện không | **Ba chương đầu riêng, sau đó chung** | Học viện, bài thử của thầy và chuyến đi đầu tiên khác nhau theo làng. Từ kỳ thi Trung nhẫn thì cả năm làng đi chung truyện phim. |
+| Hai vai như Naruto và Sasuke là gì với mình | **Bạn cùng trang lứa, gặp ở cảnh lớn** | Tổ của mình là tổ khác. |
+| Nhân vật chết trong phim thì sao | **Cứu được thì mở khóa tính năng riêng có lợi** | Mỗi người có một nhiệm vụ cứu rất khó và có hạn. Không cứu được thì mất đúng như phim. Người được cứu lui về ẩn, truyện chung không đổi. |
+| Lời thoại | **Giống NRO và giống phim** | Lúc thường vui, cảnh lớn thì nghiêm. |
+| Giọng nói | **Không có giọng, như NRO** | Chỉ nhạc và tiếng đánh. |
 | Lựa chọn trong truyện | **Một đường như phim, vài chỗ được chọn** | |
 | Kể cảnh quan trọng | **Diễn trên bản đồ, cảnh lớn có tranh** | Khoảng 40 cảnh có tranh kín màn hình. |
 | Nhân vật nào làm trước | **Giống phim** | Theo thứ tự xuất hiện trong phim. |
@@ -87,6 +104,7 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Đánh vào làng cũ thế nào | **Kết hợp cả ba cách, phải thật khó** | Có màn truyện, có đêm trăng đỏ cả làng cùng giữ, có đồ sát ngoài giờ. |
 | Truyện riêng | **Có, giống phim, rất khó, có hạn sức mạnh** | Để sức mạnh vượt hạn mà chưa làm xong thì mất cơ hội. |
 | Luật lấy Sharingan | **Năm cửa, mỗi cửa một hạn** | Bỏ làng trước 170 nghìn sức mạnh, qua ấn nguyền trước 460 nghìn, hạ 30 người giữ làng trước 1,3 triệu, đấu người anh trước 3,9 triệu, cuối cùng là mắt Vạn Hoa. Trễ cửa nào thì mắt dừng ở mức đó mãi mãi. |
+| Bị người chơi khác hạ thì sao | **Rơi một món đồ đang mang** | |
 | Mạnh tới đâu | **Mạnh vượt trội** | Đổi lại hao chakra liên tục, dùng nhiều thì mờ mắt, bị năm làng săn. |
 
 ## Báu vật thay ngọc rồng · 24/12/2026
@@ -102,9 +120,14 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Làm trưởng làng được không | **Có, dân làng bầu theo mùa** | Khắc mặt lên núi, không mạnh hơn người khác. |
 | Quyền của trưởng làng | **Làm giống phim** | Giao nhiệm vụ, phong Thượng nhẫn, tha hoặc truy nã, chỉ huy lúc làng bị đánh, họp năm trưởng làng. |
 | Năm làng đánh nhau theo lịch | **Có, làng thắng chiếm được đất** | |
+| Làng đông dễ thắng mãi thì sao | **Để tự nhiên** | Không khóa làng, không cộng thêm cho làng vắng. |
 | Bang hội gồm ai | **Nhiều làng, kẻ phản làng có bang riêng** | Bang kiểu Akatsuki tối đa mười người, đi theo cặp. |
 | Quan hệ giữa người chơi | **Thầy trò** | |
+| Chế độ NRO muốn có sớm | **Cả bốn, sửa cho giống phim** | Doanh trại bang hội, tranh báu mỗi tối, đại hội võ thuật, luyện với thầy từng bậc. |
 | Việc trong làng ngoài đánh nhau | **Giống NRO** | Nhà riêng có chỗ nuôi đồ hồi sức, rương đồ, nâng đồ, chợ ký gửi, việc hằng ngày, sự kiện theo mùa. |
+| Mặc đồ có thấy trên người không | **Món nào mặc vào cũng thấy như NRO** | Nhân vật ghép từ đầu, áo, tay, quần, giày. Mỗi món chỉ vẽ một bộ mảnh, không vẽ lại cả người. |
+| Nâng đồ hỏng thì sao | **Có thể vỡ hẳn món đồ** | Cấp thấp chỉ mất đá. Cấp cao mới có nguy cơ vỡ, báo rõ phần trăm trước khi bấm. |
+| Ngày và đêm | **Theo giờ thật** | Tối làng lên đèn, rừng có quái và boss riêng. |
 | Kiếm tiền | **Giống NRO và sửa theo phim** | Bán ngọc để mua bùa, đồ hóa trang, tự động luyện tập. Không bán thú triệu hồi, thuật, Sharingan, vĩ thú, vì trong phim những thứ đó phải tự giành lấy. |
 
 ## Sản phẩm · 24/12/2026
@@ -113,4 +136,4 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 |---|---|
 | Máy nào trước | Trình duyệt, chơi được cả máy tính và điện thoại, sau đó đóng gói app |
 | Đăng nhập khi có mạng | Vào chơi ngay, sau đó tạo tên tài khoản và mật khẩu |
-| Tiền máy chủ | Chưa tính, đo thử xong mới báo giá để quyết |
+| Máy chủ | Dùng máy chủ miễn phí trước, đông người mới thuê. Chủ dự án tự đăng ký tài khoản |

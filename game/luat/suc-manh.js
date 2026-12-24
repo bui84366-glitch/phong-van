@@ -8,8 +8,8 @@
   const DAU = 1000; // sức mạnh lúc nhập học
   // gio: số giờ dự tính. sm: sức mạnh gợi ý khi xong chặng.
   const CHANG = [
-    ['P01', 'Hạ nhẫn đầu tiên', 2.7, 10e3], ['P02', 'Rừng tử thần', 3, 26e3], ['P03', 'Ngày làng bốc cháy', 4, 55e3],
-    ['P04', 'Thầy lang bỏ làng', 5, 100e3], ['P05', 'Đuổi theo người bạn cũ', 6, 170e3], ['P10', 'Cứu thủ lĩnh làng Cát', 7, 280e3],
+    ['HV', 'Học viện ninja', 7, 20e3], ['P01', 'Hạ nhẫn đầu tiên', 4, 32e3], ['P02', 'Rừng tử thần', 3, 48e3], ['P03', 'Ngày làng bốc cháy', 4, 72e3],
+    ['P04', 'Thầy lang bỏ làng', 5, 110e3], ['P05', 'Đuổi theo người bạn cũ', 6, 170e3], ['P10', 'Cứu thủ lĩnh Làng Cát', 7, 280e3],
     ['P11', 'Người bạn trên cầu', 7, 460e3], ['P12', 'Vệt trên giấy', 7, 760e3], ['P13', 'Hai kẻ không chết', 8, 1.3e6],
     ['P15', 'Làng Mưa', 9, 2.2e6], ['P17', 'Sáu thân một ý chí', 11, 3.9e6], ['P19', 'Hội nghị năm làng', 10, 6.8e6],
     ['P21', 'Bóng của chính mình', 10, 12e6], ['P22', 'Bảy thanh kiếm', 10, 20e6], ['P24', 'Kẻ mang mặt bạn mình', 10, 36e6],
@@ -17,9 +17,9 @@
     ['P30', 'Trăng đỏ', 12, 330e6], ['P33', 'Bà tổ của chakra', 13, 580e6], ['P34', 'Dấu tay làm hòa', 15, 1e9]
   ].map(([id, ten, gio, sm]) => ({ id, ten, gio, sm }));
   const CHI_SO = {
-    hp: { ten: 'Thể lực', goc: 100, them: 10, mo: 'P01', mota: 'Máu' },
-    ck: { ten: 'Chakra', goc: 80, them: 5, mo: 'P01', mota: 'Dùng thuật, chạy trên cây và nước' },
-    sd: { ten: 'Thể thuật', goc: 10, them: 1, mo: 'P01', mota: 'Sức đánh tay chân và nhẫn cụ' },
+    hp: { ten: 'Thể lực', goc: 100, them: 10, mo: 'HV', mota: 'Máu' },
+    ck: { ten: 'Chakra', goc: 80, them: 5, mo: 'HV', mota: 'Dùng thuật, chạy trên cây và nước' },
+    sd: { ten: 'Thể thuật', goc: 10, them: 1, mo: 'HV', mota: 'Sức đánh tay chân và nhẫn cụ' },
     yc: { ten: 'Ý chí', goc: 10, them: 1, mo: 'P02', mota: 'Chống ảo thuật, sát khí, choáng' },
     nt: { ten: 'Nhẫn thuật', goc: 10, them: 1, mo: 'P04', mota: 'Sức của thuật' }
   };
@@ -73,12 +73,13 @@
   const NHIP = { quaiMoiGio: 200, viecMoiGio: 4, buocTruyen: 8 };
   function diem(chang) {
     const i = thuTu(chang), c = CHANG[i], G = c.sm - (i ? CHANG[i - 1].sm : DAU), r = x => Math.max(1, Math.round(x));
-    const quai = r(.45 * G / (c.gio * NHIP.quaiMoiGio)), truyen = r(.25 * G / NHIP.buocTruyen), viec = r(.2 * G / (c.gio * NHIP.viecMoiGio));
+    const quai = r(.5 * G / (c.gio * NHIP.quaiMoiGio)), truyen = r(.2 * G / NHIP.buocTruyen), viec = r(.2 * G / (c.gio * NHIP.viecMoiGio));
     // Trùm nhận phần còn lại (khoảng một phần mười) để cộng cả chặng vừa khít.
     return { quai, truyen, viec, trum: r(G - quai * c.gio * NHIP.quaiMoiGio - truyen * NHIP.buocTruyen - viec * c.gio * NHIP.viecMoiGio) };
   }
   const heSoDiem = (sm, smQuai) => Math.max(.02, Math.min(1, 3 * smQuai / sm));
-  const heSoNgay = phut => phut < 60 ? 1 : .6;
+  // Ăn no thì luyện đủ điểm trong một giờ. Đói thì ít hơn cho tới khi ăn mì.
+  const heSoNo = phut => phut < 60 ? 1 : .6;
   const changTheo = sm => CHANG.find(c => sm <= c.sm) || CHANG[CHANG.length - 1];
   // Gục không kịp cứu: mất nhiều nhất bằng 3 phút luyện, và không quá 5% tiềm năng chưa cộng.
   function matKhiGuc(S) {
@@ -92,5 +93,5 @@
     if (n >= 1e6) return gon(n / 1e6, 'triệu');
     return String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, '.');
   }
-  return { DAU, CHANG, CHI_SO, BAC, NHIP, dangMo, gia, giaNhieu, toiDa, chiSo, chuan, soLanCong, quai, diem, heSoDiem, heSoNgay, changTheo, matKhiGuc, so };
+  return { DAU, CHANG, CHI_SO, BAC, NHIP, dangMo, gia, giaNhieu, toiDa, chiSo, chuan, soLanCong, quai, diem, heSoDiem, heSoNo, changTheo, matKhiGuc, so };
 });
