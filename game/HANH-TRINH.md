@@ -2,6 +2,8 @@
 
 **Viết lại 24/12/2026, soát lại 25/12/2026** cho khớp [điều chủ dự án đã chọn](QUYET-DINH.md) và luật trong `luat/`. Hướng đi đã duyệt. Tên, số lượng, mẹo của từng trùm vẫn là đề xuất, chưa chơi thử.
 
+[Cách thử hình và tiếng từng chặng](../tai-nguyen/am-thanh/38-CHANG.md)
+
 **Cách đếm** · 21 chặng chính, 6 nhiệm vụ phụ, 2 cuộc săn chung, 6 truyện trong sách và 3 phần sau chiến tranh. [Luật sức mạnh](luat/suc-manh.js) tách học viện HV khỏi P01 nên có 22 dòng, tổng cộng 189 giờ **dự tính**. Không cộng thêm 7 giờ học viện lần nữa. Dải tập dùng để tra cứu, không yêu cầu người chơi làm 720 nhiệm vụ.
 
 ## Câu chuyện trong năm dòng
@@ -171,7 +173,7 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 - **Phim:** Đối thủ nối thân mình với người bị nguyền [SP 78](https://naruto-official.com/en/anime/naruto2/list/01_522). Người thầy mất [SP 80](https://naruto-official.com/en/anime/naruto2/list/01_524). Học trò lo tang rồi bày kế [SP 82](https://naruto-official.com/en/anime/naruto2/list/01_526). Kẻ có nhiều trái tim [SP 84](https://naruto-official.com/en/anime/naruto2/list/01_528). Nhốt kẻ bất tử [SP 87](https://naruto-official.com/en/anime/naruto2/list/01_531). Thuật mới [SP 88](https://naruto-official.com/en/anime/naruto2/list/01_532).
 - **Bạn làm:** Thầy của một tổ bạn mất. Dự lễ tang, đọc ghi chép thầy để lại, chọn chỗ đặt bẫy rồi tách hai kẻ địch ra hai nơi.
 - **Quái:** Kẻ săn tiền thưởng, bóng mặt nạ bốn hệ.
-- **Trùm:** **Kẻ bất tử dùng lời nguyền.** bị hắn lấy máu thì đánh hắn cũng đau mình, phải kéo ra khỏi vòng vẽ rồi dụ xuống hố. **Kẻ nhiều tim:** hạ từng mặt nạ bằng hệ khắc, sau đó mới hạ được hắn.
+- **Trùm:** **Kẻ bất tử dùng lời nguyền.** Bị hắn lấy máu thì đánh hắn cũng đau mình, phải kéo ra khỏi vòng vẽ rồi dụ xuống hố. **Kẻ nhiều tim:** hạ từng mặt nạ bằng hệ khắc, sau đó mới hạ được hắn.
 - **Xong khi:** Một kẻ bị nhốt, một kẻ bị hạ. Báo tin cho gia đình người thầy.
 - **Mở ra:** Ghép hệ với Cầu Xoáy. Thuật có giá, dùng nhiều sẽ đau tay. Đường học hệ thứ hai, khó bằng cả năm cửa Sharingan cộng lại.
 

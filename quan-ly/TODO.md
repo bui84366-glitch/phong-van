@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.4
+# Việc tiếp theo · 0.40.5
+
+## 0.40.5 · 25/12/2026
+
+Cần thử đọc dấu khi tắt âm trên máy thật. Tách đèn khi cầm và khi tắt, duyệt hình riêng cho các thuật dùng chung. Kiểm từng sự kiện trúng, hủy, gục, cứu với luật trận sau khi có mã. Ưu tiên màn học viện trước khi mở rộng.
 
 ## 0.40.4 · 25/12/2026
 

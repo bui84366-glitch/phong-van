@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.40.4
+# Lỗi và trở ngại · 0.40.5
+
+## 0.40.5 · 25/12/2026
+
+Tránh nhầm lột xác với thế thân, đỡ bằng mai với vỡ giáp và đòn vùng với vòng an toàn. Sửa mảnh băng tỏa quá đều. Trình kiểm từng đếm hệ Phong là một chặng do cùng chữ P, nay chỉ đọc mã P kèm hai số. Chưa có hình hai đèn khi cầm tách riêng.
 
 ## 0.40.4 · 25/12/2026
 

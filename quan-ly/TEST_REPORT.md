@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.4
+# Kiểm tra bàn giao · 0.40.5
+
+## 0.40.5 · 25/12/2026
+
+Node khớp 38 chặng, 5 kiểu giấy, 128 thuật, 64 WAV, 11 trạng thái. Kiểm từng khung của 82 bảng mới, đủ 984 khung. Đã so sáu bảng thêm trên nền sáng và tối. So tệp dựng lại với cả thư mục sheets không khác biệt. Luật đạt 136, lỗi 0, bỏ qua 32 do thiếu tran.js. Chưa thử 38 mục tiêu trong game.
 
 ## 0.40.4 · 25/12/2026
 

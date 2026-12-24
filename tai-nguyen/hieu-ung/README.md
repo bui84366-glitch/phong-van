@@ -1,6 +1,6 @@
 # Phong Vân · Hiệu ứng hình
 
-**76 hiệu ứng mới và 22 hiệu ứng cũ · 1.176 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
+**82 hiệu ứng mới và 22 hiệu ứng cũ · 1.248 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
 
 **[Mở trình xem](index.html)** sau khi tải và giải nén. Giữ nguyên cấu trúc của cả tai-nguyen và bo-tai-nguyen để so đủ hai bộ. Chọn nhóm Đối chiếu hoặc Giấy thử để xem bản cũ. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
 
@@ -93,3 +93,17 @@ Mở trình xem và lọc **Vật liệu**. [Nguồn vẽ](vat-lieu.cjs) dùng c
 ### Sáu dấu thuật · 0.40.1
 
 Lọc **Dấu thuật** để so hai cỡ cầu xoáy, tia tụ ở tay, giáp điện, truyền chakra và kim nước. [Nguồn dựng](tu-thuat.cjs) đi cùng các tệp cjs còn lại. Tia ở tay có hướng, giáp nằm hai bên thân, vòng kim thu về tâm đích. Đường truyền chảy từ (12,64) đến (116,64), lật theo tâm bàn tay. Trong cảnh thật cần nối đúng hai điểm tay theo từng khung. Không biến chiều dài mẫu thành tầm chiêu hoặc tự đổi thời gian hồi theo độ dài tiếng.
+
+
+### Hành trình · 0.40.5
+
+Trong [trình xem](index.html), lọc nhóm **Hành trình**. [Bảng 38 chặng](../am-thanh/38-CHANG.md) ghi lúc phát, điều cần kiểm khi tắt tiếng và năm kiểu giấy cũ. [Mã dựng](hanh-trinh.cjs) được gọi tự động từ dung.cjs. Không thay tệp cũ.
+
+| Tệp | Dùng ở đâu | Giới hạn |
+|---|---|---|
+| [Hai ngọn đèn](sheets/den-gio.png) | P01B và P38 | Một cặp trên giá, chỉ lúc cả hai sáng. Còn cần tách lúc cầm riêng và khi đèn tắt. |
+| [Nhặt cuộn](sheets/cuon-viec.png) | P06 | Phản hồi nhận đồ sau xác nhận, không tự cộng thêm cuộn. |
+| [Đánh vào mai](sheets/mai-da.png) | P09 | Biểu diễn bật đòn, không tính phá giáp. |
+| [Lột xác](sheets/lot-xac.png) | P11 | Vỏ tách ra. Không hiện gỗ, trạng thái gục hoặc thưởng sớm. |
+| [Vòng che](sheets/vong-che.png) | P30 | Dấu thu vào từ bốn hướng. Bán kính thật do trận quyết định. |
+| [Băng vỡ](sheets/manh-bang.png) | P33 | Mảnh rơi lệch nhau, không dùng thay gương quanh đối thủ. |

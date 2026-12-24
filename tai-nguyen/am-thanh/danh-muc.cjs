@@ -47,3 +47,21 @@ const js='// Tạo bằng node danh-muc.cjs --xuat. Không sửa tay.\nwindow.TH
 if(process.argv.includes('--xuat'))fs.writeFileSync(file,js)
 else assert.equal(fs.readFileSync(file,'utf8'),js,'Chạy lại node danh-muc.cjs --xuat')
 console.log(keys(data).length+' thuật, '+keys(label).length+' hiệu ứng, '+keys(music).length+' nhạc, khớp dữ liệu và tệp.')
+
+// Ngăn bảng hướng dẫn trỏ vào mã đã bỏ hoặc nhầm chặng tùy chọn thành chặng chính.
+const guide=fs.readFileSync(path.join(__dirname,'38-CHANG.md'),'utf8')
+const rows=guide.split(/\r?\n/).filter(s=>/^\| P\d{2} \|/.test(s)).map(s=>s.split('|').map(x=>x.trim()))
+const route=require('../../game/luat/suc-manh.js').CHANG.map(c=>c.id).filter(id=>id!=='HV')
+assert.deepEqual(rows.map(r=>r[1]),Array.from({length:38},(_,i)=>'P'+String(i+1).padStart(2,'0')))
+assert.deepEqual(rows.filter(r=>r[2]==='Chính').map(r=>r[1]),route)
+for(const [branch,size] of Object.entries({'Phụ':6,'Săn chung':2,'Sách':6,'Hậu chiến':3}))
+  assert.equal(rows.filter(r=>r[2]===branch).length,size,branch)
+const papers=guide.split(/\r?\n/).filter(s=>s.includes(' / cu/paper-')&&!/^\| P\d{2} \|/.test(s)).map(s=>s.split('|')[2].trim())
+assert.deepEqual(papers,['giay-chay / cu/paper-flame','giay-cat / cu/paper-wind','giay-nhan / cu/paper-storm','giay-vun / cu/paper-dust','giay-uot / cu/paper-aqua'])
+for(const pair of [...rows.map(r=>r[3]),...papers]){
+  const [s,v]=pair.split(' / ')
+  assert(Object.hasOwn(label,s),pair)
+  const prev=v.startsWith('cu/'), clip=prev?old[v.slice(3)]:sheets[v]
+  assert(clip&&fs.existsSync(path.join(__dirname,prev?'../../bo-tai-nguyen/hieu-ung':'../hieu-ung',clip.src)),pair)
+}
+console.log('38 chặng, 5 kết quả thử giấy khớp tệp âm thanh và hình.')

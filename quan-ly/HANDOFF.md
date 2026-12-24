@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.4
+# Tiếp quản Phong Vân · 0.40.5
+
+## 0.40.5 · 25/12/2026
+
+Mở [video](../tai-nguyen/am-thanh/minh-hoa.mp4), [phòng nghe](../tai-nguyen/am-thanh/README.md), [bảng 38 chặng](../tai-nguyen/am-thanh/38-CHANG.md) và nhóm Hành trình trong [thư viện hình](../tai-nguyen/hieu-ung/index.html). Mốc video 7b7d6b7 đã so khớp trên GitHub. Bản chơi cũ chưa nối kho này.
 
 ## 0.40.4 · 25/12/2026
 

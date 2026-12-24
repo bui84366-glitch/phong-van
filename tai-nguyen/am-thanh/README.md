@@ -1,6 +1,6 @@
 # Âm thanh Phong Vân
 
-[Xem thử 12 thuật trong 28,8 giây](minh-hoa.mp4) · [Căn cứ từ phim và NRO](NGUON.md) · [Nghe nhạc](nhac/) · [Hiệu ứng](tieng/)
+[Xem thử 12 thuật trong 28,8 giây](minh-hoa.mp4) · [Hình và tiếng cho 38 chặng](38-CHANG.md) · [Căn cứ từ phim và NRO](NGUON.md) · [Nghe nhạc](nhac/) · [Hiệu ứng](tieng/)
 
 **Tài nguyên rời để thử.** Giữ quyết định [không dùng giọng nói](../../game/QUYET-DINH.md). Chưa nối với vòng chơi. Bản web cũ vẫn dùng âm thanh riêng. Không phát cả hai bộ cho cùng sự kiện.
 
@@ -78,4 +78,4 @@ Ba vòng lặp đã cắt theo chu kỳ đo trên chính bản tạo và trộn 
 - `chuanBi` dùng khi thấy động tác kết ấn. Nếu bị ngắt, dừng ở đây. Không phát tiếng ra chiêu. Khi hoạt ảnh rút ngắn sau học, không thêm lượt chờ để phát hết tiếng.
 - `chinh` phát theo `kichHoat`. Với `ra-don` chờ nhân vật thực sự ra đòn. Với `hieu-luc` đợi trạng thái được xác nhận. Với `buoc` chỉ phát ở bước chân đúng vật liệu. Chuỗi ký tự là tên tệp trong thư mục tieng, thêm đuôi .wav.
 - `cham` chỉ dùng khi nhận sự kiện đúng đích. 80 thuật có tiếng chạm rời. 48 thuật còn lại để trống. Không đếm thời gian bay để giả trúng. Khi nhiều mục tiêu cùng trúng một đòn vùng, chọn tiếng ở đích gần nhất. Không phát cả cụm mỗi khung hình.
-- **Ví dụ** · Ném phi tiêu có tiếng bay và chạm, trượt chỉ còn bay. Trói Cầu Bọ có tiếng đàn bọ trước tiếng khóa. Truyền Chakra chờ hiệu lực mới phát tiếng tụ, hồi trên người nhận. Giữ âm cảnh báo riêng khỏi nhạc và âm của người khác.
+- **Ví dụ** · Ném phi tiêu có tiếng bay và chạm, trượt chỉ còn bay. Cầu Bọ có tiếng đàn bọ trước tiếng khóa. Truyền Chakra chờ hiệu lực mới phát tiếng tụ, hồi trên người nhận. Giữ âm cảnh báo riêng khỏi nhạc và âm của người khác.

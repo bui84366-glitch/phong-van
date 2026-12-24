@@ -1,4 +1,8 @@
-# Tiến độ 0.40.4 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.5 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.5 · 25/12/2026
+
+Giai đoạn 01. Đề xuất một tình huống mỗi chặng để thử khi có và không có tiếng. 60 tiếng, bốn nhạc, 82 hiệu ứng hình mới cùng 22 cũ, 1.248 khung. Bảng 128 thuật tái sử dụng tài nguyên. Kiểm main, không phát hành.
 
 ## 0.40.4 · 25/12/2026
 

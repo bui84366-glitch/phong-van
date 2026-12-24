@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.5 · 25/12/2026
+
+Thêm 38-CHANG.md, kiểm mã ghép trong danh-muc.cjs, thêm hanh-trinh.cjs và sáu bảng PNG, cập nhật manifest.js, dung.cjs và hướng dẫn. Giữ 76 bảng trước và dùng lại năm bảng giấy từ bộ cũ.
+
 ## 0.40.4 · 25/12/2026
 
 Thêm minh-hoa.mp4 và minh-hoa.cjs tại tai-nguyen/am-thanh, nối từ ba trang hướng dẫn, bỏ liên kết trùng trong mục tài nguyên.

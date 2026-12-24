@@ -994,6 +994,84 @@ window.PVFX = {
       ],
       "at": "Tâm mục tiêu",
       "note": "Dải kim nước thu về tâm. Tiếng chạm chỉ đến từ kết quả trúng đích."
+    },
+    "den-gio": {
+      "label": "Hai ngọn đèn",
+      "group": "Hành trình",
+      "src": "sheets/den-gio.png",
+      "durationMs": 1440,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên giá đèn",
+      "note": "Hai đèn đỏ cho ba học viên. Chỉ hiện trạng thái cả hai còn sáng."
+    },
+    "cuon-viec": {
+      "label": "Nhận cuộn giấy",
+      "group": "Hành trình",
+      "src": "sheets/cuon-viec.png",
+      "durationMs": 770,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên vật nhặt",
+      "note": "Dây đỏ còn buộc. Dùng một lần khi đã nhận cuộn."
+    },
+    "lot-xac": {
+      "label": "Lột xác",
+      "group": "Hành trình",
+      "src": "sheets/lot-xac.png",
+      "durationMs": 860,
+      "loop": false,
+      "anchor": [
+        64,
+        103
+      ],
+      "at": "Chân đối thủ",
+      "note": "Hai mảnh vảy rỗng mở ra. Không dùng dấu gục hoặc khúc gỗ."
+    },
+    "vong-che": {
+      "label": "Vòng che cả tổ",
+      "group": "Hành trình",
+      "src": "sheets/vong-che.png",
+      "durationMs": 1320,
+      "loop": true,
+      "anchor": [
+        64,
+        78
+      ],
+      "at": "Tâm vùng an toàn",
+      "note": "Đường bao kín và bốn dấu hướng vào trong. Khi ghép, khớp với vùng che thực tế."
+    },
+    "manh-bang": {
+      "label": "Băng nứt vỡ",
+      "group": "Hành trình",
+      "src": "sheets/manh-bang.png",
+      "durationMs": 570,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Chỗ băng vỡ",
+      "note": "Mảnh góc cạnh bay ra rồi rơi. Khác dấu gương băng quanh nhân vật."
+    },
+    "mai-da": {
+      "label": "Đòn bật khỏi mai",
+      "group": "Hành trình",
+      "src": "sheets/mai-da.png",
+      "durationMs": 490,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Điểm va trên mai",
+      "note": "Vảy lục giác liền mạch. Dùng khi đòn bật ra, không có sát thương."
     }
   }
 };
