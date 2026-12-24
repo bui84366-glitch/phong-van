@@ -1,4 +1,4 @@
-# Phong Van · 685 files
+# Phong Van · 698 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -586,13 +586,13 @@ ec753ba552a57128fd0471074d0a9d3d7b9ee56df6653a85743e4e1d7d81e652  kiem-thu/test-
 816ed415c2fb1bd7defe7effb6c3eada028dcc8084ab12174bda1a0ac2f83566  kiem-thu/test-battle-edges.js
 7d18088de9002f04573365e19449be9a314fb356b0a0f93b2e2f43425f31642b  kiem-thu/test-battle.js
 bf9ecaaf7d315fae794f4ae4da96098ddd1f82a30427aaf2e3affc405d725c44  kiem-thu/test_audio.py
-eea2e1175cd3b35d5acae96cb766762ffb54ecbb59be9047312b3486d9704c36  quan-ly/BUGS.md
-0699723b3b4a2741eab05a963407fc28e8d70e361c628b3338f85e366eb69ae7  quan-ly/CHANGELOG.md
-3c7dbf38ac82da636aa1f36ecc2ac2b54b9378d147ac2cc6983a4dfeceb4235a  quan-ly/HANDOFF.md
-72a0f9b5ba793380a946caaca2b38336623c3fb459227f2ff71a74670a06e8ef  quan-ly/PROJECT_STATUS.md
+3f9fd552198aa7cb029b034e860745b2492e7c88543e19a4b4b043c4ee06ceca  quan-ly/BUGS.md
+b4c7fb8abae152684ecbbfde530c47fbb86b8c26e865bedc75870352538c50b4  quan-ly/CHANGELOG.md
+2201627647bab64fcc41ffc57abe6eaab1a7969db932b11b0f4364f93334c197  quan-ly/HANDOFF.md
+9a393770a978e93a1adb30e4d2f4a86cc137fb7726c589e156ee0a43c7b2d951  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-528cd657ca78560db389334e2fbf59d3ddbbe8724cc00893ea2d8a0359aedf4f  quan-ly/TEST_REPORT.md
-bcef57e538a3e1db38222fec0ad26a82026b7886f3ea9aa11c11c058f8ab0467  quan-ly/TODO.md
+4b283d05e250aab4ba6008c113734f281f4e1ecdddecfbe96cbb784cf6f06dc9  quan-ly/TEST_REPORT.md
+f98153f63ed2ff437a08a05ec65280902904a88c52dba3618bd44eac66782b81  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -622,7 +622,7 @@ dc879075d9f03eb637af9279d4b640f6aa9b99e31d3c86f4c508e58956f0995f  tai-lieu/anh-d
 2b89436502069ac7b210b731c9595169ed60e6be0b08610c3716d85d59435ea8  tai-lieu/arcs.json
 92fbc30cc8b717cdd4636a218ca6c884a7142f107b0db2a4d7ab339b0924b0ea  tai-lieu/tap-phim.json
 e4d9dd1a9f7453a186d8453a677c5f72cd0655fcfebade250e68186730818e05  tai-nguyen/DOI-CHIEU.md
-cae22a0a223547eb13873697ebfc5225fa43fbd23407207e9e730e52a30e9bc3  tai-nguyen/README.md
+674cf0ffe186317e3b6cef74d6d265497c154a19469ce11bcfb5f2e25aada4ea  tai-nguyen/README.md
 9ddb7c89a3ba0412a69acae56c0acf29d960bb43b733a00150b642426fcf9a5a  tai-nguyen/anh-chup/battle.png
 2c993fbd1634c0d53cdef55753d0201edfef5be2f0194e9085416fa3e7cb841c  tai-nguyen/anh-chup/choose.png
 6c81847502d047b9f9795c4d4149ce8142dd0f0de80be1435a01674c9a37eb81  tai-nguyen/anh-chup/enemy-view.png
@@ -653,6 +653,19 @@ ab5ff0e83974fa337ea98e8ac66a51f8920e9168556d6f20e946c2677d8978ae  tai-nguyen/can
 02c42d1bc8be93a1da2cccd2b0dfd5b555004aaa787ee1cbcaa3915056d8b358  tai-nguyen/canh/san-le.png
 15d855dd880a321329ef59765effaa2783f464488007f3b3751de63669d24c63  tai-nguyen/canh/san-tap-song.png
 23efd1e5f94692bfa3e2ca964bcf1e01eb8eec5548eb8f574fa6860f7a520741  tai-nguyen/canh/thanh-pho-mua.png
+85c645f0574d292cb29a17ee07e7e800bd00d896ebd2b97a8d2ca3b7687c8874  tai-nguyen/chatgpt-24-12/16-pose-pixel-fighter-sheet.png
+cb0c447cf20bd0c57852f61cca47b4fbc20b5e814c37e523e982232b4b3f16f5  tai-nguyen/chatgpt-24-12/README.md
+9f180c821e1cf7098945fa18b2872b258365fe6f6f86baf092da52250a80098c  tai-nguyen/chatgpt-24-12/bamboo-staff-moon-lantern-sprites.png
+96fe43d308682b5a0cab357f273431a22c5081dabca9e12ceed30095c6af9018  tai-nguyen/chatgpt-24-12/chunky-pixel-art-16-sprite-atlas.png
+598fc4edd7c49000b1235ed9aece9ee3cd945372519d8324563d43753c165c7e  tai-nguyen/chatgpt-24-12/four-by-four-fantasy-attack-sprite-sheet.png
+d592a44cf8566b1d595a8ad85f335c2653e05692b75016de658efb71119d2509  tai-nguyen/chatgpt-24-12/four-chibi-heroes-sixteen-pixel-actions.png
+8e6e775ac2ca3230a1b6567419e66363f13dba725cecc55a996f2bf3b66cff6a  tai-nguyen/chatgpt-24-12/four-enemy-pixel-art-sheet.png
+12380355b3a141c571c7626f72d914fd8dc2f7f743181859ee9dfc3e0636127a  tai-nguyen/chatgpt-24-12/four-pixel-poses-boy-and-crane.png
+cdfcc145e2ebefb83fb974a035847372cd6a0f97848cb1aa803963ffad32c381  tai-nguyen/chatgpt-24-12/moon-lantern-girl-and-shadow-tiger.png
+11f2356b892e85a7ba63b8081a1cf90158d8ab9486df10caa0185a5cf4cf33c9  tai-nguyen/chatgpt-24-12/phong-van-academy-golden-walkway.png
+f3613b15e478b3c009ce201e941de240b10e74f93de2822748d0de0c3aa88967  tai-nguyen/chatgpt-24-12/phong-van-village-sprite-atlas.png
+3631a32cf64dc54c3783a9df49c51d22a80957a8fb4697d890103f13d2622621  tai-nguyen/chatgpt-24-12/pixel-teacher-atlas-scarf-fix.png
+d3b245fd198b9fb9497d5825457330b39fa7a583c3476d47448fd284b9fca529  tai-nguyen/chatgpt-24-12/to-xem-nhanh-doan-chat.jpg
 84367c412e2c9ad4dacb4baca675d34059f9f9320c2039e1b093f0b9a92158eb  tai-nguyen/cong-cu/README.md
 6caa3ade2a8400b833560a15271b294e18f45739e7454ae18c96a2d49b07525a  tai-nguyen/cong-cu/cat_bang.py
 46cf8dcdd5ede1cf057fa3f4bcf1c277d3998317a7ad17d4e74459f523368d72  tai-nguyen/cong-cu/tim_trung.py

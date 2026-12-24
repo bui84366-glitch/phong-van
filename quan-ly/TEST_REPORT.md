@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.34
+# Kiểm tra bàn giao · 0.35
+
+## 0.35 · 25/12/2026
+
+Trên Windows. So SHA-256 24 ảnh trong thư viện ChatGPT với ảnh trong kho: 9 ảnh đã có, 15 chưa có. Trong 15 ảnh, thêm 11, bỏ một bản thu nhỏ 256×256, một ảnh vẽ Naruto và hai ảnh gần trùng (khác 3,3% và 4,1% số điểm có hình). Đã xem các ảnh trên một tờ ghép cỡ vừa. Chạy công cụ tìm trùng và kiểm tra bàn giao trước khi đẩy. Chưa thử hình nào trong game.
 
 ## 0.34 · 25/12/2026
 

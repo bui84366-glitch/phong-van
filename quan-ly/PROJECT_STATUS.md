@@ -1,4 +1,8 @@
-# Tiến độ 0.34 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.35 · Giai đoạn 01 · 25/12/2026
+
+## 0.35 · 25/12/2026
+
+Giai đoạn 01. Đã thêm 11 ảnh ChatGPT còn thiếu và một tờ xem nhanh. Chưa có hình nào được chủ dự án duyệt, chưa ghép vào game.
 
 ## 0.34 · 25/12/2026
 

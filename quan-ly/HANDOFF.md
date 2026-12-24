@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.34
+# Tiếp quản Phong Vân · 0.35
+
+## 0.35 · 25/12/2026
+
+Đã thêm [11 ảnh ChatGPT và một tờ xem nhanh](../tai-nguyen/chatgpt-24-12/README.md). Một ảnh vẽ Naruto không đưa vào. Ảnh gốc chỉ nằm trong đoạn chat vẫn chưa lấy được.
 
 ## 0.34 · 25/12/2026
 

@@ -1,4 +1,9 @@
-# Việc tiếp theo · 0.34
+# Việc tiếp theo · 0.35
+
+## 0.35 · 25/12/2026
+
+1. Khi đoạn chat ChatGPT tải lại được, lấy ảnh gốc còn lại: sói xanh, quạ, pháp sư áo trùm, cáo con, lợn rừng, cô ninja tóc tím, cảnh lâu đài trăng đỏ, phần mốc 06 và bảng CSV.
+2. Chủ dự án xem [11 ảnh mới](../tai-nguyen/chatgpt-24-12/README.md), chọn giữa ảnh 06 và 07.
 
 ## 0.34 · 25/12/2026
 

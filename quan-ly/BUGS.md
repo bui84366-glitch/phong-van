@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.34
+# Lỗi và trở ngại · 0.35
+
+## 0.35 · 25/12/2026
+
+TN-01 còn mở một phần: đã lấy 11 ảnh từ thư viện ChatGPT. Ảnh gốc chỉ nằm trong đoạn chat (cảnh lâu đài trăng đỏ, sói xanh, quạ và các hình cùng tờ, phần mốc 06, bảng CSV) chưa lấy được vì đoạn chat báo "Couldn't load messages".
 
 ## 0.34 · 25/12/2026
 

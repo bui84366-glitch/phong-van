@@ -4,6 +4,8 @@
 
 **Gói thêm ngày 24/12/2026** · [Bộ tài nguyên ChatGPT](../bo-tai-nguyen/README.md) gồm hình, atlas, hiệu ứng và âm thanh. [Sáu ảnh Gemini](gemini-24-12/README.md) gồm cảnh, nhân vật và vật phẩm. Cả hai chưa thử trong game.
 
+[11 ảnh ChatGPT lấy thêm ngày 25/12](chatgpt-24-12/README.md) chưa được duyệt.
+
 **Chưa đạt.** Ngày 24/12 chủ dự án xem các hình ở trang này và nói chưa hình nào đạt. Chỉ dùng làm hình tạm. Hình mới phải theo mẫu 2 và theo [quyết định của game](../game/QUYET-DINH.md): nhân vật ghép từ từng bộ phận, đồ mặc nhìn thấy trên người.
 
 **Công cụ** · [Cắt bảng, ghép tờ duyệt, tìm tệp trùng](cong-cu/README.md).
