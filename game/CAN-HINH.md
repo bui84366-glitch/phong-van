@@ -1,6 +1,6 @@
 # Hình cần cho màn học viện
 
-Ngày 24/12/2026. Danh sách gửi phiên phụ trách hình. Vẽ theo kiểu chủ dự án duyệt. Chưa duyệt kiểu mới thì game dùng hình có sẵn làm hình tạm.
+Ngày 24/12/2026. Danh sách gửi phiên phụ trách hình. Chuẩn phong cách đã chốt là [mẫu 2](anh-mau/man-hinh-2.png): pixel art, nhân vật nhỏ gọn, viền đậm, cảnh nhiều lớp, đất có bậc khi phù hợp. Trong lúc chờ hình mới, game dùng hình có sẵn làm hình tạm.
 
 ## Quy cách chung
 
