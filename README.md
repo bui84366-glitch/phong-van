@@ -1,6 +1,6 @@
 # Phong Vân
 
-**[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · [Phòng nghe 128 thuật sau khi tải](tai-nguyen/am-thanh/index.html)
+[Xem thử 12 thuật có tiếng](tai-nguyen/am-thanh/minh-hoa.mp4) · **[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · [Phòng nghe 128 thuật sau khi tải](tai-nguyen/am-thanh/index.html)
 
 **[Thư viện hiệu ứng hình](tai-nguyen/hieu-ung/README.md)** · [Trang xem sau khi tải](tai-nguyen/hieu-ung/index.html)
 

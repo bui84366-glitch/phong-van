@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.3
+# Việc tiếp theo · 0.40.4
+
+## 0.40.4 · 25/12/2026
+
+So lại trên điện thoại và khi có nhiều người. Tiếp theo cần gắn chỉ dẫn hình và tiếng theo mục tiêu 38 phần, tách phần đã có và chưa có.
 
 ## 0.40.3 · 25/12/2026
 

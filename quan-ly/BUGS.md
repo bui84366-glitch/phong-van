@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.40.3
+# Lỗi và trở ngại · 0.40.4
+
+## 0.40.4 · 25/12/2026
+
+Bản dựng thử đầu có chữ quá to. Chuyển sang độ đậm phông hỗ trợ, kiểm lại khung hình và tăng 6,5 dB riêng cho đoạn ghép. Tệp đầu không đưa vào kho.
 
 ## 0.40.3 · 25/12/2026
 

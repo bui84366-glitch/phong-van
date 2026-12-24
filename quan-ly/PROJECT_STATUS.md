@@ -1,4 +1,8 @@
-# Tiến độ 0.40.3 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.4 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.4 · 25/12/2026
+
+Giai đoạn 01. Video xem nhanh chạy riêng, 12 thuật và bốn đoạn nhạc. Mã nguồn dựng chỉ ghép tài nguyên đã có. Không đổi âm lượng tệp nguồn.
 
 ## 0.40.3 · 25/12/2026
 

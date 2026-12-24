@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.4 · 25/12/2026
+
+Thêm minh-hoa.mp4 và minh-hoa.cjs tại tai-nguyen/am-thanh, nối từ ba trang hướng dẫn, bỏ liên kết trùng trong mục tài nguyên.
+
 ## 0.40.3 · 25/12/2026
 
 Sửa game/HANH-TRINH.md và game/KE-HOACH.md. Làm rõ mục tiêu thi, trùm, nhánh phụ và cứu thầy. Dùng gợn nước kèm tiếng chân ở cầu. Không đổi mã luật, tính năng hay bản chơi.

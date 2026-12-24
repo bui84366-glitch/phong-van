@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.3
+# Tiếp quản Phong Vân · 0.40.4
+
+## 0.40.4 · 25/12/2026
+
+[Xem MP4](../tai-nguyen/am-thanh/minh-hoa.mp4) để so nhanh hoặc dùng phòng nghe để đổi thuật. Mốc 103aa97 đã xác nhận trên GitHub. Tệp dựng nằm cùng video.
 
 ## 0.40.3 · 25/12/2026
 

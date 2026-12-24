@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.3
+# Kiểm tra bàn giao · 0.40.4
+
+## 0.40.4 · 25/12/2026
+
+FFmpeg giải mã đủ 864 khung 1280 × 720, 30 khung/giây. Hình và âm AAC hai kênh cùng dài 28,8 giây. Đỉnh thực −3,4 dBTP. Đã kiểm hình ở bốn đoạn, nghe bản ghép WAV và dựng lại ra MP4 khớp từng byte trên cùng máy.
 
 ## 0.40.3 · 25/12/2026
 

@@ -1,8 +1,6 @@
 # Tài nguyên hình · đợt 1
 
-[Âm thanh Phong Vân](am-thanh/README.md) · [Thao tác và hiệu ứng hình](hieu-ung/README.md)
-
-[Bộ hiệu ứng mới và cách xem](hieu-ung/README.md) · [Bộ cũ để đối chiếu](../bo-tai-nguyen/hieu-ung/README.md)
+[Video 12 thuật](am-thanh/minh-hoa.mp4) · [Âm thanh Phong Vân](am-thanh/README.md) · [Hiệu ứng hình](hieu-ung/README.md) · [Bộ cũ để đối chiếu](../bo-tai-nguyen/hieu-ung/README.md)
 
 [Tư liệu phục hồi](DOI-CHIEU.md) gồm hai ảnh AI cũ, ảnh kiểm tra, và minh họa nhiệm vụ đã rút. Dùng để đối chiếu lịch sử.
 

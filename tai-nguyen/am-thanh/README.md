@@ -1,8 +1,14 @@
 # Âm thanh Phong Vân
 
-[Căn cứ từ phim và NRO](NGUON.md) · [Nghe nhạc](nhac/) · [Hiệu ứng](tieng/)
+[Xem thử 12 thuật trong 28,8 giây](minh-hoa.mp4) · [Căn cứ từ phim và NRO](NGUON.md) · [Nghe nhạc](nhac/) · [Hiệu ứng](tieng/)
 
 **Tài nguyên rời để thử.** Giữ quyết định [không dùng giọng nói](../../game/QUYET-DINH.md). Chưa nối với vòng chơi. Bản web cũ vẫn dùng âm thanh riêng. Không phát cả hai bộ cho cùng sự kiện.
+
+## Video xem nhanh
+
+[Video](minh-hoa.mp4) dựng từ chính bảng hình, WAV và dữ liệu của phòng nghe, không cần cài phần mềm làm game. Bốn đoạn dùng lần lượt Sân nắng (0 giây), Vượt đèo (7,2), Trận bão (14,4), Sau mưa (21,6). Chữ bên trái đánh dấu tiếng đang phát. Hình đứng trước và sau mỗi lần chạy để dễ xem. Thứ tự nhằm so sánh tài nguyên, không phải cảnh chơi hoặc thứ tự học thuật.
+
+Để dựng lại dùng Node 24, `@napi-rs/canvas` 0.1.100, phông Noto Sans và FFmpeg 7 có libx264 và AAC. Chạy `node tai-nguyen/am-thanh/minh-hoa.cjs` trong bản đầy đủ. So kết quả ở `build/phong-nghe` trước khi thay MP4. WAV ghép chỉ dùng để nghe thử. Giữ các tệp nguồn riêng khi nối game.
 
 ## Thử hình và tiếng cùng nhau
 
