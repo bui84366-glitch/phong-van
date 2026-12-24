@@ -130,3 +130,7 @@ Lượt sau 0b726cf, chủ dự án yêu cầu “Đọc lain tất cả yêu c�
 **Cách áp dụng** — Chủ dự án yêu cầu rà lại mọi phần đã làm, lưu đầy đủ cho AI sau, bám phim cả khi đặt câu hỏi, nghiên cứu NRO và loại Boruto. Áp dụng cho cả phim truyền hình, phim điện ảnh, ngoại truyện, nhân vật, hình ảnh và âm thanh. Không dùng nguồn đã loại để điền chỗ thiếu. Chỉ giữ mốc cũ trong lịch sử để truy nguyên. Xem [quy trình bàn giao](../AGENTS.md).
 
 **Khi thêm câu** — Nối mục số kế tiếp. Lưu ngày, nguyên văn câu hỏi và mọi lựa chọn, phản hồi nguyên văn nếu có, trạng thái, căn cứ kèm URL hoặc mã phiên bản, phần suy luận cho game, giới hạn và tệp bị tác động. Với đính chính, ghi thêm diễn tiến dưới mã cũ và cập nhật kết luận hiện hành. Khi chưa có phản hồi, ghi “Chưa có” và “Chờ”. Không ghi thông tin xác thực hoặc dữ liệu cá nhân không cần cho quyết định.
+
+## Tiếp nhận sau 0.18 · 24/12/2026
+
+“Kiểmtra gihub đọc lại và áp dụng tiếp tục làm”. Xem [lịch sử còn truy cập được](../ban-giao/CHAT-2026-12-23.md) và [đề bài](nguon-0.16/TRO-CHUYEN.md). Tiếp tục phân tích sau khi đã đồng bộ. Chỉ đạo này không trả lời câu 10.

@@ -1,4 +1,6 @@
-# Phong Vân · Bàn giao 0.18 · Giai đoạn 01
+# Phong Vân · Bàn giao 0.18.1 · Giai đoạn 01
+
+**Tiếp quản từ GitHub** · Đọc [trò chuyện 23–24/12](ban-giao/CHAT-2026-12-23.md) cùng [đề bài có hai ZIP](tai-lieu/nguon-0.16/TRO-CHUYEN.md). [ZIP 0.15](ban-giao/Phong-Van-0.15.zip) khớp 82 tệp tại `2594351`, chỉ dùng phục hồi mốc đó. Trong lần báo đầu hãy nêu nhánh, mã commit, kết quả kiểm danh mục, 01–09 đã chốt, 10 còn chờ, sáu ảnh thất lạc và phần chưa kiểm. Không coi yêu cầu “tiếp tục làm” là duyệt luật chơi.
 
 **Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành. Nếu nhận được ZIP ảnh, lưu và kiểm tra trước. Xem [phân tích](YEU-CAU.md) và [câu 10](tai-lieu/NHAT-KY-CAU-HOI.md) trước khi hỏi tiếp. Việc gửi tệp không phải câu trả lời về luật chơi.
 

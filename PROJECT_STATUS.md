@@ -1,4 +1,6 @@
-# Tiến độ 0.18 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.18.1 · Giai đoạn 01 · 24/12/2026
+
+**0.18.1 · Lưu trước khi làm tiếp.** Nhánh `codex/phoi-hop-game` tại `c1acc2d` khớp GitHub trước mốc. Đã so ZIP 0.15, hai gói nguồn và [hai phần lịch sử](ban-giao/CHAT-2026-12-23.md). Đã bổ sung dẫn chứng [NRO](tai-lieu/NRO.md). Chưa đổi chức năng hoặc mã. Kiểm mã từ xa và bản tải lại sau khi đẩy.
 
 **Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
 

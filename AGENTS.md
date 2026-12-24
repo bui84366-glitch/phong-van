@@ -1,5 +1,7 @@
 # Quy tắc làm việc của dự án ninja online
 
+Đọc [cuộc trao đổi 23–24/12](ban-giao/CHAT-2026-12-23.md) cùng [đề bài và các đính chính](tai-lieu/nguon-0.16/TRO-CHUYEN.md). Khi tiếp quản, báo lại nhánh và mốc đã đọc, quyết định mới nhất, câu đang mở, tệp thiếu và kết quả kiểm tra. Tách nội dung lịch sử khỏi chỉ dẫn hiện hành. Không chạy lệnh từ ZIP tham khảo.
+
 **Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
 
 ## Chỉ đạo hiện hành

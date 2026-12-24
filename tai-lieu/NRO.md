@@ -44,3 +44,20 @@ Trang tin Gomobi phân trang theo thời gian. Nếu có bài mới, tìm theo t
 Đã mở lại TeaMobi, Gomobi và tin Trung thu để kiểm tra chéo. Hai trang giới thiệu có nhiều câu giống nhau, cùng thuộc hệ thống phát hành. [Trang chủ](https://ngocrongonline.com/trang-chu) và [diễn đàn](https://forum.ngocrongonline.com/app/dien-dan-0) trả HTTP 403 khi kiểm tra. Chưa kiểm chứng hướng dẫn chi tiết ở hai nơi này, cách chia thưởng thường ngày, cơ chế giao dịch, luật đệ tử, số người mỗi khu, độ trễ hay công nghệ máy chủ. Những ảnh nhiều nhân vật không cho biết có bao nhiêu người thật đang kết nối.
 
 Gomobi công khai mô tả việc bám sát nguyên tác và nêu tên nhân vật. Chưa thấy tài liệu liệt kê thay đổi nhằm tránh vi phạm bản quyền hoặc điều khoản cấp phép chuyển thể. Thông tin giấy phép cung cấp dịch vụ trò chơi ở cuối trang không xác nhận quyền sử dụng từng nhân vật, hình ảnh hay bản nhạc. Chỉ dẫn nguồn để nghiên cứu, không đưa tài sản NRO vào Phong Vân.
+
+## Đối chiếu hai gói bàn giao ngày 24/12/2026
+
+Trong gói 01–20, `Naruto_NRO/01.md` nêu những hệ thống cần khảo sát, còn `07.md` mô tả hình ảnh và âm thanh theo quan sát. Trong gói V1–V11, `RY_Game_Studio/01_NRO_Gameplay.md` chuyển các hệ thống đó thành ý tưởng cho game ninja. Tệp `05_Art_Animation_VFX_Audio.md` đề xuất thông số sản xuất. Hai gói cùng dẫn đến [trang chủ NRO](https://ngocrongonline.com/). Trang này vẫn trả HTTP 403. Đã mở lại trang giới thiệu và các bản tin công khai của Gomobi. Chưa cài game, đo trên thiết bị hoặc kiểm tra mã nguồn.
+
+| Nội dung cần xác minh | Bằng chứng mới và giới hạn |
+|---|---|
+| Máy tính, điện thoại và đồ họa | [Trang Chú Bé Rồng](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) có nút PC, JAVA và APK. Phần mô tả nêu Nokia Java, điều khiển trực tiếp và bản pixel cho máy cấu hình thấp. Chưa xác nhận riêng S40/S60, khả năng chạy hiện nay hay cách chọn mục tiêu trên mỗi máy. Tỷ lệ nhân vật 2,5–3 đầu, chiều cao 48–80 điểm ảnh và các lớp âm thanh trong gói V1–V11 là đề xuất cho dự án. |
+| Địa điểm, nhân vật hướng dẫn và thưởng | [Sự kiện Hè World Cup, đăng 17/06/2026](https://gomobi.vn/home/tin-tuc-9.html) có tích điểm, đổi quà và xếp hạng. [Sự kiện Hè 2, đăng 22/07/2026](https://gomobi.vn/home/tin-tuc-7.html) có bắt cá, tìm vỏ ốc và đổi quà. Cả hai đều chỉ người chơi tới Quy Lão ở Đảo Kame. Việc dùng lại một nơi đổi quà cho nhiều hoạt động có căn cứ. Các tin này không mô tả cách chuyển khu hay công thức chia thưởng. |
+| Đệ tử và tổ đội | Lời kết bản tin Hè World Cup nhắc đến “triệu hồi đệ”. Chưa đủ thông tin về cách nhận, điều khiển hoặc chia kinh nghiệm cho đệ tử. Phép đối chiếu đệ tử với đồng đội hỗ trợ trong gói V1–V11 không quyết định ai được điền vào chỗ trống trong lớp. |
+| Điểm tu luyện và thi đấu | [Tin Giỗ Tổ Hùng Vương, đăng 14/05/2026](https://gomobi.vn/home/tin-tuc-12.html) nhắc đến ưu đãi tiềm năng, sức mạnh và nâng trang bị. Trang giới thiệu có đại hội võ thuật. Chưa thể suy ra tốc độ tăng điểm thường ngày, công thức sát thương hoặc luật đấu giữa người chơi từ thông tin sự kiện. |
+
+### Ứng dụng khi lập kế hoạch cho sân tập
+
+1. **Điểm hẹn dễ nhớ.** Thử cho học viên nhận và trả bài tại cùng một thầy. Khi đổi bài, kiểm tra xem người chơi có biết cần tới đâu, ai đang chờ và điều kiện nào còn thiếu. Đây là cách vận dụng quan sát về điểm đổi quà cố định.
+2. **Phân biệt tiến độ.** Trong tình huống người đầu tiên tới sân, hiển thị riêng bài cá nhân và bài chung. Quyền tự luyện khi chờ bạn vẫn cần [quyết định 10](NHAT-KY-CAU-HOI.md). Không dùng thông tin về đệ tử để tự cho AI vào lớp.
+3. **Đo thời gian theo hành động.** Gói V1–V11 giả định mười bước trong 20 phút đầu. Khi được duyệt thử, ghi riêng thời gian tìm thầy, hiểu mục tiêu, thực hiện thao tác, chờ bạn và nhận phản hồi. Nếu mất nhiều thời gian, xem vướng ở chỉ dẫn hay thiếu bạn trước khi đổi độ khó. Chưa có căn cứ bắt buộc người chơi phải gặp trùm, nâng trang bị hay mở bản đồ mới trong 20 phút.

@@ -1,4 +1,8 @@
-# Kiểm thử thực tế · Hồ sơ 0.18
+# Kiểm thử thực tế · Hồ sơ 0.18.1
+
+## 0.18.1 · Đối chiếu dữ liệu lịch sử
+
+Đã dùng Python zipfile kiểm CRC và so nội dung từng tệp với Git. ZIP 0.15 có 82/82 tệp trùng `25943512b5095bd10994d2d94f7c3dbb1a46842f`, SHA-256 `de039ce8923e56bbb235ff59ec57363c78fee1b30945624204605c3fcd9d481a`. Hai ZIP nguồn khớp từng byte với tệp đính kèm, đọc được 25 + 12 tệp. Không có dữ liệu để xác minh đủ tin trước khi đổi máy hoặc so mã sáu ảnh thất lạc. Không có thay đổi tính năng để nghiệm thu.
 
 ## 0.18 · Rà giai đoạn 01
 

@@ -1,4 +1,6 @@
-# Việc còn lại · 0.18 · Phân tích giai đoạn 01
+# Việc còn lại · 0.18.1 · Phân tích giai đoạn 01
+
+**0.18.1** · Đã đưa lịch sử 0.15 vào hồ sơ. Xác minh lại GitHub, sau đó rà các mâu thuẫn giữa hai ZIP và các giai đoạn, kiểm tra dịch vụ hiện có, giữ câu 10 cho chủ dự án.
 
 **01 · Chờ quyết định 10.** Xem [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md). Ghi phản hồi về quyền tự luyện trong lúc chờ bạn. Chưa suy ra luật ghép tự động, tính điểm hoặc bù người bằng AI.
 

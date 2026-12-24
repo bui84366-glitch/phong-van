@@ -1,4 +1,6 @@
-# Lỗi và trở ngại · 0.18
+# Lỗi và trở ngại · 0.18.1
+
+**0.18.1** · Đã bổ sung bản ZIP 0.15 và phần chat còn đọc được vào nhánh mới. Còn thiếu nguyên văn hỏi đáp 01–06 trên máy cũ, bốn ảnh mẫu dạng tệp, hai ảnh thử và các tệp cũ trong [bàn giao](HANDOFF.md). Bốn bản dựng không chứng minh đã tìm thấy các bản gốc.
 
 ## Đang mở
 

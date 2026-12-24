@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 0.18.1 · Bổ sung lịch sử và kiểm chứng nguồn
+
+- Thêm [chat](ban-giao/CHAT-2026-12-23.md) và [ZIP 0.15](ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.
+- Bổ sung vào [NRO](tai-lieu/NRO.md) dẫn chứng Gomobi về thiết bị, nơi đổi quà, giới hạn về đệ tử và thời gian chơi. Không sửa bản thử.
+
 ## 0.18 · Tiếp tục giai đoạn 01
 
 - Sau fe26dff, cập nhật chỉ dẫn, sáu báo cáo, README, hồ sơ yêu cầu và nhật ký. Phân tích tình huống người đến trước ở sân tập. Chưa duyệt câu 10, chưa thay đổi sản phẩm.
