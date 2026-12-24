@@ -79,7 +79,7 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 
 | Câu hỏi | Chủ dự án chọn | Nghĩa là |
 |---|---|---|
-| Kỳ thi Trung nhẫn | **Giống đại hội của NRO, 5 tiếng mở một lần** | Mở lúc 5, 10, 15, 20 giờ và nửa đêm, chia hạng theo sức mạnh. Thiếu người thì thí sinh máy vào thay. |
+| Kỳ thi Trung nhẫn | **Giống đại hội của NRO, mỗi ngày mở hai lần, thí sinh máy vào thay thì rất mạnh** | Mở lúc 12 giờ trưa và 20 giờ, chia hạng theo sức mạnh. |
 | Kiểu nhiệm vụ | **Xen kẽ NRO và phim** | Hạ quái, nhặt đồ như NRO, rồi tới một cảnh của phim. |
 | Năm làng có chung truyện không | **Ba chương đầu riêng, sau đó chung** | Học viện, bài thử của thầy và chuyến đi đầu tiên khác nhau theo làng. Từ kỳ thi Trung nhẫn thì cả năm làng đi chung truyện phim. |
 | Hai vai như Naruto và Sasuke là gì với mình | **Bạn cùng trang lứa, gặp ở cảnh lớn** | Tổ của mình là tổ khác. |
@@ -128,6 +128,8 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Năm làng đánh nhau theo lịch | **Có, làng thắng chiếm được đất** | |
 | Làng đông dễ thắng mãi thì sao | **Để tự nhiên** | Không khóa làng, không cộng thêm cho làng vắng. |
 | Bang hội gồm ai | **Nhiều làng, kẻ phản làng có bang riêng** | Bang kiểu Akatsuki tối đa mười người, đi theo cặp. |
+| Chức năng NRO đưa thêm vào, sửa cho hợp phim | **Sổ Truy Nã, đấu xếp hạng với bản sao, Nhẫn Đạo, khảm đá, dịch chuyển nhanh, lư hương nhóm, nhiều hang bang hội, cược vàng khi thách đấu** | Lần lượt thay sổ sưu tầm, siêu hạng, nội tại, sao pha lê, capsule, vệ tinh, các bản đồ bang. |
+| Chức năng lấy từ phim | **Ám Bộ, đại chiến ninja, gọi hồn boss cũ, Sharingan sao chép thuật, chim đưa thư, suối nước nóng và quán mì, bia tưởng nhớ** | Ai cũng săn được kẻ phản làng, Ám Bộ săn được thì thưởng nhiều hơn. |
 | Quan hệ giữa người chơi | **Thầy trò, chỉ là danh nghĩa** | Hiện tên thầy cạnh tên trò, không thưởng sức mạnh. |
 | Chế độ NRO muốn có sớm | **Cả bốn, sửa cho giống phim** | Doanh trại bang hội, tranh báu mỗi tối, đại hội võ thuật, luyện với thầy từng bậc. |
 | Việc trong làng ngoài đánh nhau | **Giống NRO** | Nhà riêng có chỗ nuôi đồ hồi sức, rương đồ, nâng đồ, chợ ký gửi, việc hằng ngày, sự kiện theo mùa. |

@@ -1,4 +1,4 @@
-# Phong Van · 681 files
+# Phong Van · 683 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -544,17 +544,19 @@ f3b127004f52a5e89f027d1df2750200a14f55c2a34826cad30839fd5927f040  game/HANH-TRIN
 e17323b2aed1482767c9b3b66e08437bda220d8deeba9f461e0113b4d25799db  game/KIEM-TRA-38-CHANG.md
 81b646828bff9b058fee9f6f8197ebcf2e6e00740eae35ace5982bf3f7f41057  game/NGOAI-TRUYEN.md
 e75ca5fbbc84e2ad31ae3be89a76bb3b31afc64c7761db309ed2a6d28755df64  game/NHAT-KY.md
-6a8d19719479c7fe4c69b4f2f3a7b7492512756ed506e6f1a02bb914e72f3cee  game/QUYET-DINH.md
+772e0b081ad73efcd6150835a547426a201b9531621e319edf70b70993a52300  game/QUYET-DINH.md
 5391c83f78653a8e8cd5a1b3b4af40d0d2dc555136aa68cd2d025032f2144b8a  game/THIET-KE-TONG-THE.md
 9e0e908bcfdb4dba2ace487049a934a19a6e6dfc0a18b84a6d78163f5260a500  game/THIET-KE.md
 c170ed44506b08a8193f7543ce7d4bd1c952ebd14f6a565b7356bcc0d1fb6241  game/anh-mau/man-hinh-1.png
 35875189d3451f00bbd0b25f9c0d5c05a54d184290c864429cac60d20660dd14  game/anh-mau/man-hinh-2.png
 81c35ae3d7ee704314a41a32aff03be4a73550a891319a3b1eed9c7ff955e5fe  game/kiem-thu/lang.test.js
 5f21ef7f454091a4f3ef08b609360d3df2c7961fe76a482e1007373933e4e527  game/kiem-thu/luat.test.js
+161e9dcc7afc051cca0d85b8889d10365cd0c2046bea8c66a38ecc2f125a17ac  game/kiem-thu/quai.test.js
 0da3f9518f4a4ce1c7b416aa067ee1c156c37e1687dc04288f6c1ccc46cfcf40  game/kiem-thu/suc-manh.test.js
 1fadbceb69e24e3b7e0998d9ec3adb512a84d898dd7b331d83e753593e7a8bdf  game/kiem-thu/thuat.test.js
 6698808db1c219ed1f240a5d5f1f3332e6f982f8094e2c2c9eb81ccd1c969868  game/luat/lang.js
 ddc1305b7a286685b968e93f6e64a48ba8b7af70bce836c6b0cb5c09ec24bd41  game/luat/luat.js
+6ccb4bacf11f3a8b5b5047278b24088b23923d6761bc07de3d734c2ff47419a3  game/luat/quai.js
 f37d4695c3024884bd78e299111a343ca52a6a39e6241b479fd8be0b400b9f77  game/luat/suc-manh.js
 079c6947e0ab435eb29290b6cb8dc9b3a90a97591344c3e16a5121a5f59001b4  game/luat/thuat.js
 4563ff774f1f62c88785dd5d5240445c0286a2ea0c6bcc29dcd0050d32e5f69b  game/luat/tran.js
