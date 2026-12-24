@@ -30,6 +30,8 @@ Quan sát từ [ảnh NRO](https://gomobi.vn/home/images/screenshot/1458721603_s
 
 Câu 11 về lúc chuyển từ tự luyện sang bài chung vẫn chờ chủ dự án. Bản này chơi một mình nên không quyết thay.
 
+Chủ dự án trả lời các câu hỏi cốt truyện: “làm giống phim naruto”. Xem [cốt truyện và chín nhiệm vụ của chương 1](COT-TRUYEN.md). Các điều tạm tính ở trên áp dụng theo đó.
+
 ## Luồng chơi
 
 1. Chọn làng, chọn gia tộc của làng đó, đặt tên. Đổi làng thì bỏ gia tộc cũ. Thiên hướng chakra rút một lần, giữ kín, không hiện ở đâu. Chưa thử giấy.
