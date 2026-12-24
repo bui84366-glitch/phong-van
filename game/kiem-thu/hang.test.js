@@ -82,7 +82,26 @@ test('hệ thứ hai cũng đi từng bước, xong năm bước mới được 
   a.equal(H.themHe(S, 'hoa').ok, false, 'trùng hệ cũ'); a.equal(H.themHe(S, 'phong').ok, true); a.deepEqual(S.he, ['hoa', 'phong']); a.equal(H.themHe(S, 'tho').ok, false, 'hệ thứ ba phải cướp tim');
 });
 test('hệ thứ ba lấy bằng trái tim, gục một lần là mất', () => {
-  const S = { sm: 2e6, hang: 'trung-nhan', he: ['hoa'] }; a.equal(H.gheoTim(S, 'loi').ok, true); a.deepEqual(H.heDangCo(S), ['hoa', 'loi']); H.gucMatTim(S); a.deepEqual(H.heDangCo(S), ['hoa']);
+  const S = { sm: 2e6, hang: 'trung-nhan', he: ['hoa'] };
+  a.equal(H.gheoTim(S, 'loi').ok, false); a.deepEqual(H.heDangCo(S), ['hoa']);
+  for (let i = 0; i < 5; i++) H.heBuoc(S);
+  a.equal(H.gheoTim(S, 'loi').ok, false);
+  a.equal(H.themHe(S, 'phong').ok, true);
+  a.equal(H.gheoTim(S, 'loi').ok, true);
+  for (const he of ['loi', 'phong', 'hoa']) a.equal(H.gheoTim(S, he).ok, false);
+  a.deepEqual(H.heDangCo(S), ['hoa', 'phong', 'loi']);
+  H.gucMatTim(S); a.deepEqual(H.heDangCo(S), ['hoa', 'phong']);
+});
+test('trạng thái cũ đã ghép tim sớm không thể học trùng hệ', () => {
+  const S = { he: ['hoa'], tim: ['loi'], heHai: 5 };
+  a.equal(H.themHe(S, 'loi').ok, false); a.deepEqual(H.heDangCo(S), ['hoa', 'loi']);
+});
+test('đúng món bị rơi rời túi, không thể rơi lần nữa', () => {
+  const p = { do: ['ao', 'quan', 'giay'], thuong: 100 };
+  a.equal(H.haKePhan(p, false, () => .5).roi, 'quan'); a.deepEqual(p.do, ['ao', 'giay']);
+  a.equal(H.haKePhan(p, false, () => .5).roi, 'giay');
+  a.equal(H.haKePhan(p, false, () => .5).roi, 'ao');
+  a.equal(H.haKePhan(p, false, () => .5).roi, null); a.deepEqual(p.do, []);
 });
 test('hạ một kẻ phản làng rồi thì tiền thưởng của hắn về không, để không rủ nhau hạ đi hạ lại', () => {
   const p = { do: ['ao'], thuong: 1000 }; a.ok(H.haKePhan(p, false, () => 0).tien > 0); a.equal(H.haKePhan(p, false, () => 0).tien, 0);

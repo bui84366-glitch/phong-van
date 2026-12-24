@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.6
+# Kiểm tra bàn giao · 0.40.7
+
+## 0.40.7 · 25/12/2026
+
+Node 24.22.3, 60/60 ca của hang, quai và thuat đạt. Kiểm thêm 43 trùm × 5 khu × 2 hạt giống trong 366 ngày. Không thấy chồng lịch, trùm đêm chỉ kiểm giới hạn dưới của thời gian nghỉ khi qua ban ngày. Chromium 156, lọc rỗng rồi phát một tiếng và dừng, số âm đang hoạt động từ 1 về 0, phần tử âm thanh đã tạm dừng và bỏ dấu đang phát. Chưa đo chất lượng âm thanh.
 
 ## 0.40.6 · 25/12/2026
 

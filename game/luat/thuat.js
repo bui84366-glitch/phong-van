@@ -166,13 +166,14 @@
   const thuTu = id => M.CHANG.findIndex(c => c.id === id), dauChang = i => i <= 0 ? 0 : M.CHANG[i - 1].sm;
   // Cấp c của một thuật: cần bao nhiêu sức mạnh, tốn bao nhiêu tiềm năng, mạnh hơn cấp một bao nhiêu lần.
   function cap(id, c) {
-    const t = THUAT[id]; if (!t || c < 1 || c > CAP) return null;
+    if (!Object.hasOwn(THUAT, id) || !Number.isInteger(c) || c < 1 || c > CAP) return null;
+    const t = THUAT[id];
     const i = Math.min(M.CHANG.length - 1, thuTu(t.mo) + Math.floor((c - 1) * 1.5)), G = M.CHANG[i].sm - (dauChang(i) || M.DAU);
     return { sm: dauChang(i), tn: Math.round(G * .035 * (1 + .1 * c)), suc: Math.round((1 + .15 * (c - 1)) * 100) / 100, hoi: Math.round(t.hoi * (1 - .03 * (c - 1)) * 10) / 10 };
   }
   function hocDuoc(S, id) {
     const t = THUAT[id], can = cap(id, 1);
-    if (!t) return { ok: false, vi: 'Không có thuật này' };
+    if (!can) return { ok: false, vi: 'Không có thuật này' };
     if (t.toc && t.toc !== S.toc) return { ok: false, vi: 'Chỉ gia tộc ' + L.TOC[t.toc].ten + ' học được' };
     if (t.he && !(S.he || []).includes(t.he)) return { ok: false, vi: 'Cần có hệ ' + HE[t.he].ten };
     if (S.sm < can.sm) return { ok: false, vi: 'Cần ' + M.so(can.sm) + ' sức mạnh' };
@@ -180,7 +181,7 @@
   }
   const O_THUAT = 5;
   function doiO(S, o, id) {
-    if (S.dangDanh || o < 0 || o >= O_THUAT || !(S.thuat && S.thuat[id])) return false;
+    if (S.dangDanh || !Number.isInteger(o) || o < 0 || o >= O_THUAT || !cap(id, S.thuat?.[id])) return false;
     const cu = S.o.indexOf(id); if (cu >= 0) S.o[cu] = null;
     S.o[o] = id; return true;
   }

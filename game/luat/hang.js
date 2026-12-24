@@ -70,11 +70,15 @@
   const congSuc = ds => ds.reduce((t, b) => t + b.gio, 0), HE = ['hoa', 'phong', 'loi', 'tho', 'thuy'];
   function heBuoc(S) { if (S.sm < smCua('P13')) return sai('Cần ' + M.so(smCua('P13')) + ' sức mạnh'); if ((S.heHai || 0) >= 5) return sai('Đã xong năm bước'); S.heHai = (S.heHai || 0) + 1; return { ok: true, xong: S.heHai === 5 }; }
   function themHe(S, he) {
-    if (!HE.includes(he)) return sai('Không có hệ này'); if (S.he.includes(he)) return sai('Bạn đã có hệ này');
+    if (!HE.includes(he)) return sai('Không có hệ này'); if (heDangCo(S).includes(he)) return sai('Bạn đã có hệ này');
     if (S.he.length >= 2) return sai('Muốn thêm hệ nữa phải có trái tim của Kẻ nhiều tim'); if ((S.heHai || 0) < 5) return sai('Chưa xong năm bước luyện hệ thứ hai');
     S.he.push(he); return { ok: true };
   }
-  function gheoTim(S, he) { const co = heDangCo(S); if (!HE.includes(he) || co.includes(he)) return sai('Trái tim này không hợp'); S.tim = [...(S.tim || []), he]; return { ok: true }; }
+  function gheoTim(S, he) {
+    if (S.he.length < 2) return sai('Cần học hệ thứ hai trước khi ghép tim');
+    if (!HE.includes(he) || heDangCo(S).includes(he)) return sai('Trái tim này không hợp');
+    S.tim = [...(S.tim || []), he]; return { ok: true };
+  }
   const heDangCo = S => [...S.he, ...(S.tim || [])], gucMatTim = S => { S.tim = []; };
 
   // Cứu người chết trong phim. tu: chặng bắt đầu thấy dấu hiệu. chang: hết chặng này mà chưa xong thì mất.
@@ -120,7 +124,11 @@
   }
 
   // Bị hạ khi đang phản làng: rơi một món, tiền thưởng trao xong thì về không.
-  function haKePhan(p, laAmBo, rnd) { const roi = p.do.length ? p.do[Math.floor(rnd() * p.do.length)] : null, tien = Math.round(p.thuong * (laAmBo ? 1.5 : 1)); p.thuong = 0; return { roi, tien }; }
+  function haKePhan(p, laAmBo, rnd) {
+    const roi = p.do.length ? p.do.splice(Math.floor(rnd() * p.do.length), 1)[0] : null;
+    const tien = Math.round(p.thuong * (laAmBo ? 1.5 : 1)); p.thuong = 0;
+    return { roi, tien };
+  }
   // Bầu trưởng làng. phieu: người bầu -> tên ứng viên. Bằng phiếu thì người ứng cử trước thắng.
   function bau(ung, phieu) {
     const du = ung.filter(u => u.hang === 'thuong-nhan' && u.mua < 2), dem = t => Object.values(phieu).filter(x => x === t).length;

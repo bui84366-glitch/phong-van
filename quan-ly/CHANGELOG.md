@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.7 · 25/12/2026
+
+Sửa hang.js, quai.js, thuat.js và ba tệp kiểm tương ứng. Sửa nút dừng trong [phòng nghe](../tai-nguyen/am-thanh/index.html). Không thay bản chơi đơn.
+
 ## 0.40.6 · 25/12/2026
 
 Sửa hướng dẫn kiểm bộ luật trên Node 24 và thêm [ca kiểm buổi đầu](../kiem-thu/test-buoi-dau.py). Không đổi mã bản thử hoặc luật chơi.

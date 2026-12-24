@@ -111,8 +111,23 @@
   const KHU = 5, O_LAI = .75, laDem = gio => { const h = ((gio % 24) + 24) % 24; return h >= 18 || h < 6; };
   // chia: chìa bí mật chỉ máy chủ giữ, để không ai tính trước được giờ boss.
   function lichBoss(id, khu, tuGio, soGio, chia = '') {
-    const b = BOSS[id], r = hat(id + '#' + khu + '#' + Math.floor(tuGio / 24) + chia), ra = []; let g = tuGio + r() * b.nghi[0];
-    while (g < tuGio + soGio) { const noi = b.noi[Math.floor(r() * b.noi.length)]; if (!b.dem || laDem(g)) ra.push({ gio: g, noi }); g += b.nghi[0] + r() * (b.nghi[1] - b.nghi[0]); }
+    const b = BOSS[id], [min, max] = b.nghi, ra = [], den = tuGio + soGio;
+    const theoNgay = ngay => hat(id + '#' + khu + '#' + ngay + chia);
+    for (let ngay = Math.floor(tuGio / 24); ngay * 24 < den; ngay++) {
+      // Cố định lần đầu mỗi ngày để xem từng đoạn vẫn ra cùng một lịch.
+      const r = theoNgay(ngay), mai = (ngay + 1) * 24 + theoNgay(ngay + 1)() * min;
+      let g = ngay * 24 + r() * min;
+      while (g < den) {
+        const noi = b.noi[Math.floor(r() * b.noi.length)];
+        if (g >= tuGio && (!b.dem || laDem(g))) ra.push({ gio: g, noi });
+        const con = mai - g;
+        if (con <= max) break;
+        // Giữ khoảng nghỉ ngẫu nhiên nếu phần còn lại chia được thành các khoảng hợp lệ tới ngày mai.
+        const nghi = min + r() * (max - min);
+        const soKhoangSau = Math.max(Math.ceil(con / max) - 1, Math.floor((con - nghi) / min));
+        g += Math.max(con - soKhoangSau * max, Math.min(nghi, con - soKhoangSau * min));
+      }
+    }
     return ra;
   }
   function dangRa(id, khu, gio, chia) {
@@ -120,6 +135,11 @@
     return [...lichBoss(id, khu, ngay - 24, 24, chia), ...lichBoss(id, khu, ngay, 24, chia)].filter(x => x.gio <= gio && gio - x.gio < O_LAI).pop() || null;
   }
   // Đồ về người đánh cú cuối. Nhiệm vụ truyện tính cho mọi người có góp sức, đông thì mức góp hạ xuống.
-  function chiaThuong(ds, cuoi) { const t = ds.reduce((x, y) => x + y.dau, 0), can = t * Math.min(.03, .5 / ds.length); return { doVe: cuoi, tinhViec: ds.filter(x => x.dau >= can || x.ten === cuoi).map(x => x.ten) }; }
+  function chiaThuong(ds, cuoi) {
+    const t = ds.reduce((x, y) => x + y.dau, 0);
+    if (t <= 0) return { doVe: null, tinhViec: [] };
+    const can = t * Math.min(.03, .5 / ds.length);
+    return { doVe: cuoi, tinhViec: ds.filter(x => x.dau >= can || x.ten === cuoi).map(x => x.ten) };
+  }
   return { LOAI, KIEU, QUAI, MANH, BOSS, KHU, O_LAI, cuaChang, bossCua, sucBoss, quaManh, laDem, lichBoss, dangRa, chiaThuong, hat };
 });

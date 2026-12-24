@@ -1,4 +1,11 @@
-# Lỗi và trở ngại · 0.40.6
+# Lỗi và trở ngại · 0.40.7
+
+## 0.40.7 · 25/12/2026
+
+- **Hệ và trang bị.** Ghép Lôi ngay khi mới biết Hỏa rồi học Lôi có thể lặp hệ. Nay yêu cầu hai hệ đã học, chặn cả hệ có trong tim. Một áo từng rơi hai lần vì chỉ đọc mảng. Nay lấy đúng một món ra.
+- **Ô và cấp thuật.** Gán Phân Thân vào ô 0,5 làm mất thuật sau lưu. Đã kiểm số nguyên và cấp trước khi đụng ô cũ.
+- **Trùm.** Trước đây hai lần trom-cuon khu 3 qua ngày 0 sang 1 chỉ cách nhau 38,49 phút, ngắn hơn cả thời gian đứng đợi 45 phút. Nay lịch từng đoạn khớp lịch chung và giữ khoảng nghỉ. Tổng đóng góp bằng 0 không còn phát thưởng.
+- **ÂM01 đã sửa.** Dừng tất cả gọi trực tiếp hàm dừng ngay cả khi bộ lọc rỗng.
 
 ## 0.40.6 · 25/12/2026
 

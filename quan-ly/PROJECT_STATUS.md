@@ -1,4 +1,8 @@
-# Tiến độ 0.40.6 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.7 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.7 · 25/12/2026
+
+Sửa ba tệp luật và công cụ nghe. Đã xác minh quyền ghi trên main. Chỉ mới kiểm logic ở máy, chưa có máy chủ.
 
 ## 0.40.6 · 25/12/2026
 

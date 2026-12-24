@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.6
+# Tiếp quản Phong Vân · 0.40.7
+
+## 0.40.7 · 25/12/2026
+
+Đã so mốc 3386e80 với GitHub. Dùng [luật hiện hành](../game/luat/) và [quyết định](../game/QUYET-DINH.md). Đợt này đi tới sân thử web riêng, giữ nguyên bản cũ để đối chiếu.
 
 ## 0.40.6 · 25/12/2026
 

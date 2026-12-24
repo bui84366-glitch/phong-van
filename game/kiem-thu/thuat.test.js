@@ -60,3 +60,15 @@ test('mang năm thuật, không đổi được khi đang đánh', () => {
   a.equal(T.O_THUAT, 5); a.equal(T.doiO({ o: ['a'], dangDanh: true }, 0, 'b'), false);
   const S = { o: ['phan-than', null, null, null, null], thuat: { 'phan-than': 1, 'the-than': 2 } }; a.equal(T.doiO(S, 1, 'the-than'), true); a.equal(S.o[1], 'the-than'); a.equal(T.doiO(S, 2, 'the-than'), true); a.equal(S.o[1], null); a.equal(T.doiO(S, 5, 'phan-than'), false); a.equal(T.doiO(S, 0, 'cau-lua'), false);
 });
+test('cấp và ô chỉ nhận số nguyên trong khoảng cho phép, từ chối không làm mất chiêu', () => {
+  const id = 'phan-than', o = [id, null, null, null, null], S = { o: o.slice(), thuat: { [id]: 1 } };
+  for (const n of [undefined, null, NaN, Infinity, -1, .5, '1', 8]) {
+    a.equal(T.cap(id, n), null); a.equal(T.doiO(S, n, id), false);
+    a.equal(T.doiO({ ...S, thuat: { [id]: n } }, 2, id), false);
+  }
+  for (const ten of ['khong-co', 'constructor']) {
+    a.equal(T.cap(ten, 1), null); a.equal(T.hocDuoc(S, ten).ok, false);
+    a.equal(T.doiO({ ...S, thuat: { [ten]: 1 } }, 2, ten), false);
+  }
+  a.deepEqual(S.o, o);
+});

@@ -40,6 +40,23 @@ test('cú cuối lấy hết đồ, ai góp đủ sức cũng được tính nhi
   const k = Q.chiaThuong([{ ten: 'A', dau: 900 }, { ten: 'B', dau: 90 }, { ten: 'C', dau: 10 }], 'B');
   a.equal(k.doVe, 'B'); a.deepEqual(k.tinhViec, ['A', 'B']);
 });
+test('không có đóng góp thì không có đồ hay tiến độ', () => {
+  for (const ds of [[], [{ ten: 'A', dau: 0 }, { ten: 'B', dau: 0 }]])
+    a.deepEqual(Q.chiaThuong(ds, 'A'), { doVe: null, tinhViec: [] });
+});
+test('xem từng đoạn khớp lịch nhiều ngày, trùm nghỉ đủ qua nửa đêm', () => {
+  for (const [id, b] of Object.entries(Q.BOSS)) for (let khu = 1; khu <= Q.KHU; khu++) {
+    const ds = Q.lichBoss(id, khu, 0, 72);
+    a.deepEqual(ds, [...Q.lichBoss(id, khu, 0, 24), ...Q.lichBoss(id, khu, 24, 48)]);
+    a.deepEqual(Q.lichBoss(id, khu, 23.5, 12), ds.filter(x => x.gio >= 23.5 && x.gio < 35.5));
+    for (let i = 1; i < ds.length; i++) {
+      const nghi = ds[i].gio - ds[i - 1].gio;
+      a.ok(nghi >= b.nghi[0] - 1e-9 && (b.dem || nghi <= b.nghi[1] + 1e-9), id + ' ' + nghi);
+    }
+  }
+  const lan = Q.lichBoss('trom-cuon', 3, 24, 24)[0];
+  a.deepEqual(Q.dangRa('trom-cuon', 3, lan.gio), lan);
+});
 
 // Phần thêm sau lần soát lại ngày 25/12/2026.
 const L = require('../luat/lang.js');

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.6
+# Việc tiếp theo · 0.40.7
+
+## 0.40.7 · 25/12/2026
+
+Chiến đấu triển khai 32 ca đang chờ rồi kiểm trong sân thử với mộc nhân, cáo và Hắc Vân. Khi làm kho đồ, cần kiểm thêm hai yêu cầu trùng mã cho cùng một lần hạ.
 
 ## 0.40.6 · 25/12/2026
 

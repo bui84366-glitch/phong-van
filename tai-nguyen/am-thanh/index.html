@@ -153,7 +153,7 @@ function stopSong(){
   $('song').textContent='Nhạc đã tắt.'
 }
 bg.onended=stopSong
-$('stop').onclick=()=>{stopSong();$('pause').click()}
+$('stop').onclick=()=>{stopSong();stop();statusText('Đã dừng tất cả.')}
 for(const [k,n] of Object.entries(music)){
   const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed','false')
   b.onclick=()=>{
