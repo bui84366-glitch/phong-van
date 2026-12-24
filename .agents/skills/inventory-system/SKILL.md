@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần quản lý vật phẩm
 
 ## Vai trò và phạm vi
 
-Quản lý vật phẩm trong túi, trang bị và sử dụng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Quản lý vật phẩm trong túi, trang bị và sử dụng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

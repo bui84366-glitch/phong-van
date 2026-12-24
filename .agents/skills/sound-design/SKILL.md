@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần xây dựng âm thanh m
 
 ## Vai trò và phạm vi
 
-Xây dựng âm thanh môi trường, bước chân, chiến đấu và tín hiệu nhận thưởng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Xây dựng âm thanh môi trường, bước chân, chiến đấu và tín hiệu nhận thưởng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

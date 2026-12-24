@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần điều phối một m�
 
 ## Vai trò và phạm vi
 
-Điều phối một mốc phát triển, chọn vai trò và phân công tệp. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Điều phối một mốc phát triển, chọn vai trò và phân công tệp. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

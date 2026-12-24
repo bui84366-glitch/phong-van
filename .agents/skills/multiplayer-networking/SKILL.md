@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần đồng bộ vị trí,
 
 ## Vai trò và phạm vi
 
-Đồng bộ vị trí, hành động và kết quả giữa nhiều người chơi. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Đồng bộ vị trí, hành động và kết quả giữa nhiều người chơi. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

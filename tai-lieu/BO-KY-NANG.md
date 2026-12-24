@@ -2,11 +2,11 @@
 
 Game Director là vai trò 01 trong nhóm A. Mỗi nhóm có tám hướng dẫn. Mỗi tệp nêu việc cần làm, quy trình, điều kiện đạt, cách kiểm thử và nơi chuyển kết quả. Có thể đọc bằng bất kỳ công cụ nào mở được Markdown. Các tệp này không tự chạy hay tiêu hạn mức khi nằm trong kho.
 
-**Cách dùng** — Chọn một công việc trong [TODO](../TODO.md). Mở hướng dẫn 01 và các số liên quan. Chỉ định một người sửa từng tệp, người còn lại đọc và phản biện. Chuyển cho 30 kiểm tra, sau đó 32 cập nhật sáu tệp cùng nhánh. Những mục chưa được duyệt dừng ở phân tích.
+**Cách dùng** — Chọn một công việc trong [TODO](../quan-ly/TODO.md). Mở hướng dẫn 01 và các số liên quan. Chỉ định một người sửa từng tệp, người còn lại đọc và phản biện. Chuyển cho 30 kiểm tra, sau đó 32 cập nhật sáu tệp cùng nhánh. Những mục chưa được duyệt dừng ở phân tích.
 
 ## Sáu chặng sản xuất
 
-Giữ 24 bước trong [tiến độ](../PROJECT_STATUS.md) làm quy trình kiểm soát. Bảng dưới quy định sử dụng kỹ năng theo sản phẩm cần tạo. Bước 13 về Git được áp dụng xuyên suốt ngay từ bây giờ. Kiểm thử diễn ra sau mỗi thay đổi. Cột vai trò là danh sách để chọn theo việc, tránh mở toàn bộ một lượt.
+Giữ 24 bước trong [tiến độ](../quan-ly/PROJECT_STATUS.md) làm quy trình kiểm soát. Bảng dưới quy định sử dụng kỹ năng theo sản phẩm cần tạo. Bước 13 về Git được áp dụng xuyên suốt ngay từ bây giờ. Kiểm thử diễn ra sau mỗi thay đổi. Cột vai trò là danh sách để chọn theo việc, tránh mở toàn bộ một lượt.
 
 | Chặng | Bước liên quan | Vai trò có thể dùng ngoài 01, 30, 32 | Kết quả cần có để đánh giá |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Giữ 24 bước trong [tiến độ](../PROJECT_STATUS.md) làm quy trình ki�
 
 **Rủi ro cần xử lý sớm** — Nếu tới chặng 5 mới nghĩ về đồng bộ, có thể phải làm lại chiến đấu và lưu trữ. Đề xuất ngay chặng 1 mô tả máy chủ được quyết định điều gì. Sau khi duyệt kế hoạch, thử hai phiên cùng vào một khu trước khi nhân rộng nội dung. Mục kiểm tra nhỏ này cần được duyệt trong kế hoạch.
 
-Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thiếu. Các kết quả bản cũ dẫn từ [kiểm thử](../TEST_REPORT.md), [đối chiếu](DOI-CHIEU.md) và [bàn giao](../HANDOFF.md). Chưa triển khai 32 dịch vụ hay chạy 32 tác nhân.
+Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thiếu. Các kết quả bản cũ dẫn từ [kiểm thử](../quan-ly/TEST_REPORT.md), [đối chiếu](DOI-CHIEU.md) và [bàn giao](../quan-ly/HANDOFF.md). Chưa triển khai 32 dịch vụ hay chạy 32 tác nhân.
 
 ## A · Thiết kế và quản lý
 

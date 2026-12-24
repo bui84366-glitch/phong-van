@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần quy định tổ đội
 
 ## Vai trò và phạm vi
 
-Quy định tổ đội, lời mời và phạm vi tương tác trong thế giới chung. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Quy định tổ đội, lời mời và phạm vi tương tác trong thế giới chung. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

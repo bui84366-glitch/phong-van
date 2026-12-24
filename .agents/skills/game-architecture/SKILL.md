@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần xác định phần vi�
 
 ## Vai trò và phạm vi
 
-Xác định phần việc của máy người chơi, máy chủ, nơi lưu và giao diện giữa chúng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Xác định phần việc của máy người chơi, máy chủ, nơi lưu và giao diện giữa chúng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

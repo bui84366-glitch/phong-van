@@ -23,7 +23,7 @@ Cột bản cũ dựa trên danh sách `specials` trong [data.js](../ban-thu/dat
 | [Road to Ninja](https://www.viz.com/anime/movie/naruto-shippuden-movie-video/video-unit/243) · [28/07/2012](https://myanimelist.net/anime/13667/Naruto__Shippuuden_Movie_6_-_Road_to_Ninja) | VIZ nhấn mạnh nỗi cô đơn và gia đình. Tóm tắt MAL mô tả thế giới thay thế, nơi hoàn cảnh của hai nhân vật khác đi. | **Làng trong gương** tắt người đồng hành và thú, cho đối thủ áp sát từ hai phía. | Để cả tổ nhận ra dấu hiệu sai khác trong một ảo cảnh. Không thay dữ liệu gia tộc hoặc thiên hướng thật. |
 | [The Last](https://www.viz.com/anime/movie/naruto-shippuden-movie-video/video-unit/244) · [06/12/2014](https://myanimelist.net/anime/16870/The_Last__Naruto_the_Movie) | Mặt trăng tiến gần Trái Đất. Tóm tắt MAL bổ sung nhiệm vụ cứu người trong lúc đối phó hiểm họa. | **Lời hẹn dưới trăng** có Rin yểm trợ và giới hạn 50 giây. | Hiển thị một hạn chót chung cho cả tổ, cho phép một người mở đường trong lúc hai người cứu người. Khi vào lại, thời gian còn lại phải khớp. |
 
-**Hai điểm cần giữ khi dùng tư liệu.** Chuyện hồi tưởng hoặc thế giới thay thế không xác định lịch sử chính của làng trong game. Quy mô đội cứu hộ ở một phim cũng không thay đổi [quyết định 05 và 06](../YEU-CAU.md) về ba Hạ nhẫn, một thầy và các làng được phép tham gia.
+**Hai điểm cần giữ khi dùng tư liệu.** Chuyện hồi tưởng hoặc thế giới thay thế không xác định lịch sử chính của làng trong game. Quy mô đội cứu hộ ở một phim cũng không thay đổi [quyết định 05 và 06](YEU-CAU.md) về ba Hạ nhẫn, một thầy và các làng được phép tham gia.
 
 ## Phim ngắn, OVA và tập đặc biệt
 

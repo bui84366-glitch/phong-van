@@ -29,8 +29,11 @@ def read(path):
 
 
 def check_files():
-    for name in "AGENTS README YEU-CAU PROJECT_STATUS TODO BUGS CHANGELOG TEST_REPORT HANDOFF".split():
+    for name in "AGENTS README".split():
         required(ROOT / (name + ".md"))
+    required(DOCS / "YEU-CAU.md")
+    for name in "PROJECT_STATUS TODO BUGS CHANGELOG TEST_REPORT HANDOFF".split():
+        required(ROOT / "quan-ly" / (name + ".md"))
     game = ROOT / "ban-thu"
     for name in "index.html game.css audio.js data.js enemies.js game.js icons.js tick.js ui.js world.js".split():
         required(game / name)
@@ -134,7 +137,7 @@ def check_inventory(update):
         require((ROOT / ".git").exists(), "Chỉ lập danh mục trong kho đã rà soát")
         files = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
         names = [n for n in files if n and n != manifest.relative_to(ROOT).as_posix()]
-        require("HANDOFF.md" in names and all("\n" not in n and "\r" not in n for n in names),
+        require("quan-ly/HANDOFF.md" in names and all("\n" not in n and "\r" not in n for n in names),
                 "Kiểm tra lại danh sách tệp Git")
         subprocess.run(["git", "diff", "--exit-code", "--quiet", "--", ".", ":(exclude)kiem-thu/danh-muc.sha256"],
                        cwd=ROOT, check=True)
@@ -149,7 +152,7 @@ def check_inventory(update):
         require(name not in seen and PurePosixPath(name).as_posix() == name, f"Sai tên {name}")
         require(digest(name) == expected, f"Nội dung thay đổi {name}")
         seen.add(name)
-    require("HANDOFF.md" in seen and "tai-lieu/NHAT-KY-CAU-HOI.md" in seen, "Danh mục không đủ")
+    require("quan-ly/HANDOFF.md" in seen and "tai-lieu/NHAT-KY-CAU-HOI.md" in seen, "Danh mục không đủ")
     if (ROOT / ".git").exists():
         tracked = set(subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0"))
         tracked.discard("")

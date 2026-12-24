@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần bố trí đường nga
 
 ## Vai trò và phạm vi
 
-Bố trí đường ngang, công trình, cây và lớp cảnh theo ô. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Bố trí đường ngang, công trình, cây và lớp cảnh theo ô. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

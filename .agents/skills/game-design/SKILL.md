@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần chuyển ý tưởng đ
 
 ## Vai trò và phạm vi
 
-Chuyển ý tưởng đã duyệt thành luật chơi có thể nghiệm thu. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Chuyển ý tưởng đã duyệt thành luật chơi có thể nghiệm thu. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

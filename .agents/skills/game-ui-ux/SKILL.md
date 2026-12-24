@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần thiết kế màn hình
 
 ## Vai trò và phạm vi
 
-Thiết kế màn hình, thanh trạng thái, điều khiển và luồng thao tác. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Thiết kế màn hình, thanh trạng thái, điều khiển và luồng thao tác. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

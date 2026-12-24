@@ -39,7 +39,7 @@ Dùng hồ sơ trình duyệt thử riêng, tránh thay đổi tiến độ đan
 
 ## Ghi nhận kết quả
 
-Mỗi mục của [bản ghi](ket-qua-0.12.json) đối chiếu với [khuôn dữ liệu](game-test-record.schema.json). Sáu trường gồm mã ca, phiên bản, phạm vi, kết quả, bằng chứng và giới hạn. Dùng pass cho đạt, fail cho không đạt, blocked cho bị chặn, not_run cho chưa chạy. Báo cáo đọc bằng tiếng Việt ở [TEST_REPORT](../TEST_REPORT.md). Khuôn chỉ kiểm tra cấu trúc, không chứng minh ca đã chạy.
+Mỗi mục của [bản ghi](ket-qua-0.12.json) đối chiếu với [khuôn dữ liệu](game-test-record.schema.json). Sáu trường gồm mã ca, phiên bản, phạm vi, kết quả, bằng chứng và giới hạn. Dùng pass cho đạt, fail cho không đạt, blocked cho bị chặn, not_run cho chưa chạy. Báo cáo đọc bằng tiếng Việt ở [TEST_REPORT](../quan-ly/TEST_REPORT.md). Khuôn chỉ kiểm tra cấu trúc, không chứng minh ca đã chạy.
 
 ## Kiểm tra gói bàn giao ngoại tuyến
 

@@ -1,6 +1,6 @@
 # Trao đổi ngày 24/12/2026 · Giai đoạn 01
 
-> Lịch sử nhận đề bài. Đọc [chỉ dẫn hiện hành](../HANDOFF.md) trước khi áp dụng. Các lệnh tạm dừng trong lịch sử có thể đã được thay thế.
+> Lịch sử nhận đề bài. Đọc [chỉ dẫn hiện hành](../quan-ly/HANDOFF.md) trước khi áp dụng. Các lệnh tạm dừng trong lịch sử có thể đã được thay thế.
 
 ## Chủ dự án
 
@@ -200,7 +200,7 @@ Kiểm tra lại yêu cầu này có gì không hợp lý không cần bổ sung
 
 ## Phản hồi và quyết định
 
-[Đối chiếu hồ sơ giai đoạn 01](README.md) và [báo cáo kiểm thử](../TEST_REPORT.md) lưu kết quả. [Nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) lưu câu hỏi. Các dòng trên là lời chủ dự án trong phiên này. Lịch sử trước đó chỉ có phần đã lưu trong Git và các bản tổng hợp. Không tự điền các đoạn thiếu. Khi nhận trả lời, nối thêm vào nhật ký cùng ngày và phạm vi được duyệt.
+[Đối chiếu hồ sơ giai đoạn 01](README.md) và [báo cáo kiểm thử](../quan-ly/TEST_REPORT.md) lưu kết quả. [Nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) lưu câu hỏi. Các dòng trên là lời chủ dự án trong phiên này. Lịch sử trước đó chỉ có phần đã lưu trong Git và các bản tổng hợp. Không tự điền các đoạn thiếu. Khi nhận trả lời, nối thêm vào nhật ký cùng ngày và phạm vi được duyệt.
 
 ## Chủ dự án bổ sung trong cùng phiên
 
@@ -277,7 +277,7 @@ Các cập nhật trước khi chốt phạm vi dưới đây là lịch sử. K
 
 > Đọc lain tất cả yêu cầu trong đoạn chat này xem phần nào thiếu làm tiếp
 
-Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè kết quả lịch sử ở trên. Xem [báo cáo mới](../PROJECT_STATUS.md).
+Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè kết quả lịch sử ở trên. Xem [báo cáo mới](../quan-ly/PROJECT_STATUS.md).
 
 ### Phản hồi tiến độ trong lượt rà soát
 

@@ -13,7 +13,7 @@
 
 **Trình tự đã sửa** · Nhập học → rèn cá nhân và phối hợp trong lớp → dự thi → được công nhận tốt nghiệp, nhận băng trán và trở thành Hạ nhẫn → xếp tổ → thầy kiểm tra phối hợp → nhận việc phù hợp. Học biến đổi tính chất và thử giấy ở giai đoạn rèn luyện về sau. Thi Trung nhẫn là một mốc riêng.
 
-[Hồ sơ yêu cầu](../YEU-CAU.md) và [10 tình huống kiểm tra](LUONG-CHOI.md) đã áp dụng các điều chỉnh sau. Giữ [nguyên văn và nguồn gốc các quyết định](NHAT-KY-CAU-HOI.md). Mỗi dòng ghi rõ giới hạn của dẫn chứng.
+[Hồ sơ yêu cầu](YEU-CAU.md) và [10 tình huống kiểm tra](LUONG-CHOI.md) đã áp dụng các điều chỉnh sau. Giữ [nguyên văn và nguồn gốc các quyết định](NHAT-KY-CAU-HOI.md). Mỗi dòng ghi rõ giới hạn của dẫn chứng.
 
 | Câu | Chi tiết có thể kiểm lại | Cách xử lý trong thiết kế |
 |---|---|---|

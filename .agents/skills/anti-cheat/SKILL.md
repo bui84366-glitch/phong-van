@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần bảo vệ tính nhất
 
 ## Vai trò và phạm vi
 
-Bảo vệ tính nhất quán của trạng thái bằng kiểm tra phía máy chủ. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Bảo vệ tính nhất quán của trạng thái bằng kiểm tra phía máy chủ. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

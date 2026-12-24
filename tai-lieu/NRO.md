@@ -1,6 +1,6 @@
 # Ngọc Rồng Online · Cách đưa thế giới truyện vào trò chơi
 
-**Ngày tra cứu 23/12/2026.** Tài liệu nghiên cứu phục vụ [yêu cầu Phong Vân](../YEU-CAU.md). Đã đọc giới thiệu, xem ảnh giao diện và đối chiếu thông báo của nhà phát hành. Chưa đăng nhập chơi hoặc đo máy chủ.
+**Ngày tra cứu 23/12/2026.** Tài liệu nghiên cứu phục vụ [yêu cầu Phong Vân](YEU-CAU.md). Đã đọc giới thiệu, xem ảnh giao diện và đối chiếu thông báo của nhà phát hành. Chưa đăng nhập chơi hoặc đo máy chủ.
 
 **Điểm đáng học nhất** là cách biến một chi tiết quen thuộc của truyện thành việc người chơi tự làm. Chẳng hạn, người chơi đi tìm ngọc để thực hiện điều ước. Sự kiện tháng 12 còn ghi rõ việc thu thập bảy viên ngọc băng để triệu hồi rồng. Với Phong Vân, một ví dụ tương ứng đã được duyệt là tự truyền chakra vào giấy, quan sát giấy biến đổi rồi mới biết thiên hướng. Chính thao tác đó giúp người chơi hiểu luật của thế giới.
 

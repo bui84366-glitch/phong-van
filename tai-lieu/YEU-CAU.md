@@ -1,6 +1,6 @@
 # Phong Vân · Yêu cầu sản phẩm
 
-**Giai đoạn 01 · Đang làm rõ phạm vi.** Tên phát hành chưa chốt. [Nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) giữ lời đáp và đính chính. [Bảng đối chiếu](tai-lieu/DOI-CHIEU.md) giải thích căn cứ. Ưu tiên bối cảnh học viên và tổ mới tốt nghiệp cho hành trình đầu tiên.
+**Giai đoạn 01 · Đang làm rõ phạm vi.** Tên phát hành chưa chốt. [Nhật ký](NHAT-KY-CAU-HOI.md) giữ lời đáp và đính chính. [Bảng đối chiếu](DOI-CHIEU.md) giải thích căn cứ. Ưu tiên bối cảnh học viên và tổ mới tốt nghiệp cho hành trình đầu tiên.
 
 ## 1. Ý tưởng của chủ dự án
 
@@ -29,7 +29,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 
 ### Cách duyệt ý tưởng
 
-Thực hiện [quy trình ghi nhật ký câu hỏi](tai-lieu/NHAT-KY-CAU-HOI.md). Tất cả câu hỏi và phần làm tiếp đều bám phạm vi đã chốt. Xem [căn cứ và chỗ còn khác phim](tai-lieu/DOI-CHIEU.md) trước khi đặt câu hỏi. Mỗi lần AI đề xuất một quyết định về nội dung, lối chơi, hình ảnh hoặc âm thanh, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
+Thực hiện [quy trình ghi nhật ký câu hỏi](NHAT-KY-CAU-HOI.md). Tất cả câu hỏi và phần làm tiếp đều bám phạm vi đã chốt. Xem [căn cứ và chỗ còn khác phim](DOI-CHIEU.md) trước khi đặt câu hỏi. Mỗi lần AI đề xuất một quyết định về nội dung, lối chơi, hình ảnh hoặc âm thanh, AI cần giải thích ngắn gọn trải nghiệm của người chơi, điểm được và điểm đánh đổi. Chủ dự án có thể duyệt, yêu cầu sửa hoặc bỏ đề xuất. Ghi quyết định vào hồ sơ trước khi đưa ý tưởng vào kế hoạch. Nếu chưa có câu trả lời, giữ trạng thái chờ duyệt.
 
 Ví dụ minh họa cho ý tưởng 01 là khi giấy thử chakra tách đôi, người chơi nhìn thấy đường cắt, nghe một tiếng gió ngắn rồi đọc được kết quả Phong. Cách dàn dựng này còn chờ duyệt. Ưu tiên nhân vật, hình ảnh và âm thanh sáng tác riêng. Nếu cần dùng nhân vật cụ thể, cảnh quay hoặc bản thu từ phim, chủ dự án cung cấp tư liệu tương ứng để xem xét chuyển thể và kiểm tra quyền sử dụng trước khi phát hành.
 
@@ -93,15 +93,15 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 
 Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trước tốt nghiệp. Trong [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382), giáo viên chuẩn bị bài thực địa, một người đã tốt nghiệp dẫn nhóm học viên. Người giao bài và người dẫn nhóm có thể khác nhau. Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi được công nhận tốt nghiệp, ba Hạ nhẫn được xếp thành tổ với một thầy Thượng nhẫn theo 5B.
 
-Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách bắt đầu bài chung hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
+Xem [căn cứ và tình huống kiểm tra](LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách bắt đầu bài chung hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
 
 ### 10 · Tự luyện trong lúc chờ · Đã duyệt ngày 24/12/2026
 
-Học viên chưa có bạn cùng tập được phép tự luyện trong lúc chờ. Phân biệt việc một người rèn thao tác với việc đã chứng minh khả năng phối hợp cùng bạn. Quyết định này không chốt cách ghép nhóm, khi nào chuyển bài, kinh nghiệm, phần thưởng hay cách tính hoàn thành. Không tự thêm đồng đội AI vào lớp. [Lời đáp](tai-lieu/NHAT-KY-CAU-HOI.md).
+Học viên chưa có bạn cùng tập được phép tự luyện trong lúc chờ. Phân biệt việc một người rèn thao tác với việc đã chứng minh khả năng phối hợp cùng bạn. Quyết định này không chốt cách ghép nhóm, khi nào chuyển bài, kinh nghiệm, phần thưởng hay cách tính hoàn thành. Không tự thêm đồng đội AI vào lớp. [Lời đáp](NHAT-KY-CAU-HOI.md).
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
-Dùng [bảng nhận diện](input/anh-mau/README.md) để đối chiếu mẫu chủ dự án. Khi cần minh họa, dùng [bốn ảnh dựng và giới hạn sử dụng](tai-lieu/anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
+Dùng [bảng nhận diện](../input/anh-mau/README.md) để đối chiếu mẫu chủ dự án. Khi cần minh họa, dùng [bốn ảnh dựng và giới hạn sử dụng](anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
 
 ## 4. Vấn đề cần giải quyết trước khi lập trình
 
@@ -113,13 +113,13 @@ Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhi�
 
 Một người mới vào đúng làng khi chưa có bạn cùng trình độ. Mục tiêu hơn 1.000 người tính trên cả thế giới, trong khi một bài học chỉ có thể tập hợp những người đủ điều kiện tại cùng thời điểm. Vì vậy, ngay cả khi thế giới đông người, vẫn có thể có một học viên đứng chờ. Đây là rủi ro cần kiểm chứng, chưa có số đo về thời gian đợi hay tỉ lệ bỏ cuộc.
 
-[Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) mô tả bài tập sinh tồn có người hướng dẫn. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) cho thấy một người tự luyện trong rừng. [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) phân biệt tốt nghiệp và gia nhập tổ. Ba tình huống này không quy định cách xếp hàng online. [NRO](tai-lieu/NRO.md) cho thấy giá trị của việc người chơi tự điều khiển nhân vật và nhận biết mục tiêu, chưa xác nhận luật chờ bạn tương tự.
+[Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) mô tả bài tập sinh tồn có người hướng dẫn. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) cho thấy một người tự luyện trong rừng. [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) phân biệt tốt nghiệp và gia nhập tổ. Ba tình huống này không quy định cách xếp hàng online. [NRO](NRO.md) cho thấy giá trị của việc người chơi tự điều khiển nhân vật và nhận biết mục tiêu, chưa xác nhận luật chờ bạn tương tự.
 
-[Quyết định 10](tai-lieu/NHAT-KY-CAU-HOI.md) giải quyết tình huống người tới sớm. [Ca Q10](tai-lieu/LUONG-CHOI.md) phân biệt việc tự luyện, chuyển bài và rớt mạng. Chưa có số đo về phản ứng khi bị ngắt lượt.
+[Quyết định 10](NHAT-KY-CAU-HOI.md) giải quyết tình huống người tới sớm. [Ca Q10](LUONG-CHOI.md) phân biệt việc tự luyện, chuyển bài và rớt mạng. Chưa có số đo về phản ứng khi bị ngắt lượt.
 
 **Cách kiểm khi được phép làm bản mẫu** dùng ba tình huống với dữ liệu mẫu. Một người đến trước, bạn đến trong lúc đang luyện, rồi một người mất kết nối. Quan sát người chơi có biết việc nào làm được ngay, khi nào có thể phối hợp và phần nào đã được ghi nhận. Ghi thời gian chờ thực tế và dấu hiệu nhầm bài. Chưa chạy thử hay chốt ngưỡng đạt.
 
-[Bảng hình](input/anh-mau/README.md) cho thấy tư thế kết ấn và mộc nhân phù hợp để minh họa việc tự luyện. Chưa có căn cứ từ ảnh để gán cho mộc nhân khả năng thay thế đồng đội hay dùng cổng đỏ làm lối ghép nhóm.
+[Bảng hình](../input/anh-mau/README.md) cho thấy tư thế kết ấn và mộc nhân phù hợp để minh họa việc tự luyện. Chưa có căn cứ từ ảnh để gán cho mộc nhân khả năng thay thế đồng đội hay dùng cổng đỏ làm lối ghép nhóm.
 
 ### Những nhóm tính năng cần khảo sát cho thế giới ninja online
 
@@ -136,16 +136,16 @@ Một người mới vào đúng làng khi chưa có bạn cùng trình độ. M
 
 ### Phạm vi nghiên cứu và giới hạn
 
-[Tư liệu về làng và gia tộc](tai-lieu/LANG-VA-GIA-TOC.md) ghi nguồn, ví dụ trong phim và cách áp dụng quyết định 2A và 3C. Các tên trong bảng chỉ dùng để đối chiếu.
+[Tư liệu về làng và gia tộc](LANG-VA-GIA-TOC.md) ghi nguồn, ví dụ trong phim và cách áp dụng quyết định 2A và 3C. Các tên trong bảng chỉ dùng để đối chiếu.
 
-[Đối chiếu hiện hành](tai-lieu/DOI-CHIEU.md) liên kết [38 phần truyện và 720 tập](tai-lieu/NGHIEN-CUU-TV.md), [10 phim điện ảnh và tư liệu bổ trợ](tai-lieu/PHIM-VA-NGOAI-TRUYEN.md) và [nghiên cứu NRO](tai-lieu/NRO.md). Đây là công việc tra cứu, chưa xem toàn bộ phim hoặc chơi thử trực tiếp NRO. Chưa xác minh giấy phép chuyển thể. Đổi tên hay vẽ lại bằng pixel chưa đủ để xác nhận quyền sử dụng. Ưu tiên nội dung gốc và tài nguyên phù hợp được cung cấp.
+[Đối chiếu hiện hành](DOI-CHIEU.md) liên kết [38 phần truyện và 720 tập](NGHIEN-CUU-TV.md), [10 phim điện ảnh và tư liệu bổ trợ](PHIM-VA-NGOAI-TRUYEN.md) và [nghiên cứu NRO](NRO.md). Đây là công việc tra cứu, chưa xem toàn bộ phim hoặc chơi thử trực tiếp NRO. Chưa xác minh giấy phép chuyển thể. Đổi tên hay vẽ lại bằng pixel chưa đủ để xác nhận quyền sử dụng. Ưu tiên nội dung gốc và tài nguyên phù hợp được cung cấp.
 
 ## 5. Những quyết định còn mở
 
 Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Không yêu cầu chủ dự án tự viết đặc tả kỹ thuật.
 
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
-2. **Mật độ trong một khu.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](tai-lieu/LUONG-CHOI.md).
+2. **Mật độ trong một khu.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](LUONG-CHOI.md).
 3. **Nhiệm vụ đầu tiên.** Nhiệm vụ nội bộ và liên làng nào sẽ có mặt trong bản chơi thử?
 4. **Bài tập chung tại học viện.** Học viên được tự luyện khi chờ. Khi bạn tới thì chuyển sang bài chung thế nào? Chưa chọn cách ghép bạn, cách tính hoàn thành hoặc bài thi cho bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
@@ -154,6 +154,6 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối 
 
 ## 6. Giới hạn sử dụng bản thử
 
-Bản thử cũ chỉ dùng đối chiếu và kiểm thử hồi quy. Loại nhiệm vụ chính 11–12 và ngoại truyện 11 khỏi cơ sở thiết kế theo yêu cầu mới. Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](tai-lieu/LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.
+Bản thử cũ chỉ dùng đối chiếu và kiểm thử hồi quy. Loại nhiệm vụ chính 11–12 và ngoại truyện 11 khỏi cơ sở thiết kế theo yêu cầu mới. Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.
 
-Quy trình và báo cáo được quản lý tại [AGENTS](AGENTS.md), [24 giai đoạn](PROJECT_STATUS.md) và [đề bài gốc](input/TRO-CHUYEN.md).
+Quy trình và báo cáo được quản lý tại [AGENTS](../AGENTS.md), [24 giai đoạn](../quan-ly/PROJECT_STATUS.md) và [đề bài gốc](../input/TRO-CHUYEN.md).

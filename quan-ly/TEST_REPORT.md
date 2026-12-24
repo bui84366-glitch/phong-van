@@ -1,6 +1,6 @@
 # Kiểm tra bàn giao · 0.21
 
-**Mốc đối chiếu** · Nhánh `codex/phoi-hop-game` tại `1316507` và bản ZIP 0.20. Kiểm trên Linux với Git và Python. [Cách kiểm lại](kiem-thu/README.md).
+**Mốc đối chiếu** · Nhánh `codex/phoi-hop-game` tại `1316507` và bản ZIP 0.20. Kiểm trên Linux với Git và Python. [Cách kiểm lại](../kiem-thu/README.md).
 
 | Phép kiểm | Kết quả trước khi đóng gói |
 |---|---|
@@ -16,8 +16,8 @@
 ## 0.20 · Đối chiếu theo yêu cầu sau câu 10
 
 - Tải lại 57848d0, khớp 94 tệp với ZIP 0.19. 401 liên kết, 93 mã kiểm, 25 lượt mô phỏng và tình huống biên đều đạt. Chạy `python3 kiem-thu/test-assets.py` trên bản tải lại, Chromium 156.0.8078.79 xác nhận 32 biểu tượng PNG riêng biệt, 280 lượt vẽ đối thủ và tín hiệu âm thanh khi ẩn, hiện, tải lại. Chưa nghe thử, chưa thử thiết bị thật.
-- Kiểm lại [41 URL](tai-lieu/NGUON-WEB.md), hai ZIP và dữ liệu bằng Python. 34 văn bản khớp bản trích, 2 bảng tập khớp số và loạt với 720 dòng, 101 tên và nhóm khớp bảng nhân vật. Đủ 720 URL khác nhau, 720 ghi chú khác nhau, mọi dòng vẫn ghi chưa xem trọn. Tách ba cặp trùng tựa và kiểm lại bản Nhật 317–318.
-- So mã tập, tiêu đề và URL với JSON. Rà 10 dòng [đối chiếu](tai-lieu/DOI-CHIEU.md) và 10 tình huống trong [luồng chơi](tai-lieu/LUONG-CHOI.md). Đây là kiểm tra tài liệu. Chưa có game online để xác minh 10 hành vi, không có kết quả tải hay chất lượng chơi nhiều người.
+- Kiểm lại [41 URL](../tai-lieu/NGUON-WEB.md), hai ZIP và dữ liệu bằng Python. 34 văn bản khớp bản trích, 2 bảng tập khớp số và loạt với 720 dòng, 101 tên và nhóm khớp bảng nhân vật. Đủ 720 URL khác nhau, 720 ghi chú khác nhau, mọi dòng vẫn ghi chưa xem trọn. Tách ba cặp trùng tựa và kiểm lại bản Nhật 317–318.
+- So mã tập, tiêu đề và URL với JSON. Rà 10 dòng [đối chiếu](../tai-lieu/DOI-CHIEU.md) và 10 tình huống trong [luồng chơi](../tai-lieu/LUONG-CHOI.md). Đây là kiểm tra tài liệu. Chưa có game online để xác minh 10 hành vi, không có kết quả tải hay chất lượng chơi nhiều người.
 
 ## 0.19 · Xác minh bàn giao và phạm vi câu 10
 
@@ -45,15 +45,15 @@ Tải lại c2607c8 từ nhánh riêng. 94 tệp trong Git, bản tải và ZIP 
 - Dùng [danh sách chính thức](https://www.tv-tokyo.co.jp/anime/naruto/episodes/back.js) sửa đường dẫn 01–09. 41 trang TV Tokyo có đủ số 221–720. Kiểm theo số, không coi toàn bộ văn bản tiếng Nhật đã được phân tích. Đã sửa dẫn chứng Onoki sang mã 543 sau kiểm tra độc lập. So danh sách 101 tên với CSV trong ZIP, có 85 dòng dùng tóm tắt chính thức, 7 dòng theo TV Tokyo và 9 dòng cần nguồn chính thức mạnh hơn.
 - Tải lại thông tin GitHub bằng Git và API. Hai nhánh giữ mã cũ. Không thấy bản phát hành, tệp kết quả Actions, issue hay PR. API cấu hình quyền Actions vẫn trả 403. Thư mục đính kèm chỉ có hai ZIP. Không có cách xác minh dữ liệu còn trên máy cũ trong phiên này.
 - Chạy lại kiểm tra bàn giao trước khi sửa, đạt 322 liên kết và 88 mã SHA-256. Đối chiếu 720 mã và nội dung tóm tắt. CSV mới có 720 ghi chú, 18 dòng có thêm liên kết đối chiếu. Số ghi chú không đo số tập đã xem hoặc độ chính xác từng cảnh.
-- Thử lại năm URL bị chặn, bốn lỗi truy cập và một chuyển hướng HTTP vẫn còn. Tra riêng trang con TV Tokyo, OpenAlex, Gomobi, Google Play và trang Kenney trên itch.io. Kho luận án chưa tải được. Một đường dẫn thử Shippuden và các mục TV Tokyo dùng số 1–9 không thêm số 0 trả 404. Xem [mức bằng chứng](tai-lieu/NGUON-WEB.md).
+- Thử lại năm URL bị chặn, bốn lỗi truy cập và một chuyển hướng HTTP vẫn còn. Tra riêng trang con TV Tokyo, OpenAlex, Gomobi, Google Play và trang Kenney trên itch.io. Kho luận án chưa tải được. Một đường dẫn thử Shippuden và các mục TV Tokyo dùng số 1–9 không thêm số 0 trả 404. Xem [mức bằng chứng](../tai-lieu/NGUON-WEB.md).
 - Mốc này chỉ kiểm tra hồ sơ. Không chạy lại sản phẩm hoặc dùng kết quả trước làm bằng chứng đã có MMORPG.
 
 ## 24/12/2026 · Đối chiếu nguồn và bản chơi đơn
 
 - Đã đối chiếu mã 0229fbd từ GitHub. Bản sao sạch và ZIP giải nén đều đạt 316 liên kết nội bộ, 88 mã SHA-256, 32 kỹ năng, 10 mục hỏi. Đính chính sau mốc này chỉ đổi tài liệu và danh mục.
 - Nhận nhánh 2594351. Kiểm tra bàn giao đạt 81 mã SHA-256. Git có hai nhánh, không thấy thẻ. Xét đối tượng tệp trong lịch sử hai nhánh, có bốn PNG đang dùng và bốn bản dựng, chưa thấy sáu ảnh nguyên gốc cần tìm.
-- Hai ZIP khớp từng byte với tệp nhận, kiểm CRC đạt 37 tệp. Hai CSV đủ 220 + 500 theo thứ tự, bảng còn lại 101 tên khác nhau. [Nguồn và giới hạn](tai-lieu/NGUON-WEB.md). Kiểm số tập, tiêu đề, mã trang, mã phần và tóm tắt không trống trên 720 trang. Không suy ra đã xem phim.
-- Node.js 24.22.3 chạy hai bài trong [hướng dẫn](kiem-thu/README.md). 25/25 lượt tới thưởng, đạt kiểm tra tình huống biên gồm tải lại và 11 ô kỹ năng. Git không có khác biệt ban-thu so với 45ad900.
+- Hai ZIP khớp từng byte với tệp nhận, kiểm CRC đạt 37 tệp. Hai CSV đủ 220 + 500 theo thứ tự, bảng còn lại 101 tên khác nhau. [Nguồn và giới hạn](../tai-lieu/NGUON-WEB.md). Kiểm số tập, tiêu đề, mã trang, mã phần và tóm tắt không trống trên 720 trang. Không suy ra đã xem phim.
+- Node.js 24.22.3 chạy hai bài trong [hướng dẫn](../kiem-thu/README.md). 25/25 lượt tới thưởng, đạt kiểm tra tình huống biên gồm tải lại và 11 ô kỹ năng. Git không có khác biệt ban-thu so với 45ad900.
 - Lần đầu chạy test-assets.py bị chặn mở cổng cục bộ. Chạy lại có quyền, Chromium 156.0.8078.79 đạt 32 biểu tượng riêng, 280 lượt vẽ đối thủ với tối thiểu 565 điểm ảnh và kiểm tra tín hiệu âm thanh. Chưa đánh giá nghe nhìn trực tiếp, màn hình điện thoại, UX-01, máy chủ hay tải.
 - Git và web ban đầu gặp lỗi mạng giới hạn. Thử lại với quyền kết nối, xác nhận 7a78c10 ở cả hai đầu. Bản sao Git sạch mốc này đạt 88 mã SHA-256 và 345 liên kết nội bộ. Đã bỏ một dòng trống thừa cuối bản trích xuất sau kiểm tra khác biệt. Chưa có kiểm thử độc lập cho sản phẩm online.
 
@@ -65,12 +65,12 @@ Tải lại c2607c8 từ nhánh riêng. 94 tệp trong Git, bản tải và ZIP 
 
 | Hạng mục | Kiểm tra và giới hạn |
 |---|---|
-| Tư liệu | [Chỉ mục](tai-lieu/tap-phim.json) có 720 tập đúng thứ tự, không trùng URL, thuộc 38 phần. Đối chiếu tiêu đề 48 trang tập ở lượt nghiên cứu truyền hình. Tóm tắt được chọn theo chủ đề. Kiểm tra thêm các nguồn của 10 phim, 9 phim ngắn và tập đặc biệt, cùng 9 nhóm cơ chế NRO. Chưa xem trọn từng tập hoặc thử chơi NRO. |
-| Nguồn không đọc được ngay | Môi trường thiếu bs4. Đổi sang thư viện chuẩn. Hai lượt đọc bổ sung Wikipedia bằng urllib trả 403. Đối chiếu với bản HTML đã đọc được bằng curl của các mùa Naruto 1, 4 và Shippuden 3. Phần giới hạn NRO ghi tại [báo cáo](tai-lieu/NRO.md). |
+| Tư liệu | [Chỉ mục](../tai-lieu/tap-phim.json) có 720 tập đúng thứ tự, không trùng URL, thuộc 38 phần. Đối chiếu tiêu đề 48 trang tập ở lượt nghiên cứu truyền hình. Tóm tắt được chọn theo chủ đề. Kiểm tra thêm các nguồn của 10 phim, 9 phim ngắn và tập đặc biệt, cùng 9 nhóm cơ chế NRO. Chưa xem trọn từng tập hoặc thử chơi NRO. |
+| Nguồn không đọc được ngay | Môi trường thiếu bs4. Đổi sang thư viện chuẩn. Hai lượt đọc bổ sung Wikipedia bằng urllib trả 403. Đối chiếu với bản HTML đã đọc được bằng curl của các mùa Naruto 1, 4 và Shippuden 3. Phần giới hạn NRO ghi tại [báo cáo](../tai-lieu/NRO.md). |
 | Nhật ký và câu 09 | Đọc lịch sử các quyết định 01–06, các mốc `31e3407`, `43fa56a` và phản hồi hiện tại. Tập 158 nói về luyện tập, Shippuden 453 nói về tổ sau tốt nghiệp. Không dùng để suy ra quyền chờ ghép ở câu 10. |
-| Tệp | [Kiểm tra ngoại tuyến](kiem-thu/README.md) đối chiếu 32 hướng dẫn, tài nguyên, đường dẫn, 10 mục nhật ký, hai chỉ mục và SHA-256. Bản sao tạm đã phát hiện 13 mẫu lỗi cấu trúc, gồm thiếu tệp, sai kích thước ảnh, thiếu câu, trùng URL và sai khoảng tập. |
+| Tệp | [Kiểm tra ngoại tuyến](../kiem-thu/README.md) đối chiếu 32 hướng dẫn, tài nguyên, đường dẫn, 10 mục nhật ký, hai chỉ mục và SHA-256. Bản sao tạm đã phát hiện 13 mẫu lỗi cấu trúc, gồm thiếu tệp, sai kích thước ảnh, thiếu câu, trùng URL và sai khoảng tập. |
 | Bản cũ | Node.js 24.22.3. Hai lệnh trong kiem-thu đạt 25/25 lượt đến bảng thưởng và PASS tình huống biên. Đọc `rank()` với `stage` 0–12 xác nhận bước 4 còn Hạ nhẫn, bước 5 lên Trung nhẫn. Chromium 156.0.8078.79 đạt 32 biểu tượng, 280 lượt vẽ và tín hiệu âm thanh. `git diff --exit-code 45ad900 -- ban-thu` trả 0. |
-| Dịch vụ | Đọc được GitHub, nhánh và danh sách 0 quy trình. Một liên kết Figma yêu cầu xác thực lại, đã thử lại thành công trên cả hai. [Kết nối](tai-lieu/KET-NOI.md) ghi đúng phạm vi. Không thử ghi Figma. |
+| Dịch vụ | Đọc được GitHub, nhánh và danh sách 0 quy trình. Một liên kết Figma yêu cầu xác thực lại, đã thử lại thành công trên cả hai. [Kết nối](../tai-lieu/KET-NOI.md) ghi đúng phạm vi. Không thử ghi Figma. |
 
 **Thử ZIP** — Trước khi tạo danh mục, lệnh báo đúng tệp thiếu. Đã tạo danh mục cho 81 tệp, cộng chính danh mục thành 82 tệp. Xuất bản sao thử từ nội dung chuẩn bị commit, giải nén và so từng byte. Thử lần lượt sửa HANDOFF.md, làm thiếu ảnh làng, rút ngắn danh mục, lặp số câu và trùng URL tập. Cả năm lần đều báo lỗi đúng nhóm. Khôi phục xong kiểm tra đạt. Đã rà từ khóa trên tóm tắt của hai loạt, gồm học viện, huyết kế và thăng hạng. Dùng kết quả để tìm tập đối chiếu, không lấy tần suất từ khóa làm luật chơi.
 
@@ -78,13 +78,13 @@ Chưa thử tải, thiết bị di động thật, độ tương phản trên c�
 
 ## 0.14 · Đối chiếu và kiểm tra lại ngày 23/12/2026
 
-Nền kiểm tra là `31e3407` cộng các tệp của mốc này. Bản chơi đơn vẫn khớp `45ad900`. [Hướng dẫn chạy](kiem-thu/README.md).
+Nền kiểm tra là `31e3407` cộng các tệp của mốc này. Bản chơi đơn vẫn khớp `45ad900`. [Hướng dẫn chạy](../kiem-thu/README.md).
 
 | Kiểm sau khi dọn | 92 tệp riêng biệt. 424 liên kết nội bộ, 91 mã SHA-256 và 24 giai đoạn. So với 1316507, giữ nguyên từng byte hai ZIP, hai CSV, tám PNG, mã bản thử, 32 hướng dẫn và bộ kiểm thử. Đối chiếu đủ 11 mục hỏi đáp, các đoạn trích lời chủ dự án và đề bài gốc. |
 | Phạm vi | Cách thử và kết quả |
 |---|---|
 | Ảnh đối chiếu | Giải mã đủ 4 PNG. Cảnh làng 1672 × 941, ba ảnh vuông 1254 × 1254. Đã xem bố cục và đối chiếu với bốn mẫu trong cuộc trò chuyện. Không có tệp gốc để so từng điểm ảnh. |
-| Nghiên cứu | So mã và khoảng tập của 59 phần trong hai bản ngôn ngữ trên cùng trang chính thức. Kiểm tra thứ tự, không trống hay lặp số tập trong từng loạt. Tổng 220 + 500 + 293 = 1.013. Kiểm tra trực tiếp năm trang tóm tắt dẫn ở [câu 09](tai-lieu/LUONG-CHOI.md). Chưa kiểm từng liên kết của toàn bộ mục lục. |
+| Nghiên cứu | So mã và khoảng tập của 59 phần trong hai bản ngôn ngữ trên cùng trang chính thức. Kiểm tra thứ tự, không trống hay lặp số tập trong từng loạt. Tổng 220 + 500 + 293 = 1.013. Kiểm tra trực tiếp năm trang tóm tắt dẫn ở [câu 09](../tai-lieu/LUONG-CHOI.md). Chưa kiểm từng liên kết của toàn bộ mục lục. |
 | Câu 09 | Đối chiếu trên giấy với 04, 05 và 06. Học viên làm bài chung chưa thành Hạ nhẫn. Tổ ba người và thầy chỉ hình thành sau khi đỗ. Các ca thiếu bạn và mất kết nối còn cần luật chơi. |
 | Mô phỏng | Node.js 24.22.3. `node kiem-thu/test-battle.js` đạt 25/25 lượt tới bảng thưởng. `node kiem-thu/test-battle-edges.js` trả PASS. |
 | Tài nguyên bản chơi đơn | Python 3.12.14, Playwright 1.62.0, Chromium 156.0.8078.79, hồ sơ mới 1366 × 768. `python3 kiem-thu/test-assets.py` đạt 32 biểu tượng 32 × 32 khác nhau, 280 lượt vẽ có ít nhất 565 điểm ảnh hiện và tín hiệu Web Audio khi bật. Giả lập ẩn, hiện và tải lại ở cả hai trạng thái âm thanh đều đạt. |
@@ -100,7 +100,7 @@ Chưa đánh giá cảm nhận hình và tiếng trên thiết bị thật. Bài
 | Phạm vi | Cách kiểm tra và kết quả |
 |---|---|
 | Git và hồ sơ | `git fsck --full` đạt. Đủ 68 tệp có nội dung, 32 số và tên hướng dẫn khớp bảng, 209 lượt liên kết Markdown nội bộ dạng liên kết trực tiếp có đích tại thời điểm nhận. Tám mã ca khác nhau, các bản ghi đạt JSON Schema. Không kiểm lại toàn bộ nguồn ngoài. |
-| Dữ liệu và mô phỏng | Node.js 24.22.3. Đọc data.js thấy 5 khu, 12 nhiệm vụ chính, 11 phụ, 7 loại đối thủ. Cả 8 tệp JS qua `node --check`. Chạy [hai lệnh Node](kiem-thu/README.md) theo thứ tự tình huống biên rồi chiến đấu. PASS và 25/25 lượt tới bảng thưởng. |
+| Dữ liệu và mô phỏng | Node.js 24.22.3. Đọc data.js thấy 5 khu, 12 nhiệm vụ chính, 11 phụ, 7 loại đối thủ. Cả 8 tệp JS qua `node --check`. Chạy [hai lệnh Node](../kiem-thu/README.md) theo thứ tự tình huống biên rồi chiến đấu. PASS và 25/25 lượt tới bảng thưởng. |
 | Tài nguyên | Pillow giải mã 4 PNG. FontTools đọc tên và độ đậm, cả hai phông có đủ ký tự trong chuỗi “Nhẫn Giả Phong Vân Học viện Thủy”. [Danh mục](HANDOFF.md). |
 | Web | Playwright và Chromium 156.0.8078.79, hồ sơ mới từng lượt, 1366×768, 390×844 và 844×390. Cả ba tải 4 ảnh và 2 phông, mở và đóng Hành trang và Hồ sơ. Chiều rộng nội dung ban đầu khớp khung. Không ghi nhận lỗi trang, yêu cầu thất bại hay HTTP từ 400 trở lên. |
 | Biểu tượng và đối thủ | Ở 1366×768, gọi pixelIcon với toàn bộ 32 tên trong bảng sprites của icons.js. Giải mã được 32 ảnh khác nhau 32×32. Bài cũ chỉ báo 27 ảnh, không có mã gốc để so cách chọn. Dùng drawEnemy vẽ 7 loại × 5 trạng thái × 8 thời điểm trên canvas 200×200, chiều cao 55. Cả 280 lượt có ít nhất 565 điểm ảnh với alpha khác 0. Không yêu cầu các khung phải khác nhau. |
@@ -109,18 +109,18 @@ Chưa đánh giá cảm nhận hình và tiếng trên thiết bị thật. Bài
 
 Các kiểm tra bổ sung dùng công cụ tạm tại máy. Không khôi phục ba bài ngoài kho. Chưa chạy lại toàn bộ nhiệm vụ trên trình duyệt, thử trên máy thật, đo tương phản hay xác minh dịch vụ ngoài GitHub. Các kết quả cũ bên dưới giữ nguyên theo từng mốc.
 
-**Đối chiếu thiết kế trên giấy** — Hai Hạ nhẫn thuộc hai làng hợp lệ có thể nhận nhiệm vụ truyện liên làng và bổ sung một Hạ nhẫn AI. Ngoài truyện không tự bù. Thầy thuộc vị trí riêng. Chỉ hai người thật được đếm vào mục tiêu đồng thời. Chưa chạy Q01–Q06 hay thử tải. Xem [kịch bản đề xuất](tai-lieu/LUONG-CHOI.md).
+**Đối chiếu thiết kế trên giấy** — Hai Hạ nhẫn thuộc hai làng hợp lệ có thể nhận nhiệm vụ truyện liên làng và bổ sung một Hạ nhẫn AI. Ngoài truyện không tự bù. Thầy thuộc vị trí riêng. Chỉ hai người thật được đếm vào mục tiêu đồng thời. Chưa chạy Q01–Q06 hay thử tải. Xem [kịch bản đề xuất](../tai-lieu/LUONG-CHOI.md).
 
 ## 0.12.2 · Bàn giao qua bản sao mới
 
 - **GitHub** — Kho riêng tư. Trước lượt cập nhật tài liệu, nhánh làm việc trên máy và từ xa đều ở `c2bf611`. Không có tệp sửa dở, tệp chưa theo dõi hoặc tệp bị bỏ qua trong thư mục dự án. Bản tải riêng từ GitHub qua kiểm tra Git, đủ 68 tệp, 32 hướng dẫn, sáu báo cáo và 198 liên kết nội bộ tại mốc đó. Toàn bộ 17 tệp trong ban-thu khớp `45ad900` và bản game tại máy ban đầu.
 - **Người tiếp nhận độc lập** — Chỉ đọc bản sao mới, xác định được giai đoạn 01, câu 07 về quy mô và đường dẫn chạy bản chơi đơn. Cần chọn đúng nhánh và có quyền đọc kho.
-- **Kiểm tra có thể lặp từ kho** — Node.js 24.22.3, hai bài trong [hướng dẫn](kiem-thu/README.md) đều thoát mã 0, 25/25 lượt hiện bảng thưởng và bài tình huống biên in PASS.
+- **Kiểm tra có thể lặp từ kho** — Node.js 24.22.3, hai bài trong [hướng dẫn](../kiem-thu/README.md) đều thoát mã 0, 25/25 lượt hiện bảng thưởng và bài tình huống biên in PASS.
 - **Kiểm tra phụ trên máy ban đầu** — Ba bài ngoài kho dùng Playwright với Chromium, trỏ thư mục game trong vùng thử tạm tới ban-thu vừa tải. Bài âm thanh bật, tắt, khôi phục và giả lập ẩn trang thành công, có tín hiệu và không ghi nhận lỗi trang. Bài biểu tượng nhận ra 27 ảnh PNG 32×32 khác nhau. Bài đối thủ có 7 loại × 5 trạng thái × 8 khung đạt ngưỡng điểm ảnh hiển thị. Đây là kiểm tra tín hiệu và dữ liệu ảnh, chưa đánh giá chất lượng nghe nhìn bằng người chơi.
 - **Tư liệu** — Kiểm tra cấu trúc mục lục ở máy cũ cho thấy 9, 29 và 21 phần với dải số tập liên tục lần lượt từ 1 đến 220, 500 và 293. Chưa mở lại từng đường dẫn. Xem [danh mục ngoài kho](HANDOFF.md).
 - **Kết nối** — Đã đọc được hồ sơ Google Drive và hai tài khoản Figma. Lần gọi Figma đầu thiếu lựa chọn tài khoản, đã thử lại riêng từng kết nối thành công. UiProbe trả kết quả tìm kiếm trống theo tên dự án. Supabase trả danh sách dự án và Neon trả số lượng dự án. Không thử quyền ghi, không tạo máy chủ hoặc dùng dữ liệu người chơi. GitHub Actions vẫn có 0 quy trình.
 
-Các mục bên dưới giữ kết quả lịch sử tại thời điểm chạy. Dùng [trạng thái hiện hành](tai-lieu/KET-NOI.md) khi nhận việc.
+Các mục bên dưới giữ kết quả lịch sử tại thời điểm chạy. Dùng [trạng thái hiện hành](../tai-lieu/KET-NOI.md) khi nhận việc.
 
 ## 0.12.1 · Kiểm tra đồng bộ từ GitHub
 
@@ -132,11 +132,11 @@ Các mục bên dưới giữ kết quả lịch sử tại thời điểm chạ
 | Chạy lại trên bản sao | Cả hai lệnh Node dưới đây đều thoát mã 0. Có 25/25 lượt đến bảng thưởng và bài tình huống biên trả PASS. Chưa chạy lại kiểm tra trình duyệt ở mốc đồng bộ. |
 | Kiểm tra trước khi đẩy | Rà theo mẫu tên tệp và thông tin nhạy cảm trên 14 commit gồm cả mốc README của main. Không phát hiện trùng mẫu. Chưa loại trừ được dữ liệu ẩn trong ảnh hay định dạng lạ. |
 | Các công cụ | Coding Agent trả sáu bước lập kế hoạch kiểm thử. Code Generator tạo lại khuôn khớp bản lưu. UX Prototype đo chữ trắng trên nền `#100f20` đạt 18,90 trên 1. Đây là phương án thử, chưa sửa thanh trạng thái. |
-| Phần chưa đạt | GitHub Actions có 0 quy trình. Lệnh đọc thiết lập quyền trả 403. Figma và UiProbe vẫn yêu cầu xác thực. Google Drive, Supabase và Neon chưa kết nối. Xem [trạng thái dịch vụ](tai-lieu/KET-NOI.md). |
+| Phần chưa đạt | GitHub Actions có 0 quy trình. Lệnh đọc thiết lập quyền trả 403. Figma và UiProbe vẫn yêu cầu xác thực. Google Drive, Supabase và Neon chưa kết nối. Xem [trạng thái dịch vụ](../tai-lieu/KET-NOI.md). |
 
 ## 0.12 · Kiểm thử trước lần đẩy đầu tiên
 
-Phạm vi đã chạy gồm kiểm tra tài liệu, hai bài mô phỏng, thử bản web cũ và đo màu. Phiên bản game được thử là thư mục `ban-thu` trùng mốc `45ad900`. [Cách chạy lại](kiem-thu/README.md) · [Bản ghi tám ca](kiem-thu/ket-qua-0.12.json).
+Phạm vi đã chạy gồm kiểm tra tài liệu, hai bài mô phỏng, thử bản web cũ và đo màu. Phiên bản game được thử là thư mục `ban-thu` trùng mốc `45ad900`. [Cách chạy lại](../kiem-thu/README.md) · [Bản ghi tám ca](../kiem-thu/ket-qua-0.12.json).
 
 ## Chạy bản thử cũ
 
@@ -166,7 +166,7 @@ Một lượt nhập màu trắng viết hoa bị dịch vụ từ chối địn
 - Kiểm tra độc lập 32 tệp hướng dẫn với bảng phân công. Tên, số và liên kết khớp. Đã sửa điểm thiếu vai trò 13 ở chặng 1 và làm rõ phần kiểm tra khi mất kết nối.
 - Khuôn JSON Schema 2020-12 hợp lệ. Cả tám bản ghi có mã khác nhau và qua kiểm tra. Hai mẫu đối chứng thiếu bằng chứng hoặc sai trạng thái đều bị loại.
 - `git diff --exit-code 45ad900 -- ban-thu` trả 0. Cây 17 tệp có mã `c0d7a102ffbd27ee2818df7cffd4708614460e98`.
-- [Kết nối](tai-lieu/KET-NOI.md) ghi lại việc đọc GitHub thành công và lỗi tạo kho. Việc đối chiếu commit từ xa đã được thực hiện tại mốc 0.12.1 ở trên.
+- [Kết nối](../tai-lieu/KET-NOI.md) ghi lại việc đọc GitHub thành công và lỗi tạo kho. Việc đối chiếu commit từ xa đã được thực hiện tại mốc 0.12.1 ở trên.
 
 - Đã xuất bản sao sạch từ các tệp chuẩn bị commit qua `git checkout-index`. Kiểm tra đủ sáu tệp, 32 phần khai báo tên và mô tả, số 01–32 không trùng, từng nhóm tám vai trò trong bảng và các mục hướng dẫn. 197 liên kết nội bộ trỏ tới tệp hoặc thư mục có mặt. Cả hai bài Node cũng đạt trên bản sao này.
 - `git diff --cached --check` không báo lỗi. Rà một số mẫu khóa riêng và mã truy cập phổ biến trong văn bản không thấy trùng khớp. Đây là kiểm tra có giới hạn.
@@ -176,6 +176,6 @@ Một lượt nhập màu trắng viết hoa bị dịch vụ từ chối địn
 - **UI-01** từng bị chặn ở xác thực Figma và UiProbe. Đã xác nhận đọc được ở 0.12.2. Chưa có khung thiết kế và trang web tương ứng để so sánh.
 - **NET-01** chưa chạy. Chưa có máy chủ, nhiều phiên, phân khu, tải đồng thời hoặc lưu xuyên thiết bị.
 - **HW-01** chưa chạy trên Android, iPhone hay Windows thật.
-- **Q01–Q06** mới là [tiêu chí kiểm thử của phiên bản dự kiến](tai-lieu/LUONG-CHOI.md). Chưa nghiệm thu chức năng mới.
+- **Q01–Q06** mới là [tiêu chí kiểm thử của phiên bản dự kiến](../tai-lieu/LUONG-CHOI.md). Chưa nghiệm thu chức năng mới.
 
 </details>

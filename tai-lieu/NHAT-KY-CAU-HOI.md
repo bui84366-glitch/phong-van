@@ -1,6 +1,6 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.21 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.21 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Phạm vi** · Câu 01–10 đã chốt theo mức ghi dưới từng mục. Câu 11 đang chờ. Hai yêu cầu dọn thư mục ở [mục 8 của cuộc trao đổi](../input/CHAT-2026-12-23.md) không quyết định cách chuyển bài. Xem [hướng dẫn cập nhật](../AGENTS.md) và [các chỉ đạo trước đây](../input/TRO-CHUYEN.md).
 
@@ -10,7 +10,7 @@
 
 - **Thế giới.** Hướng phòng riêng 2–4 người đã được rút. Mục tiêu là nhiều người thật trong thế giới chung. Quy mô tổ không phải quy mô thế giới. Nguồn `badb768`.
 - **Nền tảng.** Ưu tiên điện thoại, máy tính hay cả hai? Phương án D áp dụng cho Android, iPhone, Windows và web. Thứ tự thử và phát hành chưa chốt. Không có nguyên văn các lựa chọn A–C trong kho. Xem đính chính `957d70e`.
-- **Câu hỏi ban đầu.** Người chơi là ai và chơi cùng bao nhiêu người? Xem 07–08. Khởi đầu thế nào, điều gì tạo khác biệt? Xem 01–04. Những hoạt động chung nào bắt buộc cho bản đầu? Xem 05–06, 09–10, phạm vi đầy đủ còn mở. Ngân sách, thời gian và tư liệu? Đã có [kiểm kê](../HANDOFF.md), chưa chốt kinh phí hay lịch phát hành. Nguồn `badb768`.
+- **Câu hỏi ban đầu.** Người chơi là ai và chơi cùng bao nhiêu người? Xem 07–08. Khởi đầu thế nào, điều gì tạo khác biệt? Xem 01–04. Những hoạt động chung nào bắt buộc cho bản đầu? Xem 05–06, 09–10, phạm vi đầy đủ còn mở. Ngân sách, thời gian và tư liệu? Đã có [kiểm kê](../quan-ly/HANDOFF.md), chưa chốt kinh phí hay lịch phát hành. Nguồn `badb768`.
 - **Định hướng.** Từ `fb1015f` và `8a49e79`, bám logic phim trong cách học, hành động, quan hệ, hình ảnh, âm thanh và giao diện. Dùng NRO để nghiên cứu cách làm game online. Chỉ áp dụng phạm vi phim mới nhất bên dưới.
 
 ## 01 · Thiên hướng chakra
@@ -47,7 +47,7 @@
 
 **Câu hỏi** — Có bắt đầu ở học viện của làng đã chọn, rèn kỹ năng, thi tốt nghiệp rồi nhận băng trán và trở thành Hạ nhẫn?
 
-**Trả lời** — Đã chọn hành trình học viện. Xem chi tiết các kỹ năng trong [yêu cầu](../YEU-CAU.md).
+**Trả lời** — Đã chọn hành trình học viện. Xem chi tiết các kỹ năng trong [yêu cầu](YEU-CAU.md).
 
 **Trạng thái** — Đã duyệt hành trình. Nội dung đề thi và cách chấm chưa chốt. Không coi kỳ thi Trung nhẫn là tốt nghiệp học viện.
 
@@ -116,7 +116,7 @@
 
 **Trả lời** — Nguyên văn “Cho tự luyện trong lúc chờ”.
 
-**Trạng thái** — Đã duyệt ngày 24/12/2026. Chỉ duyệt quyền tự luyện khi chờ. Chưa chọn cách ghép, chuyển bài, tính điểm, tính hoàn thành hoặc phần thưởng. Không áp dụng 5B cho học viện. Cập nhật [hồ sơ](../YEU-CAU.md), [luồng chơi](LUONG-CHOI.md) và [đối chiếu](DOI-CHIEU.md).
+**Trạng thái** — Đã duyệt ngày 24/12/2026. Chỉ duyệt quyền tự luyện khi chờ. Chưa chọn cách ghép, chuyển bài, tính điểm, tính hoàn thành hoặc phần thưởng. Không áp dụng 5B cho học viện. Cập nhật [hồ sơ](YEU-CAU.md), [luồng chơi](LUONG-CHOI.md) và [đối chiếu](DOI-CHIEU.md).
 
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
 

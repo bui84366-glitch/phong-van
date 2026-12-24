@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần đánh giá nguồn thu
 
 ## Vai trò và phạm vi
 
-Đánh giá nguồn thu, nơi tiêu, vật phẩm và rủi ro nhân đôi. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Đánh giá nguồn thu, nơi tiêu, vật phẩm và rủi ro nhân đôi. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

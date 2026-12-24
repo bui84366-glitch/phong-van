@@ -11,7 +11,7 @@
 
 Ngày 23/12/2026, chủ dự án gửi lại bốn mẫu qua trò chuyện. Các ảnh PNG dưới đây do AI dựng lại theo mẫu, xếp theo thứ tự gửi. Hai ảnh **nhân vật** và **làng** cũng đảm nhiệm vai trò của hai bản thử cũ bị thiếu. Tổng cộng có bốn tệp mới. Chưa xác minh chúng giống từng điểm ảnh với bất kỳ tệp nào trên máy cũ.
 
-Giữ mẫu người dùng làm chuẩn nếu có khác biệt. Chưa tích hợp ảnh vào [bản chơi đơn](../../ban-thu/) hay xác nhận quyền phát hành. Các hình minh họa không tự bổ sung tính năng vào [hồ sơ yêu cầu](../../YEU-CAU.md).
+Giữ mẫu người dùng làm chuẩn nếu có khác biệt. Chưa tích hợp ảnh vào [bản chơi đơn](../../ban-thu/) hay xác nhận quyền phát hành. Các hình minh họa không tự bổ sung tính năng vào [hồ sơ yêu cầu](../YEU-CAU.md).
 
 ## 1. Nhân vật · 1254 × 1254
 

@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần lập nhịp đứng, c
 
 ## Vai trò và phạm vi
 
-Lập nhịp đứng, chạy, nhảy, đánh, trúng đòn và kết ấn. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Lập nhịp đứng, chạy, nhảy, đánh, trúng đòn và kết ấn. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

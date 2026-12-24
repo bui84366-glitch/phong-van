@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần điều khiển tương
 
 ## Vai trò và phạm vi
 
-Điều khiển tương tác với thầy, người bán và nhân vật trong làng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Điều khiển tương tác với thầy, người bán và nhân vật trong làng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

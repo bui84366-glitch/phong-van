@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần kiểm kê hình, âm t
 
 ## Vai trò và phạm vi
 
-Kiểm kê hình, âm thanh, phông chữ và bằng chứng quyền sử dụng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Kiểm kê hình, âm thanh, phông chữ và bằng chứng quyền sử dụng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

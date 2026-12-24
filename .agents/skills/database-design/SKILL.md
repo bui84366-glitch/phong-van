@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần thiết kế lưu tài 
 
 ## Vai trò và phạm vi
 
-Thiết kế lưu tài khoản, nhân vật, tiến độ và vật phẩm an toàn. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Thiết kế lưu tài khoản, nhân vật, tiến độ và vật phẩm an toàn. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

@@ -1,7 +1,7 @@
 # Từ nhập học tới nhiệm vụ chung
 
 **Bản thiết kế để thảo luận · 01**
-Các mã Q01–Q10 dưới đây kiểm tra mười quyết định đầu trong [hồ sơ yêu cầu](../YEU-CAU.md). Chưa có chương trình online để chạy các ca này. Mã A, B là tên tạm cho dữ liệu mẫu.
+Các mã Q01–Q10 dưới đây kiểm tra mười quyết định đầu trong [hồ sơ yêu cầu](YEU-CAU.md). Chưa có chương trình online để chạy các ca này. Mã A, B là tên tạm cho dữ liệu mẫu.
 
 ## Người chơi trải nghiệm gì?
 
@@ -30,7 +30,7 @@ flowchart TD
     joint --> team
 ```
 
-Nhánh nét đứt chỉ quan hệ dữ liệu. Thử giấy diễn ra trong quá trình huấn luyện về sau. Chưa chốt nhiệm vụ, cách thi lại hay xử lý khi tổ phối hợp chưa đạt. Phim gợi ý việc thử giấy và nhà trường. Việc gán ngẫu nhiên một lần, kiểm tra nhóm và khôi phục khi mất mạng là cách chuyển thành trải nghiệm online. Nguồn và giới hạn tra cứu nằm trong [hồ sơ](../YEU-CAU.md) và [bảng đối chiếu](DOI-CHIEU.md).
+Nhánh nét đứt chỉ quan hệ dữ liệu. Thử giấy diễn ra trong quá trình huấn luyện về sau. Chưa chốt nhiệm vụ, cách thi lại hay xử lý khi tổ phối hợp chưa đạt. Phim gợi ý việc thử giấy và nhà trường. Việc gán ngẫu nhiên một lần, kiểm tra nhóm và khôi phục khi mất mạng là cách chuyển thành trải nghiệm online. Nguồn và giới hạn tra cứu nằm trong [hồ sơ](YEU-CAU.md) và [bảng đối chiếu](DOI-CHIEU.md).
 
 ## Bảng tình huống của một tổ
 

@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần lập lộ trình học
 
 ## Vai trò và phạm vi
 
-Lập lộ trình học viên, Hạ nhẫn, học nhẫn thuật và phát triển gia tộc. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Lập lộ trình học viên, Hạ nhẫn, học nhẫn thuật và phát triển gia tộc. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

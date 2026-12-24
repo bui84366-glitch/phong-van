@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần kiểm chứng từng y
 
 ## Vai trò và phạm vi
 
-Kiểm chứng từng yêu cầu bằng kết quả có thể làm lại. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Kiểm chứng từng yêu cầu bằng kết quả có thể làm lại. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

@@ -1,17 +1,23 @@
 # Lịch sử thay đổi
 
+## 0.22 · 24/12/2026 · Sắp xếp lại
+
+- Gộp nhánh làm việc vào `main` theo yêu cầu chủ dự án.
+- Chuyển 6 tệp theo dõi vào `quan-ly/`, chuyển `YEU-CAU.md` vào `tai-lieu/`. Sửa liên kết và bài kiểm tra theo vị trí mới.
+- Viết lại trang chính, thêm mục lục cho `tai-lieu/` và `quan-ly/`. Không đổi mã game trong `ban-thu/`.
+
 ## 0.21 · Dọn kho và chọn tài nguyên
 
-- Chuyển hai ZIP, hai phần hội thoại và bảng nhận diện bốn mẫu vào [input](input/README.md). Đưa bảng tập, nhân vật và nguồn web vào [tài liệu](tai-lieu/). Giữ nguyên nội dung hai ZIP và hai CSV đã đối chiếu.
+- Chuyển hai ZIP, hai phần hội thoại và bảng nhận diện bốn mẫu vào [input](../input/README.md). Đưa bảng tập, nhân vật và nguồn web vào [tài liệu](../tai-lieu/). Giữ nguyên nội dung hai ZIP và hai CSV đã đối chiếu.
 - Gỡ bản trích 34 văn bản trùng nguồn và ZIP 0.15 lồng trong dự án. Cả hai vẫn truy xuất được tại [mốc trước khi dọn](https://github.com/bui84366-glitch/phong-van/tree/1316507128a32040512e288bddac346d0ca6c3f1). Không xóa lịch sử Git.
-- Dùng [HANDOFF](HANDOFF.md) làm điểm bắt đầu. Rút gọn AGENTS, yêu cầu, nhật ký, sáu báo cáo và đường dẫn tra cứu. [README](README.md) hiển thị trực tiếp bốn ảnh tham khảo từ [bộ dựng](tai-lieu/anh-dung-lai/README.md). Giữ tám PNG, hai phông chữ, giấy phép, bản chơi đơn, bộ kiểm thử và 32 hướng dẫn. Không đổi tính năng.
+- Dùng [HANDOFF](HANDOFF.md) làm điểm bắt đầu. Rút gọn AGENTS, yêu cầu, nhật ký, sáu báo cáo và đường dẫn tra cứu. [README](../README.md) hiển thị trực tiếp bốn ảnh tham khảo từ [bộ dựng](../tai-lieu/anh-dung-lai/README.md). Giữ tám PNG, hai phông chữ, giấy phép, bản chơi đơn, bộ kiểm thử và 32 hướng dẫn. Không đổi tính năng.
 
 <details>
 <summary>Tra lịch sử trước khi dọn · 0.20 trở về trước</summary>
 
 ## 0.20 · Sửa hành trình theo phim sau quyết định 10
 
-- Sửa [yêu cầu](YEU-CAU.md), [đối chiếu](tai-lieu/DOI-CHIEU.md), [luồng và ca kiểm tra](tai-lieu/LUONG-CHOI.md), nhật ký, làng và gia tộc, nghiên cứu TV. Xác định mốc nhận băng, bài kiểm tra phối hợp, nhiệm vụ, thử giấy và phân công cứu viện. Ghi câu 11 chờ phản hồi.
+- Sửa [yêu cầu](../tai-lieu/YEU-CAU.md), [đối chiếu](../tai-lieu/DOI-CHIEU.md), [luồng và ca kiểm tra](../tai-lieu/LUONG-CHOI.md), nhật ký, làng và gia tộc, nghiên cứu TV. Xác định mốc nhận băng, bài kiểm tra phối hợp, nhiệm vụ, thử giấy và phân công cứu viện. Ghi câu 11 chờ phản hồi.
 - Bổ sung căn cứ Nhật vào bảng tập 158, 537, 538 theo số chung. Cập nhật ghi chú nguồn, kết nối, vai trò, README, AGENTS, trò chuyện, sáu báo cáo, tình trạng 24 giai đoạn và danh mục. Giữ nguyên hai ZIP, bản lưu 0.15 và toàn bộ bản chơi đơn. Không phát hành.
 
 ## 0.19 · Tự luyện khi thiếu bạn
@@ -20,8 +26,8 @@
 
 ## 0.18.1 · Bổ sung lịch sử và kiểm chứng nguồn
 
-- Thêm [chat](input/CHAT-2026-12-23.md) và [ZIP 0.15](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.
-- Bổ sung vào [NRO](tai-lieu/NRO.md) dẫn chứng Gomobi về thiết bị, nơi đổi quà, giới hạn về đệ tử và thời gian chơi. Không sửa bản thử.
+- Thêm [chat](../input/CHAT-2026-12-23.md) và [ZIP 0.15](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.
+- Bổ sung vào [NRO](../tai-lieu/NRO.md) dẫn chứng Gomobi về thiết bị, nơi đổi quà, giới hạn về đệ tử và thời gian chơi. Không sửa bản thử.
 
 ## 0.18 · Tiếp tục giai đoạn 01
 
@@ -29,7 +35,7 @@
 
 ## 24/12 · Rà ảnh gửi lại
 
-- Lưu [bảng nhận diện](input/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.
+- Lưu [bảng nhận diện](../input/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.
 
 ## 0.17 · Lưu từng mốc trên GitHub
 
@@ -49,7 +55,7 @@
 
 ## 0.15 · Chốt phạm vi phim và bổ sung kiểm tra bàn giao
 
-- Cập nhật AGENTS.md, README.md, YEU-CAU.md, sáu báo cáo và hướng dẫn vai trò 01, 02, 32. Lưu [nhật ký 01–10](tai-lieu/NHAT-KY-CAU-HOI.md) gồm cả đính chính. Câu 10 chưa duyệt.
+- Cập nhật AGENTS.md, README.md, YEU-CAU.md, sáu báo cáo và hướng dẫn vai trò 01, 02, 32. Lưu [nhật ký 01–10](../tai-lieu/NHAT-KY-CAU-HOI.md) gồm cả đính chính. Câu 10 chưa duyệt.
 - Thay phạm vi ba loạt của 0.14 bằng Naruto và Shippuden. Sửa arcs.json, thêm tap-phim.json, nghiên cứu truyền hình, điện ảnh, ngoại truyện và NRO. Rà lại DOI-CHIEU, LANG-VA-GIA-TOC, LUONG-CHOI và KET-NOI. Câu 09 dùng lại căn cứ thuộc đúng hai loạt.
 - Thêm bài kiểm tra bàn giao, danh mục SHA-256 và hướng dẫn trong kiem-thu. Giữ nguyên mã và tài nguyên bản chơi đơn. Không gộp nhánh, chưa triển khai online.
 
@@ -79,10 +85,10 @@
 
 ## 0.12 · Giai đoạn 01 · Nhánh codex/phoi-hop-game
 
-- Thêm [README](README.md) và [AGENTS](AGENTS.md), điều chỉnh [YEU-CAU](YEU-CAU.md) để dùng GitHub sau mỗi giai đoạn, chỉ đẩy nhánh làm việc và ghi điều kiện xác nhận.
+- Thêm [README](../README.md) và [AGENTS](../AGENTS.md), điều chỉnh [YEU-CAU](../tai-lieu/YEU-CAU.md) để dùng GitHub sau mỗi giai đoạn, chỉ đẩy nhánh làm việc và ghi điều kiện xác nhận.
 - Thiết lập bộ sáu báo cáo gồm PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md.
-- Thêm 32 tệp trong `.agents/skills/`, [bảng phân công](tai-lieu/BO-KY-NANG.md), [luồng chơi và ca nghiệm thu](tai-lieu/LUONG-CHOI.md), [tình trạng dịch vụ](tai-lieu/KET-NOI.md).
-- Đưa hai bài mô phỏng có sẵn vào [kiem-thu](kiem-thu/README.md), điều chỉnh đường dẫn đọc từ game sang ban-thu. Thêm khuôn dữ liệu kết quả và bản ghi 0.12.
+- Thêm 32 tệp trong `.agents/skills/`, [bảng phân công](../tai-lieu/BO-KY-NANG.md), [luồng chơi và ca nghiệm thu](../tai-lieu/LUONG-CHOI.md), [tình trạng dịch vụ](../tai-lieu/KET-NOI.md).
+- Đưa hai bài mô phỏng có sẵn vào [kiem-thu](../kiem-thu/README.md), điều chỉnh đường dẫn đọc từ game sang ban-thu. Thêm khuôn dữ liệu kết quả và bản ghi 0.12.
 - Giữ nguyên 17 tệp trong `ban-thu/`. Không bổ sung máy chủ hoặc hành vi chơi mới. Không phát hành.
 
 ## Các mốc trước

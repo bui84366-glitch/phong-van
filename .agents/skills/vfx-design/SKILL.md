@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần thiết kế tín hiệ
 
 ## Vai trò và phạm vi
 
-Thiết kế tín hiệu cảnh báo, thi triển thuật, va chạm và biến hình. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Thiết kế tín hiệu cảnh báo, thi triển thuật, va chạm và biến hình. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

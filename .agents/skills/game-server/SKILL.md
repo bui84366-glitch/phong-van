@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần định nghĩa trách n
 
 ## Vai trò và phạm vi
 
-Định nghĩa trách nhiệm máy chủ, khu vực và vòng đời phiên chơi. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Định nghĩa trách nhiệm máy chủ, khu vực và vòng đời phiên chơi. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

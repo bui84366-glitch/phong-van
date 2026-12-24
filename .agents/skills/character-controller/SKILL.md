@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần xử lý di chuyển, c
 
 ## Vai trò và phạm vi
 
-Xử lý di chuyển, chạy và nhảy trên bàn phím, cảm ứng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Xử lý di chuyển, chạy và nhảy trên bàn phím, cảm ứng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

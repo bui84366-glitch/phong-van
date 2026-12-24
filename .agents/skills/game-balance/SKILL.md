@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần đo độ khó, tốc �
 
 ## Vai trò và phạm vi
 
-Đo độ khó, tốc độ học và tương quan các kỹ năng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Đo độ khó, tốc độ học và tương quan các kỹ năng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

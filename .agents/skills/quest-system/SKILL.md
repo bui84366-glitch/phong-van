@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần quản lý nhận, theo
 
 ## Vai trò và phạm vi
 
-Quản lý nhận, theo dõi và trả nhiệm vụ chính, phụ, cá nhân hoặc tổ đội. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Quản lý nhận, theo dõi và trả nhiệm vụ chính, phụ, cá nhân hoặc tổ đội. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

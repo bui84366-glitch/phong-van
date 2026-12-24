@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần quản lý khu vực, �
 
 ## Vai trò và phạm vi
 
-Quản lý khu vực, địa hình, lối chuyển và camera. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Quản lý khu vực, địa hình, lối chuyển và camera. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

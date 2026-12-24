@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần thiết kế hành vi �
 
 ## Vai trò và phạm vi
 
-Thiết kế hành vi đối thủ và trùm theo tình trạng chiến đấu. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Thiết kế hành vi đối thủ và trùm theo tình trạng chiến đấu. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

@@ -10,7 +10,7 @@ Có 32 [hướng dẫn công việc](BO-KY-NANG.md) trong kho. Đã kiểm lại
 | Figma | Một kết nối xác nhận được tài khoản. Kết nối thứ hai vẫn yêu cầu xác thực lại sau khi thử lại. Chưa đọc hoặc thay đổi thiết kế. |
 | Supabase | Danh sách dự án phản hồi. Chưa xác định được dự án tương ứng với Phong Vân. Không đọc bảng dữ liệu, không tạo dịch vụ. |
 | Neon | Truy vấn tên dự án theo từ khóa Phong phản hồi, không có kết quả. Không tạo hoặc thay đổi cơ sở dữ liệu. |
-| Python, Node.js, Playwright, Chromium | Đã chạy bộ [kiểm tra](../TEST_REPORT.md) có sẵn trên bản tải lại. Thử trình duyệt bằng máy chủ tạm cục bộ. |
+| Python, Node.js, Playwright, Chromium | Đã chạy bộ [kiểm tra](../quan-ly/TEST_REPORT.md) có sẵn trên bản tải lại. Thử trình duyệt bằng máy chủ tạm cục bộ. |
 | UiProbe, Coding Agent, Code Generator, UX Prototype | Chưa có công cụ gọi được theo đúng các tên này. |
 | Godot | Có lệnh trên máy. Chưa chọn công nghệ, tạo dự án hay chạy game bằng Godot. |
 

@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần thiết kế ngoại h�
 
 ## Vai trò và phạm vi
 
-Thiết kế ngoại hình gốc nhất quán cho học viên, thầy và đối thủ. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Thiết kế ngoại hình gốc nhất quán cho học viên, thầy và đối thủ. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

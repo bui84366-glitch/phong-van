@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần chuẩn bị ảnh nhâ
 
 ## Vai trò và phạm vi
 
-Chuẩn bị ảnh nhân vật 2D và từng bộ phận cho hoạt ảnh. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Chuẩn bị ảnh nhân vật 2D và từng bộ phận cho hoạt ảnh. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần quản lý điều ki�
 
 ## Vai trò và phạm vi
 
-Quản lý điều kiện học, dùng thuật, tiêu hao chakra và hồi chiêu. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Quản lý điều kiện học, dùng thuật, tiêu hao chakra và hồi chiêu. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

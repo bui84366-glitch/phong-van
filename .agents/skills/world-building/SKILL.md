@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần tổ chức làng, gia 
 
 ## Vai trò và phạm vi
 
-Tổ chức làng, gia tộc, học viện, địa danh và tuyến truyện gốc. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Tổ chức làng, gia tộc, học viện, địa danh và tuyến truyện gốc. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

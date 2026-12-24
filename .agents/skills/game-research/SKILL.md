@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần kiểm chứng tư li�
 
 ## Vai trò và phạm vi
 
-Kiểm chứng tư liệu về phim và game tham khảo để đưa ra lựa chọn có căn cứ. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Kiểm chứng tư liệu về phim và game tham khảo để đưa ra lựa chọn có căn cứ. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

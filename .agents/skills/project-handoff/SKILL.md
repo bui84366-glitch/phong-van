@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần duy trì sáu tệp ph�
 
 ## Vai trò và phạm vi
 
-Duy trì sáu tệp phối hợp và đồng bộ nhánh làm việc qua GitHub. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Duy trì sáu tệp phối hợp và đồng bộ nhánh làm việc qua GitHub. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

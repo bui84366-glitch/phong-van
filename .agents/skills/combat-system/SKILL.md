@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần xác định vùng đá
 
 ## Vai trò và phạm vi
 
-Xác định vùng đánh, né, trúng đòn, sát thương, gục và hồi phục. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Xác định vùng đánh, né, trúng đòn, sát thương, gục và hồi phục. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 

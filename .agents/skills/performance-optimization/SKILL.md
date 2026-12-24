@@ -7,7 +7,7 @@ description: "Dùng cho dự án game ninja 2D khi cần đo và tối ưu tốc
 
 ## Vai trò và phạm vi
 
-Đo và tối ưu tốc độ khung hình, bộ nhớ và mạng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../YEU-CAU.md).
+Đo và tối ưu tốc độ khung hình, bộ nhớ và mạng. Áp dụng trong phạm vi đã duyệt ở [hồ sơ yêu cầu](../../../tai-lieu/YEU-CAU.md).
 
 ## Quy trình
 
