@@ -1,16 +1,8 @@
-# Tiến độ 0.27 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.28 · Giai đoạn 01 · 24/12/2026
 
-## 0.27 · 24/12/2026
+## 0.28 · 24/12/2026
 
-Đã xác minh 3bfb3f7. Khôi phục [hai ảnh thử và ảnh chụp](../tai-nguyen/DOI-CHIEU.md), kiểm tra được các bài cũ. Đối chiếu hai ZIP thay hai liên kết, giữ bảng nghiên cứu đã có trên GitHub. Chỉ sửa hồ sơ và thêm tài liệu, tài nguyên, kiểm thử.
-
-## 0.26 · 24/12/2026
-
-Đã xác minh b755e27 trên nhánh làm việc. Có [hai PNG mới](../tai-nguyen/ban-sua/README.md) xử lý ba điểm sai. Giữ ảnh nền cũ và bộ biểu tượng cũ. Chưa đưa vào game.
-
-**0.25** · Bổ sung [hướng dẫn riêng cho Claude](../CLAUDE.md), sửa nhánh tiếp quản và cập nhật hai câu đã trùng số. Chưa thay hình hoặc mã ở mốc này.
-
-**Mục tiêu mốc này** · Chuẩn bị tài nguyên hình trước khi làm game, bắt đầu bằng 1–3 ảnh thử. Đã nhận [bộ ảnh 05](../input/README.md). [Nguồn đầu vào](../input/README.md) đã tách khỏi tài liệu đang dùng. [Bàn giao](HANDOFF.md) chỉ rõ điểm bắt đầu. [Kết quả kiểm tra](TEST_REPORT.md) ghi phạm vi kiểm chứng.
+**Đang chờ duyệt hình.** Đã xác minh `6a76d46` trên nhánh làm việc. [Ba ảnh thử](../tai-nguyen/ban-sua/README.md) gồm sân, lớp học và hai biểu tượng trên cùng một tệp. Đây là ba bản thiết kế tĩnh. Giữ nguyên [bản chạy cũ](../ban-thu/). [Hướng dẫn Claude](../CLAUDE.md) chỉ rõ cách đọc các nguồn và các quyết định đã rút.
 
 | Phần việc | Kết quả |
 |---|---|
@@ -27,7 +19,7 @@
 |---|---|---|
 | 01 · Ý tưởng | Game ninja 2D ngang, thế giới chung, xuất phát ở học viện. | Làm rõ buổi đầu của người mới và nguyên nhân dễ bỏ cuộc. |
 | 02 · Nghiên cứu | [Nguồn phim](../tai-lieu/NGHIEN-CUU-TV.md), [NRO](../tai-lieu/NRO.md), [hai ZIP](../input/README.md). | Thiếu quan sát người chơi thật và thử trực tiếp NRO. Chưa xem trọn các tập. |
-| 03 · Phỏng vấn | 10 quyết định đã chốt ở các mức ghi trong nhật ký. | Hỏi từng điểm còn mở, gồm nhóm người chơi, thời gian và ngân sách. |
+| 03 · Phỏng vấn | Các câu 01–10 có ghi nhận. Tách 08-khu và 09-nhiệm-vụ khỏi hai câu cùng số. | Hỏi từng điểm còn mở, gồm nhóm người chơi, thời gian và ngân sách. |
 | 04 · Bản đầu | Hai ZIP đề xuất quy mô khác nhau. | Duyệt phạm vi tối thiểu và điều kiện đạt. Không tự chọn số bản đồ, nhân vật hay nhiệm vụ. |
 | 05 · Kế hoạch | Có thứ tự các bước và rủi ro. | Xác định nguồn lực, thời gian, giới hạn chi phí, rủi ro và cách lùi phiên bản. |
 | 06 · Công nghệ | [Phương án để so sánh](../tai-lieu/LUONG-CHOI.md). | Đánh giá đủ bốn nền tảng. Chưa chọn engine hoặc máy chủ. |
@@ -36,7 +28,7 @@
 | 09 · Hình ảnh | Nhận diện bốn mẫu, có bốn bản dựng riêng và [bộ ảnh 05](../input/README.md). | Chờ chủ dự án duyệt ảnh thử. Chưa có hệ thống giao diện duyệt cho game mới. Kiểm lại quyền dùng và chữ trên màn hình nhỏ. |
 | 10 · Bản tương tác | Có bản web chơi đơn cũ. | Chưa có bản tương tác theo luồng mới. |
 | 11 · Trải nghiệm | Có ghi nhận vấn đề tương phản cũ. | Chưa quan sát người chơi mới hiểu mục tiêu và biết khi nào phối hợp. |
-| 12 · Dữ liệu mẫu | Có tình huống A, B trên giấy. | Chưa dựng màn hình hoặc mô phỏng theo yêu cầu mới. |
+| 12 · Dữ liệu mẫu | Có tình huống A, B trên giấy. | Có hình tĩnh. Chưa có giao diện tương tác dùng dữ liệu mẫu theo yêu cầu mới. |
 | 13 · Git | Nhánh riêng, lịch sử, ZIP và kiểm mã. | Tiếp tục sau mỗi mốc. Không tự nhập vào main. |
 | 14 · Lưu trữ | Bản cũ lưu trên trình duyệt. | Chưa có thiết kế lưu tài khoản, quyền sở hữu, khôi phục hay thời gian giữ dữ liệu. |
 | 15 · Máy chủ | Chưa có máy chủ game. | Sau khi duyệt cần xác định nơi xác nhận hành động, tổ và nhiệm vụ. |

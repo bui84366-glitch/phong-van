@@ -6,7 +6,9 @@
 
 > Đang ở giai đoạn 01 (phân tích). Phần online chưa làm. Bản web hiện có chỉ chơi đơn.
 
-![Làng ban ngày](tai-lieu/anh-dung-lai/lang.png)
+[![Sân học viện · Bản thiết kế 0.28](tai-nguyen/ban-sua/san-hoc-vien.png)](tai-nguyen/ban-sua/README.md)
+
+**Ảnh trên là thiết kế chờ duyệt.** [So ba ảnh sửa với mẫu cũ](tai-nguyen/ban-sua/README.md) · [Xem bản web đang chạy được](tai-nguyen/anh-chup/game.png) · [Bốn hình dựng theo mẫu](tai-lieu/anh-dung-lai/README.md)
 
 ## Bạn cần gì?
 
@@ -16,13 +18,13 @@
 | 📖 Đọc về game | [tai-lieu/](tai-lieu/README.md) |
 | 📋 Xem tiến độ, lỗi, việc cần làm | [quan-ly/](quan-ly/README.md) |
 | 📥 Xem đề bài và trao đổi gốc | [input/](input/README.md) |
-| 🎨 Xem bộ ảnh mới cho game | [Ảnh xem nhanh](input/Phong-Van-xem-nhanh.png), [tải cả bộ](input/Phong-Van.zip) (66 MB) |
+| 🎨 Xem bộ ảnh đầu vào 05 | [Ảnh xem nhanh](input/Phong-Van-xem-nhanh.png), [tải cả bộ](input/Phong-Van.zip) (66 MB) |
 | 🧪 Kiểm tra dự án | [kiem-thu/](kiem-thu/README.md) |
 | 🤖 Giao việc cho AI | [AGENTS.md](AGENTS.md), rồi [bàn giao](quan-ly/HANDOFF.md) |
 
 ## Chạy bản chơi thử trên máy tính
 
-1. Bấm **Code → Download ZIP**, rồi giải nén.
+1. Chọn nhánh `codex/phoi-hop-game`, bấm **Code → Download ZIP**, rồi giải nén.
 2. Mở cửa sổ lệnh trong thư mục vừa giải nén (máy cần có Python).
 3. Gõ `python -m http.server 4173 --directory ban-thu`
 4. Mở trình duyệt, vào `http://localhost:4173`

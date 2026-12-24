@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.27
+# Kiểm tra bàn giao · 0.28
+
+## 0.28 · 24/12/2026
+
+Linux, ImageMagick và kiểm bằng mắt. So sân học viện với màn 2, tư thế đứng và bốn bản dựng. PNG 1672 × 940 RGB. Đã xem ở kích thước gốc và 640 × 360. Tên, bài thể thuật và tiến độ 3/10 đọc được. Học viên trán trần, không hiện số sát thương, nút đánh là nắm đấm. Ô thứ hai chưa rõ động tác. So hai biểu tượng mới trên nền #091226 và #FFF4CF ở 24, 32, 48 và 64 điểm ảnh. Nhóm người khó nhận diện ở 24, rõ hơn ở 48 và 64. Chưa thử cảm ứng, hoạt ảnh hoặc màn hình thiết bị thật. [Bảng đối chiếu và mã tệp](../tai-nguyen/ban-sua/README.md).
 
 ## 0.27 · 24/12/2026
 

@@ -4,7 +4,7 @@
 
 *Làng Phong Vân trong bản web chơi đơn cũ, khung 1366×768.* [Cách chạy thử](../kiem-thu/README.md) · [Yêu cầu cho bản online](../tai-lieu/YEU-CAU.md) · [Bàn giao dự án](../quan-ly/HANDOFF.md)
 
-Ở mốc `45ad900`, bản thử đã có năm khu vực, nhân vật, hiệu ứng và âm thanh. Lần kiểm kê 0.12.2 ghi nhận hai bản nháp AI và 12 ảnh kiểm tra cũ còn nằm ngoài kho. Thư mục này tập hợp lại **14 ảnh** đó để người tiếp nhận có thể đối chiếu. Bản thử vẫn nạp tài nguyên từ [ban-thu/assets](../ban-thu/assets/).
+Ở mốc `45ad900`, bản thử đã có năm khu vực, nhân vật, hiệu ứng và âm thanh. Lần kiểm kê 0.12.2 ghi nhận hai bản nháp AI và 12 ảnh kiểm tra cũ còn nằm ngoài kho. Đã tìm lại **14 ảnh** đó. Tính cả ảnh bổ sung, hiện có 20 ảnh chụp và 3 ảnh AI, trong đó có một đề xuất đã rút. Bản thử vẫn nạp tài nguyên từ [ban-thu/assets](../ban-thu/assets/).
 
 ## Bốn ảnh mẫu của chủ dự án
 

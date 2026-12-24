@@ -2,13 +2,13 @@
 
 [Tư liệu phục hồi](DOI-CHIEU.md) gồm hai ảnh AI cũ, ảnh kiểm tra, và minh họa nhiệm vụ đã rút. Dùng để đối chiếu lịch sử.
 
-**Sửa mẫu 0.26** · [Xem lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
+**Sửa mẫu 0.26–0.28** · [So sân học viện, lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
 
 Ngày 24/12/2026. Vẽ bằng AI theo bốn ảnh mẫu và tài liệu của dự án. Nhân vật, cảnh và ký hiệu là thiết kế riêng của Phong Vân, không lấy hình từ Naruto hay NRO. Giấy phép phát hành chưa rà.
 
-**Trạng thái: dùng tạm.** Chủ dự án vừa góp ý ở phần làm game: “ok nhân vật và phong cách hình ảnh giống nro hơn”. Bộ này vẽ theo bốn ảnh mẫu, điểm ảnh to. Đang vẽ thử kiểu nét mịn, viền mảnh và màn nhiều bậc đất để chủ dự án so và chọn. Chưa vẽ lại cả bộ trước khi chọn.
+**Trạng thái: dùng tạm.** Chủ dự án vừa góp ý ở phần làm game: “ok nhân vật và phong cách hình ảnh giống nro hơn”. Bộ này vẽ theo bốn ảnh mẫu, điểm ảnh to. Mẫu 0.28 thử nét nhân vật gọn hơn và bậc gỗ cạnh lớp học. Chưa thử bản đồ có nhiều tầng chơi. Chưa vẽ lại cả bộ trước khi chọn.
 
-## Học viên đã cắt, dùng được ngay
+## Học viên đã cắt, chờ kiểm trong game
 
 Thư mục [nhan-vat/hoc-vien](nhan-vat/hoc-vien/): 16 khung 384×320, nền trong suốt, nhìn sang phải, điểm chân (192, 304), gợi ý tỉ lệ hiển thị 0,457. `phi-tieu.png` là phi tiêu tách riêng, 80×80. Đã xem trên bốn màu nền. Chưa thử trong game.
 
@@ -25,7 +25,7 @@ Thư mục [nhan-vat/hoc-vien](nhan-vat/hoc-vien/): 16 khung 384×320, nền tro
 | [bon-ke-dich.png](bang-goc/bon-ke-dich.png) | ChatGPT | Bốn kẻ địch × đứng, đi, đánh, trúng đòn. Mới xem cỡ vừa | 1254×1254 | `fc8e0cf998d6433459211d451f8934c3f24257eedd8aa050bcb49580d828dd4f` |
 | [dan-lang.png](bang-goc/dan-lang.png) | ChatGPT | 16 dân làng khác nhau | 1254×1254 | `d5d00215d5da41128b7df0054467bf933e6be30f98e4e1b6174f32610e8f7a03` |
 | [gia-toc-1.png](bang-goc/gia-toc-1.png) | ChatGPT | Bốn kiểu gia tộc × đứng, chạy, đánh, bí thuật. Tên gia tộc chưa duyệt | 1254×1254 | `f59f4cc2101ccc26f57cc2104f9f7167bd01df0aceefca7b38a0da0169aba152` |
-| [bieu-tuong-hoc-vien.png](bang-goc/bieu-tuong-hoc-vien.png) | ChatGPT | 16 biểu tượng, đạt 14. Vẽ lại giấy Thủy và ô tổ đội | 1254×1254 | `6bfb018f1283a62a47ed9b92501bb0c4d57d7e0405096f2f110535eb44fab776` |
+| [bieu-tuong-hoc-vien.png](bang-goc/bieu-tuong-hoc-vien.png) | ChatGPT | 16 biểu tượng, giữ 14. [Hai ô sửa](ban-sua/giay-thuy-va-nhom-tap.png) chờ duyệt | 1254×1254 | `6bfb018f1283a62a47ed9b92501bb0c4d57d7e0405096f2f110535eb44fab776` |
 
 ## Cảnh
 
@@ -33,8 +33,8 @@ Mặt đường nằm ở khoảng 74% chiều cao. Ảnh Gemini còn dấu ngô
 
 | Tệp | Nguồn | Nội dung | Kích thước | SHA-256 |
 |---|---|---|---|---|
-| [san-hoc-vien.png](canh/san-hoc-vien.png) | Claude dựng cùng công cụ tạo ảnh | Sân học viện | 1680×944 | `8f0e1c1d11f36c82b2975ae473046acf37bf05ac40829b56426f153f892bcbc0` |
-| [phong-hoc.png](canh/phong-hoc.png) | ChatGPT | Phòng học. Dải đá phía dưới nên thay bằng sàn gỗ | 1671×941 | `3e08dfd671f3a2b9baf705713ac8b3d0c2c359c7357f1b39e61c60306d8ce188` |
+| [san-hoc-vien.png](canh/san-hoc-vien.png) | Claude dựng cùng công cụ tạo ảnh | Nền sân riêng. [Ảnh sửa cùng tên](ban-sua/san-hoc-vien.png) gồm cả giao diện | 1680×944 | `8f0e1c1d11f36c82b2975ae473046acf37bf05ac40829b56426f153f892bcbc0` |
+| [phong-hoc.png](canh/phong-hoc.png) | ChatGPT | Phòng học cũ. Có [bản sàn gỗ](ban-sua/phong-hoc.png) | 1671×941 | `3e08dfd671f3a2b9baf705713ac8b3d0c2c359c7357f1b39e61c60306d8ce188` |
 | [san-le.png](canh/san-le.png) | Gemini | Sân lễ tốt nghiệp | 2688×1512 | `02c42d1bc8be93a1da2cccd2b0dfd5b555004aaa787ee1cbcaa3915056d8b358` |
 | [san-tap-song.png](canh/san-tap-song.png) | Gemini | Sân tập ven sông | 2720×1530 | `15d855dd880a321329ef59765effaa2783f464488007f3b3751de63669d24c63` |
 | [lang-sa-mac.png](canh/lang-sa-mac.png) | Gemini | Làng sa mạc | 2720×1530 | `ab5ff0e83974fa337ea98e8ac66a51f8920e9168556d6f20e946c2677d8978ae` |

@@ -1,16 +1,10 @@
-# Tiếp quản Phong Vân · 0.27
+# Tiếp quản Phong Vân · 0.28
 
-## 0.27 · 24/12/2026
+## 0.28 · 24/12/2026
 
-Chọn [ảnh đã sửa](../tai-nguyen/ban-sua/README.md) và [tài nguyên khôi phục](../tai-nguyen/DOI-CHIEU.md) đúng mục đích. Đọc [đối chiếu nguồn](../tai-lieu/NGUON-WEB.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Giữ bộ dữ liệu có ghi chú sâu hơn trên Git. Không dùng ảnh đề xuất 09A làm nhiệm vụ.
+Đọc [CLAUDE.md](../CLAUDE.md) trên nhánh `codex/phoi-hop-game`. Xem [ba mẫu đã sửa](../tai-nguyen/ban-sua/README.md) và [hình đã tìm lại](../tai-nguyen/DOI-CHIEU.md). Chờ duyệt nét vẽ, chưa làm hàng loạt. Đừng chèn ảnh sân có sẵn chữ, nút và người vào lớp nền. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn đã tra](../tai-lieu/NGUON-WEB.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
 
-## 0.26 · 24/12/2026
-
-Đọc [bảng đối chiếu](../tai-nguyen/ban-sua/README.md). Không thay cả bảng 16 ô bằng tệp chỉ có hai hình. Cả hai là bản chờ duyệt.
-
-Mở [CLAUDE.md](../CLAUDE.md) trước. Kho **công khai** lúc kiểm. Yêu cầu mới là làm rõ mục tiêu, sửa các bản hình chưa đạt, kiểm rồi lưu ngay từng phần. Đọc [lựa chọn về học viện](../game/THIET-KE.md), [tài nguyên đợt 1](../tai-nguyen/README.md) và [mô tả bốn ảnh](../input/anh-mau/README.md).
-
-**Đang phân tích giai đoạn 01.** Đã chốt các quyết định 01–10. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) còn chờ về thời điểm chuyển từ tự luyện sang bài chung. Chỉ đạo mới nhất là [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
+**Đang phân tích giai đoạn 01.** Đọc [nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) theo tên câu. Câu 09 về phối hợp ở học viện đã duyệt. Đề xuất hộ tống người đưa thư trong 09-nhiệm-vụ đã rút. Câu 10 cho phép tự luyện khi chờ bạn. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) còn chờ về thời điểm chuyển từ tự luyện sang bài chung. Chỉ đạo mới nhất là [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
 
 ## Bắt đầu đúng nhánh
 
@@ -38,7 +32,7 @@ Nếu đã có kho, kiểm tra nhánh và thay đổi chưa lưu trước khi c�
 | Mục đích | Nguồn ưu tiên và giới hạn |
 |---|---|
 | Chọn phong cách | [Bốn ảnh dựng](../tai-lieu/anh-dung-lai/README.md) và [nhận diện mẫu gốc](../input/anh-mau/README.md). Còn thiếu bốn tệp gốc. [Hai ảnh thử AI](../tai-nguyen/DOI-CHIEU.md) đã tìm lại. Kích thước trùng chưa chứng minh cùng tệp. |
-| Làm tài nguyên game mới | [Bộ ảnh 05](../input/README.md) gồm cảnh nền, nhân vật, biểu tượng, hiệu ứng, âm thanh. Đọc phần ghi nhận trước khi dùng. Hình học viên trong gói đeo đai trán nên chỉ hợp giai đoạn sau tốt nghiệp. |
+| Làm tài nguyên game mới | Trước tốt nghiệp, dùng [16 tư thế học viên](../tai-nguyen/nhan-vat/hoc-vien/) để đối chiếu. [Bộ 05](../input/README.md) là tư liệu tham khảo, nhân vật có đai trán chỉ hợp sau tốt nghiệp. Tệp hai biểu tượng mới chỉ thay hai ô, không thay cả bảng 16 ô. |
 | Chạy lại bản web | Dùng nguyên [17 tệp bản cũ](../ban-thu/) ở `45ad900` cùng giấy phép phông chữ. Không thay nhân vật nền trong suốt bằng bảng minh họa nền trắng. Tiến độ `phongvan-save-v1` nằm tại trình duyệt, không đưa lên kho. |
 | Nghiên cứu | [Bảng 720 tập](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv) và [nguồn web](../tai-lieu/NGUON-WEB.md) có ghi chú và giới hạn. Hai bảng tập trong ZIP còn trống phần nghiên cứu. |
 | Khôi phục | Thiếu toàn văn 01–06 và chưa chắc đủ mọi tệp máy cũ. Đã có 20 ảnh chụp và ba bài cũ đổi đường dẫn để chạy được. Dùng mã 45ad900 thay tên thẻ chỉ có cục bộ. [Bài kiểm tra hiện hành](../kiem-thu/test-assets.py) kiểm lại ba nhóm tài nguyên. [Tải đúng ZIP 0.15 từ lịch sử](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip) khi cần phục hồi. |

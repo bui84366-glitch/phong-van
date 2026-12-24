@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.28 · 24/12/2026
+
+Thêm `tai-nguyen/ban-sua/san-hoc-vien.png`. Bổ sung bảng đối chiếu bốn mẫu trong [thư mục ảnh sửa](../tai-nguyen/ban-sua/README.md). Cập nhật README ở gốc và thư mục tài nguyên, kiểm kê ảnh, thiết kế học viện, hướng dẫn Claude, AGENTS, sáu báo cáo và danh mục. Giữ nguyên toàn bộ hình cũ và mã trò chơi.
+
 ## 0.27 · 24/12/2026
 
 Thêm [nguồn đã tra sâu](../tai-lieu/NGUON-WEB.md), [quy trình](../tai-lieu/QUY-TRINH.md), phục hồi nhãn 38 phần truyện, sửa ghi chú phim và NRO. Lưu 2 ảnh thử AI, 20 ảnh chụp, 1 bản nháp rút lại, 3 bài kiểm cũ điều chỉnh đường dẫn và 2 tệp lưu trữ. Giữ mã sản phẩm cùng bảng tra 720 tập và 101 nhân vật.

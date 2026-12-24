@@ -1,6 +1,8 @@
 # Thiết kế màn Học viện ninja
 
-**Trạng thái ngày 24/12/2026: chờ chủ dự án duyệt.** Chưa có mã game. Nguyên tắc chủ dự án nêu: “tất cả đều phải giống phim naruto dựa trên game nro”. Nội dung bám Naruto và Naruto Shippuden, cách chơi và giao diện bám Ngọc Rồng Online (NRO). Loại Boruto.
+**Trạng thái ngày 24/12/2026: chờ chủ dự án duyệt.** Chưa lập trình màn học viện mới. [Bản chơi đơn cũ](../ban-thu/) vẫn giữ nguyên. Nguyên tắc chủ dự án nêu: “tất cả đều phải giống phim naruto dựa trên game nro”. Nội dung bám Naruto và Naruto Shippuden, cách chơi và giao diện bám Ngọc Rồng Online (NRO). Loại Boruto.
+
+[Sân học viện 0.28](../tai-nguyen/ban-sua/README.md) cho thấy học viên chưa có băng trán và bài thể thuật dùng nắm đấm. Chỉ dùng để duyệt hình. Các con số, tên và ô kỹ năng trong ảnh chưa phải luật chơi.
 
 ## Chủ dự án đã chọn ngày 24/12/2026
 
