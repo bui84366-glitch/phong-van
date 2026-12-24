@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.39.4
+# Kiểm tra bàn giao · 0.39.5
+
+## 0.39.5 · 25/12/2026
+
+So tên và mã với hai bảng, kiểm tồn tại tệp, có ấn và dấu chạm khớp 128/128. Node 24.22.3 chạy node --test --test-isolation=none --test-reporter=tap game/kiem-thu/*.test.js có 136 đạt, 0 lỗi, 32 bỏ qua do chưa có luat/tran.js. ZIP trước đạt 849 mã.
 
 ## 0.39.4 · 25/12/2026
 

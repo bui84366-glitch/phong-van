@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.39.4
+# Việc tiếp theo · 0.39.5
+
+## 0.39.5 · 25/12/2026
+
+Đồ họa tách khiên cát, gương băng, vỏ đá, hiệu ứng tay và trói. Kiểm cả hướng lật, nền sáng tối và tệp xem sau tải.
 
 ## 0.39.4 · 25/12/2026
 

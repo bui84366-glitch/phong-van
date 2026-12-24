@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.39.5 · 25/12/2026
+
+Thêm bảng ghép 128 mã, nguồn NRO bổ sung, ghi yêu cầu mới nhất và chỉnh trạng thái trong kế hoạch.
+
 ## 0.39.4 · 25/12/2026
 
 Thêm 14 WAV mới và bảng nghe. Không thay bản cũ, không đưa tệp tiếp tục tạo âm thanh lên kho công khai.

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.39.4
+# Tiếp quản Phong Vân · 0.39.5
+
+## 0.39.5 · 25/12/2026
+
+Dùng [bảng ghép âm thanh](../tai-nguyen/am-thanh/thuat.json) cùng mã với hình. 4e53c95 có đủ 60 WAV hiệu ứng và 4 WAV nhạc. Bảng là tài liệu tích hợp.
 
 ## 0.39.4 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Tiến độ 0.39.4 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.39.5 · Giai đoạn 01 · 25/12/2026
+
+## 0.39.5 · 25/12/2026
+
+128 thuật đã có mã tiếng chính, 56 có chuẩn bị, 80 có tiếng chạm. Chưa chạy trận. Tiếp theo bổ sung hình khó phân biệt.
 
 ## 0.39.4 · 25/12/2026
 

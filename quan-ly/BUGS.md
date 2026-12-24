@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.39.4
+# Lỗi và trở ngại · 0.39.5
+
+## 0.39.5 · 25/12/2026
+
+AUD-04 · Tách tiếng theo vật liệu. Mã kiem-set có tên Kiếm Lửa Mây nên chọn lửa theo luật. Hai thuật chạy trên cây và nước chỉ dùng tiếng bước.
 
 ## 0.39.4 · 25/12/2026
 

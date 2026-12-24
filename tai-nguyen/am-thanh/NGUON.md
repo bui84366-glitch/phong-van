@@ -30,3 +30,7 @@ Không thấy danh sách nhạc nền, tên người làm nhạc, quy tắc tắ
 | [RPG Sound Pack](https://opengameart.org/content/rpg-sound-pack), [512 hiệu ứng](https://opengameart.org/content/512-sound-effects-8-bit-style) và [giấy phép Freesound](https://freesound.org/help/faq/) | Tham khảo cách chia danh mục, kiểm giấy phép từng nguồn. Hai trang OpenGameArt ghi CC0. Chỉ đọc mô tả, không đưa âm ngoài vào bộ này. [Kenney](https://kenney.nl/assets/impact-sounds) trả 403. |
 
 Các giới hạn 12 tiếng và hai chỗ ưu tiên là giá trị thử, chưa phải chỉ số đo của NRO hoặc Phong Vân. Tài liệu của nhiều công cụ dùng để so phương án, không quyết định công nghệ.
+
+### Kiểm tra thêm nguồn NRO
+
+Đã đọc [trang iOS do Gomobi dẫn](https://ios.gomobi.vn/game-ngoc-rong-online) và rà văn bản 19 trang tin Gomobi, từ [trang 0](https://gomobi.vn/home/tin-tuc-0.html) đến [trang 18](https://gomobi.vn/home/tin-tuc-18.html), gồm cả trang 4 và 6 đã dẫn. Các trang chứa nhiều trò chơi và có thể đổi khi đăng tin mới. Tìm theo các từ âm thanh, nhạc, âm lượng, tiếng đánh, tiếng động, sound và music. Kết quả có chữ nhạc ở trang 10–12 và 17 thuộc hoạt động Avatar Musik. Không dùng các kết quả đó để kết luận về NRO. Chưa kiểm chứng phần cài đặt bên trong game.
