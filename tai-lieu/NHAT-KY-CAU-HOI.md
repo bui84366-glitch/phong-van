@@ -109,13 +109,13 @@
 
 **Trả lời** — Chưa có. Yêu cầu rà nguồn, lưu trữ và kiểm tra công cụ là chỉ đạo quy trình, không phải duyệt câu 10.
 
-**Trạng thái** — Chờ. Nếu trình lại, chỉ hỏi về điều kiện tự luyện trong lúc chờ. Điều kiện bắt đầu bài và ghi nhận kết quả tách riêng nếu cần. Không tự động dùng AI.
+**Trạng thái** — Tạm dừng theo chỉ đạo 24/12/2026. Không hỏi tiếp trong đợt chuẩn bị. Nếu trình lại, chỉ hỏi về điều kiện tự luyện trong lúc chờ. Điều kiện bắt đầu bài và ghi nhận kết quả tách riêng nếu cần. Không tự động dùng AI.
 
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
 
 ## Chỉ đạo ngày 24/12/2026
 
-[Hai tin của chủ dự án](nguon-0.16/TRO-CHUYEN.md) yêu cầu rà lại GitHub, giữ nguồn, dọn tài liệu và lưu đến đâu đẩy đến đó. Vẫn chờ câu 10. Không mở câu 11 trước khi có quyết định.
+[Các tin của chủ dự án](nguon-0.16/TRO-CHUYEN.md) yêu cầu rà lại GitHub, giữ nguồn, dọn tài liệu và lưu đến đâu đẩy đến đó. Đính chính mới nhất giới hạn đợt này ở hồ sơ và GitHub. Chưa làm game hoặc phỏng vấn.
 
 ## Chỉ đạo áp dụng từ mốc 0.15
 

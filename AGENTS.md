@@ -1,5 +1,7 @@
 # Quy tắc làm việc của dự án ninja online
 
+**Chỉ kiểm tra và bàn giao.** Theo [đính chính mới nhất](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tạm dừng phỏng vấn, thiết kế và phát triển game. Đẩy xong cũng chưa tự chuyển sang câu 10.
+
 ## Chỉ đạo hiện hành
 
 - Đọc [lời chủ dự án](tai-lieu/nguon-0.16/TRO-CHUYEN.md) và [bàn giao](HANDOFF.md) trên đúng nhánh trước khi bắt đầu. Kiểm kê toàn bộ dự án theo danh mục, đối chiếu mọi tài nguyên với mục tiêu đã duyệt. [Hai ZIP](tai-lieu/nguon-0.16/README.md) và bản văn trích xuất chỉ dùng tra cứu. Yêu cầu mới nhất và đính chính của chủ dự án có ưu tiên. Gặp điểm chưa rõ phải tra nguồn, ghi bằng chứng và mức chắc chắn.

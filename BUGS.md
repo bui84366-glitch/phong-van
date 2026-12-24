@@ -7,9 +7,11 @@
 | GH-02 | GitHub Actions trả về 0 quy trình. API đọc cấu hình quyền trả HTTP 403. | Quyền đọc và ghi mã nguồn vẫn hoạt động. Chưa xác minh quyền quản trị Actions và chưa chạy tự động. |
 | UX-01 | Kiểm chữ trắng ở hai màu thành phần của thanh máu và chakra cho kết quả thấp hơn 4,5 trên 1. Có nguy cơ khó đọc chữ nhỏ. | Chưa xác định lỗi hiển thị của toàn thanh vì có viền và nền nhiều màu. Kiểm trên cảnh sáng, tối, thanh gần cạn và đầy. Nếu cần, đề xuất nền chữ ổn định rồi đo lại sau khi duyệt. |
 | ASSET-01 | [Tệp máy cũ](HANDOFF.md) vắng trong lịch sử hai nhánh và hai ZIP. | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
-| DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu hai tin mới. Chỉ bổ sung khi có bản gốc. |
+| DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu các tin mới. Chỉ bổ sung khi có bản gốc. |
 
 ## Đã xử lý về tài liệu
+
+- DOC-07 · Bản 0229fbd từng chỉ dẫn hỏi tiếp sau khi đồng bộ. Đã thay theo đính chính mới để AI dừng ở kiểm tra và bàn giao.
 
 - DOC-06 · Hướng dẫn lặp và trạng thái kết nối cũ dễ gây nhầm. Đã rút gọn bàn giao, gỡ việc đã xong khỏi TODO và tách [kết nối hiện tại](tai-lieu/KET-NOI.md) khỏi lịch sử.
 - Lịch sử xử lý GH-01, FIG-01, UIP-01 và DOC-01 đến DOC-04 ở [bản 2594351](https://github.com/bui84366-glitch/phong-van/blob/25943512b5095bd10994d2d94f7c3dbb1a46842f/BUGS.md) và [nhật ký thay đổi](CHANGELOG.md). Khác biệt luật chơi của bản cũ được ghi ở [đối chiếu](tai-lieu/DOI-CHIEU.md). Chưa sửa mã sản phẩm.

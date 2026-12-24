@@ -1,6 +1,6 @@
 # Phong Vân · Bàn giao 0.16 · Giai đoạn 01
 
-**Tiếp tục từ câu 10.** Kiểm tra phản hồi mới nhất trong [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) trước khi hỏi. Đã chốt phối hợp ở học viện. Việc tự luyện trong lúc thiếu bạn còn chờ. Chưa viết mã game, đổi chức năng, mua dịch vụ hay phát hành.
+**Chỉ kiểm tra và bàn giao.** Theo [đính chính mới nhất](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tạm dừng phỏng vấn, thiết kế và phát triển game. Đẩy xong cũng chưa tự chuyển sang câu 10. Trước hết kiểm tra phiên bản, tài nguyên và phần thiếu bên dưới.
 
 ## Nhận đúng bản
 

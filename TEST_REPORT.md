@@ -2,6 +2,7 @@
 
 ## 24/12/2026 · Đối chiếu nguồn và bản chơi đơn
 
+- Đã đối chiếu mã 0229fbd từ GitHub. Bản sao sạch và ZIP giải nén đều đạt 316 liên kết nội bộ, 88 mã SHA-256, 32 kỹ năng, 10 mục hỏi. Đính chính sau mốc này chỉ đổi tài liệu và danh mục.
 - Nhận nhánh 2594351. Kiểm tra bàn giao đạt 81 mã SHA-256. Git có hai nhánh, không thấy thẻ. Xét đối tượng tệp trong lịch sử hai nhánh, có bốn PNG đang dùng và bốn bản dựng, chưa thấy sáu ảnh nguyên gốc cần tìm.
 - Hai ZIP khớp từng byte với tệp nhận, kiểm CRC đạt 37 tệp. Hai CSV đủ 220 + 500 theo thứ tự, bảng còn lại 101 tên khác nhau. [Nguồn và giới hạn](tai-lieu/nguon-0.16/NGUON-WEB.md). Kiểm số tập, tiêu đề, mã trang, mã phần và tóm tắt không trống trên 720 trang. Không suy ra đã xem phim.
 - Node.js 24.22.3 chạy hai bài trong [hướng dẫn](kiem-thu/README.md). 25/25 lượt tới thưởng, đạt kiểm tra tình huống biên gồm tải lại và 11 ô kỹ năng. Git không có khác biệt ban-thu so với 45ad900.

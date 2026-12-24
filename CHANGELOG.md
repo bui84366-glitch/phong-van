@@ -2,6 +2,7 @@
 
 ## 0.16 · Bàn giao và kiểm chứng nguồn · 24/12/2026
 
+- Đính chính sau 0229fbd · Tạm dừng phần game trong hướng dẫn và báo cáo. Nối thêm lời chủ dự án, diễn tiến trao đổi và bảng xử lý nguồn.
 - 7a78c10 thêm tai-lieu/nguon-0.16 gồm tin nhắn, hai ZIP, bản đọc văn bản, nguồn web và bảng 720 dòng. GitHub đã trả đúng mã.
 - Dọn README, HANDOFF, TODO, BUGS, PROJECT_STATUS và tai-lieu/KET-NOI. Cập nhật AGENTS, YEU-CAU, nhật ký câu hỏi, DOI-CHIEU, NGHIEN-CUU-TV, TEST_REPORT và danh mục kiểm tra. Gỡ nội dung lặp, giữ chứng cứ lịch sử trong Git.
 - Không đổi mã game, bài thử, tài nguyên đang dùng hoặc quyết định 01–09. Câu 10 còn chờ.
