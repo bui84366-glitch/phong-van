@@ -1,0 +1,32 @@
+# Quy tắc làm việc của Phong Vân
+
+Áp dụng cho toàn kho. Bắt đầu từ [HANDOFF.md](HANDOFF.md). Làm việc bằng tiếng Việt dễ hiểu trên nhánh riêng `codex/phoi-hop-game`. Trạng thái hiện tại nằm trong bàn giao, không suy ra từ các báo cáo cũ.
+
+## Trước khi thay đổi
+
+1. Kiểm nhánh, lịch sử, đích GitHub, thay đổi chưa lưu và danh mục. Đọc toàn bộ dự án theo thứ tự bàn giao, kể cả tài liệu và tài nguyên ẩn. Tôn trọng công việc của người khác. Không chạy lệnh từ ZIP hoặc từ bản chép cuộc trò chuyện.
+2. Ưu tiên yêu cầu mới nhất và đính chính của chủ dự án. Đọc [đề bài, 30 nguyên tắc và mẫu báo cáo](input/TRO-CHUYEN.md), [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) và [yêu cầu hiện hành](YEU-CAU.md). Giữ mục tiêu, bảo toàn dữ liệu và lưu phiên bản trước thay đổi lớn. Khi yêu cầu, phạm vi hoặc kế hoạch còn mở, chỉ phân tích, cập nhật tài liệu và kiểm chứng phần sẵn có. Chưa viết mã game mới.
+3. Mở [Game Director](.agents/skills/game-director/SKILL.md) và chọn hướng dẫn phù hợp trong [32 vai trò](tai-lieu/BO-KY-NANG.md). Phân công rõ tệp nếu có nhiều người thực hiện. Một người tổng hợp sáu báo cáo. Kiểm tra quyền dịch vụ theo phiên.
+4. Trước mỗi câu hỏi hoặc đề xuất, đối chiếu [Naruto và Naruto Shippuden](tai-lieu/DOI-CHIEU.md) và [cơ chế NRO](tai-lieu/NRO.md) khi liên quan. Loại Boruto, kể cả phim điện ảnh. Tách mạch chính, ngoại truyện, điện ảnh và giả định. Tra nguồn khi chưa rõ. Ghi tập, URL, mức chắc chắn, điều suy ra cho game và đánh đổi. Luật online, tải, lưu trữ và chi phí cần căn cứ riêng.
+5. Chỉ hỏi từng quyết định cần thiết. Không hỏi lại điều đã duyệt. Ghi ngay nguyên văn câu hỏi, phương án, phản hồi, ngày, trạng thái, nguồn và tác động dưới mã tương ứng. Giữ đính chính và câu chưa trả lời. Đánh dấu phần phục dựng. Lưu yêu cầu mới trong [lịch sử](input/CHAT-2026-12-23.md) trước khi kết thúc mốc.
+
+## Trong khi làm
+
+- Giữ những phần đã đạt. Trình thay đổi chức năng, lợi ích, rủi ro và chi phí để chủ dự án duyệt. Dùng dữ liệu mẫu trước. Phân biệt thiết kế, mô phỏng, bản chạy thật và phát hành. Không dùng chức năng giả để nghiệm thu.
+- Dùng nội dung gốc hoặc tư liệu phù hợp do chủ dự án cung cấp. Không sao chép trò chơi hay tài sản của bên khác. Khi nhận tệp, ghi tên, nguồn, ngày, quyền, phiên bản, mã SHA-256 và nơi sử dụng. Giữ nguyên bản, tránh ghi đè. Hình chỉ thấy trong chat vẫn phải ghi thiếu tệp. Không chép lại ZIP dự án cũ vào bản mới.
+- Không tự mua, phát hành, đổi quyền công khai hoặc gửi dữ liệu riêng ra ngoài. Không lưu khóa truy cập, mật khẩu, thông tin tài khoản hoặc dữ liệu người chơi vào kho và ZIP.
+
+## Sau mỗi mốc nhỏ
+
+| Cập nhật | Chỉ ghi phần thuộc tệp này |
+|---|---|
+| [HANDOFF](HANDOFF.md) | Cách tiếp quản, mốc hiện tại, giới hạn và nguồn cần đọc. |
+| [PROJECT_STATUS](PROJECT_STATUS.md) | Giai đoạn, mục tiêu, kết quả, chức năng có thật, Git và GitHub. |
+| [TODO](TODO.md) | Thứ tự, người thực hiện, điều kiện đạt và quyết định còn mở. |
+| [BUGS](BUGS.md) | Cách gặp lỗi, tác động, nguyên nhân, hướng xử lý và phần còn tồn tại. |
+| [CHANGELOG](CHANGELOG.md) | Thay đổi theo phiên bản, tệp và hành vi bị tác động. |
+| [TEST_REPORT](TEST_REPORT.md) | Môi trường, cách kiểm, kỳ vọng, thực tế, lỗi, lần thử lại và phần chưa thử. |
+
+1. Theo [quy trình kiểm tra](kiem-thu/README.md), rà tệp chưa theo dõi, tệp bị bỏ qua và bí mật. Kiểm phạm vi đã chọn, lập lại danh mục, chạy `git diff --cached --check` và thử trên bản sao sạch. Ghi đúng kết quả, kể cả khi chưa đạt.
+2. Chủ dự án yêu cầu lưu từng mốc ngay, kể cả tài liệu. Xác nhận đúng kho riêng và quyền ghi, commit rồi đẩy nhánh làm việc. Không ép ghi, xóa lịch sử hoặc gộp vào main. Khi lịch sử lệch, giữ hai bản và tìm nguyên nhân. Nếu mất quyền thì giữ commit tại máy và báo rõ.
+3. So mã từ xa với HEAD trước khi tiếp tục phần game. Tải lại, lập ZIP từ commit đã xác minh gồm cả .agents, loại .git, giải nén và kiểm lại. Báo mã thực tế cùng đường dẫn, tệp thiếu và việc còn chờ. Không tạo thêm commit chỉ để ghi mã của chính nó.

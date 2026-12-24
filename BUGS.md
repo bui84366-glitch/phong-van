@@ -1,0 +1,18 @@
+# Lỗi và trở ngại · 0.21
+
+## Đang mở
+
+**Còn khác ở bản chơi đơn.** Tạo nhân vật, thử đổi hệ, nhận băng trán và theo dõi hạng sau các nhiệm vụ. Bản 45ad900 cho đổi hệ, phát băng quá sớm và thăng cấp theo tiến độ truyện. Chưa sửa mã. Khi được phép phát triển, kiểm lại Q01 và Q04–Q06 trong [luồng chơi](tai-lieu/LUONG-CHOI.md).
+
+| Mã | Cách gặp và ảnh hưởng | Cách xử lý và điều kiện đóng |
+|---|---|---|
+| GH-02 | GitHub Actions trả về 0 quy trình. API đọc cấu hình quyền trả HTTP 403. | Quyền đọc và ghi mã nguồn vẫn hoạt động. Chưa xác minh quyền quản trị Actions và chưa chạy tự động. |
+| UX-01 | Kiểm chữ trắng ở hai màu thành phần của thanh máu và chakra cho kết quả thấp hơn 4,5 trên 1. Có nguy cơ khó đọc chữ nhỏ. | Chưa xác định lỗi hiển thị của toàn thanh vì có viền và nền nhiều màu. Kiểm trên cảnh sáng, tối, thanh gần cạn và đầy. Nếu cần, đề xuất nền chữ ổn định rồi đo lại sau khi duyệt. |
+| ASSET-01 | Xem được [4 mẫu gửi lại](input/anh-mau/README.md) nhưng chưa có tệp để kiểm mã. Hai ảnh AI thử cũ và các tệp máy cũ vẫn thiếu. | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
+| DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu các tin mới. Chỉ bổ sung khi có bản gốc. |
+| SRC-02 | 9/101 dòng có chi tiết mới dựa vào nguồn cộng đồng. Cách ghi C và Cee còn cần kiểm. | Giữ nhãn nguồn, không đồng nhất người chỉ vì trùng tên. Xem [bảng 101 tên](tai-lieu/NHAN-VAT-101.csv). |
+
+## Đã xử lý về tài liệu
+
+- DOC-08 · Tệp đóng gói cũ chứa lại phần lớn tài nguyên. Bản trích 34 văn bản lặp với nội dung hai ZIP. Đã bỏ cả hai bản sao khỏi gói mới và xóa chỉ dẫn cũ chen giữa câu 10 và 11. Có thể tra lại [lịch sử thay đổi](CHANGELOG.md).
+- Các đính chính trước 0.21 được giữ trong [hồ sơ lỗi 0.20](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/BUGS.md). Chi tiết tên và tóm tắt trùng nằm ở [nhật ký nguồn](tai-lieu/NGUON-WEB.md).

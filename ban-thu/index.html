@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#15182b">
+  <title>Nhẫn Giả Phong Vân</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="assets/village.png">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <main id="game" aria-label="Nhẫn Giả Phong Vân">
+    <canvas id="world" tabindex="0" aria-label="Thế giới nhẫn giả. Dùng A, D để di chuyển, W để nhảy, J để đánh và E để tương tác."></canvas>
+    <div id="hud">
+      <section id="left">
+        <button class="frame profile" data-action="player" aria-label="Hồ sơ nhẫn giả">
+          <span class="picture"><canvas id="portrait" width="128" height="128"></canvas></span>
+          <span class="vitals">
+            <span class="who"><b id="pname"></b><b id="level"></b></span>
+            <span class="meter hp"><i></i><strong></strong></span>
+            <span class="meter mana"><i></i><strong></strong></span>
+            <span class="meter xp"><i></i></span>
+          </span>
+        </button>
+        <div class="wallet">
+          <button data-action="shop" class="coin purse" aria-label="Dùng vàng tại cửa hàng"><img data-icon="coin" alt=""><b id="gold"></b><span>+</span></button>
+          <button data-action="gems" class="gem purse" aria-label="Dùng ngọc tại cửa hàng"><img data-icon="gem" alt=""><b id="gems"></b><span>+</span></button>
+        </div>
+        <button id="quest" data-action="quest">
+          <span class="task"><img data-icon="scroll" alt=""><b id="qtitle">Nhiệm vụ chính</b><i></i></span>
+          <span class="objective"><span id="objective"></span><b id="progress"></b></span>
+        </button>
+      </section>
+      <button id="location" data-action="map" aria-label="Chọn khu vực">
+        <span class="ornament"></span><span class="locInner"><img alt="" data-icon="pin"><b id="zone"></b><i></i></span><span class="ornament"></span>
+      </button>
+      <nav id="topTools" aria-label="Tiện ích">
+        <button class="tile" data-action="map" title="Bản đồ (M)"><img alt="Bản đồ" data-icon="map"></button>
+        <button class="tile" id="sound" data-action="sound" title="Bật âm thanh"><img alt="Âm thanh" data-icon="mute"></button>
+        <button class="tile" id="full" data-action="full" title="Toàn màn hình"><img alt="Toàn màn hình" data-icon="fullscreen"></button>
+        <button class="tile" data-action="settings" title="Cài đặt (Esc)"><img alt="Cài đặt" data-icon="settings"></button>
+      </nav>
+      <div id="move">
+        <button class="tile" aria-label="Sang trái" title="Sang trái (A / ←)" data-hold="left"><img alt="" data-icon="right"></button>
+        <button class="tile" aria-label="Sang phải" title="Sang phải (D / →)" data-hold="right"><img alt="" data-icon="right"></button>
+        <button class="tile jump" aria-label="Nhảy" title="Nhảy (W / ↑ / Space)" data-hold="jump"><img alt="" data-icon="up"></button>
+      </div>
+      <div id="hotbar"></div>
+      <div id="quick">
+        <button data-action="bag" title="Hành trang (B)"><img alt="" data-icon="bag">Hành trang</button>
+        <button data-action="skills" title="Kỹ năng (C)"><img alt="" data-icon="stats"><i id="skillDot" hidden></i>Kỹ năng</button>
+        <button data-action="shop" title="Cửa hàng (P)"><img alt="" data-icon="shop">Cửa hàng</button>
+      </div>
+      <button id="auto" data-action="auto" hidden><img alt="" data-icon="auto"><b>Tự đánh</b></button>
+      <button id="interact" data-action="talk" hidden></button>
+      <div id="notice" role="status"></div>
+      <div id="hint" hidden></div>
+    </div>
+    <div id="damage"></div>
+    <div id="fade"></div>
+    <div id="overlay" hidden>
+      <section id="panel" class="frame" role="dialog" aria-modal="true" aria-labelledby="heading"></section>
+    </div>
+  </main>
+  <script src="icons.js"></script>
+  <script src="audio.js"></script>
+  <script src="enemies.js"></script>
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+  <script src="tick.js"></script>
+  <script src="world.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>

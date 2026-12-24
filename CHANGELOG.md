@@ -1,0 +1,93 @@
+# Lịch sử thay đổi
+
+## 0.21 · Dọn kho và chọn tài nguyên
+
+- Chuyển hai ZIP, hai phần hội thoại và bảng nhận diện bốn mẫu vào [input](input/README.md). Đưa bảng tập, nhân vật và nguồn web vào [tài liệu](tai-lieu/). Giữ nguyên nội dung hai ZIP và hai CSV đã đối chiếu.
+- Gỡ bản trích 34 văn bản trùng nguồn và ZIP 0.15 lồng trong dự án. Cả hai vẫn truy xuất được tại [mốc trước khi dọn](https://github.com/bui84366-glitch/phong-van/tree/1316507128a32040512e288bddac346d0ca6c3f1). Không xóa lịch sử Git.
+- Dùng [HANDOFF](HANDOFF.md) làm điểm bắt đầu. Rút gọn AGENTS, yêu cầu, nhật ký, sáu báo cáo và đường dẫn tra cứu. [README](README.md) hiển thị trực tiếp bốn ảnh tham khảo từ [bộ dựng](tai-lieu/anh-dung-lai/README.md). Giữ tám PNG, hai phông chữ, giấy phép, bản chơi đơn, bộ kiểm thử và 32 hướng dẫn. Không đổi tính năng.
+
+<details>
+<summary>Tra lịch sử trước khi dọn · 0.20 trở về trước</summary>
+
+## 0.20 · Sửa hành trình theo phim sau quyết định 10
+
+- Sửa [yêu cầu](YEU-CAU.md), [đối chiếu](tai-lieu/DOI-CHIEU.md), [luồng và ca kiểm tra](tai-lieu/LUONG-CHOI.md), nhật ký, làng và gia tộc, nghiên cứu TV. Xác định mốc nhận băng, bài kiểm tra phối hợp, nhiệm vụ, thử giấy và phân công cứu viện. Ghi câu 11 chờ phản hồi.
+- Bổ sung căn cứ Nhật vào bảng tập 158, 537, 538 theo số chung. Cập nhật ghi chú nguồn, kết nối, vai trò, README, AGENTS, trò chuyện, sáu báo cáo, tình trạng 24 giai đoạn và danh mục. Giữ nguyên hai ZIP, bản lưu 0.15 và toàn bộ bản chơi đơn. Không phát hành.
+
+## 0.19 · Tự luyện khi thiếu bạn
+
+- Sau khi tải lại c2607c8, ghi nguyên văn lựa chọn 10 tại nhật ký và cuộc trao đổi. Đồng bộ AGENTS, hồ sơ yêu cầu, luồng chơi, đối chiếu, NRO, bảng vai trò, sáu báo cáo và danh mục. Giữ các lựa chọn cũ làm lịch sử. Chưa thay mã hay tài nguyên game.
+
+## 0.18.1 · Bổ sung lịch sử và kiểm chứng nguồn
+
+- Thêm [chat](input/CHAT-2026-12-23.md) và [ZIP 0.15](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.
+- Bổ sung vào [NRO](tai-lieu/NRO.md) dẫn chứng Gomobi về thiết bị, nơi đổi quà, giới hạn về đệ tử và thời gian chơi. Không sửa bản thử.
+
+## 0.18 · Tiếp tục giai đoạn 01
+
+- Sau fe26dff, cập nhật chỉ dẫn, sáu báo cáo, README, hồ sơ yêu cầu và nhật ký. Phân tích tình huống người đến trước ở sân tập. Chưa duyệt câu 10, chưa thay đổi sản phẩm.
+
+## 24/12 · Rà ảnh gửi lại
+
+- Lưu [bảng nhận diện](input/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.
+
+## 0.17 · Lưu từng mốc trên GitHub
+
+- Bổ sung nguyên văn chỉ đạo sau 1393e25, làm rõ quy tắc đẩy từng mốc trong AGENTS, HANDOFF và TODO. Cập nhật báo cáo và danh mục. Giữ nguyên mã game.
+
+## 0.17 · Rà soát sau bàn giao ngày 24/12/2026
+
+- Sau 6d4d5cf, thêm NHAN-VAT-101.csv, bổ sung đường dẫn TV Tokyo cho 500 tập, chỉnh ghi chú mã 257, 312, 689 sau rà độc lập. Cập nhật BO-KY-NANG, KET-NOI, hồ sơ nguồn, sáu báo cáo và danh mục.
+- Bổ sung phần cuối trao đổi, kết quả tra lại nguồn, 656 ghi chú còn thiếu và nguồn giải quyết nhầm lẫn vào tai-lieu/nguon-0.16. Giữ đường dẫn ổn định và hai ZIP nguyên gốc. Cập nhật hồ sơ, nhật ký, báo cáo, danh mục và chỉ dẫn đọc bảng TV. Không thay mã game.
+
+## 0.16 · Bàn giao và kiểm chứng nguồn · 24/12/2026
+
+- Đính chính sau 0229fbd · Tạm dừng phần game trong hướng dẫn và báo cáo. Nối thêm lời chủ dự án, diễn tiến trao đổi và bảng xử lý nguồn.
+- 7a78c10 thêm tai-lieu/nguon-0.16 gồm tin nhắn, hai ZIP, bản đọc văn bản, nguồn web và bảng 720 dòng. GitHub đã trả đúng mã.
+- Dọn README, HANDOFF, TODO, BUGS, PROJECT_STATUS và tai-lieu/KET-NOI. Cập nhật AGENTS, YEU-CAU, nhật ký câu hỏi, DOI-CHIEU, NGHIEN-CUU-TV, TEST_REPORT và danh mục kiểm tra. Gỡ nội dung lặp, giữ chứng cứ lịch sử trong Git.
+- Không đổi mã game, bài thử, tài nguyên đang dùng hoặc quyết định 01–09. Câu 10 còn chờ.
+
+## 0.15 · Chốt phạm vi phim và bổ sung kiểm tra bàn giao
+
+- Cập nhật AGENTS.md, README.md, YEU-CAU.md, sáu báo cáo và hướng dẫn vai trò 01, 02, 32. Lưu [nhật ký 01–10](tai-lieu/NHAT-KY-CAU-HOI.md) gồm cả đính chính. Câu 10 chưa duyệt.
+- Thay phạm vi ba loạt của 0.14 bằng Naruto và Shippuden. Sửa arcs.json, thêm tap-phim.json, nghiên cứu truyền hình, điện ảnh, ngoại truyện và NRO. Rà lại DOI-CHIEU, LANG-VA-GIA-TOC, LUONG-CHOI và KET-NOI. Câu 09 dùng lại căn cứ thuộc đúng hai loạt.
+- Thêm bài kiểm tra bàn giao, danh mục SHA-256 và hướng dẫn trong kiem-thu. Giữ nguyên mã và tài nguyên bản chơi đơn. Không gộp nhánh, chưa triển khai online.
+
+## 0.14 · Dựng lại tư liệu và làm rõ thời điểm phối hợp
+
+- Ghi quyết định 09 vào YEU-CAU.md và tai-lieu/LUONG-CHOI.md. Dẫn nguồn cho sự khác nhau giữa bài chung ở học viện và tổ chính thức sau tốt nghiệp.
+- Bổ sung tai-lieu/anh-dung-lai/ với bốn PNG và hướng dẫn đối chiếu. Dựng lại tai-lieu/arcs.json và liên kết từ tai-lieu/DOI-CHIEU.md.
+- Thêm kiem-thu/test-assets.py, hướng dẫn trong kiem-thu/README.md, cập nhật README.md ở gốc và sáu báo cáo. Giữ nguyên ban-thu/. Chưa triển khai tính năng online.
+
+## 0.13 · Tiếp nhận Phong Vân và chốt hai yêu cầu đợt thử
+
+- Cập nhật README.md, YEU-CAU.md và tai-lieu/LUONG-CHOI.md theo quyết định 07 và 08. Thêm các tình huống kiểm tra khi đông người và hai lựa chọn cho câu 09.
+- Cập nhật sáu báo cáo PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md và HANDOFF.md. Bổ sung kích thước ảnh, thông tin phông, phạm vi kiểm thử và tài nguyên cần tìm lại.
+- Chỉ thay đổi tài liệu. Giữ nguyên mã, hình ảnh, dữ liệu và hai bài kiểm thử trong kho. Chưa mở thử, chưa chọn công nghệ hay cấu hình hạ tầng.
+
+## 0.12.2 · Kiểm tra tiếp nhận dự án
+
+- Cập nhật PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md và tai-lieu/KET-NOI.md sau khi xác minh năm kết nối và tải lại nhánh GitHub.
+- Phân biệt những tệp có thể lấy từ GitHub với ảnh tham chiếu và tệp thử ngoài kho. Bổ sung chỉ dẫn nhận việc cho phiên mới.
+- Chỉ cập nhật tài liệu. Giữ nguyên bản chơi đơn, không tự đưa tệp nháp vào game hoặc chuyển chúng lên dịch vụ khác.
+
+## 0.12.1 · Kết nối GitHub
+
+- Nối origin tới kho riêng tư bui84366-glitch/phong-van. Đẩy lần đầu nhánh `codex/phoi-hop-game` ở commit `4961a93`, giữ nguyên main.
+- Cập nhật PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md và tai-lieu/KET-NOI.md. Ghi kết quả kiểm tra từ bản sao GitHub và cách chọn nhánh trong phiên ChatGPT tiếp theo.
+- Không thay đổi mã game, không cấu hình triển khai hoặc chạy dịch vụ trả phí.
+
+## 0.12 · Giai đoạn 01 · Nhánh codex/phoi-hop-game
+
+- Thêm [README](README.md) và [AGENTS](AGENTS.md), điều chỉnh [YEU-CAU](YEU-CAU.md) để dùng GitHub sau mỗi giai đoạn, chỉ đẩy nhánh làm việc và ghi điều kiện xác nhận.
+- Thiết lập bộ sáu báo cáo gồm PROJECT_STATUS.md, TODO.md, BUGS.md, CHANGELOG.md, TEST_REPORT.md, HANDOFF.md.
+- Thêm 32 tệp trong `.agents/skills/`, [bảng phân công](tai-lieu/BO-KY-NANG.md), [luồng chơi và ca nghiệm thu](tai-lieu/LUONG-CHOI.md), [tình trạng dịch vụ](tai-lieu/KET-NOI.md).
+- Đưa hai bài mô phỏng có sẵn vào [kiem-thu](kiem-thu/README.md), điều chỉnh đường dẫn đọc từ game sang ban-thu. Thêm khuôn dữ liệu kết quả và bản ghi 0.12.
+- Giữ nguyên 17 tệp trong `ban-thu/`. Không bổ sung máy chủ hoặc hành vi chơi mới. Không phát hành.
+
+## Các mốc trước
+
+- `e195efa` · Hồ sơ 0.11 ghi hướng hợp tác giữa các làng theo loại nhiệm vụ.
+- `45ad900` · Thẻ cục bộ `prototype-0.1` đánh dấu bản thử chơi đơn cũ.
+
+</details>
