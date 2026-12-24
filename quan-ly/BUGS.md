@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.38
+# Lỗi và trở ngại · 0.39
+
+## 0.39 · 25/12/2026
+
+AUD-01 · Khoảng im trước đòn đá gốc gần 0,4 giây gây phản hồi muộn. Đã cắt phần dẫn và nghe lại. Độ trễ trên máy thật chưa đo.
 
 ## 0.38 · 25/12/2026
 

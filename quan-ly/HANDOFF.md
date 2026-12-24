@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.38
+# Tiếp quản Phong Vân · 0.39
+
+## 0.39 · 25/12/2026
+
+Mở [thư viện âm thanh](../tai-nguyen/am-thanh/README.md) và [quyết định](../game/QUYET-DINH.md). Chỉ dùng main. Đừng khôi phục nhánh cũ hay đưa thiết kế trước khi viết lại 38 chặng vào bản hiện hành.
 
 ## 0.38 · 25/12/2026
 

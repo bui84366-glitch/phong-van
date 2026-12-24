@@ -1,4 +1,8 @@
-# Tiến độ 0.38 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.39 · Giai đoạn 01 · 25/12/2026
+
+## 0.39 · 25/12/2026
+
+Giai đoạn 01, tài nguyên rời. Đã lấy bdfdc1c trên main, xác nhận quyền đẩy kho công khai. Nhóm đầu 14 WAV, chưa tích hợp. Không đổi luật, bản chơi đơn hoặc phát hành.
 
 ## 0.38 · 25/12/2026
 

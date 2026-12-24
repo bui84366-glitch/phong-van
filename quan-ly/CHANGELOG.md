@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.39 · 25/12/2026
+
+Thêm 14 WAV mới và bảng tình huống sử dụng, cập nhật hai mục lục và lời chủ dự án. Giữ sáu tiếng cũ cùng lịch sử.
+
 ## 0.38 · 25/12/2026
 
 Bổ sung Trình xem chung và bảng đối chiếu 128 thuật trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.

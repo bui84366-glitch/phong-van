@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.38
+# Kiểm tra bàn giao · 0.39
+
+## 0.39 · 25/12/2026
+
+Linux, đầu vào bdfdc1c đạt 783 mã và 901 liên kết. Đã nghe bản tạo và 14 bản xuất, kiểm chuẩn PCM, đỉnh và thời lượng. Đã đọc ghi công ê-kíp hai loạt trên TV Tokyo. Chưa có phép thử với nhiều máy.
 
 ## 0.38 · 25/12/2026
 

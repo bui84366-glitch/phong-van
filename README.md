@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · Hiệu ứng và cách đặt tiếng trong game
+
 **[Thư viện hiệu ứng hình](tai-nguyen/hieu-ung/README.md)** · [Trang xem sau khi tải](tai-nguyen/hieu-ung/index.html)
 
 **Claude và AI tiếp quản** · Đọc [CLAUDE.md](CLAUDE.md) và [bàn giao](quan-ly/HANDOFF.md) trên nhánh `main` trước khi làm tiếp.

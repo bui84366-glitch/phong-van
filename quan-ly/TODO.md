@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.38
+# Việc tiếp theo · 0.39
+
+## 0.39 · 25/12/2026
+
+Âm thanh kiểm nhạc làng và chiến đấu, nhóm nguyên tố, chuyển thuật, đối chiếu 128 mã. Thử chồng tiếng và tắt nhạc độc lập sau khi có bản tích hợp.
 
 ## 0.38 · 25/12/2026
 
