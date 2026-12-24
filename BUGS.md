@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.19
+# Lỗi và trở ngại · 0.20
+
+**0.20 · Đã sửa trong hồ sơ.** Luồng cũ đi thẳng từ tốt nghiệp hoặc xếp tổ đến nhận nhiệm vụ. Đã bổ sung công nhận tốt nghiệp, thầy kiểm tra phối hợp và phân công liên làng. Sửa cách đọc R03 về Naruto 158–160 và ghi nguồn tiếng Nhật để phân biệt Shippuden 317–318. Giữ nguyên nguồn gốc.
+
+**Còn khác ở bản chơi đơn.** Tạo nhân vật, thử đổi hệ, nhận băng trán và theo dõi hạng sau các nhiệm vụ. Bản 45ad900 cho đổi hệ, phát băng quá sớm và thăng cấp theo tiến độ truyện. Chưa sửa mã. Khi được phép phát triển, kiểm lại Q01 và Q04–Q06 trong [luồng chơi](tai-lieu/LUONG-CHOI.md).
 
 **0.19** · Đã sửa trạng thái câu 10 trong hồ sơ đang dùng. Quyết định cho tự luyện giải quyết một phần nguy cơ đứng chờ. Chưa biết thời gian chờ thực tế hoặc việc chuyển sang bài chung có gây gián đoạn hay không.
 

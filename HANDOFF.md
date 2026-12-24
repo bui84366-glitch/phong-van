@@ -1,8 +1,10 @@
-# Phong Vân · Bàn giao 0.19 · Giai đoạn 01
+# Phong Vân · Bàn giao 0.20 · Giai đoạn 01
+
+**Đọc trước khi tiếp tục** · Đã áp dụng yêu cầu sau câu 10 vào [đối chiếu 01–10](tai-lieu/DOI-CHIEU.md), [yêu cầu](YEU-CAU.md) và [luồng chơi](tai-lieu/LUONG-CHOI.md). Học viên có thể tự luyện khi chờ. Khi được công nhận tốt nghiệp mới nhận băng, thành Hạ nhẫn và được xếp tổ. Thầy đánh giá cách phối hợp trước khi tổ nhận việc. Thử giấy khi học biến đổi tính chất về sau. Xét phân công khi cứu viện. Phần mềm cũ chưa thể hiện được toàn bộ các bước này.
 
 **Tiếp quản từ GitHub** · Đọc [trò chuyện 23–24/12](ban-giao/CHAT-2026-12-23.md) cùng [đề bài có hai ZIP](tai-lieu/nguon-0.16/TRO-CHUYEN.md). [ZIP 0.15](ban-giao/Phong-Van-0.15.zip) khớp 82 tệp tại `2594351`, chỉ dùng phục hồi mốc đó. Trong lần báo đầu hãy nêu nhánh, mã commit, kết quả kiểm danh mục, 01–10 đã chốt, sáu ảnh thất lạc và phần chưa kiểm. Không coi yêu cầu “tiếp tục làm” là duyệt luật chơi.
 
-**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–10. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành. Nếu nhận được ZIP ảnh, lưu và kiểm tra trước. Xem [phân tích](YEU-CAU.md) và [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md). Câu 10 chỉ duyệt quyền tự luyện khi chờ bạn. Yêu cầu mới nhất là rà và sửa độ sát phim từ câu 01 trở đi. Không hỏi lại 10.
+**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–10. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành. Nếu nhận được ZIP ảnh, lưu và kiểm tra trước. Xem [phân tích](YEU-CAU.md) và [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md). Câu 10 chỉ duyệt quyền tự luyện khi chờ bạn. Không hỏi lại 01–10. Câu 11 còn chờ chủ dự án về thời điểm chuyển bài khi bạn đến giữa lượt tự luyện. Chưa chốt lời mời, chuyển bài, điểm thưởng hoặc cách xử lý rớt mạng. Đọc [tình trạng 24 giai đoạn](PROJECT_STATUS.md) trước khi chọn việc.
 
 ## Nhận đúng bản
 
@@ -21,7 +23,7 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 
 ## Tài nguyên có thể khôi phục và phần còn thiếu
 
-| Nhóm | Tình trạng tại 0.18 |
+| Nhóm | Tình trạng tại 0.20 |
 |---|---|
 | Mẫu gốc của chủ dự án | Đã nhìn thấy [bốn mẫu gửi lại](tai-lieu/anh-mau/README.md) trong chat. Chưa có bốn tệp để lưu và kiểm mã. [Mô tả cũ](YEU-CAU.md) và [bốn ảnh dựng lại](tai-lieu/anh-dung-lai/README.md) chỉ giúp đối chiếu. |
 | Hai ảnh thử AI cũ | Thiếu cảnh làng hoa anh đào 1672×941 và bảng nhân vật 1254×1254 của máy ban đầu. Không xác nhận trùng bản dựng bằng kích thước. Không thay bảng nhân vật trong suốt bằng ảnh nền trắng. |

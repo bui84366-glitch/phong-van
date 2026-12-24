@@ -1,4 +1,10 @@
-# Kiểm thử thực tế · Hồ sơ 0.19
+# Kiểm thử thực tế · Hồ sơ 0.20
+
+## 0.20 · Đối chiếu theo yêu cầu sau câu 10
+
+- Tải lại 57848d0, khớp 94 tệp với ZIP 0.19. 401 liên kết, 93 mã kiểm, 25 lượt mô phỏng và tình huống biên đều đạt. Chạy `python3 kiem-thu/test-assets.py` trên bản tải lại, Chromium 156.0.8078.79 xác nhận 32 biểu tượng PNG riêng biệt, 280 lượt vẽ đối thủ và tín hiệu âm thanh khi ẩn, hiện, tải lại. Chưa nghe thử, chưa thử thiết bị thật.
+- Kiểm lại [41 URL](tai-lieu/nguon-0.16/NGUON-WEB.md), hai ZIP và dữ liệu bằng Python. 34 văn bản khớp bản trích, 2 bảng tập khớp số và loạt với 720 dòng, 101 tên và nhóm khớp bảng nhân vật. Đủ 720 URL khác nhau, 720 ghi chú khác nhau, mọi dòng vẫn ghi chưa xem trọn. Tách ba cặp trùng tựa và kiểm lại bản Nhật 317–318.
+- So mã tập, tiêu đề và URL với JSON. Rà 10 dòng [đối chiếu](tai-lieu/DOI-CHIEU.md) và 10 tình huống trong [luồng chơi](tai-lieu/LUONG-CHOI.md). Đây là kiểm tra tài liệu. Chưa có game online để xác minh 10 hành vi, không có kết quả tải hay chất lượng chơi nhiều người.
 
 ## 0.19 · Xác minh bàn giao và phạm vi câu 10
 

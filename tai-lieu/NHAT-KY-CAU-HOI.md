@@ -1,6 +1,6 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.19 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.20 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Mức độ đầy đủ.** Các mục trước 07 được phục dựng từ lịch sử Git, có mã để truy lại nội dung. Chưa có bản trò chuyện nguyên văn của các mốc ấy. Từ 07 có lời chủ dự án trong phiên này. Chỉ phần ghi “nguyên văn” là trích trực tiếp. Bản nháp, ví dụ, lựa chọn gợi ý và câu hỏi chưa trả lời không có giá trị phê duyệt.
 
@@ -17,7 +17,7 @@
 
 **Trả lời** — Chốt hướng khám phá thiên hướng. Chọn kín một lần khi tạo nhân vật trong năm hệ, thử giấy để biết, thử lại giữ kết quả. Có thể rèn thêm hệ.
 
-**Trạng thái** — Đã duyệt luật game. Ghi nhầm “01D” tại `ff1c98a` đã bị đính chính. Không dùng gia tộc để quyết định hệ. Chưa chốt thời điểm thử hay mức lợi thế.
+**Trạng thái** — Đã duyệt luật game. Ghi nhầm “01D” tại `ff1c98a` đã bị đính chính. Không dùng gia tộc để quyết định hệ. Sau chỉ đạo bám phim, đặt thử giấy trong lúc rèn biến đổi tính chất về sau. Chưa chốt nhiệm vụ cụ thể hay mức lợi thế.
 
 **Căn cứ** — `c21b66d`, `957d70e`, `fb1015f`. Shippuden 55–56 cho thấy tập luyện và phát hiện hệ. Ngẫu nhiên là thiết kế game.
 
@@ -77,7 +77,7 @@
 
 **Trả lời** — Nguyên văn “Hơn 1.000 người”.
 
-**Trạng thái** — Đã chốt mục tiêu. Chưa đo tải. Không tính bạn AI hay người xếp hàng. Chưa chốt số người cùng màn hình.
+**Trạng thái** — Đã chốt mục tiêu. Chưa đo tải. Không tính bạn AI hay người xếp hàng ngoài thế giới. Người tự luyện trong sân vẫn đang chơi. Chưa chốt số người cùng màn hình.
 
 **Căn cứ** — Chủ dự án và `31e3407`. Đây là yêu cầu vận hành.
 
@@ -99,7 +99,7 @@
 
 **Trả lời** — Nguyên văn “Làm giống phim”. Không có câu trả lời chọn chữ A, B hoặc C.
 
-**Trạng thái** — Xác nhận hướng. Có bài cá nhân và có thể phối hợp theo bài tập ở học viện. Tổ Hạ nhẫn chính thức chỉ hình thành sau tốt nghiệp. Không suy ra tự động ghép người, bắt buộc chờ, quyền tự tập lúc chờ hay bài cướp cờ.
+**Trạng thái** — Xác nhận hướng. Có bài cá nhân và có thể phối hợp theo bài tập ở học viện. Tổ Hạ nhẫn chính thức chỉ hình thành sau tốt nghiệp. Không suy ra tự động ghép người, bắt buộc chờ, quyền tự tập lúc chờ hay bài cướp cờ từ riêng câu 09. Quyền tự tập khi chờ được chốt riêng ở câu 10.
 
 **Căn cứ** — `31e3407` và `43fa56a` lưu diễn tiến. Mốc 0.15 thay nguồn cũ bằng Naruto 26, 158 và Shippuden 452–453. [Đối chiếu cụ thể](LUONG-CHOI.md).
 
@@ -140,4 +140,17 @@ Lượt sau 0b726cf, chủ dự án yêu cầu “Đọc lain tất cả yêu c�
 
 “Kiểmtra gihub đọc lại và áp dụng tiếp tục làm”. Xem [lịch sử còn truy cập được](../ban-giao/CHAT-2026-12-23.md) và [đề bài](nguon-0.16/TRO-CHUYEN.md). Tiếp tục phân tích sau khi đã đồng bộ. Chỉ đạo này không trả lời câu 10.
 
-**Sau câu 10** — “Từ cầu 1 đến giờ phần nào chưa làm giống phim naruto thì sửa để làm giống”. Rà lại toàn bộ 01–10, giữ lịch sử và tách phần có căn cứ trong phim khỏi luật game.
+**Sau câu 10** — “Từ cầu 1 đến giờ phần nào chưa làm giống phim naruto thì sửa để làm giống”. Đã [rà lại và điều chỉnh 01–10](DOI-CHIEU.md) ở 0.20. Phân biệt tốt nghiệp với bài kiểm tra phối hợp, phân công cứu viện với quyền vào làng, tự luyện với bài nhóm. Không sửa lời đáp gốc. Xem [hành trình hiện hành](LUONG-CHOI.md).
+
+## 11 · Chuyển từ tự luyện sang bài chung
+
+**Câu hỏi** — “Khi bạn cùng tập đến giữa lượt tự luyện, học viên có được tập xong lượt rồi mới vào bài chung không?”
+
+- Cho tập xong lượt rồi chuyển. Đề xuất này giúp tránh ngắt động tác, nhưng người đến sau có thể cần đợi.
+- Chuyển ngay khi thầy gọi. Cả nhóm bắt đầu sớm hơn, nhưng có thể gián đoạn lượt đang tập.
+
+**Trả lời** — Chưa có.
+
+**Trạng thái** — Chờ chủ dự án. Đưa ra cùng báo cáo 0.20 sau khi kiểm tra GitHub. Chỉ xác định thời điểm chuyển bài. Chưa quyết định cách ghép, thời gian chờ tối đa, tự động nhận lời, chấm điểm hoặc thưởng.
+
+**Căn cứ** — [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382) có bài thực địa được tổ chức theo nhóm. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có tự luyện. Hai tập không xác định cách chuyển giữa hai hoạt động trực tuyến. Xem [tình huống A đang tập, B vừa đến](LUONG-CHOI.md). Sau khi có phản hồi, cập nhật nhật ký, yêu cầu, luồng chơi và bàn giao.

@@ -72,3 +72,16 @@ Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thi�
 | 30 | [Game QA](../.agents/skills/game-qa/SKILL.md) | Kiểm chứng từng yêu cầu bằng kết quả có thể làm lại. | Kiểm lại chỉ mục, nguồn, bản sao sạch và ZIP. |
 | 31 | [Performance Optimization](../.agents/skills/performance-optimization/SKILL.md) | Đo và tối ưu tốc độ khung hình, bộ nhớ và mạng. | Chưa có phép đo tải, bộ nhớ và khung hình trên thiết bị đích. |
 | 32 | [Project Handoff](../.agents/skills/project-handoff/SKILL.md) | Duy trì sáu tệp phối hợp và đồng bộ nhánh làm việc qua GitHub. | Đối chiếu SHA-256, lịch sử nhánh, nhật ký và sáu báo cáo. |
+
+## Áp dụng ở giai đoạn 01 · Mốc 0.20
+
+Đã kiểm các tiêu chí trong 32 hướng dẫn. Bảng này cho biết phần nào dùng ngay khi rà hồ sơ và phần nào phải chờ bản thử. Không tính một hướng dẫn thành một kết nối hoặc một phép thử đã chạy.
+
+| Vai trò | Kết quả đối chiếu |
+|---|---|
+| 01–03, 05–06 | [Sửa hành trình 01–10](DOI-CHIEU.md), tách lớp học, tổ mới, phân công và kỹ năng rèn luyện. |
+| 04, 07–08, 11, 13–15 | [Luồng chơi](LUONG-CHOI.md) giữ thiên hướng qua lần thử, kiểm quyền trước khi bù người và tách thầy khỏi ba vị trí. Chưa định điểm, hệ số khắc chế, vật phẩm hay phần thưởng khi chờ. |
+| 09–10, 12, 16 | Kiểm lại mô phỏng di chuyển, chiến đấu, chuyển khu và hiển thị đối thủ của bản cũ. Chưa có kết quả nhiều người. |
+| 17–24 | Dùng [nhận diện mẫu](anh-mau/README.md) để tránh nhận nhầm phụ kiện với băng tốt nghiệp. Đã kiểm biểu tượng và tín hiệu cũ. Còn thiếu ảnh gốc, đo hoạt ảnh, hiệu ứng, tương phản và nghe thử trên thiết bị. |
+| 25–29, 31 | [Q06–Q10](LUONG-CHOI.md) phân biệt quyền nhận việc, người đang chơi và hàng đợi ngoài game. Chờ máy chủ để kiểm lưu, khôi phục, chống ghi lặp và đo tải. |
+| 30, 32 | Rà chéo nguồn, ghi giới hạn, so bản tải GitHub với ZIP và kiểm danh mục trước khi bàn giao. |

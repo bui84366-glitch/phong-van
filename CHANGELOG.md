@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 0.20 · Sửa hành trình theo phim sau quyết định 10
+
+- Sửa [yêu cầu](YEU-CAU.md), [đối chiếu](tai-lieu/DOI-CHIEU.md), [luồng và ca kiểm tra](tai-lieu/LUONG-CHOI.md), nhật ký, làng và gia tộc, nghiên cứu TV. Xác định mốc nhận băng, bài kiểm tra phối hợp, nhiệm vụ, thử giấy và phân công cứu viện. Ghi câu 11 chờ phản hồi.
+- Bổ sung căn cứ Nhật vào bảng tập 158, 537, 538 theo số chung. Cập nhật ghi chú nguồn, kết nối, vai trò, README, AGENTS, trò chuyện, sáu báo cáo, tình trạng 24 giai đoạn và danh mục. Giữ nguyên hai ZIP, bản lưu 0.15 và toàn bộ bản chơi đơn. Không phát hành.
+
 ## 0.19 · Tự luyện khi thiếu bạn
 
 - Sau khi tải lại c2607c8, ghi nguyên văn lựa chọn 10 tại nhật ký và cuộc trao đổi. Đồng bộ AGENTS, hồ sơ yêu cầu, luồng chơi, đối chiếu, NRO, bảng vai trò, sáu báo cáo và danh mục. Giữ các lựa chọn cũ làm lịch sử. Chưa thay mã hay tài nguyên game.

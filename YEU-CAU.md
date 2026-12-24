@@ -2,9 +2,11 @@
 
 **Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–10. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
 
-**Hồ sơ yêu cầu 0.19 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.20 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
+
+**Sửa theo yêu cầu sau câu 10.** [Đối chiếu 01–10 và nguồn từng tập](tai-lieu/DOI-CHIEU.md) giải thích thay đổi. [Nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) giữ lời đã trả lời. Khi có nhiều trường hợp trong phim, dùng bối cảnh của học viên và tổ mới tốt nghiệp làm chuẩn cho bước đầu. Chưa tự thêm kỳ thi, tính năng hay cách thưởng.
 
 ## 1. Ý tưởng của chủ dự án
 
@@ -44,10 +46,10 @@ Ví dụ minh họa cho ý tưởng 01 là khi giấy thử chakra tách đôi, 
 Quy tắc đã duyệt cho game gồm ba bước.
 
 1. Khi tạo nhân vật, hệ thống chọn ngẫu nhiên một trong năm thuộc tính cơ bản đúng một lần và lưu kín kết quả. Đây là cách chuyển ý tưởng thiên hướng bẩm sinh thành luật chơi.
-2. Thầy hướng dẫn giao nhiệm vụ thử giấy. Giấy cháy thành tro với Hỏa, tách đôi với Phong, nhăn lại với Lôi, vụn ra với Thổ và ướt với Thủy. Thử lại vẫn cho cùng kết quả.
+2. Khi thầy hướng dẫn rèn biến đổi tính chất chakra, người học truyền chakra vào giấy để phát hiện thiên hướng đã có. Giấy cháy với Hỏa, tách đôi với Phong, nhăn lại với Lôi, vụn thành bụi với Thổ và ướt với Thủy. Thử lại vẫn cho cùng kết quả. Theo hành trình tham chiếu ở [Shippuden 55–56](https://naruto-official.com/en/anime/naruto2/list/01_500), đặt nội dung này trong quá trình rèn luyện về sau, tách khỏi nhập học và thi tốt nghiệp. Chưa chốt nhiệm vụ cụ thể.
 3. Nhân vật học các thuật cùng thuộc tính bẩm sinh dễ hơn và có thể rèn luyện thêm thuộc tính khác. Mức lợi thế cụ thể còn chờ duyệt.
 
-**Đã duyệt · Ý tưởng 02, phương án A · Chọn làng rồi chọn gia tộc.** Khi tạo nhân vật, người chơi chọn làng xuất thân trước. Trò chơi hiện các gia tộc thuộc làng đó để người chơi tự chọn. Thiên hướng chakra vẫn được xác định riêng theo ý tưởng 01. Tên làng, tên gia tộc và danh sách có thể chọn ở bản đầu sẽ được duyệt riêng.
+**Đã duyệt · Ý tưởng 02, phương án A · Chọn làng rồi chọn gia tộc.** Khi tạo nhân vật, người chơi chọn làng xuất thân trước. Trò chơi hiện các gia tộc thuộc làng đó để người chơi tự chọn. Thiên hướng chakra vẫn được xác định riêng theo ý tưởng 01. Đây là thứ tự khai báo xuất thân khi tạo nhân vật. Nhân vật bước vào lớp với dòng họ sẵn có. Không diễn giải thành gia nhập hay đổi dòng họ trong sân trường. Tên làng, tên gia tộc và danh sách có thể chọn ở bản đầu sẽ được duyệt riêng.
 
 **Đã duyệt · Ý tưởng 03, phương án C · Năng lực gia tộc dựa theo phim Naruto.** Mỗi gia tộc có con đường phát triển phù hợp với truyền thống được mô tả trong phim. Khi thiết kế từng gia tộc, cần phân biệt ba nguồn năng lực.
 
@@ -55,19 +57,19 @@ Quy tắc đã duyệt cho game gồm ba bước.
 - **Bí thuật gia tộc** được truyền dạy và rèn luyện theo truyền thống của gia tộc.
 - **Kỹ năng chuyên môn** phát triển qua thực hành, chẳng hạn như thể thuật, trinh sát hoặc sử dụng nhẫn cụ.
 
-Thiên hướng chakra bẩm sinh vẫn được xác định riêng theo ý tưởng 01. Từng năng lực, điều kiện mở, ưu nhược điểm, số thuộc tính có thể học và giới hạn chiêu dùng cùng lúc còn chờ duyệt.
+Chọn gia tộc không mở sẵn mọi chiêu. Người biết dùng hai hệ riêng rẽ chưa chắc có khả năng dung hợp chúng thành huyết kế. Phải xét từng trường hợp, kể cả giới hạn và cái giá khi dùng quá sức. Thiên hướng chakra bẩm sinh vẫn được xác định riêng theo ý tưởng 01. Từng năng lực, điều kiện mở, ưu nhược điểm, số thuộc tính có thể học và giới hạn chiêu dùng cùng lúc còn chờ duyệt.
 
 **Đã duyệt · Ý tưởng 04 · Khởi đầu tại Học viện ninja.** Hành trình từ học viên đến khi tốt nghiệp lấy cảm hứng từ [phần mở đầu Naruto](https://naruto-official.com/en/about). Sau khi chọn làng và gia tộc, người chơi nhập học tại học viện của làng đã chọn.
 
 1. Tập điều khiển chakra và rèn thể thuật cơ bản.
-2. Học thuật phân thân, biến thân và thế thân.
+2. Học thuật phân thân cơ bản, biến thân và thế thân. Phân biệt phân thân cơ bản với ảnh phân thân tạo bản thể có thể hành động. Không lấy trường hợp đặc biệt ở mở đầu phim làm chuẩn tốt nghiệp của mọi học viên.
 3. Luyện phóng kunai và shuriken.
-4. Tham gia kỳ thi tốt nghiệp. Khi thi đỗ, người chơi nhận băng trán và trở thành Hạ nhẫn (Genin).
-5. Bắt đầu nhận nhiệm vụ với tư cách Hạ nhẫn.
+4. Dự thi tại học viện. Khi được công nhận tốt nghiệp mới nhận băng trán và trở thành Hạ nhẫn. Nếu chưa được công nhận, nhân vật vẫn là học viên. Kết thúc buổi tập hoặc đạt một số nhiệm vụ không tự tăng hạng.
+5. Được xếp tổ, gặp thầy, thể hiện khả năng phối hợp rồi mới nhận nhiệm vụ ở cấp Hạ nhẫn. [Naruto 3–6](https://naruto-official.com/anime/naruto1/list/01_227) là trình tự tham chiếu. Bài thầy giao cho tổ mới và kỳ thi Trung nhẫn đều tách khỏi kỳ thi tốt nghiệp.
 
-Thời điểm dùng giấy thử thiên hướng chakra, tiêu chí chấm thi và điều kiện thăng cấp tiếp theo còn chờ duyệt.
+Các kỹ năng trên là hướng huấn luyện của dự án. Chưa ấn định một đề thi chung cho mọi làng. Bài thử giấy cụ thể, cách đánh giá phối hợp, tiêu chí chấm thi và điều kiện thăng cấp tiếp theo còn chờ duyệt.
 
-**Đã duyệt · Ý tưởng 05, phương án B · Tổ đội sau tốt nghiệp.** Mỗi tổ gồm ba Hạ nhẫn và một thầy hướng dẫn cấp Thượng nhẫn (Jōnin) do game điều khiển. Ưu tiên người chơi thật ở cả ba vị trí Hạ nhẫn. Khi thiếu người trong nhiệm vụ cốt truyện, đội có thể bổ sung đồng đội AI để tiếp tục hành trình. Các tổ đội cùng sinh hoạt trong thế giới online chung.
+**Đã duyệt · Ý tưởng 05, phương án B · Tổ đội sau tốt nghiệp.** Tổ tiêu chuẩn mới tốt nghiệp gồm ba Hạ nhẫn và một thầy hướng dẫn cấp Thượng nhẫn (Jōnin) do game điều khiển. Ưu tiên người chơi thật ở cả ba vị trí Hạ nhẫn. Khi thiếu người trong nhiệm vụ cốt truyện, đội có thể bổ sung đồng đội AI để tiếp tục hành trình. Các tổ đội cùng sinh hoạt trong thế giới online chung.
 
 | Người chơi thật trong tổ | Hạ nhẫn AI có thể bổ sung | Thầy hướng dẫn |
 |---|---|---|
@@ -75,31 +77,33 @@ Thời điểm dùng giấy thử thiên hướng chakra, tiêu chí chấm thi 
 | 2 | 1 | 1 Thượng nhẫn |
 | 3 | 0 | 1 Thượng nhẫn |
 
-Phạm vi bổ sung đồng đội AI đã duyệt chỉ gồm nhiệm vụ cốt truyện. Các hoạt động khác sẽ được xem xét riêng.
+Đội hình trên áp dụng cho tổ mới tốt nghiệp. Khi xét phối hợp, cần quan sát thành viên hỗ trợ nhau thay vì chỉ đếm đối thủ bị hạ. Không mặc định mọi thầy ra cùng đề, loại một người hay buộc người chơi thi lại. Nhóm được triệu tập cho nhiệm vụ đặc biệt trong phim có thể khác quy mô. Chưa thêm loại đội đó vào game.
+
+Việc bù đồng đội AI chỉ dành cho chỗ thiếu của Hạ nhẫn trong nhiệm vụ cốt truyện đã đủ điều kiện. Thầy có vai trò hướng dẫn riêng. Không dùng AI để cấp quyền vào nhiệm vụ, thay người thi hoặc tự lấp nhóm học viện.
 
 **Đã duyệt hướng theo phim · Ý tưởng 06 · Hợp tác giữa các làng.** Phương án 6C phù hợp nhất với yêu cầu này. Trong [Naruto Shippuden, tập 9](https://naruto-official.com/en/anime/naruto2/list/01_453), Làng Lá nhận tin khẩn từ Làng Cát và cử đội cứu viện. Nhẫn giả hai làng cùng tham gia nhiệm vụ.
 
 Áp dụng vào game theo mục đích của từng nhiệm vụ.
 
 - **Nhiệm vụ nội bộ** dành cho nhẫn giả cùng làng, ví dụ bảo vệ kho bí thuật của làng.
-- **Nhiệm vụ liên làng** cho phép người chơi thuộc các làng tham gia hợp tác lập đội, ví dụ cùng giải cứu một đoàn hộ tống mất tích.
+- **Nhiệm vụ liên làng** cần có lý do để hợp tác, như lời yêu cầu cứu viện và lệnh điều động. Chỉ xét người của làng được tham gia và đúng phân công. Có người phải giữ làng dù đồng đội lên đường. Hợp tác trong một nhiệm vụ không tự đổi làng hay tổ gốc.
 
 Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm vụ cụ thể vẫn chờ duyệt. Quy tắc này chỉ xác định ai có thể nhận nhiệm vụ cùng nhau. Thế giới online chung và cơ chế bổ sung đồng đội AI cho cốt truyện theo 5B vẫn được giữ nguyên.
 
 ### Đợt thử online đầu tiên · Đã duyệt ngày 23/12/2026
 
-- **07 · Quy mô.** Mục tiêu hơn 1.000 người chơi thật cùng lúc trong toàn thế giới, cộng tất cả các làng. Đếm mỗi người đang chơi một lần, loại trừ AI, người đang chờ và phiên cũ khi kết nối lại. Đây là mục tiêu thiết kế. Chưa đo tải, chưa chốt mức tối đa hoặc số người hiện cùng màn hình.
+- **07 · Quy mô.** Mục tiêu hơn 1.000 người chơi thật cùng lúc trong toàn thế giới, cộng tất cả các làng. Đếm mỗi người đang chơi một lần, loại trừ AI, người còn xếp hàng ngoài thế giới và phiên cũ khi kết nối lại. Học viên đã vào sân và tự luyện trong khi chờ bạn vẫn là một người đang chơi. Đây là mục tiêu thiết kế. Chưa đo tải, chưa chốt mức tối đa hoặc số người hiện cùng màn hình.
 - **08 · Người tham gia.** Mở tự do cho tất cả mọi người, không giới hạn theo danh sách mời. Cách đăng nhập, xử lý khi đông và thời điểm mở thử sẽ duyệt riêng. Quyết định này không cấp phép phát hành ngay hoặc đổi kho riêng tư sang công khai.
 
 ### 09 · Phối hợp ở học viện · Đã chốt hướng theo phim
 
-Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trong bài tập có người hướng dẫn trước khi tốt nghiệp, như [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382). Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi thi đỗ, ba Hạ nhẫn mới lập tổ chính thức với một thầy Thượng nhẫn theo 5B.
+Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trước tốt nghiệp. Trong [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382), giáo viên chuẩn bị bài thực địa, một người đã tốt nghiệp dẫn nhóm học viên. Người giao bài và người dẫn nhóm có thể khác nhau. Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi được công nhận tốt nghiệp, ba Hạ nhẫn được xếp thành tổ với một thầy Thượng nhẫn theo 5B.
 
 Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách bắt đầu bài chung hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
 
 ### 10 · Tự luyện trong lúc chờ · Đã duyệt ngày 24/12/2026
 
-Học viên chưa có bạn cùng tập được phép tự luyện trong lúc chờ. Quyết định này không chốt cách ghép nhóm, khi nào chuyển bài, kinh nghiệm, phần thưởng hay cách tính hoàn thành. Không tự thêm đồng đội AI vào lớp. [Lời đáp](tai-lieu/NHAT-KY-CAU-HOI.md).
+Học viên chưa có bạn cùng tập được phép tự luyện trong lúc chờ. Phân biệt việc một người rèn thao tác với việc đã chứng minh khả năng phối hợp cùng bạn. Quyết định này không chốt cách ghép nhóm, khi nào chuyển bài, kinh nghiệm, phần thưởng hay cách tính hoàn thành. Không tự thêm đồng đội AI vào lớp. [Lời đáp](tai-lieu/NHAT-KY-CAU-HOI.md).
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 

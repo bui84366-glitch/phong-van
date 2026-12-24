@@ -1,12 +1,17 @@
-# Kết nối đã kiểm tra · 24/12/2026
+# Kiểm tra kết nối ngày 24/12/2026 · Mốc 0.20
 
-| Công cụ | Kiểm tra gần nhất |
+Có 32 [hướng dẫn công việc](BO-KY-NANG.md) trong kho. Đã kiểm lại 32 tệp và đối chiếu từng vai trò với giai đoạn hiện tại. Các dịch vụ bên ngoài có quyền truy cập riêng theo phiên. Không có danh sách 32 tài khoản cần đăng nhập trong hai ZIP.
+
+| Công cụ | Thao tác và kết quả thực tế |
 |---|---|
-| GitHub | Trình kết nối xác nhận kho riêng có quyền đọc và đẩy. Git đã tải lịch sử và xác nhận mốc 6d4d5cf trên codex/phoi-hop-game. Không đổi main. |
-| GitHub Actions | Không có tệp quy trình trong nhánh. Tại 0.17, API liệt kê 0 tệp kết quả. API quyền cấu hình trả 403. Quyền đẩy mã vẫn hoạt động. |
-| Python, Node.js, Playwright, Chromium | Chạy được [kiểm tra](../TEST_REPORT.md) cục bộ. Trình duyệt cần quyền mở cổng tạm trên 127.0.0.1. |
-| Figma, Google Drive, Supabase, Neon | Danh mục tiện ích phiên này báo chưa cài. Không xác nhận quyền hiện tại bằng kết quả phiên cũ. |
-| UiProbe, Coding Agent, Code Generator, UX Prototype | Không có công cụ đúng tên để gọi trong phiên này. Chưa có thiết kế Figma để đối chiếu. |
-| Godot | Thấy lệnh trên máy. Chưa chọn công nghệ, mở dự án hay chạy thử game bằng Godot. |
+| GitHub | Xác nhận đúng kho riêng. Đẩy và tải lại c2607c8, sau đó 57848d0 trên codex/phoi-hop-game. Không thay main. |
+| GitHub Actions | Lần kiểm 0.17 cho thấy 0 tệp kết quả và quyền cấu hình trả 403. Nhánh hiện tại chưa có quy trình chạy tự động. |
+| Google Drive | Truy vấn tên dự án, biến thể tên, tên tệp kiểm thử và mẫu ảnh trong phạm vi có thể đọc. Hai lượt không trả tệp phù hợp. Những tệp có tên khác hoặc nằm ngoài quyền truy cập có thể vẫn tồn tại. |
+| Figma | Một kết nối xác nhận được tài khoản. Kết nối thứ hai vẫn yêu cầu xác thực lại sau khi thử lại. Chưa đọc hoặc thay đổi thiết kế. |
+| Supabase | Danh sách dự án phản hồi. Chưa xác định được dự án tương ứng với Phong Vân. Không đọc bảng dữ liệu, không tạo dịch vụ. |
+| Neon | Truy vấn tên dự án theo từ khóa Phong phản hồi, không có kết quả. Không tạo hoặc thay đổi cơ sở dữ liệu. |
+| Python, Node.js, Playwright, Chromium | Đã chạy bộ [kiểm tra](../TEST_REPORT.md) có sẵn trên bản tải lại. Thử trình duyệt bằng máy chủ tạm cục bộ. |
+| UiProbe, Coding Agent, Code Generator, UX Prototype | Chưa có công cụ gọi được theo đúng các tên này. |
+| Godot | Có lệnh trên máy. Chưa chọn công nghệ, tạo dự án hay chạy game bằng Godot. |
 
-[32 kỹ năng](BO-KY-NANG.md) là hướng dẫn cục bộ có thể áp dụng cho từng việc. Không có danh sách 32 dịch vụ phải đăng nhập. Không tự cài công cụ, chuyển dữ liệu ra ngoài hoặc dùng dịch vụ trả phí. Khi tiếp quản, kiểm tra quyền thực tế rồi ghi lại ngày, thao tác và giới hạn. Lịch sử trước có thể tra ở commit 2594351.
+Giữ thông tin tài khoản, mã truy cập và tên các dự án khác ngoài kho. Kiểm tra lại đúng dịch vụ khi có việc cần dùng. Không tự cài hàng loạt hoặc mở dịch vụ trả phí.

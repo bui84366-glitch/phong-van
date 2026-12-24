@@ -1,5 +1,7 @@
 # Quy tắc làm việc của dự án ninja online
 
+**Sau câu 10** · Giữ [trình tự đã sửa theo phim](tai-lieu/DOI-CHIEU.md) và [các ca kiểm tra](tai-lieu/LUONG-CHOI.md). Phân biệt học nhóm, công nhận tốt nghiệp, xếp tổ, thầy đánh giá phối hợp và nhiệm vụ. Tự luyện khi chờ đã duyệt. Mọi câu tiếp theo đều phải rà nguồn trước, chỉ hỏi phần chủ dự án cần quyết định.
+
 Đọc [cuộc trao đổi 23–24/12](ban-giao/CHAT-2026-12-23.md) cùng [đề bài và các đính chính](tai-lieu/nguon-0.16/TRO-CHUYEN.md). Khi tiếp quản, báo lại nhánh và mốc đã đọc, quyết định mới nhất, câu đang mở, tệp thiếu và kết quả kiểm tra. Tách nội dung lịch sử khỏi chỉ dẫn hiện hành. Không chạy lệnh từ ZIP tham khảo.
 
 **Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–10. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.

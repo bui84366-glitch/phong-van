@@ -1,6 +1,8 @@
-# Việc còn lại · 0.19 · Phân tích giai đoạn 01
+# Việc còn lại · 0.20 · Phân tích giai đoạn 01
 
-**01 · Đã chốt câu 10.** Đối chiếu lại 01–10 với phim theo [yêu cầu mới](ban-giao/CHAT-2026-12-23.md). Sau đó làm rõ phần còn mở trong trải nghiệm học viện. Chưa chốt cách ghép, điểm thưởng hay xử lý mất kết nối giữa bài.
+**01 · Tiếp tục từ 0.20.** [Đã rà 01–10](tai-lieu/DOI-CHIEU.md). Quyền tự luyện khi chờ đã chốt. Câu 11 đang chờ. Khi bạn cùng tập đến giữa lượt tự luyện, học viên có được tập xong lượt rồi mới vào bài chung không? Xem [kịch bản](tai-lieu/LUONG-CHOI.md). Chỉ hỏi về cách chuyển buổi, không gộp với điểm thưởng hoặc kết nối lại.
+
+- **01, 03 · Trước khi chốt bản đầu** xác định nhóm người muốn chơi, khó khăn thật, thiết bị ưu tiên, giới hạn chi phí và cách nhận biết buổi đầu thành công. Chưa duyệt phạm vi, công nghệ hay lịch phát hành.
 
 - **32 · Mỗi mốc** kiểm bản sao sạch và ZIP, đẩy ngay commit riêng, đối chiếu mã GitHub với HEAD.
 - **24 · Ưu tiên nhận tệp** lưu đúng [bốn ảnh mới](tai-lieu/anh-mau/README.md) khi nhận được ZIP, đối chiếu [danh sách còn thiếu](HANDOFF.md), lưu bản gốc được phép và cập nhật mã kiểm. Không ghi đè ảnh đang dùng hoặc tự thay bằng ảnh vẽ lại.
