@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.36
+# Tiếp quản Phong Vân · 0.37
+
+## 0.37 · 25/12/2026
+
+Đã đồng bộ main từ b1079a1. [Bộ hiệu ứng hình](../tai-nguyen/hieu-ung/README.md) có nguồn và trình xem. Dùng quyết định mới của game khi khác tài liệu cũ. Lưu từng phần đã kiểm lên main.
 
 ## 0.36 · 25/12/2026
 

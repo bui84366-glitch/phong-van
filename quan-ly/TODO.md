@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.36
+# Việc tiếp theo · 0.37
+
+## 0.37 · 25/12/2026
+
+Tiếp theo làm hình năm hệ, dấu trạng thái và đối chiếu 128 thuật. Giữ nguyên công việc phần luật.
 
 ## 0.36 · 25/12/2026
 

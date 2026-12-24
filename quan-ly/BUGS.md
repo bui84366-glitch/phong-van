@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.36
+# Lỗi và trở ngại · 0.37
+
+## 0.37 · 25/12/2026
+
+FX-01 · Phát hiện lặp khung dấu báo chung, đã chỉnh độ dài vạch. Vệt lướt cũ 320 ms dùng cho bản cũ. Né mới 260 ms. Bản xem cũ cắt sớm phi tiêu thứ hai, chưa sửa gói gốc.
 
 ## 0.36 · 25/12/2026
 

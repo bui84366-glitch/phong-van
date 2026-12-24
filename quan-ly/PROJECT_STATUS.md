@@ -1,4 +1,8 @@
-# Tiến độ 0.36 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.37 · Giai đoạn 01 · 25/12/2026
+
+## 0.37 · 25/12/2026
+
+Giai đoạn 01. Đã có 21 bảng xem riêng, chưa tích hợp game. Nhánh main, kho GitHub công khai. Đối chiếu mã sau mỗi lần đẩy.
 
 ## 0.36 · 25/12/2026
 

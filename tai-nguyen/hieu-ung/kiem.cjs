@@ -1,0 +1,43 @@
+// Chỉ kiểm tài nguyên. Chạy từ bất kỳ thư mục nào, cần pngjs 7.
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {PNG}=require('pngjs');
+const dir=process.argv[2]?path.resolve(process.argv[2]):__dirname;
+const get=name=>fs.readFileSync(path.join(dir,name));
+const book=JSON.parse(get('manifest.js').toString().replace(/^window\.PVFX = /,'').replace(/;\s*$/,''));
+const {frame,rows,columns,frames,clips}=book;
+assert.deepEqual([frame,rows,columns,frames],[[128,128],3,4,12]);
+const n=Object.keys(clips).length;
+assert.equal(fs.readdirSync(path.join(dir,'sheets')).filter(x=>x.endsWith('.png')).length,n);
+if(fs.existsSync(path.join(dir,'manifest.json')))assert.deepEqual(JSON.parse(get('manifest.json')),book);
+const all=new Set();let total=0;
+for(const [id,m] of Object.entries(clips)){
+  assert.equal(m.src,'sheets/'+id+'.png');
+  assert(m.anchor.length===2 && m.anchor.every(x=>Number.isInteger(x)&&x>=0&&x<128),id);
+  assert(m.durationMs>0 && typeof m.loop==='boolean' && m.at && m.group && m.label && m.note,id);
+  const img=PNG.sync.read(get(m.src)),seen=new Set();
+  assert.deepEqual([img.width,img.height,img.colorType],[512,384,6]);
+  for(let i=0;i<12;i++){
+    const f=new PNG({width:128,height:128});
+    PNG.bitblt(img,f,(i%4)*128,Math.floor(i/4)*128,128,128,0,0);
+    let visible=0;
+    for(let y=0;y<128;y++)for(let x=0;x<128;x++){
+      const a=f.data[(x+y*128)*4+3];
+      if(a>64)visible++;
+      if((x===0||x===127||y===0||y===127)&&a)throw Error(id+' chạm biên ở '+i);
+    }
+    assert(visible>16 && visible<15000,id+' '+i);
+    const key=f.data.toString('base64');seen.add(key);
+    if(fs.existsSync(path.join(dir,'frames'))){
+      const loose=PNG.sync.read(get('frames/'+id+'/'+String(i).padStart(2,'0')+'.png'));
+      assert.deepEqual([loose.width,loose.height],[128,128]);assert(loose.data.equals(f.data),id);
+    }
+  }
+  assert.equal(seen.size,12,id);
+  all.add(img.data.toString('base64'));total+=seen.size;
+}
+assert.equal(all.size,n);
+const motion=require('../../game/luat/di-chuyen.js');
+assert.equal(clips['vet-lao'].durationMs,1000*motion.NGUOI.neGiay);
+for(const [k,v] of Object.entries(motion.DON))assert.equal(clips['bao-'+k].durationMs,1000*v.bao);
+console.log('Đạt',n,'bảng,',total,'khung và thời gian né, báo đòn.');

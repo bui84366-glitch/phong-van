@@ -1,5 +1,7 @@
 # Tài nguyên hình · đợt 1
 
+[Bộ hiệu ứng mới và cách xem](hieu-ung/README.md) · [Bộ cũ để đối chiếu](../bo-tai-nguyen/hieu-ung/README.md)
+
 [Tư liệu phục hồi](DOI-CHIEU.md) gồm hai ảnh AI cũ, ảnh kiểm tra, và minh họa nhiệm vụ đã rút. Dùng để đối chiếu lịch sử.
 
 **Gói thêm ngày 24/12/2026** · [Bộ tài nguyên ChatGPT](../bo-tai-nguyen/README.md) gồm hình, atlas, hiệu ứng và âm thanh. [Sáu ảnh Gemini](gemini-24-12/README.md) gồm cảnh, nhân vật và vật phẩm. Cả hai chưa thử trong game.

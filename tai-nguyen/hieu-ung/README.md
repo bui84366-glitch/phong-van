@@ -1,0 +1,37 @@
+# Phong Vân · Hiệu ứng hình
+
+**[Mở trình xem](index.html)** sau khi tải và giải nén. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
+
+Đồ họa chuyển động gốc do Codex thực hiện ngày 25/12/2026, giờ Việt Nam. Vẽ bằng [mã dựng](dung.cjs), không lấy hình từ game hay phim. Chuẩn tham khảo là [mẫu 2](../../game/anh-mau/man-hinh-2.png), [luật di chuyển](../../game/luat/di-chuyen.js), [quyết định mới](../../game/QUYET-DINH.md) và [đề xuất mỹ thuật](../DE-XUAT-CHATGPT.md). Đây là tài nguyên thử hình, chưa tích hợp hay duyệt phát hành. Giữ nguyên [bộ cũ](../../bo-tai-nguyen/hieu-ung/README.md) và âm thanh cũ. Bài giấy theo quyết định mới cho tự chọn hệ đầu.
+
+## Học viện và nguy hiểm · 0.37
+
+- Đủ 12 tình huống học viện ở mục IX và bảng tối thiểu trong đề xuất. Đấm, đá, bụi, né, giữ lá, phân thân, biến thân, thế thân, mộc nhân báo xoay, mộc nhân vỡ, trúng bia và khói khi gục. Mỗi hình có 12 khung, không ép người chơi đợi hết hoạt ảnh.
+- Thêm va đập mạnh, đỡ, kết ấn, ngắt ấn, bốn báo đòn trùm và dấu chung. Học cách NRO giữ mục tiêu dễ thấy trên màn ngang. Để phân biệt thuật, dùng quỹ đạo, nhịp, vật còn lại tại chỗ như gỗ thế thân. Đọc [căn cứ phim](../../tai-lieu/KIEM-CHUNG-PHIM.md) và [tham khảo NRO](../../tai-lieu/NRO.md). Hình mới là giải pháp của Phong Vân.
+- Chỉ phát hình trúng sau sự kiện xác nhận. Ảo ảnh không tạo va chạm. Không máu. Kết ấn theo thời gian thật của thuật. Nếu bị ngắt thì gỡ ngay hình kết ấn và dùng dấu ngắt. Né 260 ms theo luật mới.
+- Khi đông người, giảm trước các vệt trang trí của người khác. Giữ dấu nguy hiểm, hướng, đích, người đang chọn và kết quả của mình. Không để màu sắc hoặc âm thanh là dấu hiệu duy nhất.
+
+### Gắn với cảnh
+
+Bảng 512 × 384, bốn cột, ba hàng, mỗi khung 128 × 128 RGBA. Khung 0 ở trái trên. [Danh mục](manifest.js) có mã, đường dẫn, thời lượng một lượt, cờ lặp, điểm neo và cách đặt. Lấy phần nguyên của 12 lần tỉ lệ thời gian đã chạy. Với hiệu ứng lặp lấy thời gian dư theo chu kỳ, còn hiệu ứng một lượt thì gỡ ở cuối. Trong trang xem có thể phát lại nhiều lần để so. Vẽ theo điểm ảnh, không làm mờ. Trừ tọa độ neo đã nhân tỉ lệ khỏi đích. Lật quanh neo khi nhìn trái. Neo tính từ cạnh khung nên tọa độ ngang sau lật bằng 128 trừ x.
+
+| Dấu | Thời gian chuẩn | Đặt ở đâu và khi nào dừng |
+|---|---|---|
+| Chém | 600 ms | Phía ra tay. Hình chỉ báo hướng, kiểm vùng thật theo sự kiện vung. |
+| Lao | 750 ms | Sát chân. Dừng tia ở mép nền. |
+| Giáng | 850 ms | Vẽ tâm tại đích e.dich, cao hơn mặt đất 20. Nhân hình với 140/52 cho trùm. Giữ khung cuối thêm quãng bay 620 ms đến lúc chạm đất. Quái nhảy thường dùng 105/52 và bay 580 ms. |
+| Ném | 600 ms | Gốc đạn cách trùm 34 theo hướng nhìn, cao 60. Xoay tia giữa theo hướng ngắm, hai tia lệch ±0,22 radian. |
+
+Lấy thời gian báo thực từ trạng thái bao. Khi trùm dưới nửa máu dùng 85% thời gian chuẩn nhưng tối thiểu 550 ms. Quái thường báo theo từng loài. Khi hủy đòn, xóa cả dấu. Không dùng mép ảnh làm vùng gây sát thương.
+
+### Dựng lại và kiểm
+
+Cần Node.js với @napi-rs/canvas 0.1.100 và pngjs 7.0.0. Từ thư mục này, chạy trong thư mục đầu ra trống. Bỏ tùy chọn --roi nếu chỉ cần bảng.
+
+~~~sh
+node dung.cjs thu-muc-moi --roi
+node kiem.cjs thu-muc-moi
+node kiem.cjs
+~~~
+
+Trong kho chỉ giữ bảng và danh mục dùng được khi mở ngoại tuyến. Khi xuất rời có thêm manifest.json và frames theo từng mã. Mã SHA-256 nằm trong [danh mục dự án](../../kiem-thu/danh-muc.sha256). Chưa kiểm trên điện thoại thật, chưa nghiệm thu sát thương, đồng bộ hay hiệu năng trận đông người.

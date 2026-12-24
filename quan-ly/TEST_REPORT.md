@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.36
+# Kiểm tra bàn giao · 0.37
+
+## 0.37 · 25/12/2026
+
+Linux, Node 24. Kiểm 21 bảng với 252 khung rời, nền trong, biên, neo, nhịp né và bốn đòn trùm đều đạt. Chromium dùng tệp cục bộ qua trình thử trên 1280, 390, 320 px. Đổi nền, lật, dừng, tốc độ, chọn khung và neo đạt. Đã đối chiếu riêng 264 khung cũ. Chưa thử trên máy thật và trong trận.
 
 ## 0.36 · 25/12/2026
 

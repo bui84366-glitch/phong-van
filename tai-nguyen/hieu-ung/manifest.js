@@ -1,0 +1,284 @@
+window.PVFX = {
+  "frame": [
+    128,
+    128
+  ],
+  "columns": 4,
+  "rows": 3,
+  "frames": 12,
+  "clips": {
+    "dam": {
+      "label": "Đấm trúng",
+      "group": "Thể thuật",
+      "src": "sheets/dam.png",
+      "durationMs": 200,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Điểm chạm",
+      "note": "Tia ngắn. Chỉ phát khi nắm tay chạm đích."
+    },
+    "da": {
+      "label": "Đá trúng",
+      "group": "Thể thuật",
+      "src": "sheets/da.png",
+      "durationMs": 270,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Điểm chạm",
+      "note": "Vòng cung hất lên theo hướng đá."
+    },
+    "va-dap": {
+      "label": "Va đập mạnh",
+      "group": "Thể thuật",
+      "src": "sheets/va-dap.png",
+      "durationMs": 320,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Điểm chạm",
+      "note": "Dùng cho lực đánh mạnh đã xác nhận, không tự tính đòn thứ ba."
+    },
+    "vet-lao": {
+      "label": "Vệt né",
+      "group": "Thể thuật",
+      "src": "sheets/vet-lao.png",
+      "durationMs": 260,
+      "loop": false,
+      "anchor": [
+        111,
+        64
+      ],
+      "at": "Sau lưng",
+      "note": "Theo sự kiện luot. Không kéo dài thời gian né."
+    },
+    "bui": {
+      "label": "Bụi tiếp đất",
+      "group": "Thể thuật",
+      "src": "sheets/bui.png",
+      "durationMs": 350,
+      "loop": false,
+      "anchor": [
+        64,
+        97
+      ],
+      "at": "Dưới chân",
+      "note": "Đặt ở chỗ tiếp đất. Giảm số lần phát khi chạy."
+    },
+    "the-do": {
+      "label": "Đỡ đòn",
+      "group": "Thể thuật",
+      "src": "sheets/the-do.png",
+      "durationMs": 260,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trước người",
+      "note": "Chỉ hiện khi đỡ thành công."
+    },
+    "giu-la": {
+      "label": "Giữ lá",
+      "group": "Học viện",
+      "src": "sheets/giu-la.png",
+      "durationMs": 960,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa trán",
+      "note": "Bài tập tập trung. Không hiện kết quả hệ."
+    },
+    "go-vo": {
+      "label": "Mộc nhân vỡ",
+      "group": "Học viện",
+      "src": "sheets/go-vo.png",
+      "durationMs": 460,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Điểm chạm",
+      "note": "Thớ gỗ và mảnh vỡ rơi theo quỹ đạo."
+    },
+    "trung-bia": {
+      "label": "Kunai trúng bia",
+      "group": "Học viện",
+      "src": "sheets/trung-bia.png",
+      "durationMs": 190,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Điểm chạm",
+      "note": "Dấu ghim tại điểm tiếp xúc, không vẽ thêm phi tiêu."
+    },
+    "khoi-guc": {
+      "label": "Tan trong khói",
+      "group": "Học viện",
+      "src": "sheets/khoi-guc.png",
+      "durationMs": 640,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa thân",
+      "note": "Khói bay lên khi gục, không có máu."
+    },
+    "ket-an": {
+      "label": "Kết ấn",
+      "group": "Học viện",
+      "src": "sheets/ket-an.png",
+      "durationMs": 400,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa hai tay",
+      "note": "Co giãn với thời gian kết ấn thực. Hủy ngay khi bị ngắt."
+    },
+    "an-vo": {
+      "label": "Ngắt ấn",
+      "group": "Học viện",
+      "src": "sheets/an-vo.png",
+      "durationMs": 240,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa hai tay",
+      "note": "Dấu đứt đoạn, không sinh đòn hoặc báo trúng."
+    },
+    "phan-than": {
+      "label": "Phân thân",
+      "group": "Học viện",
+      "src": "sheets/phan-than.png",
+      "durationMs": 450,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Hai bên thân",
+      "note": "Hai vệt hé mở. Ảo ảnh do cảnh đặt, không phát va đập."
+    },
+    "bien-than": {
+      "label": "Biến thân",
+      "group": "Học viện",
+      "src": "sheets/bien-than.png",
+      "durationMs": 500,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa thân",
+      "note": "Màn khói xoáy. Đổi hình khi cảnh xác nhận."
+    },
+    "the-than": {
+      "label": "Thế thân",
+      "group": "Học viện",
+      "src": "sheets/the-than.png",
+      "durationMs": 540,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Vị trí cũ",
+      "note": "Hiện khúc gỗ ở chỗ rời đi. Thời gian này không phải cửa sổ né."
+    },
+    "bao-xoay": {
+      "label": "Mộc nhân báo xoay",
+      "group": "Báo đòn",
+      "src": "sheets/bao-xoay.png",
+      "durationMs": 700,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên mộc nhân",
+      "note": "Hai đầu tên xoay. Hủy khi mục tiêu ngừng báo."
+    },
+    "bao-chem": {
+      "label": "Báo chém gần",
+      "group": "Báo đòn",
+      "src": "sheets/bao-chem.png",
+      "durationMs": 600,
+      "loop": false,
+      "anchor": [
+        25,
+        66
+      ],
+      "at": "Trước trùm",
+      "note": "Theo hướng nhìn. Mốc sát thương do sự kiện vung quyết định."
+    },
+    "bao-lao": {
+      "label": "Báo lao tới",
+      "group": "Báo đòn",
+      "src": "sheets/bao-lao.png",
+      "durationMs": 750,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Chân trùm",
+      "note": "Hướng lao, không kéo vệt qua tường hay mép nền."
+    },
+    "bao-nhay": {
+      "label": "Báo chỗ giáng",
+      "group": "Báo đòn",
+      "src": "sheets/bao-nhay.png",
+      "durationMs": 850,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm đích đến",
+      "note": "Đường tròn bán kính 52 px. Giữ khung cuối khi đang bay."
+    },
+    "bao-nem": {
+      "label": "Báo ném ba hướng",
+      "group": "Báo đòn",
+      "src": "sheets/bao-nem.png",
+      "durationMs": 600,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Gốc đạn",
+      "note": "Xoay theo hướng ngắm. Hai tia ngoài lệch 0,22 radian."
+    },
+    "bao-chung": {
+      "label": "Dấu báo nguy hiểm",
+      "group": "Báo đòn",
+      "src": "sheets/bao-chung.png",
+      "durationMs": 550,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu đối thủ",
+      "note": "Giữ cả khi giảm hiệu ứng. Lấy thời gian từ luật của từng loài."
+    }
+  }
+};
