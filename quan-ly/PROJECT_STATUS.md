@@ -1,4 +1,8 @@
-# Tiến độ 0.39.3 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.39.4 · Giai đoạn 01 · 25/12/2026
+
+## 0.39.4 · 25/12/2026
+
+Từ a397481 trên main. Thêm âm vật liệu, giao diện và trạng thái. Chưa thay vòng chơi hay cơ chế.
 
 ## 0.39.3 · 25/12/2026
 

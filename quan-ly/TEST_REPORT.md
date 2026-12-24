@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.39.3
+# Kiểm tra bàn giao · 0.39.4
+
+## 0.39.4 · 25/12/2026
+
+Nghe hai nhóm trước và sau cắt. Kiểm dữ liệu PCM, thời lượng và đỉnh. ZIP và bản sạch a397481 đạt 835 mã. Chưa đo cảm nhận trong game.
 
 ## 0.39.3 · 25/12/2026
 

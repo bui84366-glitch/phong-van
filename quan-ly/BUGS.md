@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.39.3
+# Lỗi và trở ngại · 0.39.4
+
+## 0.39.4 · 25/12/2026
+
+AUD-04 · Hình có thể dùng chung, không thể suy ra tiếng chỉ từ mã hình. Ví dụ trói bằng cát, xích hoặc côn trùng cần tiếng khác nhau. Đã có ba nguồn. Cần rà bảng ghép.
 
 ## 0.39.3 · 25/12/2026
 

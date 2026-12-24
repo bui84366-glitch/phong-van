@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.39.3
+# Tiếp quản Phong Vân · 0.39.4
+
+## 0.39.4 · 25/12/2026
+
+Đã có 60 hiệu ứng ngắn và 4 bản nhạc riêng trong [bộ âm thanh](../tai-nguyen/am-thanh/README.md). Chưa coi mỗi thuật là một tệp riêng. Giữ sáu tệp WAV cũ để đối chiếu.
 
 ## 0.39.3 · 25/12/2026
 

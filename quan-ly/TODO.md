@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.39.3
+# Việc tiếp theo · 0.39.4
+
+## 0.39.4 · 25/12/2026
+
+Đối chiếu từng mã với luật, nhất là thuật dùng cùng hình nhưng khác chất liệu. Thử nghe cả trường hợp trúng và hụt.
 
 ## 0.39.3 · 25/12/2026
 

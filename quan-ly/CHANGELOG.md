@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.39.4 · 25/12/2026
+
+Thêm 14 WAV mới và bảng nghe. Không thay bản cũ, không đưa tệp tiếp tục tạo âm thanh lên kho công khai.
+
 ## 0.39.3 · 25/12/2026
 
 Thêm 16 hiệu ứng, năm phản ứng giấy, tài liệu nguồn và tiêu chí thử âm chồng. Nguồn mới từ Sound và phối các bản tạo trong phiên.

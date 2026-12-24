@@ -44,3 +44,13 @@ Ba vòng lặp đã cắt theo chu kỳ đo trên chính bản tạo và trộn 
 - **Dấu hiệu** dùng [tụ sức](tieng/suc.wav) trước xả, [nổ](tieng/no.wav) khi bùa kích hoạt và [phá ấn](tieng/pha-an.wav) khi giải. Âm nổ kết hợp tiếng trầm, tiếng sét và mảnh đá. Lửa lớn có phần bùng và tiếng tàn nhỏ dần.
 - **Bài giấy** sau khi mở giấy và xác nhận lựa chọn, chỉ phát một trong [cháy](tieng/giay-chay.wav), [cắt đôi](tieng/giay-cat.wav), [nhăn](tieng/giay-nhan.wav), [vụn](tieng/giay-vun.wav), [ướt](tieng/giay-uot.wav). Luôn đi kèm hình và chữ. Theo [quyết định mới](../../game/QUYET-DINH.md), người chơi chọn hệ đầu, không dùng quy tắc bốc ngẫu nhiên cũ.
 - **Địa hình** thêm [bước đá](tieng/buoc-da.wav), [bước nước](tieng/nuoc-chan.wav) và [lá](tieng/la.wav). Chạy mặt nước lấy nhịp chân, không phát một tiếng cho mỗi vòng gợn.
+
+## Vật liệu, gia tộc và giao diện · 0.39.4
+
+| Nhóm | Cách chọn mẫu |
+|---|---|
+| Nhận diện chiêu | [Lưỡi kiếm](tieng/kiem.wav) khi vung, [xoáy](tieng/xoay.wav) khi áp sát, [chớp](tieng/chop.wav) khi điện tích bật ra. |
+| Vật liệu | [Côn trùng](tieng/bo.wav), [cát](tieng/cat.wav), [băng](tieng/bang.wav), [xích](tieng/xich.wav) giúp nghe khác nhau dù dùng chung hình trói hoặc khiên. |
+| Vận động | [Nhảy](tieng/nhay.wav) lúc rời mặt đất, [gục](tieng/ha.wav) khi trạng thái chuyển sang gục, không lặp khi chờ được cứu. |
+| Giao diện | [Mở](tieng/ui-mo.wav), [đóng](tieng/ui-dong.wav), [thiếu điều kiện](tieng/thieu.wav). Phản hồi duy nhất cho một lần bấm. |
+| Tiến độ | [Nhận đồ](tieng/nhan.wav) một lần cho cả lượt nhặt, [tăng cấp](tieng/len.wav) sau khi kết quả được xác nhận. Âm báo chỉ giúp nhận ra sự kiện, số lượng nằm ở giao diện. |
