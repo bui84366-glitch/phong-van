@@ -1,0 +1,173 @@
+{
+  "names": [
+    "coin",
+    "gem",
+    "bag",
+    "scroll",
+    "stats",
+    "shop",
+    "map",
+    "pin",
+    "sword",
+    "star",
+    "fire",
+    "bolt",
+    "dash",
+    "potion",
+    "vest",
+    "boots",
+    "headband",
+    "wind",
+    "water",
+    "earth",
+    "clone",
+    "wood",
+    "sound",
+    "mute",
+    "fullscreen",
+    "exitfull",
+    "settings",
+    "close",
+    "up",
+    "right",
+    "auto",
+    "chat"
+  ],
+  "extra": [
+    "portrait",
+    "kunai",
+    "onigiri",
+    "secret",
+    "gate",
+    "reward"
+  ],
+  "labels": {
+    "coin": "Đồng vàng",
+    "gem": "Ngọc",
+    "bag": "Túi đồ",
+    "scroll": "Nhiệm vụ",
+    "stats": "Kỹ năng",
+    "shop": "Cửa hàng",
+    "map": "Bản đồ",
+    "pin": "Vị trí",
+    "sword": "Liên hoàn trảm",
+    "star": "Song phi tiêu",
+    "fire": "Hỏa cầu",
+    "bolt": "Lôi trận",
+    "dash": "Ảnh bộ",
+    "potion": "Hồi phục",
+    "vest": "Áo giáp",
+    "boots": "Giày",
+    "headband": "Băng trán",
+    "wind": "Phong đao",
+    "water": "Thủy triều",
+    "earth": "Thổ giáp",
+    "clone": "Phân thân",
+    "wood": "Thế thân",
+    "sound": "Âm thanh",
+    "mute": "Tắt âm",
+    "fullscreen": "Toàn màn hình",
+    "exitfull": "Thu nhỏ",
+    "settings": "Cài đặt",
+    "close": "Đóng",
+    "up": "Nhảy",
+    "right": "Sang phải",
+    "auto": "Tự động",
+    "chat": "Trò chuyện",
+    "portrait": "Chân dung",
+    "kunai": "Kunai",
+    "onigiri": "Cơm nắm",
+    "secret": "Bí thuật",
+    "gate": "Cổng",
+    "reward": "Thưởng"
+  },
+  "abilities": [
+    {
+      "id": 0,
+      "icon": "sword",
+      "label": "Liên hoàn trảm",
+      "fx": "slash",
+      "sound": "slash.wav"
+    },
+    {
+      "id": 1,
+      "icon": "star",
+      "label": "Song phi tiêu",
+      "fx": "star",
+      "sound": "star.wav"
+    },
+    {
+      "id": 2,
+      "icon": "fire",
+      "label": "Hỏa cầu",
+      "fx": "fire",
+      "sound": "fire.wav"
+    },
+    {
+      "id": 3,
+      "icon": "bolt",
+      "label": "Lôi trận",
+      "fx": "bolt",
+      "sound": "bolt.wav"
+    },
+    {
+      "id": 4,
+      "icon": "dash",
+      "label": "Ảnh bộ",
+      "fx": "dash",
+      "sound": "dash.wav"
+    },
+    {
+      "id": 5,
+      "icon": "potion",
+      "label": "Hồi phục",
+      "fx": "heal",
+      "sound": "heal.wav"
+    },
+    {
+      "id": 6,
+      "icon": "wind",
+      "label": "Phong đao",
+      "fx": "wind",
+      "sound": null
+    },
+    {
+      "id": 7,
+      "icon": "water",
+      "label": "Thủy triều",
+      "fx": "water",
+      "sound": null
+    },
+    {
+      "id": 8,
+      "icon": "earth",
+      "label": "Thổ giáp",
+      "fx": "earth",
+      "sound": null
+    },
+    {
+      "id": 9,
+      "icon": "clone",
+      "label": "Phân thân",
+      "fx": "shadow",
+      "sound": null
+    },
+    {
+      "id": 10,
+      "icon": "wood",
+      "label": "Thế thân",
+      "fx": "substitute",
+      "sound": null
+    }
+  ],
+  "academy": {
+    "illusion": "clone",
+    "attackCopy": "shadow",
+    "weapon": "kunai"
+  },
+  "floorY": 570,
+  "screen": [
+    1366,
+    768
+  ]
+}

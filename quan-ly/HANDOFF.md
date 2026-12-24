@@ -1,5 +1,9 @@
 # Tiếp quản Phong Vân · 0.32
 
+## 0.33 · 24/12/2026
+
+Đã lưu [bộ tài nguyên](../bo-tai-nguyen/README.md) từ Phong-Van.zip và [5 ảnh Gemini](../tai-nguyen/gemini-24-12/README.md). Ảnh mới hơn nằm trong cuộc trò chuyện ChatGPT chưa lấy được, gồm phần sau mốc 05. Chưa thử trong game.
+
 ## 0.32 · 24/12/2026
 
 Nhánh duy nhất là `main`. Nhánh `codex/phoi-hop-game` đã được chủ dự án yêu cầu xóa. AI nào còn bản cũ thì chạy `git fetch --prune` rồi chuyển sang `main`.

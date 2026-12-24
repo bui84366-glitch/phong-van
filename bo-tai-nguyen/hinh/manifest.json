@@ -1,0 +1,626 @@
+{
+  "version": "1.0",
+  "baseline": {
+    "width": 1366,
+    "height": 768,
+    "y": 570
+  },
+  "scenes": [
+    "scenes/village.png",
+    "scenes/forest.png",
+    "scenes/moon.png",
+    "scenes/academy.png"
+  ],
+  "sprites": {
+    "idle": {
+      "file": "sprites/idle.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        38,
+        12,
+        201,
+        290
+      ],
+      "offset": [
+        70,
+        17
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "run-a": {
+      "file": "sprites/run-a.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        344,
+        35,
+        239,
+        264
+      ],
+      "offset": [
+        63,
+        41
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "run-pass": {
+      "file": "sprites/run-pass.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        662,
+        38,
+        236,
+        260
+      ],
+      "offset": [
+        64,
+        45
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "run-b": {
+      "file": "sprites/run-b.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        977,
+        36,
+        237,
+        263
+      ],
+      "offset": [
+        69,
+        42
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "jump": {
+      "file": "sprites/jump.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        32,
+        330,
+        220,
+        279
+      ],
+      "offset": [
+        73,
+        26
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "strike": {
+      "file": "sprites/strike.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        329,
+        374,
+        308,
+        237
+      ],
+      "offset": [
+        73,
+        68
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "seal": {
+      "file": "sprites/seal.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        677,
+        333,
+        198,
+        280
+      ],
+      "offset": [
+        70,
+        24
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "down": {
+      "file": "sprites/down.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        967,
+        386,
+        253,
+        226
+      ],
+      "offset": [
+        59,
+        79
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "teacher": {
+      "file": "sprites/teacher.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        28,
+        641,
+        247,
+        282
+      ],
+      "offset": [
+        75,
+        25
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "vendor": {
+      "file": "sprites/vendor.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        339,
+        648,
+        252,
+        274
+      ],
+      "offset": [
+        68,
+        31
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "cat": {
+      "file": "sprites/cat.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        662,
+        691,
+        225,
+        224
+      ],
+      "offset": [
+        57,
+        81
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "right"
+    },
+    "dummy": {
+      "file": "sprites/dummy.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        980,
+        649,
+        227,
+        276
+      ],
+      "offset": [
+        63,
+        29
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "front"
+    },
+    "fox": {
+      "file": "sprites/fox.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        24,
+        987,
+        263,
+        232
+      ],
+      "offset": [
+        84,
+        74
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "left"
+    },
+    "rogue": {
+      "file": "sprites/rogue.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        313,
+        987,
+        287,
+        233
+      ],
+      "offset": [
+        47,
+        72
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "left"
+    },
+    "oni": {
+      "file": "sprites/oni.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        655,
+        965,
+        259,
+        257
+      ],
+      "offset": [
+        66,
+        48
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "left"
+    },
+    "wisp": {
+      "file": "sprites/wisp.png",
+      "source": "atlas/actors.png",
+      "rect": [
+        967,
+        974,
+        262,
+        249
+      ],
+      "offset": [
+        61,
+        56
+      ],
+      "anchor": [
+        192,
+        304
+      ],
+      "facing": "front"
+    }
+  },
+  "icons": {
+    "portrait": {
+      "file": "icons/portrait.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        12,
+        7,
+        293,
+        298
+      ],
+      "offset": [
+        14,
+        11
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/portrait.png"
+    },
+    "bag": {
+      "file": "icons/bag.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        337,
+        45,
+        273,
+        249
+      ],
+      "offset": [
+        24,
+        35
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/bag.png"
+    },
+    "map": {
+      "file": "icons/map.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        637,
+        60,
+        281,
+        229
+      ],
+      "offset": [
+        20,
+        45
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/map.png"
+    },
+    "scroll": {
+      "file": "icons/scroll.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        960,
+        45,
+        269,
+        260
+      ],
+      "offset": [
+        26,
+        30
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/scroll.png"
+    },
+    "kunai": {
+      "file": "icons/kunai.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        28,
+        345,
+        264,
+        254
+      ],
+      "offset": [
+        28,
+        33
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/kunai.png"
+    },
+    "fire": {
+      "file": "icons/fire.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        329,
+        340,
+        272,
+        269
+      ],
+      "offset": [
+        24,
+        25
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/fire.png"
+    },
+    "clone": {
+      "file": "icons/clone.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        628,
+        342,
+        297,
+        266
+      ],
+      "offset": [
+        12,
+        27
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/clone.png"
+    },
+    "dash": {
+      "file": "icons/dash.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        953,
+        353,
+        280,
+        246
+      ],
+      "offset": [
+        20,
+        37
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/dash.png"
+    },
+    "potion": {
+      "file": "icons/potion.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        45,
+        639,
+        217,
+        276
+      ],
+      "offset": [
+        52,
+        22
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/potion.png"
+    },
+    "onigiri": {
+      "file": "icons/onigiri.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        332,
+        667,
+        271,
+        234
+      ],
+      "offset": [
+        25,
+        43
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/onigiri.png"
+    },
+    "sword": {
+      "file": "icons/sword.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        643,
+        642,
+        270,
+        264
+      ],
+      "offset": [
+        25,
+        28
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/sword.png"
+    },
+    "star": {
+      "file": "icons/star.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        976,
+        650,
+        253,
+        254
+      ],
+      "offset": [
+        34,
+        33
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/star.png"
+    },
+    "coin": {
+      "file": "icons/coin.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        30,
+        965,
+        248,
+        255
+      ],
+      "offset": [
+        36,
+        32
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/coin.png"
+    },
+    "secret": {
+      "file": "icons/secret.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        335,
+        956,
+        254,
+        266
+      ],
+      "offset": [
+        33,
+        27
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/secret.png"
+    },
+    "vest": {
+      "file": "icons/vest.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        646,
+        948,
+        265,
+        273
+      ],
+      "offset": [
+        28,
+        23
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/vest.png"
+    },
+    "gate": {
+      "file": "icons/gate.png",
+      "source": "atlas/icons.png",
+      "rect": [
+        954,
+        953,
+        283,
+        269
+      ],
+      "offset": [
+        19,
+        25
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "small": "icons32/gate.png"
+    }
+  }
+}

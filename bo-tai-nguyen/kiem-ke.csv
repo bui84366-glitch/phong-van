@@ -1,0 +1,132 @@
+﻿Tệp gốc de4208b,Byte,SHA-256,Nội dung
+.agents/skills/2d-animation/SKILL.md,1377,479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920,28 dòng · 19 · 2D Animation
+.agents/skills/ability-system/SKILL.md,1393,cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a,28 dòng · 11 · Ability System
+.agents/skills/anti-cheat/SKILL.md,1490,646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38,28 dòng · 29 · Anti-Cheat
+.agents/skills/asset-management/SKILL.md,1447,a97dfb4dc580f382b0cd60d57a05e47d956bae5b214728ecc103d1b08804e880,28 dòng · 24 · Asset Management
+.agents/skills/character-controller/SKILL.md,1375,7e7e3986da79274f2781e15d2cd3ba6d059bbbd776e74de6b54d5fd3c86efc7d,28 dòng · 09 · Character Controller
+.agents/skills/character-design/SKILL.md,1437,cd36df601ffe52056fb614bbe48d7187d881d159546facea7f770229c538d091,28 dòng · 17 · Character Design
+.agents/skills/combat-system/SKILL.md,1393,f8af8a008a38be9b6ff74281877b37f829a10e3ed37bc11a16c220eec94ac4c9,28 dòng · 10 · Combat System
+.agents/skills/database-design/SKILL.md,1514,d8c5fc9164fbbfa473d51d63a288c00bac9969ab9d7a8057a1b6437940370ba7,28 dòng · 27 · Database Design
+.agents/skills/enemy-ai/SKILL.md,1355,e615033fac0cfad976e5ff0c746a271d05bbb98ba33f1decb8d4a79c2feba821,28 dòng · 12 · Enemy AI
+.agents/skills/game-architecture/SKILL.md,1663,6b9e0318a7a1df8e8798a150d9e045329cbd384512bb51b7bebe4d41023cfe55,28 dòng · 04 · Game Architecture
+.agents/skills/game-balance/SKILL.md,1403,26de55bd92101b67d95399d4bed71c29e37b139f6383032a4e7e3399f33c5d5b,28 dòng · 07 · Game Balance
+.agents/skills/game-design/SKILL.md,1475,4414ff12e04874e9114902b5a09285d75d6f27dc798b4714af1d39072e6afb75,28 dòng · 03 · Game Design
+.agents/skills/game-director/SKILL.md,1699,aee5920c18f4a06aa528826a465f596f22befcdce2af442fc97ad73005872a7a,28 dòng · 01 · Game Director
+.agents/skills/game-economy/SKILL.md,1425,c74ba9205be2f2c6f1d48536045a2de84cd4d41ffac3745f2e3252c745682bef,28 dòng · 08 · Game Economy
+.agents/skills/game-qa/SKILL.md,1447,ef561a41ec4c5cd2612fb99326dd54cedaf73a1a5b0df2e4660e6461020171f6,28 dòng · 30 · Game QA
+.agents/skills/game-research/SKILL.md,1638,ebf39807d0563f6e4b0f37ecee28e08d2195f1884bedbbb3f74c2b05b0e5f38d,28 dòng · 02 · Game Research
+.agents/skills/game-server/SKILL.md,1420,3cf5fb661c59924bd304d8a090a297ac3b5563be2c467ac3c3925c01535ddf69,28 dòng · 26 · Game Server
+.agents/skills/game-ui-ux/SKILL.md,1579,43134cf2f67a03dd31510f19673ed074ba2445d307e9c8066a3a8cc699568a66,28 dòng · 22 · Game UI/UX
+.agents/skills/inventory-system/SKILL.md,1330,11a0b399308826f5b8afcfe5c147dbb397b6b8ea909b65b28d8c28edb2907f8e,28 dòng · 14 · Inventory System
+.agents/skills/map-system/SKILL.md,1279,cd77a17993223b86e9365d844708a22394d8704bc8d9c895ca92cb614b1c5c98,28 dòng · 16 · Map System
+.agents/skills/multiplayer-networking/SKILL.md,1565,c802c9b5f2d71e0afad6eff8f27bf993ac94951298fe21a3669d58ce0c7d44e6,28 dòng · 25 · Multiplayer Networking
+.agents/skills/npc-system/SKILL.md,1353,e11660ce8fbac104a4e4734ed0ea36587f41976ab6292f98a188f7704a6ff6b3,28 dòng · 15 · NPC System
+.agents/skills/performance-optimization/SKILL.md,1459,e2bbbbd890c2389edbe95a267149bc664d6b8e45922ca672bfec8e3a272b34be,28 dòng · 31 · Performance Optimization
+.agents/skills/progression-design/SKILL.md,1454,70d6255c97da2c1a07910e1abae8b64972e6d5dc349045b0869450132c0578f4,28 dòng · 06 · Progression Design
+.agents/skills/project-handoff/SKILL.md,2029,66159ca9fc3ab2de7f9279116e90f75f4f989876a6f319982d8c12933175fbe0,28 dòng · 32 · Project Handoff
+.agents/skills/quest-system/SKILL.md,1506,14b711a0031eb8c1a5e07f5ca0d9d7df50e73a4aad6e3d5480ea37c584deb4b5,28 dòng · 13 · Quest System
+.agents/skills/social-system/SKILL.md,1452,c293c3d28c54692cfc550528f240417a22a21bc00842b6dddde19506126bfc76,28 dòng · 28 · Social System
+.agents/skills/sound-design/SKILL.md,1408,d0a7fa6ce210846884c5434a87b3ce31ba2d0af7e60006a568cd372e18035536,28 dòng · 23 · Sound Design
+.agents/skills/sprite-generation/SKILL.md,1360,ee0024102c1850dba6a0d9c022433248177ecc4a25773eb7c94505350c49dead,28 dòng · 18 · Sprite Generation
+.agents/skills/tilemap-design/SKILL.md,1317,a62305668d531c7e5ce00d20b23d885d1cfca25613454ef13ce71fcde9761835,28 dòng · 20 · Tilemap Design
+.agents/skills/vfx-design/SKILL.md,1381,44cc0888a4e8683d4867942b7c8518aff719d171a3fa6d61b9d3409fbd553eae,28 dòng · 21 · VFX Design
+.agents/skills/world-building/SKILL.md,1446,977df89b22e8f8f5e2159fa1b2b9442da0baed0e9093d27a9d30a04bdc562218,28 dòng · 05 · World Building
+.github/copilot-instructions.md,397,790faf36c1170fd966a0fa95b5d42269a39a1c1b995e1b7ff704cd4a45d42957,3 dòng · Phong Vân
+AGENTS.md,5069,ff3e9476332341f247c0678f46ffc6cdb6aa7dbb2a01733bf0491aa813073d28,32 dòng · Quy tắc làm việc của Phong Vân
+README.md,1293,86b97ac65e16b087aff07324a11cf044afaf864b55dd25a408d224a51267780a,29 dòng · Phong Vân
+ban-thu/assets/Bold.ttf,126024,116124d76142998ec6b49b76b0024314d5f0ef910e8898fa75a5dc38f6f03c6a,Phông
+ban-thu/assets/Medium.ttf,123064,cbf437bf71c8536a7aaed632dce2583ea5ec97c07efffc625c31991d1027ba3b,Phông
+ban-thu/assets/OFL.txt,4397,6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85,93 dòng
+ban-thu/assets/hero.png,1538482,1ab9d1ab4bd7ad471d8a54fc398572cacc850499da3038b487b823af4f0102c6,Ảnh
+ban-thu/assets/land.png,2763946,51ae47312550392a9ddad27c25af2cbcdc3b69e5d97fa0a14d7714e95376083d,Ảnh
+ban-thu/assets/moon.png,2604530,8998f3b4569dbd4bba38f256db86be523d74f58858541e740a38950ea23b4d5c,Ảnh
+ban-thu/assets/village.png,2788954,f58a11c73c807e7ce965715a0c14176fd539f9d7ab4c696c20b06aae5e4f799f,Ảnh
+ban-thu/audio.js,10137,7a3d8a8852a790637e544015f7ab7e13993d35a6b7f7c793a8da5a8ff2699277,273 dòng
+ban-thu/data.js,10233,7bedbf805a0dd72a9f93b539fd93146e7a65eb79f5e823314539ee9cd55d24c5,95 dòng
+ban-thu/enemies.js,24620,e96f3a631c00a0363d69fa8f5ebf4eeadc73f76cc969ec06922278891a33549f,591 dòng
+ban-thu/game.css,17305,e69f51d752d0479e57bcd7ffe34624e2b2d3258b937a60ec4d9fdc35b5ea3be6,217 dòng
+ban-thu/game.js,11195,2095560a7e2cabab9957a56fa6a71e459689d1eb1d2e01811237e6ad3cd2b245,237 dòng
+ban-thu/icons.js,23986,25f56dc23857b29519bc70ef5e96e91dd28b7dd7de9c5a8181977713c5338ee1,770 dòng
+ban-thu/index.html,4370,dd06a3b064bd3e8e0111e874c226967a27d180a52afb13b1bc0d29de308709ed,75 dòng
+ban-thu/tick.js,7770,87c31f36362cdf942fbaee30c41bdd0239b0b956a20425c6e0eb5bf46e1dd3d2,249 dòng
+ban-thu/ui.js,26302,6f334e8bd6fca75da883723939498b22fe14e921ae9dc6db9e95631ddf156806,405 dòng
+ban-thu/world.js,10038,b6236a5c00d037e19295f5ccdeed740d7e3eb461272d4d30dcbc8c3653d0a7aa,213 dòng
+input/CHAT-2026-12-23.md,24981,59e7f1f4560dfa461e8f51c2db4213536713c7f4c43ca886afe8ae51c2fee4b0,396 dòng · Phong Vân · Cuộc trao đổi ngày 23–24/12/2026
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/01.md,455,f6df7e6f6aafb55174e2e73b88b89433da00c0b23d6be26f7dcc48a573b831df,5 dòng · Phần 01 — Chuyen the phim thanh game
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/02.md,401,03ed07274ace7a07bdfa9a652b18da258be899d1955f1c488fca8204b431a48b,5 dòng · Phần 02 — Kien truc game 2D
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/03.md,416,45d3c7ba9f3eed71b043829abba6b52f368fa4fa2026ab4e2477e1b2ea15ca32,5 dòng · Phần 03 — Nguyen ly VFX
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/04.md,430,85d7dc068d575183fb549389099488b875e48928a99fc27658d006dff2567d17,5 dòng · Phần 04 — Thu vien hieu ung
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/05.md,414,6fbaf15afaabb10321946060f9d544571e2cd9958cd40d4ebde4d99e9dcb0979,5 dòng · Phần 05 — Pipeline VFX
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/06.md,377,025bf4ce7528864d4d56041e9985056a4d72d1f590f5e7d82afcdb6691da1c8c,5 dòng · Phần 06 — Toi uu VFX
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/07.md,456,84c339a159f7dcf3414774b96c9e081e10d3ccb7e51878ab73645c94c2bb6cde,5 dòng · Phần 07 — Hinh anh va am thanh NRO
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/08.md,445,f96b5bb122b3e93379af56adc9dd582529b25bf2dc8da4d8298f3eab0ad5948f,5 dòng · Phần 08 — My thuat va am nhac Naruto
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/09.md,435,582e17c5dc6ce8ecb974844ff089e5eab5659cac1c2686cda10a2f275d2ac05d,5 dòng · Phần 09 — Bible san xuat
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/10.md,427,fa4f4bae30c67eb920cc3d2fb8d1aef076b63739214674c782faed69848c2941,5 dòng · Phần 10 — Dia hinh va Foley
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/11.md,420,0c05d8d77634bde41662e61b0c790ed9b36aa257e68c3031a72c8267993c9c3c,5 dòng · Phần 11 — Boss Shippuden
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/12.md,380,456c759c394a26ff746c01877501861bba0c3cc3c32e84b52a91cbeff347a81a,5 dòng · Phần 12 — Vi thu va huyet ke
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/13.md,406,fc5fd19814d60084d019d426333763898708609d2d8fe475350c1b98c7638ed2,5 dòng · Phần 13 — Nhiem vu va the gioi
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/14.md,409,f68e9e9ace687b9ad853f8e48fdb331390baa3887c318f67bdfe62f04915c39f,5 dòng · Phần 14 — UI UX
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/15.md,448,fa04b067da297fe92c9faa8fc262030e5e37793569e5032311c9f5e9b23b2846,5 dòng · Phần 15 — Di chuyen va chien dau
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/16.md,458,5a9c652b4978d19d8197eba16d255537c0a9b88778f69a86ca615fc5cf7fdf3e,5 dòng · Phần 16 — AI quai va combat
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/17.md,483,e94c722eb73198fb53576fc62a35c243f671ff90832955da3ef9783c54f598ef,5 dòng · Phần 17 — MMORPG va may chu
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/18.md,475,defda18fb392c0eb6a66b3eed7ad14585b7120b15a0e2c8ba3e5e0a05b5594ad,5 dòng · Phần 18 — Quy trinh AI
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/19.md,442,7c06ee0076cfeb499bcdeb248e3d702e96e427b3d22d255106f3b62b4180ea41,5 dòng · Phần 19 — He thong nhan vat
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/20.md,476,5a82429887b95b6f10800f9ffb54cead6a70bad0b192ed3f913df404be2f1432,5 dòng · Phần 20 — My thuat nhan vat
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/CHARACTER_TRACKER.csv,4672,8c211f9ea397286cb7f85fdb4fd8f2ef723354cb32c1cdc8af224aafc258988e,101 hàng dữ liệu
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/EPISODE_TRACKER.csv,30806,40b5570d93b7d903634b4a2129fc619b0128a712d689f57dcc93b093364c8435,720 hàng dữ liệu
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/HANDOFF.md,899,85c14e964c068093b3896ffba88f96e85f5e52bbe74a2d1c48af4da2e4388911,9 dòng · Chỉ dẫn bàn giao
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/README.md,876,e8eee1f619be236c01638cffb67d9d8340a0d9f0802e516d5a71b4b0f4312833,7 dòng · Hồ sơ nghiên cứu Naruto × Ngọc Rồng Online — Phần 01–20
+input/Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/SOURCES.md,1133,ac5c966d7f9c6e513703ab91910a865d5a354fdfb39602353bf8700a2524cbcc,26 dòng · Danh mục đầu mối nguồn
+input/Naruto_NRO_Nghien_cuu_01-20.zip,15668,52c36595ab201772e28c8372452504c0d2d364cd33719d8a8d3fb9f031848cf2,25 mục
+input/README.md,5782,ec3d7b72c52709fcb938a6890315ed2f8f183ed3efef4c9d4db3e7012aaade21,32 dòng · Tư liệu chủ dự án cung cấp
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/01_NRO_Gameplay.md,1710,22ad60bf639020532666c62023ede3aedf04211f31d20f45f2b05612f224e814,17 dòng · Khung NRO và game ninja
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/02_Anime_Adaptation.md,2080,e8f74afbc4a4192540a9ee3aa77f163f17271fe4222cd1ee90ef1fefed3f8179,14 dòng · Chuyển thể phim
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/03_Naruto_720.md,2763,585853e01b65164228e36743d383af489aa4d7975d73c328257cbb5c409b72e9,10 dòng · Phạm vi nghiên cứu 720 tập
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/04_Architecture.md,2218,a49bde911d39cf267600e4aa293c218a98479c04c9d0a484dfd86ea18ccdb6fe,16 dòng · Kiến trúc MMORPG
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/05_Art_Animation_VFX_Audio.md,2948,3efe103998695171467736e679feaf033b4d43d2330cb8b38b91e9320a0c9241,10 dòng · Art Bible đề xuất
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/06_Tools_Skills.md,2676,39a2fc61f8f2f3e8a6292f19c0995eaaa5da2c6217223f734cbf5cd599d61854,16 dòng · Công cụ và skill đề xuất (chưa cài)
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/07_Production_QA.md,1984,f1dbe26443b48735c93f9b92fad15af6902aa24f57799bd4928158ab27c9df30,8 dòng · Quy trình và nghiệm thu
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/08_Sources.md,2199,ec2752d1c206990cd3821e63f778820933ea281702713a913ecddb302acc7c36,26 dòng · Danh mục nguồn để kiểm tra lại
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/AGENTS.md,941,1db1f89c1a72d09befafc75a3bf103aa8d71c1c03f6779f27caca0a6ada35676,6 dòng · Quy tắc cho Claude / Codex / Gemini
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/HANDOFF.md,568,e314b3c1ff4511a08dc623fe71ecc51636f31f6fc336705e083dbd98d7beac41,2 dòng · Bàn giao
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/README.md,686,8d52fd06427b05ef14e9ee8143cb7bc9560b89f93aa8efbda4f9dfb3a5de720d,3 dòng · RY AI Game Studio V1–V11 — Tổng hợp bàn giao
+input/RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/episode_tracker.csv,32315,c8747784397b259b26ff8cc5f168a0013ab62823eba83c1bec09bd64b7b182b2,720 hàng dữ liệu
+input/RY_AI_Game_Studio_V1-V11.zip,17498,a2aa0acf1996bbfcab5b634319ff77a6c52863ee0ad9267546a4acf0d290e3af,12 mục
+input/TRO-CHUYEN.md,20807,a812c65a1adc4a5e857aa7ebc1348a55b1ec317760b48b2937aa89ce0db4039c,353 dòng · Trao đổi ngày 24/12/2026 · Giai đoạn 01
+input/anh-mau/README.md,2960,cee0775b730bda6e9c5cfbe6e388f113556d27a39bcccf20c924d6e1236556e0,17 dòng · Bốn mẫu chủ dự án gửi ngày 24/12/2026
+kiem-thu/README.md,7123,8234e725472c83bd31a84ea96e5caaa27019f7b29bf37e009d8221ab8233aed3,71 dòng · Kiểm tra bản thử cũ tại máy
+kiem-thu/danh-muc.sha256,8825,33a1fbc9b1341add4844dd5049b3b9f8e3c389de623ba9825f44ebe12859d5ff,94 dòng
+kiem-thu/game-test-record.schema.json,997,18e727804307faa236822895ebbad65ddab25cc7acbbaf963ddb76ce63e19a20,47 dòng
+kiem-thu/ket-qua-0.12.json,2251,8b509c461abf58a19367ec5a98b87c4bfac29f45101fe40304d07bfe86761ee8,66 dòng
+kiem-thu/kiem-tra-ban-giao.py,8331,5d1c58c57281b60501e0af8ba9e8900d9783c7bd82e2022d15f5ae76c6d92709,178 dòng
+kiem-thu/test-assets.py,6326,ec753ba552a57128fd0471074d0a9d3d7b9ee56df6653a85743e4e1d7d81e652,155 dòng
+kiem-thu/test-battle-edges.js,1982,816ed415c2fb1bd7defe7effb6c3eada028dcc8084ab12174bda1a0ac2f83566,34 dòng
+kiem-thu/test-battle.js,1436,7d18088de9002f04573365e19449be9a314fb356b0a0f93b2e2f43425f31642b,45 dòng
+quan-ly/BUGS.md,2459,5bfc40b4eaab9d87203321fc089c47cf0ef5e396210932edc4227be53d8113a3,18 dòng · Lỗi và trở ngại · 0.21
+quan-ly/CHANGELOG.md,9489,1fff5a28994bb4ca8e0937dc33e1bf001b5647dc231c02ce9a6f940ebd8c91e9,99 dòng · Lịch sử thay đổi
+quan-ly/HANDOFF.md,4057,0bc6948412cb65dcef7673e63419b1e5aa03ab4f52a467e915842d7a9c52243d,35 dòng · Tiếp quản Phong Vân · 0.21
+quan-ly/PROJECT_STATUS.md,6953,d77dd3def10154875350bcf9087c450cc142b95fcbba85b48d5767e0be4a3d55,43 dòng · Tiến độ 0.21 · Giai đoạn 01 · 24/12/2026
+quan-ly/README.md,428,74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21,12 dòng · Theo dõi dự án
+quan-ly/TEST_REPORT.md,27538,1fc1e7ba1766a6539cfe6b0fefff876065b6dedfee0c498c09f12fb50b1130c7,181 dòng · Kiểm tra bàn giao · 0.21
+quan-ly/TODO.md,1235,ad7be1e0d4635b4e31c3ba1fc79fd07adfad83b5d491c373c84e0dd97f037bc4,9 dòng · Việc tiếp theo · 0.21
+tai-lieu/BO-KY-NANG.md,12410,2a7f01278e407accd618ffa19c4c5c0adb705740029c1c429c685ce5940cc00d,87 dòng · 32 kỹ năng cho dự án ninja online
+tai-lieu/DOI-CHIEU-720.csv,209186,a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376,720 hàng dữ liệu
+tai-lieu/DOI-CHIEU.md,12673,14f56dcdada7f27bf3805c97753f2ab27c88ad99cf69dc0c15eae7642025ae86,53 dòng · Phong Vân · Kiểm tra những gì đã chốt và những gì thực sự chạy
+tai-lieu/KET-NOI.md,2166,db9b0989d512e7695644c69671d09ebf81b05acd63a169516a1d2fd950ce9020,17 dòng · Kiểm tra kết nối ngày 24/12/2026 · Mốc 0.20
+tai-lieu/LANG-VA-GIA-TOC.md,5488,32a41ee2a15b83cdf61ec40b0ca3f1cfb160630d7336d1fa7254fe4cd934eb99,35 dòng · Làng xuất thân và gia tộc
+tai-lieu/LUONG-CHOI.md,14339,555751ae5dca36235f1893b5f43b50e34bb6566ee4d07b60eafca19e04d927ff,118 dòng · Từ nhập học tới nhiệm vụ chung
+tai-lieu/NGHIEN-CUU-TV.md,17631,d9dc7b8abe7081909fac56464877268ac6d5d2f0647d55f9c9c72b40520c6885,"69 dòng · Học viện, tổ đội và nhiệm vụ trong hai loạt phim"
+tai-lieu/NGUON-WEB.md,15325,c3b4df7e220d82e29b12dbde9baabf8bd5a0b30cc16c9c7e5cc7c62e402497e7,98 dòng · Nhật ký tra nguồn ngày 24/12/2026
+tai-lieu/NHAN-VAT-101.csv,29935,5df0bf19aea9ddfc262d9fa286a76c016f208a048a3d7a8bb28c24795668762e,101 hàng dữ liệu
+tai-lieu/NHAT-KY-CAU-HOI.md,12687,5cb69e28d27c5a71e7a0dc992ae048c79b8105741506b501aeb8af21d5d09e4d,136 dòng · Nhật ký câu hỏi của Phong Vân
+tai-lieu/NRO.md,13803,88e0c1892713750ef2c0dabcc516b961cd2ee66f2ccdbe39b885d2eb0ef83ac4,63 dòng · Ngọc Rồng Online · Cách đưa thế giới truyện vào trò chơi
+tai-lieu/PHIM-VA-NGOAI-TRUYEN.md,13127,175233bf21a62bed6dbb7e6b9fc9430b76c01a0193de59896fc05ef39150ed37,49 dòng · Naruto và Naruto Shippuden · Phim điện ảnh và ngoại truyện
+tai-lieu/README.md,740,8c5e229c95f81cd3050fc8a548ce43c737d4c42630f9fe6d384186e1d0656afb,26 dòng · Tài liệu game
+tai-lieu/YEU-CAU.md,23350,81068ef51b991eff8d1e79a450f4e74011ddc7275198ecb872f55d21420c4cc4,159 dòng · Phong Vân · Yêu cầu sản phẩm
+tai-lieu/anh-dung-lai/README.md,4588,a1dd8a4c5a7c9d41087c925ab33ee0afefc7c4f58c684396eae33e5e0759bbb3,49 dòng · Phong Vân · Bốn bản đối chiếu hình ảnh
+tai-lieu/anh-dung-lai/bieu-tuong.png,1847647,a39080494f22d1573adb03b7de6bcba142251d557d8679faf933d41cba54d8f2,Ảnh
+tai-lieu/anh-dung-lai/lang.png,3211379,470910c5d254adaeb3d5f25edfffe99ffa0da6bd16c1fedb807b22e9d332838b,Ảnh
+tai-lieu/anh-dung-lai/nhan-vat.png,1893832,dc879075d9f03eb637af9279d4b640f6aa9b99e31d3c86f4c508e58956f0995f,Ảnh
+tai-lieu/anh-dung-lai/rung-dem.png,3489711,989df9bb99b408eed947d8b7b33c5afe724e948c20d94deb26413f11df1d9954,Ảnh
+tai-lieu/arcs.json,12061,e3fe6be162ed0fb58b2748a0a8b99c9fc3dad08cfe072b5da375889dc3e2ae01,332 dòng
+tai-lieu/tap-phim.json,124912,92fbc30cc8b717cdd4636a218ca6c884a7142f107b0db2a4d7ab339b0924b0ea,3617 dòng

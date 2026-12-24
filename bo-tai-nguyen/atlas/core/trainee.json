@@ -1,0 +1,547 @@
+{
+  "frames": {
+    "ready": {
+      "frame": {
+        "x": 246,
+        "y": 4,
+        "w": 203,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 25,
+        "w": 203,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "inhale": {
+      "frame": {
+        "x": 457,
+        "y": 4,
+        "w": 237,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 26,
+        "w": 237,
+        "h": 281
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "hurt": {
+      "frame": {
+        "x": 784,
+        "y": 299,
+        "w": 250,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 36,
+        "w": 250,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "guard": {
+      "frame": {
+        "x": 4,
+        "y": 859,
+        "w": 233,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 57,
+        "w": 233,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "drive": {
+      "frame": {
+        "x": 702,
+        "y": 4,
+        "w": 231,
+        "h": 280
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 26,
+        "w": 231,
+        "h": 280
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "stride": {
+      "frame": {
+        "x": 761,
+        "y": 580,
+        "w": 241,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 42,
+        "w": 241,
+        "h": 263
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "pass": {
+      "frame": {
+        "x": 545,
+        "y": 299,
+        "w": 231,
+        "h": 272
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 34,
+        "w": 231,
+        "h": 272
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "reach": {
+      "frame": {
+        "x": 499,
+        "y": 580,
+        "w": 254,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 44,
+        "w": 254,
+        "h": 263
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "crouch": {
+      "frame": {
+        "x": 500,
+        "y": 859,
+        "w": 244,
+        "h": 241
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 67,
+        "w": 244,
+        "h": 241
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "ascend": {
+      "frame": {
+        "x": 4,
+        "y": 580,
+        "w": 242,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 36,
+        "w": 242,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "descend": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 234,
+        "h": 287
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 18,
+        "w": 234,
+        "h": 287
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "land": {
+      "frame": {
+        "x": 245,
+        "y": 859,
+        "w": 247,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 66,
+        "w": 247,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "windup": {
+      "frame": {
+        "x": 254,
+        "y": 580,
+        "w": 237,
+        "h": 268
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 38,
+        "w": 237,
+        "h": 268
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "punch": {
+      "frame": {
+        "x": 280,
+        "y": 299,
+        "w": 257,
+        "h": 272
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 34,
+        "w": 257,
+        "h": 272
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "kick": {
+      "frame": {
+        "x": 4,
+        "y": 299,
+        "w": 268,
+        "h": 273
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 61,
+        "y": 33,
+        "w": 268,
+        "h": 273
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    },
+    "evade": {
+      "frame": {
+        "x": 752,
+        "y": 859,
+        "w": 285,
+        "h": 230
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 77,
+        "w": 285,
+        "h": 230
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "anchorPx": [
+        192,
+        304
+      ]
+    }
+  },
+  "animations": {
+    "idle": [
+      "ready",
+      "inhale",
+      "ready"
+    ],
+    "run": [
+      "drive",
+      "stride",
+      "pass",
+      "reach"
+    ],
+    "jump": [
+      "crouch",
+      "ascend",
+      "descend",
+      "land",
+      "ready"
+    ],
+    "defend": [
+      "ready",
+      "guard",
+      "hurt",
+      "guard",
+      "ready"
+    ],
+    "combo": [
+      "ready",
+      "windup",
+      "punch",
+      "windup",
+      "kick",
+      "ready"
+    ],
+    "dodge": [
+      "ready",
+      "crouch",
+      "evade",
+      "land",
+      "ready"
+    ]
+  },
+  "timingMs": {
+    "idle": [
+      920,
+      170,
+      980
+    ],
+    "run": [
+      90,
+      95,
+      95,
+      100
+    ],
+    "jump": [
+      120,
+      260,
+      260,
+      140,
+      320
+    ],
+    "defend": [
+      390,
+      450,
+      135,
+      190,
+      370
+    ],
+    "combo": [
+      260,
+      150,
+      110,
+      90,
+      165,
+      450
+    ],
+    "dodge": [
+      260,
+      85,
+      240,
+      160,
+      300
+    ]
+  },
+  "meta": {
+    "image": "trainee.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1044,
+      "h": 1116
+    },
+    "scale": "1",
+    "padding": 4,
+    "extrude": 2
+  }
+}

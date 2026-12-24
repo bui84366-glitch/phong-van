@@ -1,5 +1,9 @@
 # Kiểm tra bàn giao · 0.32
 
+## 0.33 · 24/12/2026
+
+Trên Windows, so SHA-256 để tránh chép trùng 9 tệp đã có. Đã quét tệp chữ trong gói, không thấy email, đường dẫn máy hay khóa. Kết quả kiểm tra bàn giao được chạy trước khi đẩy. Chưa chạy lại các bài `.cjs` trong gói, chưa mở trang xem thử.
+
 ## 0.32 · 24/12/2026
 
 `git log` hai chiều giữa `main` và `codex/phoi-hop-game` đều trống, cùng mã d7a7c95. Kiểm tra bàn giao đạt trước khi đẩy.

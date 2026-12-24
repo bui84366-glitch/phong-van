@@ -1,5 +1,9 @@
 # Tiến độ 0.32 · Giai đoạn 01 · 24/12/2026
 
+## 0.33 · 24/12/2026
+
+Giai đoạn 01. Đã đưa hình, atlas, hiệu ứng và âm thanh thử vào kho. Chưa duyệt, chưa ghép vào game.
+
 ## 0.32 · 24/12/2026
 
 Giai đoạn 01. Chủ dự án yêu cầu chuyển tất cả về `main` và xóa nhánh `codex/phoi-hop-game`. Hai nhánh trùng mã d7a7c95 khi gộp nên không mất nội dung. Bản chơi đơn giữ nguyên.

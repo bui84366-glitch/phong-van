@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.33 · 24/12/2026
+
+Thêm `bo-tai-nguyen/` (giải nén từ Phong-Van.zip, bỏ thư mục `doi-chieu/` đã có trong kho) và `tai-nguyen/gemini-24-12/`. Không đổi mã game.
+
 ## 0.32 · 24/12/2026
 
 Sửa chỉ dẫn đang dùng trong AGENTS, CLAUDE, README, HANDOFF, LUU-GIT, QUY-TRINH và Copilot để lưu vào `main`. Giữ nguyên các mục lịch sử có nhắc nhánh cũ. Không đổi hình hay mã game.

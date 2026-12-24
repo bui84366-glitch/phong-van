@@ -1,0 +1,8 @@
+PHONG VÂN · BỘ ẢNH 05
+Trên iPhone, chọn Chia sẻ → Lưu vào Tệp. Vào ứng dụng Tệp, chạm ZIP để giải nén.
+Mở XEM-NHANH.png để xem 16 tư thế mới, 38 biểu tượng và ảnh ghép thử bốn cảnh.
+Mở Phong-Van.gif để xem các hiệu ứng.
+Bốn cảnh nền đủ khung trong hinh/scenes. Xem các ảnh rời trong hinh, hieu-ung/frames và atlas/loose.
+PNG và JSON dùng chung trong atlas/core. Hai bảng mới chưa tách nằm ở atlas/src/art.
+Tám ảnh cũ từ kho trong doi-chieu của ZIP. Bốn bản dựng chưa được xác minh là bốn tệp gốc gửi qua chat.
+Trang index.html và hinh/xem.html dùng để xem hiệu ứng và hình bản 03 trên máy tính.

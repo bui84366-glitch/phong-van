@@ -1,5 +1,9 @@
 # Lỗi và trở ngại · 0.32
 
+## 0.33 · 24/12/2026
+
+TN-01 · Phần mốc 06 của ChatGPT chưa có trong kho: công cụ hết lượt dùng và trình duyệt chặn tải nhiều tệp. Chưa mất dữ liệu đã lưu.
+
 ## 0.32 · 24/12/2026
 
 Đã sửa chỉ dẫn mâu thuẫn về nơi lưu. Không có lỗi mới.

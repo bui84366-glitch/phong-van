@@ -1,5 +1,9 @@
 # Việc tiếp theo · 0.32
 
+## 0.33 · 24/12/2026
+
+Lấy phần mốc 06 còn trong ChatGPT (hình cờ gió, bia, đèn, chốt cầu, hai trận trùm, atlas và bảng CSV). Duyệt ảnh mới theo mẫu 2. Rà quyền phát hành.
+
 ## 0.32 · 24/12/2026
 
 Lưu mọi mốc vào `main`. Làm tiếp tài nguyên còn thiếu theo mẫu 2 và rà 38 chặng.

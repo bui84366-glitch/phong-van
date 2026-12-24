@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Sân luyện thuật</title>
+<style>
+*{box-sizing:border-box}body{background:#0e1420;color:#f7f5ee;font:15px system-ui;margin:0 auto;padding:16px;max-width:1140px}header,nav,.controls,.line,footer{display:flex;gap:9px;align-items:center;flex-wrap:wrap}header,.line,footer{justify-content:space-between}h1{font:bold 28px Georgia;margin:6px 0 12px}small{color:#ffc574;font:600 12px system-ui;letter-spacing:1px}a{color:#fcd694;text-decoration:none}button,select,.link{font:600 14px system-ui;background:#1d293c;color:#f0f4ff;border:1px solid #3c4b61;border-radius:9px;cursor:pointer;padding:9px 12px}button:hover,button:focus-visible,.link:hover{border-color:#fbc475}[aria-pressed=true]{background:#ffc777;color:#19182a;border-color:transparent}canvas{width:100%;display:block;background:#1d293c;border-radius:13px;margin:8px 0 12px}input{accent-color:#fbc475;flex:1;min-width:90px}output{font:14px monospace}h2{font-size:17px;margin:0}section{margin-top:14px;padding:16px;background:#151e2e;border-radius:12px}.line{padding-bottom:12px}.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(107px,1fr));gap:7px}.list button{padding:6px 3px;font-size:13px;line-height:1.3}.list img{width:68px;height:68px;display:block;margin:auto;image-rendering:pixelated}#info{color:#bbcce1;line-height:1.5;margin:12px 0;font-size:14px}footer{margin:16px 0}#downloads{display:flex;gap:14px;flex-wrap:wrap}#filters{gap:6px}#filters button{font-size:13px}#title{color:#ffd392}
+@media(max-width:650px){body{padding:9px}button,select,.link{padding:7px 8px;font-size:12px}.controls{gap:6px}.controls input{order:6;flex-basis:75%}.controls output{order:7}.list{grid-template-columns:repeat(3,1fr)}section{padding:10px}h1{font-size:22px;margin:4px 0}.list img{width:56px;height:56px}nav{gap:4px}h2{font-size:15px}}
+</style>
+<header><h1>Phong Vân <small> / SÂN LUYỆN THUẬT</small></h1>
+<nav><a class="link" href="hinh/xem.html">Nhân vật và icon</a><select id="scene" aria-label="Bối cảnh"><option value="academy">Học viện</option><option value="forest">Rừng trúc</option><option value="moon">Đền trăng</option><option value="village">Làng hoa</option><option value="dark">Nền tối</option><option value="light">Nền sáng</option></select></nav></header>
+<canvas id="screen" width="1366" height="768" aria-label="Xem hiệu ứng trên sân tập"></canvas>
+<div class="controls"><button id="play">Tạm dừng</button><button id="flip">Đổi hướng</button><button id="audio" aria-pressed="false">Bật âm</button><select id="rate" aria-label="Tốc độ"><option value="1">1×</option><option value=".5">0,5×</option><option value=".25">0,25×</option></select><input id="pos" type="range" min="0" max="11" value="0" aria-label="Khung hình"><output id="counter"></output></div>
+<section><div class="line"><h2 id="title"></h2><nav id="filters"></nav></div><div class="list" id="list"></div><div id="info"></div><nav><a id="png" target="_blank">Mở bảng PNG</a><a id="wav" target="_blank">Nghe WAV</a></nav></section>
+<footer><span>Phòng thử mỹ thuật · 03</span><div id="downloads"></div></footer>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id),ctx=$('screen').getContext('2d')
+const groups={'Học viện':['charge','clone','transform','substitute','kunai','star'],'Giấy thử':['paper-flame','paper-wind','paper-storm','paper-dust','paper-aqua'],'Chiến đấu':['slash','star','fire','bolt','dash','heal','wind','water','earth','shadow','substitute'],'Va chạm':['hit','burst']}
+const soundNames=['slash','star','fire','bolt','dash','heal'],cache={}
+function asset(src){if(!cache[src]){let img=new Image();img.src=src;cache[src]=img}return cache[src]}
+function sheet(k){return asset('hieu-ung/'+FX.clips[k].src)}
+const voice=new Audio();voice.volume=.65
+let key='charge',running=true,mirror=false,audible=false,elapsed=0,last=0,manual=false,played=false
+function sound(){if(!audible||!soundNames.includes(key))return;voice.src='hieu-ung/wav/'+key+'.wav';voice.play().catch(()=>{})}
+function select(k){
+ key=k;elapsed=0;manual=false;running=true;played=false;voice.pause();$('play').textContent='Tạm dừng'
+ for(let n of $('list').children)n.setAttribute('aria-pressed',n.dataset.key===key)
+ let meta=FX.clips[k];$('title').textContent=meta.label+' · '+meta.durationMs+' ms'
+ $('png').href='hieu-ung/'+meta.src;$('wav').hidden=!soundNames.includes(k);$('wav').href='hieu-ung/wav/'+k+'.wav'
+ $('info').textContent=k.startsWith('paper')?'Mẫu phản ứng khi luyện biến đổi tính chất về sau. Các nút chỉ dùng để so sánh hình.':k==='clone'?'Phân thân học viện là ảo ảnh. Bóng bên cạnh không tham chiến.':k==='shadow'?'Minh họa bản sao chiến đấu của bản chơi đơn cũ.':k==='transform'?'Dùng mèo làm hình minh họa sau khi biến thân.':k==='substitute'?'Khói và gỗ đánh dấu vị trí cũ của nhân vật.':'Kéo thanh để soi từng khung. Bấm Phát để xem lại cả động tác.'
+}
+function group(name){for(let e of $('filters').children)e.setAttribute('aria-pressed',e.textContent===name)
+ $('list').replaceChildren()
+ for(let k of groups[name]){let el=document.createElement('button'),img=new Image();img.src='hieu-ung/frames/'+k+'/06.png';img.alt='';el.append(img,FX.clips[k].label);el.dataset.key=k;el.onclick=()=>select(k);$('list').append(el)}
+ select(groups[name][0])
+}
+for(let name in groups){let b=document.createElement('button');b.textContent=name;b.onclick=()=>group(name);$('filters').append(b)}
+function actor(name,x,height,alpha=1){
+ let img=asset('hinh/sprites/'+name+'.png');ctx.save();ctx.globalAlpha=alpha;ctx.fillStyle='#16132466';ctx.beginPath();ctx.ellipse(x,573,height*.26,7,0,0,7);ctx.fill()
+ if(img.naturalWidth)ctx.drawImage(img,x-height*.6,570-height*.95,height*1.2,height);ctx.restore()
+}
+function effect(k,i,x,y,size){
+ let a=sheet(k),m=FX.clips[k];if(!a.naturalWidth)return
+ ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(a,i%4*128,Math.floor(i/4)*128,128,128,x-m.anchor[0]*size/128,y-m.anchor[1]*size/128,size,size);ctx.restore()
+}
+function draw(now){
+ let m=FX.clips[key],paper=key.startsWith('paper'),travel=['star','fire','wind','water','kunai'].includes(key)
+ let dur=m.durationMs,show=travel?650:key==='charge'?1440:dur,span=show+980
+ if(running)elapsed+=Math.min(60,now-last)*Number($('rate').value)
+ last=now
+ if(elapsed>=span){elapsed=0;played=false}
+ let ms=elapsed-275,u=Math.max(0,Math.min(1,ms/show)),i=manual?Number($('pos').value):Math.max(0,Math.min(11,Math.floor(12*(m.loop&&u<1?Math.max(0,ms)%dur/dur:u))))
+ if(!manual)$('pos').value=i
+ $('counter').value=String(i+1).padStart(2,'0')+' / 12'
+ if(ms>=0&&running&&!played){played=true;sound()}
+ let bg=$('scene').value;ctx.fillStyle=bg==='light'?'#ffeecf':'#152235';ctx.fillRect(0,0,1366,768)
+ if(!['dark','light'].includes(bg)){let img=asset('hinh/scenes/'+bg+'.png');if(img.naturalWidth)ctx.drawImage(img,0,0,1366,768)}
+ let active=manual||ms>=0&&ms<=show
+ ctx.save();if(mirror&&!paper){ctx.translate(1366,0);ctx.scale(-1,1)}
+ if(paper){ctx.fillStyle='#10173099';ctx.fillRect(0,0,1366,768);effect(key,i,683,372,485)}
+ else{
+ let target=['bolt','burst','hit'].includes(key),heroX=travel||target?459:key==='slash'?606:key==='dash'?492+u*360:683
+ if(travel||target||key==='slash'||key==='dash')actor('dummy',key==='slash'?745:key==='dash'?683:907,156)
+ if(['clone','shadow'].includes(key)&&u>.3)actor('seal',822,174,Math.min(.74,2*(u-.3)))
+ if(key==='substitute'&&u>.44)heroX=935
+ actor(key==='transform'&&u>.5?'cat':active?(travel||key==='dash'||key==='slash'?'strike':'seal'):'idle',heroX,key==='transform'&&u>.5?98:174)
+ if(active){
+ if(travel){effect(key,i,555+u*341,497,key==='water'?186:144)
+ if(key==='star'&&ms>=130)effect(key,(i+7)%12,555+(u-.2)*341,474,115)}
+ else if(target)effect(key,i,907,key==='bolt'?549:500,key==='bolt'?386:217)
+ else if(key==='slash')effect(key,i,697,500,185)
+ else if(key==='dash')effect(key,i,heroX-21,503,212)
+ else effect(key,i,683,570,202)
+ }
+ if(travel&&!manual&&ms>show&&ms<show+260)effect(key==='fire'?'burst':'hit',Math.floor((ms-show)*12/260),907,503,170)
+ }
+ ctx.restore();requestAnimationFrame(draw)
+}
+$('play').onclick=()=>{running=!running;if(running&&manual){elapsed=0;manual=false;played=false}if(!running)voice.pause();$('play').textContent=running?'Tạm dừng':'Phát'}
+$('pos').oninput=()=>{manual=true;running=false;voice.pause();let k=Number($('pos').value)/11;elapsed=275+k*(['star','fire','wind','water','kunai'].includes(key)?650:key==='charge'?1440:FX.clips[key].durationMs);$('play').textContent='Phát'}
+$('flip').onclick=()=>{mirror=!mirror;$('flip').setAttribute('aria-pressed',mirror)}
+$('audio').onclick=()=>{audible=!audible;$('audio').setAttribute('aria-pressed',audible);$('audio').textContent=audible?'Tắt âm':'Bật âm';if(!audible)voice.pause();else{sound();played=true}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause()})
+group('Học viện');requestAnimationFrame(draw)
+</script></html>

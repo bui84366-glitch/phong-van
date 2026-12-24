@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Thử tạo hình</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#101422;color:#f9f3dc;font:15px system-ui;max-width:1080px;padding:16px}
+header,nav,.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:14px}
+h1{font: bold 24px Georgia;margin:0}small{color:#ffc878;letter-spacing:2px}button{cursor:pointer;border:1px solid #414861;background:#222a41;color:inherit;font:600 14px system-ui;border-radius:9px;padding:9px 13px}
+button:hover,button:focus-visible{border-color:#f7da90}button[aria-pressed=true]{background:#f3c97d;color:#1b1c2e}
+#stage{position:relative;aspect-ratio:1366/768;overflow:hidden;border-radius:12px;background-size:100% 100%}
+.actor{position:absolute;width:100%;height:auto;bottom:-5%;left:0;pointer-events:none}
+.slot{position:absolute;aspect-ratio:384/320;bottom:25.78125%;transform:translateX(-50%)}
+.slot:before{content:'';position:absolute;bottom:-4%;left:23%;width:54%;height:9%;background:#29172a66;border-radius:100%}
+.bar{margin:12px 0}input{flex:1;min-width:70px;accent-color:#edba69}
+h2{font-size:16px;margin:20px 0 10px}#poses,#icons{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+#poses button{padding:5px 0;font-size:12px}#poses img{width:100%;display:block}#icons a{display:grid;place-items:center;padding:8px;background:#20283c;border-radius:8px;gap:6px;font-size:12px;text-decoration:none;color:inherit}#icons img{width:64%;max-width:72px}#icons.mini img{width:32px}
+#stage.plain{background-image:none!important;background-color:#eee}#stage.dark{background-image:none!important;background-color:#202535}#stage.grid{background-image:conic-gradient(#d0d3df 90deg,#fffdfe 90deg 180deg,#d0d3df 180deg 270deg,#fffdfe 270deg)!important;background-size:32px 32px}
+@media(max-width:720px){#poses,#icons{grid-template-columns:repeat(4,1fr)}body{padding:9px}button{font-size:12px;padding:7px}h1{font-size:20px}}
+</style>
+<header><h1>Phong Vân <small> / 01</small></h1><a style="color:#ffca78" href="../index.html">Hiệu ứng ↗</a><nav id="scenes"></nav></header>
+<div id="stage"><div id="player" class="slot" style="width:12.85%;left:47%"><img class="actor" id="hero" alt="Học viên"></div></div>
+<div class="bar"><button id="flip">Đổi hướng</button><input id="x" aria-label="Vị trí" type="range" min="7" max="93" value="47"><button id="bg">Nền cảnh</button><button id="other" aria-pressed="true">Nhân vật phụ</button></div>
+<div id="poses"></div>
+<div class="bar"><h2>Vật phẩm và kỹ năng</h2><button id="size" aria-pressed="false">32 × 32</button></div><div id="icons"></div>
+<script>
+const el=id=>document.getElementById(id),stage=el('stage'),hero=el('hero')
+function choices(id,labels,act){let group=el(id);labels.forEach((name,i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>{for(let t of group.children)t.setAttribute('aria-pressed',t===b);act(i)};group.append(b)});group.children[0].click()}
+let extra=true,scene=0,mode=0
+function show(){stage.querySelectorAll('.extra').forEach(n=>n.remove());if(!extra)return
+for(let [name,x,width,lift] of [
+[['teacher',23,13.6],['cat',36,7.1],['dummy',69,11.4],['vendor',84,12.1]],
+[['fox',67,11],['rogue',82,14]],
+[['oni',72,18],['wisp',86,7,10]],[['teacher',31,13.6],['dummy',59,11.4]]][scene]){
+let slot=document.createElement('div');slot.className='slot extra';slot.style.cssText='left:'+x+'%;width:'+width+'%';let a=new Image();a.className='actor';a.alt=name;a.src='sprites/'+name+'.png';if(lift)a.style.bottom='100%';slot.append(a);stage.prepend(slot)}}
+function backdrop(m){mode=m;stage.className=['','plain','dark','grid'][m];el('bg').textContent=['Nền cảnh','Nền sáng','Nền tối','Nền ca rô'][m]}
+choices('scenes',['Làng hoa','Rừng trúc','Đền trăng','Học viện'],i=>{scene=i;stage.style.backgroundImage='url(scenes/'+['village','forest','moon','academy'][i]+'.png)';backdrop(0);show()})
+const poses='idle run-a run-pass run-b jump strike seal down'.split(' ')
+choices('poses',['Đứng','Chạy 1','Chạy 2','Chạy 3','Nhảy','Đâm','Kết ấn','Gục'],i=>{hero.src='sprites/'+poses[i]+'.png';hero.style.bottom=i===4?'65%':'-5%'})
+poses.forEach((name,i)=>{let a=new Image();a.alt='';a.src='sprites/'+name+'.png';el('poses').children[i].prepend(a)})
+el('x').oninput=e=>el('player').style.left=e.target.value+'%'
+el('flip').onclick=()=>hero.style.transform=hero.style.transform?'':'scaleX(-1)'
+el('bg').onclick=()=>backdrop((mode+1)%4)
+el('other').onclick=e=>{extra=!extra;e.target.setAttribute('aria-pressed',extra);show()}
+function icons(mini){let grid=el('icons');grid.innerHTML='';grid.className=mini?'mini':'';el('size').setAttribute('aria-pressed',mini)
+'portrait bag map scroll kunai fire clone dash potion onigiri sword star coin secret vest gate'.split(' ').forEach((key,i)=>{let a=document.createElement('a'),im=new Image();im.src=a.href=(mini?'icons32/':'icons/')+key+'.png';im.alt='';a.append(im,['Chân dung','Túi','Bản đồ','Nhiệm vụ','Kunai','Hỏa cầu','Phân thân','Lướt','Hồi phục','Cơm nắm','Kiếm','Phi tiêu','Tiền','Bí thuật','Giáp','Cổng'][i]);grid.append(a)})}
+icons(false);el('size').onclick=()=>icons(!el('icons').className)
+</script></html>
