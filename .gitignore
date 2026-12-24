@@ -1,0 +1,21 @@
+# Dữ liệu riêng và cấu hình cục bộ
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+# Bộ nhớ đệm và đầu ra có thể tạo lại
+__pycache__/
+*.py[cod]
+.godot/
+node_modules/
+.cache/
+.DS_Store
+Thumbs.db
+/build/
+/dist/
+/exports/

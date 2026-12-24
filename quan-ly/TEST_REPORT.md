@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.30
+# Kiểm tra bàn giao · 0.31
+
+## 0.31 · 24/12/2026
+
+Trên Linux, đầu vào 84a36b4 qua 741 liên kết, 176 mã kiểm. So từng byte hai ZIP với tệp nhận. Kiểm CRC ba ZIP đạt. Không có hai tệp Git trùng toàn bộ trong 177 tệp. git check-ignore và git check-attr nhận đúng tệp thử. Không có tệp đang theo dõi vướng quy tắc bỏ qua. Đã đọc bốn trang liên kết trong hướng dẫn lưu.
 
 ## 0.30 · 24/12/2026
 

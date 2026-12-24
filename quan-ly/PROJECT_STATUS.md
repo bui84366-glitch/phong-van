@@ -1,4 +1,8 @@
-# Tiến độ 0.30 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.31 · Giai đoạn 01 · 24/12/2026
+
+## 0.31 · 24/12/2026
+
+Giai đoạn 01. Xác nhận quyền đẩy trên codex/phoi-hop-game ở 84a36b4. Đã đưa tài nguyên và cách khôi phục lên trang đầu. Dữ liệu nguồn và bản chơi đơn giữ nguyên. Chưa phát hành.
 
 ## 0.30 · 24/12/2026
 

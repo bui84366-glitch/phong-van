@@ -1,5 +1,7 @@
 # Kiểm tra bản thử cũ tại máy
 
+[Lưu từng mốc và khôi phục](LUU-GIT.md) · [Kết quả theo phiên bản](../quan-ly/TEST_REPORT.md)
+
 Chạy từ gốc dự án. Các lệnh mô phỏng đã được thử với Node.js 24.22.3. Không cần tải thư viện npm.
 
 ```sh

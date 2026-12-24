@@ -1,4 +1,8 @@
-# Kiểm tra kết nối ngày 24/12/2026 · Mốc 0.20
+# Kiểm tra kết nối · 24/12/2026
+
+**0.31** · GitHub xác nhận kho công khai, có quyền đọc và đẩy. Đã lấy lại lịch sử đến 84a36b4 trên codex/phoi-hop-game sau khi kết nối lại. Các kết quả bên dưới là lịch sử. Kiểm tra quyền trước khi đưa nội dung lên nhánh vì ai cũng có thể xem.
+
+## Kiểm tra trước đây
 
 **Lượt 0.27** · Đọc GitHub và đẩy nhánh được. Google Drive không có kết quả khi tìm theo tên dự án. Hai kết nối Figma đọc được thông tin tài khoản. UiProbe không có bản so phù hợp. UX Prototype kiểm lại hai cặp màu. Coding Agent và Code Generator trả trạng thái khả dụng. Các lệnh kiểm tra này không tạo thiết kế, tài khoản hay máy chủ. Dùng ImageGen cho ảnh sửa. 32 hướng dẫn là 32 vai trò, không tương ứng với 32 dịch vụ ngoài.
 

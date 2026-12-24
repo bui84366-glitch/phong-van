@@ -20,16 +20,17 @@
 | 📖 Đọc về game | [tai-lieu/](tai-lieu/README.md) |
 | 📋 Xem tiến độ, lỗi, việc cần làm | [quan-ly/](quan-ly/README.md) |
 | 📥 Xem đề bài và trao đổi gốc | [input/](input/README.md) |
-| 🎨 Xem bộ ảnh đầu vào 05 | [Ảnh xem nhanh](input/Phong-Van-xem-nhanh.png), [tải cả bộ](input/Phong-Van.zip) (66 MB) |
-| 🧪 Kiểm tra dự án | [kiem-thu/](kiem-thu/README.md) |
+| 🎨 Chọn tài nguyên | [Hình theo mẫu 2](tai-nguyen/README.md) · [Phân biệt các bản đã sửa](tai-nguyen/ban-sua/README.md) |
+| 📦 Xem bộ ảnh đầu vào 05 | [Ảnh xem nhanh](input/Phong-Van-xem-nhanh.png), [tải cả bộ](input/Phong-Van.zip) (66 MB) |
+| 🧪 Kiểm tra dự án | [Cách kiểm](kiem-thu/README.md) · [Lưu và khôi phục từng mốc](kiem-thu/LUU-GIT.md) |
 | 🤖 Giao việc cho AI | [AGENTS.md](AGENTS.md), rồi [bàn giao](quan-ly/HANDOFF.md) |
 
 ## Chạy bản chơi thử trên máy tính
 
 1. Chọn nhánh `codex/phoi-hop-game`, bấm **Code → Download ZIP**, rồi giải nén.
 2. Mở cửa sổ lệnh trong thư mục vừa giải nén (máy cần có Python).
-3. Gõ `python -m http.server 4173 --directory ban-thu`
-4. Mở trình duyệt, vào `http://localhost:4173`
+3. Gõ `python -m http.server 4173 --bind 127.0.0.1 --directory ban-thu`
+4. Mở trình duyệt, vào `http://127.0.0.1:4173`
 
 ## Góp ý và sửa
 

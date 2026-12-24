@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.30
+# Lỗi và trở ngại · 0.31
+
+## 0.31 · 24/12/2026
+
+GH-03 · Môi trường cũ dừng ở 0.18. Lần đầu mạng lỗi và duyệt tự động không thực hiện được. Sau kết nối lại, nhận đủ lịch sử đến 84a36b4 bằng chuyển tiến thẳng. Không đưa bản nháp 0.18 lên 0.30. Đã sửa chỉ dẫn cũ dễ hiểu nhầm là kho riêng.
 
 ## 0.30 · 24/12/2026
 

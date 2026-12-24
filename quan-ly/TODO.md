@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.30
+# Việc tiếp theo · 0.31
+
+## 0.31 · 24/12/2026
+
+Thiết kế kiểm đường đi đủ 38 chặng, nguồn và điều kiện khi thiếu bạn. Đồ họa so mẫu 2 và chỉ bổ sung phần còn thiếu. Kiểm sau từng mốc.
 
 ## 0.30 · 24/12/2026
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.30
+# Tiếp quản Phong Vân · 0.31
+
+## 0.31 · 24/12/2026
+
+Đã lấy 0.30 từ GitHub. Kho công khai. Dùng [quy trình lưu](../kiem-thu/LUU-GIT.md). Câu 10, 11 và mẫu 2 đã chốt trên nhánh mới, không dùng trạng thái chờ ở bản 0.18. Đọc mục mới nhất mỗi báo cáo trước các mục lịch sử.
 
 ## 0.30 · 24/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.31 · 24/12/2026
+
+Cập nhật hai mục lục, lịch sử yêu cầu, kết nối và hướng dẫn lưu. Thêm quy tắc LF, tệp nhị phân và loại tệp bí mật, bộ nhớ đệm khỏi danh sách mới. Bản ghép 34 văn bản đã được dọn trước 0.30. Không xóa bằng chứng hay nguồn độc nhất.
+
 ## 0.30 · 24/12/2026
 
 Thêm THIET-KE-TONG-THE, HANH-TRINH, NGOAI-TRUYEN trong game. Sửa COT-TRUYEN và THIET-KE, chỉ dẫn README và CLAUDE, nhật ký game, lời nhắn trong input, yêu cầu, sổ câu hỏi, báo cáo và danh mục.

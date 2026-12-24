@@ -15,6 +15,7 @@
 
 ## Hình ảnh
 
+- [Chuẩn hình số 2 và 16 tư thế](../tai-nguyen/README.md)
 - [Bộ ảnh dựng tham khảo](anh-dung-lai/README.md)
 
 ## Nghiên cứu
