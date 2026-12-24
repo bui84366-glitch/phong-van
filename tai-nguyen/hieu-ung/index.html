@@ -52,7 +52,7 @@ canvas { display:block; image-rendering:pixelated }
 .stage { display:grid; place-items:center; position:relative; background-color:#080e1a }
 .stage.light { background-color:#f1e7cb }
 #screen { width:min(100%,clamp(256px,45vh,512px)); aspect-ratio:1; position:relative }
-#large { width:100%; height:100% }
+#large { position:absolute; width:100%; height:100% }
 #cross { position:absolute; width:25px; height:25px; border:1px solid #fff; box-shadow:0 0 0 1px #191020; border-radius:50%; transform:translate(-50%,-50%); pointer-events:none }
 #cross:before,#cross:after { content:""; position:absolute; left:50%; top:50%; width:37px; height:2px; box-shadow:0 0 1px 1px #14071b; background:var(--gold); transform:translate(-50%,-50%) }
 #cross:after { transform:translate(-50%,-50%) rotate(90deg) }
@@ -111,7 +111,7 @@ aside .row { margin:8px 0 18px }
 @media(max-width:480px),(min-width:781px) and (max-width:945px) {
   #library { grid-template-columns:repeat(3,minmax(0,1fr)) }
   #frames { gap:2px }
-  #frames button { border-radius:3px; min-height:30px; aspect-ratio:auto }
+  #frames button { border-radius:3px; min-height:36px; aspect-ratio:auto }
   #step button,#step select { padding:0 6px; font-size:13px }
   #step output { font-size:12px }
   #play { min-width:90px }
@@ -238,7 +238,14 @@ function start(data) {
   function anchor() {
     const [x,y] = active.anchor;
     const cross = byId('cross');
-    cross.style.left = 100*(mirrored ? 1-x/w : x/w)+'%';
+    // Căn neo giữa vùng xem để khi đổi hướng vẫn giữ nguyên điểm đặt.
+    const tx = mirrored ? w-x : x;
+    const scale = w / (2*Math.max(x,w-x));
+    large.style.width = large.style.height = (100*scale)+'%';
+    large.style.left = (50 - 100*tx/w*scale)+'%';
+    large.style.top = 100*(1-scale)*y/h+'%';
+    cross.style.left = '50%';
+    byId('summary').lastElementChild.textContent = 'Neo ('+tx+', '+y+')';
     cross.style.top = 100*y/h+'%';
     cross.hidden = pivot.getAttribute('aria-pressed') !== 'true';
   }
@@ -266,7 +273,7 @@ function start(data) {
   for (let i=0; i<n; i++) {
     const button = document.createElement('button');
     const tile = newTile();
-    button.title = 'Khung '+(i+1);
+    button.title = 'Khung '+(i+1)+' · Mã '+String(i).padStart(2,'0');
     button.setAttribute('aria-label',button.title);
     pressed(button,false);
     button.append(tile);
@@ -311,6 +318,7 @@ function start(data) {
     at.id = 'at';
     at.textContent = active.at ? active.at+'. ' : '';
     byId('note').replaceChildren(at,active.note||'');
+    anchor();
     image = null;
     problem('');
     paint(0);

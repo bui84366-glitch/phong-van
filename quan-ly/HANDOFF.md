@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.8
+# Tiếp quản Phong Vân · 0.37.9
+
+## 0.37.9 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Ảo thuật, y thuật và lật đúng điểm neo. Mốc trước 0.37.8. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.8 · 25/12/2026
 

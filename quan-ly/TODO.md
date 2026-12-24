@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.8
+# Việc tiếp theo · 0.37.9
+
+## 0.37.9 · 25/12/2026
+
+Rà cả bảng cũ lẫn mới, sửa điểm chưa đạt và hoàn thiện phong ấn.
 
 ## 0.37.8 · 25/12/2026
 

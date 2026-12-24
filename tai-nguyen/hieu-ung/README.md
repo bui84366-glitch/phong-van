@@ -67,3 +67,7 @@ Thay các vòng hạt đều nhau bằng khối khói có chung đường bao, b
 ### Chakra · Tụ tay, tỏa thân, dồn chân và xả · 0.37.8
 
 Đặt lớp tỏa phía sau người, lấy điểm neo tay theo tư thế và xoay lớp chân theo vách. Dừng khi nhân vật rời chỗ bám, chấm dứt tụ lực hoặc bị ngắt. Xả không tự gây trúng.
+
+### Ảo thuật, y thuật và lật đúng điểm neo · 0.37.9
+
+Ba lớp ảo giác gồm gợn lệch pha, bóng đôi và dấu mê. Tách hồi phục khỏi giải trạng thái. Khi lật ngang trong trình xem, hiệu ứng có neo lệch tâm tự thu vừa vùng xem. Số tọa độ đổi theo hướng, điểm đặt trên màn hình đứng yên.

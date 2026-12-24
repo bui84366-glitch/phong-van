@@ -574,6 +574,68 @@ clip('giai-phong','Giải phóng',CK,320,false,'Tâm thi triển','Vành tách k
     sweep(c,64,64,10+46*sqrt(t),10+46*sqrt(t),a,a+1.4,12-8*t,[sea,teal,white]);
   }
 });
+
+// Ảo thuật dùng các lớp rời, không làm biến dạng toàn bộ màn hình.
+const mind=[navy,violet,lilac,white];
+clip('meo','Sóng ảo giác','Ảo thuật',840,true,'Giữa thân','Gợn lệch pha trong vùng hẹp. Không làm rung camera.',(c,t,i)=>{
+  const a=phase(i);glow(c,64,64,51,violet);
+  for(let j=0;j<5;j++){
+    let b=a+j*1.16,r=52-j*8;
+    sweep(c,64+5*cos(b),64+5*sin(b),r,r*.91,b,b+3.9,8,mind);
+    spark(c,64+r*cos(b),64+r*.91*sin(b),4,lilac);
+  }
+});
+clip('bong-doi','Bóng đôi','Ảo thuật',760,true,'Giữa thân','Hai bóng lệch nhau. Không tạo thêm mục tiêu.',(c,t,i)=>{
+  for(let h of [-1,1]){
+    const a=phase(i);
+    around(c,64+h*(20+9*sin(a)),61+7*h*cos(a),h*.12,()=>{
+      const color=h===1?lilac:ice;
+      glow(c,0,0,30,h===1?violet:ice);
+      poly(c,navy,[[-21,-31],[-9,-26],[0,-32],[9,-26],[21,-31],[16,2],[0,19],[-16,2]],color,4);
+      poly(c,ink,[[-12,-20],[0,-25],[12,-20],[10,0],[0,13],[-10,0]],null);
+      for(let k of [-1,1])poly(c,color,[[k*15,-15],[k*3,-10],[k*5,-5],[k*12,-8]],null);
+      for(let k=-1;k<2;k++)blade(c,k*9,36+4*sin(a+k*3),1.4,k===0?19:24,4,[violet,color]);
+    });
+  }
+});
+clip('dau-me','Dấu mê','Ảo thuật',960,true,'Trước mục tiêu','Đồng tử khép lại, cánh hoa xoay chậm.',(c,t,i)=>{
+  const a=phase(i);glow(c,64,64,56,violet);
+  for(let j=0;j<8;j++)around(c,64,64,j*PI/4+a,()=>{
+    poly(c,'#7734ad',[[18,0],[31,-10],[45,-8],[54,0],[42,8],[34,9]]);
+    poly(c,lilac,[[31,0],[43,-4],[52,0],[42,2]],null);
+  });
+  const h=10+13*(1+cos(a))*.5;
+  poly(c,ink,[[24,64],[43,64-h*.83],[64,64-h],[85,64-h*.83],[104,64],[84,64+h*.83],[64,64+h],[44,64+h*.83]],lilac,4);
+  oval(c,64+6*sin(a),64,h*.83,h*.83,violet,null);
+  oval(c,64+6*sin(a),64,h*.39,h*.7,ink,null);oval(c,59+6*sin(a),64-h*.39,3,3,white,null);
+});
+clip('hoi','Hồi phục','Y thuật',720,true,'Giữa thân','Lá và dấu cộng hướng lên, chỉ hiện trên người được chữa.',(c,t,i)=>{
+  glow(c,64,64,52,green);
+  for(let j=0;j<6;j++){
+    const u=((i+2*j)%12)/12,x=64+39*(j%2===0?1:-1)+6*sin(j+6*u),y=106-84*u;
+    if(j%3)leaf(c,x,y,j+u*3,.88);else spark(c,x,y,5,lime);
+  }
+  around(c,64,62+4*sin(phase(i)),0,()=>{
+    poly(c,'#24b576',[[-9,-29],[9,-29],[9,-9],[29,-9],[29,9],[9,9],[9,29],[-9,29],[-9,9],[-29,9],[-29,-9],[-9,-9]]);
+    line(c,lime,10,[[-21,0],[21,0]]);line(c,lime,10,[[0,-21],[0,21]]);
+    spark(c,5,-4,10,white);
+  });
+  sweep(c,64,81,45,21,3.36,.13,8,['#14815d',green,lime]);
+});
+clip('giai','Giải trạng thái','Y thuật',480,false,'Tâm người được giải','Hai nửa khóa tách ra, ánh xanh quét lên.',(c,t)=>{
+  for(const h of [-1,1]){
+    around(c,64+h*(1+28*t),62+17*t*t,h*.44*t,()=>{
+      c.scale(h,1);
+      line(c,ink,9,[[0,-25],[9,-24],[15,-17],[15,0]]);
+      line(c,lilac,5,[[0,-25],[9,-24],[15,-17],[15,0]]);
+      poly(c,violet,[[0,-5],[21,-5],[21,19],[0,19],[6,10],[2,5],[6,0]]);
+      line(c,lilac,2,[[10,-2],[16,-2],[16,12]]);
+    });
+  }
+  sweep(c,64,98-67*t,50,17,3.3,-.18,10,[sea,teal,lime]);
+  spark(c,64,79-46*t,8+12*sin(PI*t),lime);
+});
+
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

@@ -695,6 +695,71 @@ window.PVFX = {
       ],
       "at": "Tâm thi triển",
       "note": "Vành tách khỏi người khi xả. Không coi là đòn trúng."
+    },
+    "meo": {
+      "label": "Sóng ảo giác",
+      "group": "Ảo thuật",
+      "src": "sheets/meo.png",
+      "durationMs": 840,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa thân",
+      "note": "Gợn lệch pha trong vùng hẹp. Không làm rung camera."
+    },
+    "bong-doi": {
+      "label": "Bóng đôi",
+      "group": "Ảo thuật",
+      "src": "sheets/bong-doi.png",
+      "durationMs": 760,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa thân",
+      "note": "Hai bóng lệch nhau. Không tạo thêm mục tiêu."
+    },
+    "dau-me": {
+      "label": "Dấu mê",
+      "group": "Ảo thuật",
+      "src": "sheets/dau-me.png",
+      "durationMs": 960,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trước mục tiêu",
+      "note": "Đồng tử khép lại, cánh hoa xoay chậm."
+    },
+    "hoi": {
+      "label": "Hồi phục",
+      "group": "Y thuật",
+      "src": "sheets/hoi.png",
+      "durationMs": 720,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa thân",
+      "note": "Lá và dấu cộng hướng lên, chỉ hiện trên người được chữa."
+    },
+    "giai": {
+      "label": "Giải trạng thái",
+      "group": "Y thuật",
+      "src": "sheets/giai.png",
+      "durationMs": 480,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người được giải",
+      "note": "Hai nửa khóa tách ra, ánh xanh quét lên."
     }
   }
 };

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.8
+# Lỗi và trở ngại · 0.37.9
+
+## 0.37.9 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Ảo thuật, y thuật và lật đúng điểm neo. Chưa đối chiếu trong trận thật.
 
 ## 0.37.8 · 25/12/2026
 
