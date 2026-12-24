@@ -1,6 +1,6 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.21 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.27 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Phạm vi** · Câu 01–10 đã chốt theo mức ghi dưới từng mục. Câu 11 đang chờ. Hai yêu cầu dọn thư mục ở [mục 8 của cuộc trao đổi](../input/CHAT-2026-12-23.md) không quyết định cách chuyển bài. Xem [hướng dẫn cập nhật](../AGENTS.md) và [các chỉ đạo trước đây](../input/TRO-CHUYEN.md).
 
@@ -123,7 +123,7 @@
 
 > Caau 9 Bỏ a đi làm giống phim a làm neu giong phim
 
-**Đã rút A.** [Nguồn tập 3–6, 11](../CLAUDE.md) xác nhận khách trong mạch này xây cầu. Việc phối hợp và làm việc nhỏ đi trước. Thứ tự gợi ý chưa thành nội dung được duyệt. Không tiếp tục câu phụ thuộc nhân vật đưa thư. Câu 10 về tự luyện đã chốt và thuộc chủ đề khác. Không tự thêm phương án ngoài phần hội thoại có thể đọc.
+**Đã rút A.** [Nguồn tập 3–6, 11](KIEM-CHUNG-PHIM.md) xác nhận khách trong mạch này xây cầu. Việc phối hợp và làm việc nhỏ đi trước. Thứ tự gợi ý chưa thành nội dung được duyệt. Không tiếp tục câu phụ thuộc nhân vật đưa thư. Câu 10 về tự luyện đã chốt và thuộc chủ đề khác. Không tự thêm phương án ngoài phần hội thoại có thể đọc.
 
 ## 10 · Khi chưa có bạn cùng tập
 

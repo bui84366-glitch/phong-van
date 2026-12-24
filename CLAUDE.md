@@ -1,5 +1,7 @@
 # Claude đọc trước khi tiếp tục Phong Vân
 
+Đọc thêm [các nguồn đã kiểm](tai-lieu/NGUON-WEB.md), [quy trình tinh gọn](tai-lieu/QUY-TRINH.md) và [tư liệu tìm lại](tai-nguyen/DOI-CHIEU.md). Hai ZIP trong input đã thay hai liên kết, dùng bảng 720 tập và 101 tên có sẵn. Không tạo thêm bảng trùng.
+
 **Mở [bản sửa học viện](tai-nguyen/ban-sua/README.md) trước khi dùng bảng cũ.** Phòng học sàn gỗ, giấy Thủy thấm nước và ba học viên chưa nhận băng trán. Chưa thay trong bản chạy.
 
 **Việc hiện tại là rà và sửa hình cho chủ dự án xem.** Đọc đúng nhánh `codex/phoi-hop-game` trên [GitHub](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game). Nếu chỉ thấy bản 0.24, kiểm tra lại nhánh. Đọc [bàn giao](quan-ly/HANDOFF.md), [quy tắc](AGENTS.md) và [tiến độ](quan-ly/PROJECT_STATUS.md). Trả lời chủ dự án bằng tiếng Việt dễ hiểu, mỗi lần hỏi một quyết định còn thiếu.

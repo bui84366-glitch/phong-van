@@ -1,5 +1,7 @@
 # Học viện, tổ đội và nhiệm vụ trong hai loạt phim
 
+**Rà lại 0.27** · So tiêu đề 720/720 trang chính thức và mã tập với [bảng đang dùng](DOI-CHIEU-720.csv). Xem [dải tập và nhãn từ nguồn cũ](MUC-LUC-PHIM.md). Nhãn áp dụng cho cả phần, không phân loại riêng từng tập. Sáu cặp mã có cùng tóm tắt theo lần đọc này gồm 13–14, 622–623, 642–643, 647–648, 653–654, 714–715. Mã chung từ 221 trở đi trừ 220 để ra số tập Shippuden. Chưa xem trọn 720 tập.
+
 **Cập nhật 24/12/2026.** Mốc 0.17 đã bổ sung ghi chú từ tóm tắt cho [720 trang tập](DOI-CHIEU-720.csv) với mục lục. Đã kiểm sáu cặp trùng và một số lỗi tiếng Anh theo [ghi nhận nguồn](NGUON-WEB.md). [Cách đọc bằng chứng](../input/README.md). Giới hạn 48 trang bên dưới là lịch sử của ngày trước.
 
 **Đối chiếu ngày 23/12/2026.** Phạm vi gồm [Naruto](https://naruto-official.com/en/anime/naruto1) và [Naruto Shippuden](https://naruto-official.com/en/anime/naruto2). [Mục lục phần truyện](arcs.json) dùng cách chia của trang chính thức. [Tra từng tập](tap-phim.json) bằng số trong từng loạt. Ví dụ, tập 55 Shippuden là tập 275 theo cách tính tiếp sau 220 tập Naruto.

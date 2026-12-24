@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.27 · 24/12/2026
+
+Thêm [nguồn đã tra sâu](../tai-lieu/NGUON-WEB.md), [quy trình](../tai-lieu/QUY-TRINH.md), phục hồi nhãn 38 phần truyện, sửa ghi chú phim và NRO. Lưu 2 ảnh thử AI, 20 ảnh chụp, 1 bản nháp rút lại, 3 bài kiểm cũ điều chỉnh đường dẫn và 2 tệp lưu trữ. Giữ mã sản phẩm cùng bảng tra 720 tập và 101 nhân vật.
+
 ## 0.26 · 24/12/2026
 
 Thêm hai PNG, ghi nguồn, mã và vùng ảnh trong [bảng so](../tai-nguyen/ban-sua/README.md). Liên kết từ CLAUDE.md, tài nguyên và sáu báo cáo. Giữ mã 45ad900.

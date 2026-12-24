@@ -1,4 +1,8 @@
-# Tiến độ 0.26 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.27 · Giai đoạn 01 · 24/12/2026
+
+## 0.27 · 24/12/2026
+
+Đã xác minh 3bfb3f7. Khôi phục [hai ảnh thử và ảnh chụp](../tai-nguyen/DOI-CHIEU.md), kiểm tra được các bài cũ. Đối chiếu hai ZIP thay hai liên kết, giữ bảng nghiên cứu đã có trên GitHub. Chỉ sửa hồ sơ và thêm tài liệu, tài nguyên, kiểm thử.
 
 ## 0.26 · 24/12/2026
 
@@ -14,7 +18,7 @@
 | Đã kiểm | [Hai ZIP](../input/README.md), 41 URL, [720 ghi chú từ tóm tắt](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv), 38 phần, 10 phim và 9 mục bổ trợ ở mức danh mục, [NRO](../tai-lieu/NRO.md), [32 hướng dẫn đã rà theo từng vai trò](../tai-lieu/BO-KY-NANG.md) và [bản chơi đơn](TEST_REPORT.md). Chưa xem trọn phim hay chơi trực tiếp NRO. |
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
 | GitHub | Kho công khai khi kiểm tra. Nhánh [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) kế thừa bản 0.24 ở 5339323. Chỉ đẩy nhánh làm việc. |
-| Còn thiếu | [Tệp của bốn ảnh đã xem](../input/anh-mau/README.md), [hai ảnh AI và tệp máy cũ](HANDOFF.md), chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
+| Còn thiếu | [Tệp của bốn ảnh đã xem](../input/anh-mau/README.md), bản xuất hội thoại đầy đủ, chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
 | Điểm dừng | Đã chốt [câu 10](../tai-lieu/NHAT-KY-CAU-HOI.md). Câu 11 đang chờ về thời điểm chuyển sang bài chung. Có thể tiếp tục phân tích trong lúc thiếu ảnh gốc. |
 
 ## Kiểm tra 24 giai đoạn trên nhánh dự án

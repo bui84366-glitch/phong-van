@@ -1,5 +1,9 @@
 # Nhật ký tra nguồn ngày 24/12/2026
 
+**Tra sâu hơn ở mốc 0.27.** [Tập 3–6, 11 và quyết định 09](KIEM-CHUNG-PHIM.md) · [Tra 38 phần](MUC-LUC-PHIM.md) · [Khu làng và NRO](NGOC-RONG-ONLINE.md) · [Chuyển thể và sách](NGUON-CHUYEN-THE.md) · [Công nghệ](NGUON-CONG-NGHE.md) · [Đồ họa và âm thanh](NGUON-DO-HOA.md)
+
+Lần đọc bổ sung 24/12 kiểm 41 đầu mối của hai ZIP. TV Tokyo chuyển đến trang Shippuden. VIZ có danh mục. Pierrot, Shueisha và Bandai Mỹ là trang giới thiệu. Crunchyroll chỉ hiện khung trang. Narutopedia trả 402, trang chủ NRO trả 403, Kenney trả 403. Giữ các kết quả lịch sử khác thời điểm bên dưới. Đã đọc riêng các trang tập của hai loạt và nguồn nhà phát hành game khi có thể. Không suy từ trang chủ hoặc mã HTTP rằng đã xem nội dung đầy đủ.
+
 Hai danh sách có 41 URL khác nhau. N là Naruto_NRO, R là RY_Game_Studio. Kết quả HTTP ghi lần truy cập trang đầu. Mã 200 chỉ cho biết máy chủ trả nội dung. Một số trang cần chạy ứng dụng hoặc chọn bài cụ thể. Không suy ra đã đọc toàn bộ trang con, sách, bản ghi, giấy phép hoặc đã dùng dịch vụ. Tên sách trong R/08 chưa có toàn văn để kiểm chứng.
 
 | ZIP | Trang | HTTP | Mức sử dụng |

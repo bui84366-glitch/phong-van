@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.26
+# Lỗi và trở ngại · 0.27
+
+## 0.27 · 24/12/2026
+
+**ASSET-01 khôi phục một phần.** Đã tìm đúng hai ảnh AI và 20 ảnh chụp, còn thiếu bản gốc bốn mẫu. **DOC-06** · 500 dòng ban đầu khác tên loạt Shippuden. Sau khi thống nhất cách gọi, khớp đủ 720 mã, tập, tiêu đề và URL. Đã rút liên kết danh mục ngoài phạm vi và sửa chi tiết đi tìm cỏ bốn lá.
 
 ## 0.26 · 24/12/2026
 
@@ -14,7 +18,7 @@
 |---|---|---|
 | GH-02 | GitHub Actions trả về 0 quy trình. API đọc cấu hình quyền trả HTTP 403. | Quyền đọc và ghi mã nguồn vẫn hoạt động. Chưa xác minh quyền quản trị Actions và chưa chạy tự động. |
 | UX-01 | Kiểm chữ trắng ở hai màu thành phần của thanh máu và chakra cho kết quả thấp hơn 4,5 trên 1. Có nguy cơ khó đọc chữ nhỏ. | Chưa xác định lỗi hiển thị của toàn thanh vì có viền và nền nhiều màu. Kiểm trên cảnh sáng, tối, thanh gần cạn và đầy. Nếu cần, đề xuất nền chữ ổn định rồi đo lại sau khi duyệt. |
-| ASSET-01 | Xem được [4 mẫu gửi lại](../input/anh-mau/README.md) nhưng chưa có tệp để kiểm mã. Hai ảnh AI thử cũ và các tệp máy cũ vẫn thiếu. | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
+| ASSET-01 | Xem được [4 mẫu gửi lại](../input/anh-mau/README.md) nhưng chưa có tệp để kiểm mã. Đã tìm lại hai ảnh AI và các bài kiểm, xem [kiểm kê](../tai-nguyen/DOI-CHIEU.md). | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
 | ART-01 | Nhân vật chính trong [bộ ảnh 05](../input/README.md) đeo đai trán hình thoi ở mọi tư thế. Dùng cho học viên sẽ trái quyết định 04. | Làm bộ học viên không đeo đai, giữ bộ cũ cho giai đoạn sau tốt nghiệp. Đóng khi chủ dự án duyệt bộ học viên. |
 | DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu các tin mới. Chỉ bổ sung khi có bản gốc. |
 | SRC-02 | 9/101 dòng có chi tiết mới dựa vào nguồn cộng đồng. Cách ghi C và Cee còn cần kiểm. | Giữ nhãn nguồn, không đồng nhất người chỉ vì trùng tên. Xem [bảng 101 tên](../tai-lieu/NHAN-VAT-101.csv). |

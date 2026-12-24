@@ -1,4 +1,12 @@
-# Kiểm tra bàn giao · 0.26
+# Kiểm tra bàn giao · 0.27
+
+## 0.27 · 24/12/2026
+
+**Nguồn** · Kiểm CRC và đối chiếu byte hai ZIP đã gửi với input, trùng cả hai. Đọc 34 Markdown, 3 CSV. Đủ 41 URL riêng trong sổ nguồn. Phân biệt trang bị chặn với tài liệu tra được. 720/720 trang tập trả HTTP 200, có tóm tắt và tiêu đề khớp sau chuẩn hóa khoảng trắng. Đã so số, tên và URL với bảng Git sau chuẩn hóa tên loạt. Có sáu cặp trùng tóm tắt. Đối chiếu lại 38 dải với dữ liệu cũ. Không tính đó là đã xem hết phim. Tài liệu điện ảnh giữ 41 URL riêng sau rà soát.
+
+**Tài nguyên** · 56 tệp PNG trong tai-nguyen qua kiểm định dạng. 20 ảnh chụp và 3 ảnh AI trùng byte với nguồn cục bộ. Bốn tệp gốc vẫn thiếu. Dùng UX Prototype kiểm lại hai cặp màu phẳng, được 3,17 và 1,94 trên 1. Giữ UX-01.
+
+**Bản chạy cũ** · Đã chạy cả sáu lệnh ở [hướng dẫn](../kiem-thu/README.md) trên Linux, Node 24.22.3, Python 3.12.14, Chromium 156.0.8078.79. Hai bài chiến đấu đạt 25 lượt tới bảng thưởng và các ca biên, có 11 ô kỹ năng. test-assets đạt 32 biểu tượng, 280 lượt vẽ với ít nhất 565 điểm ảnh và tín hiệu âm thanh. Ba bài đã tìm lại kiểm 27 biểu tượng ở nhiều cỡ, bảy đối tượng, ẩn hiện và bật tắt tiếng, không có lỗi trang. Hai công cụ trong luu-tru chỉ dùng tham khảo. Không thử tải, máy thật hay nghiệm thu nội dung mới.
 
 ## 0.26 · 24/12/2026
 

@@ -28,6 +28,29 @@ Bài thử tự mở máy chủ tạm chỉ trên `127.0.0.1`, dùng hồ sơ Ch
 | ENEMY | Vẽ 7 loại × 5 trạng thái × 8 thời điểm ở chiều cao 55 trên canvas 200×200. Mỗi lượt cần ít nhất 500 điểm ảnh có alpha khác 0, đặt thấp hơn mức tối thiểu 565 đã đo ở mốc 0.13. | Trạng thái gục dùng một tư thế cố định. 280 lượt vẽ có thể có khung lặp. |
 | AUDIO | Đo tín hiệu Web Audio ở nhánh song song với đầu ra. Thử bật, giả lập ẩn rồi hiện trang, tải lại khi bật và sau khi tắt. | Chỉ kiểm tra tín hiệu và trạng thái trình duyệt. Chưa đánh giá chất lượng âm thanh, loa hay chế độ chạy nền trên điện thoại. |
 
+## Kiểm tra âm thanh, biểu tượng và quái
+
+Ba bài dưới đây mở Chromium riêng, không cần khởi động máy chủ. Môi trường đã kiểm chứng trên Linux gồm Python 3.12.14 với gói `playwright` 1.62.0, Node.js 24.22.3 với gói npm `playwright` 1.62.1 và Chromium 156.0.8078.79. Hai gói Playwright là hai thư viện riêng. Cần có cả hai để chạy đủ ba bài. Không chạy Python với tùy chọn `-O` vì sẽ bỏ qua các lệnh kiểm tra `assert`.
+
+Chương trình mặc định dùng `/usr/bin/chromium`. Nếu trình duyệt nằm ở nơi khác, đặt biến môi trường `CHROMIUM_PATH` thành đường dẫn đến tệp thực thi. Ví dụ trong Bash trên máy đã có các thư viện và trình duyệt, chạy lần lượt
+
+```sh
+export CHROMIUM_PATH=/usr/bin/chromium
+python3 kiem-thu/test_audio.py
+python3 kiem-thu/icons.py
+node kiem-thu/check-enemies.js
+```
+
+| Bài | Cách đọc kết quả |
+|---|---|
+| [Âm thanh](test_audio.py) | Kiểm tra trạng thái trước tương tác, bật, tắt, bật lại và giả lập ẩn, hiện trang. Gọi lần lượt 17 hiệu ứng. Đỉnh tín hiệu hỗn hợp lúc đo phải lớn hơn 0 và nhỏ hơn 1, danh sách lỗi trang phải trống. Bài thử in thêm đỉnh và mức hiệu dụng RMS của hai đoạn nhạc dựng ngoại tuyến. Các số này dùng để đối chiếu, chưa đánh giá chất lượng nghe của từng âm thanh. |
+| [Biểu tượng](icons.py) | Mong đợi 27 ảnh PNG khác nhau, cùng tên cho cùng dữ liệu, kích thước gốc 32 × 32. Từng ảnh được giải mã khi đặt chiều rộng 96, 48, 32, 24 và 20 pixel. Cần xem ảnh nếu muốn đánh giá độ rõ. |
+| [Quái và mộc nhân](check-enemies.js) | Mong đợi `All frames pass`. Kiểm tra 7 đối tượng × 5 trạng thái × 8 thời điểm. Mỗi mẫu cần ít nhất 150 điểm ảnh có độ đục khác 0. Thời gian vẽ thêm 28.000 lượt phụ thuộc vào máy. Muốn đánh giá tốc độ khung hình của trò chơi phải đo khi chơi thực tế. |
+
+Hai bài đồ họa mặc định chỉ in kết quả. Để lưu ảnh xem trước, thêm đường dẫn PNG mới làm tham số đầu tiên, ví dụ `python3 kiem-thu/icons.py ../icons.png` hoặc `node kiem-thu/check-enemies.js ../enemy-walk.png`. Thư mục đích cần có sẵn. Nếu tệp đã tồn tại, lệnh báo lỗi và giữ nguyên tệp đó. Ảnh quái chỉ minh họa trạng thái di chuyển.
+
+Bài biểu tượng cũ đo 27 mục. Dùng thêm [bài tổng hợp](test-assets.py) để kiểm đủ 32. Hai công cụ cũ [run.py](luu-tru/run.py) và [enemy-preview.js](luu-tru/enemy-preview.js) lưu nguyên bản để tra cách chụp. Chúng giả định cấu trúc thư mục, cổng máy và tên tệp đầu ra cũ, có thể ghi đè ảnh. Không dùng hai tệp lưu trữ này trong bộ kiểm mặc định.
+
 ## Kiểm tra trình duyệt bằng tay
 
 Dùng hồ sơ trình duyệt thử riêng, tránh thay đổi tiến độ đang chơi. Từ thư mục gốc, mở máy chủ nội bộ với `python3 -m http.server 4173 --bind 127.0.0.1 --directory ban-thu`, vào `http://127.0.0.1:4173/`. Dừng máy chủ bằng Ctrl+C sau khi thử. Có thể dùng cổng trống khác.

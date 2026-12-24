@@ -9,7 +9,7 @@
 | Phân lớp cảnh | [Rừng và đền đêm](rung-dem.png) · cầu đỏ, tượng cáo, trăng và cổng | [land.png](../../ban-thu/assets/land.png) và [moon.png](../../ban-thu/assets/moon.png) chia cảnh theo cách khác |
 | Hình vật phẩm và kỹ năng | [16 biểu tượng](bieu-tuong.png) | [32 biểu tượng của bản cũ](../../ban-thu/icons.js) tạo bằng mã |
 
-Ngày 23/12/2026, chủ dự án gửi lại bốn mẫu qua trò chuyện. Các ảnh PNG dưới đây do AI dựng lại theo mẫu, xếp theo thứ tự gửi. Hai ảnh **nhân vật** và **làng** cũng đảm nhiệm vai trò của hai bản thử cũ bị thiếu. Tổng cộng có bốn tệp mới. Chưa xác minh chúng giống từng điểm ảnh với bất kỳ tệp nào trên máy cũ.
+Ngày 23/12/2026, chủ dự án gửi lại bốn mẫu qua trò chuyện. Các ảnh PNG dưới đây do AI dựng lại theo mẫu, xếp theo thứ tự gửi. Ở 0.27 đã [tìm lại hai bản thử AI cũ](../../tai-nguyen/DOI-CHIEU.md) và giữ riêng cả hai nhóm. Tổng cộng có bốn tệp mới. Chưa xác minh chúng giống từng điểm ảnh với bất kỳ tệp nào trên máy cũ.
 
 Giữ mẫu người dùng làm chuẩn nếu có khác biệt. Chưa tích hợp ảnh vào [bản chơi đơn](../../ban-thu/) hay xác nhận quyền phát hành. Các hình minh họa không tự bổ sung tính năng vào [hồ sơ yêu cầu](../YEU-CAU.md).
 

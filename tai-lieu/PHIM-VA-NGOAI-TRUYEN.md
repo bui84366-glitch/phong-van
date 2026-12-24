@@ -6,7 +6,7 @@
 
 ## Mười phim điện ảnh
 
-Liên kết tên phim dẫn đến giới thiệu của VIZ. Liên kết ngày dẫn đến mục *Aired* của MyAnimeList (MAL), một nguồn cộng đồng. Đã đọc phần mô tả và đối chiếu danh mục phát hành của [Aniplex](https://www.aniplex.co.jp/naruto/movie/), gồm [ba phim đầu](https://www.aniplex.co.jp/naruto/movie/04.html), [Road to Ninja](https://www.aniplex.co.jp/naruto/movie/10.html) và [The Last](https://www.aniplex.co.jp/naruto/movie/11.html). Ngày bán đĩa có thể khác ngày chiếu. Chưa xem trọn các phim trong lần rà soát này.
+Liên kết tên phim dẫn đến giới thiệu của VIZ. Liên kết ngày dẫn đến mục *Aired* của MyAnimeList (MAL), một nguồn cộng đồng. Đã đọc phần mô tả và đối chiếu danh mục phát hành của Aniplex, gồm [ba phim đầu](https://www.aniplex.co.jp/naruto/movie/04.html), [Road to Ninja](https://www.aniplex.co.jp/naruto/movie/10.html) và [The Last](https://www.aniplex.co.jp/naruto/movie/11.html). Ngày bán đĩa có thể khác ngày chiếu. Chưa xem trọn các phim trong lần rà soát này.
 
 Cột bản cũ dựa trên danh sách `specials` trong [data.js](../ban-thu/data.js), điều kiện vào trận và dùng chiêu trong [game.js](../ban-thu/game.js), hiệu ứng theo thời gian trong [tick.js](../ban-thu/tick.js). Tên nhiệm vụ, số lượng và giới hạn thời gian đều do bản chơi đơn đặt ra.
 
@@ -31,7 +31,7 @@ OVA là phim hoạt hình phát hành trực tiếp bằng video. Một số phi
 
 | Tác phẩm đã tra | Giá trị tham khảo và giới hạn |
 |---|---|
-| [Find the Crimson Four-Leaf Clover!](https://myanimelist.net/anime/761/Naruto__Akaki_Yotsuba_no_Clover_wo_Sagase) | Tìm một chiếc lá vì lời hứa với bạn. Một việc nhỏ có thể cho người chơi lý do giúp người khác trước khi cần phần thưởng lớn. |
+| [Find the Crimson Four-Leaf Clover!](https://myanimelist.net/anime/761/Naruto__Akaki_Yotsuba_no_Clover_wo_Sagase) | Nhận lời đi tìm cỏ bốn lá với hy vọng người bạn quý mến sẽ ở lại. Một việc nhỏ có thể cho người chơi lý do giúp người khác trước khi cần phần thưởng lớn. |
 | [Mission: Protect the Waterfall Village!](https://myanimelist.net/anime/594/Naruto__Takigakure_no_Shitou_-_Ore_ga_Eiyuu_Dattebayo) | Sau chuyến hộ tống, làng bị tấn công và dân bị bắt giữ. Có thể dùng chuyển biến này để dạy người chơi ưu tiên cứu dân. Chưa có căn cứ để áp dụng hệ số tăng chakra của phim vào game. |
 | [Hidden Leaf Village Grand Sports Festival](https://myanimelist.net/anime/2248/Naruto__Dai_Katsugeki_Yuki_Hime_Ninpouchou_Dattebayo_-_Konoha_no_Sato_no_Dai_Undoukai) | Hội thao hài đi kèm [phim vùng tuyết](https://en.wikipedia.org/wiki/Naruto_the_Movie:_Ninja_Clash_in_the_Land_of_Snow). Tham khảo cho bài tiếp sức tự nguyện. Không dùng hội thao để xác định tiêu chí tốt nghiệp. |
 | [Finally a Clash!! Jounin vs. Genin!](https://myanimelist.net/anime/1074/Naruto_Narutimate_Hero_3__Tsuini_Gekitotsu_Jounin_vs_Genin_Musabetsu_Dairansen_Taikai_Kaisai) | Tác phẩm gắn với trò chơi. Nhân vật mải đấu với thầy mà bỏ quên mục tiêu. Khi tập luyện, nên luôn cho thấy điều kiện hoàn thành. |

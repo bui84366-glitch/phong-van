@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.26
+# Việc tiếp theo · 0.27
+
+## 0.27 · 24/12/2026
+
+Chờ tệp gốc bốn mẫu để đối chiếu từng điểm ảnh. Chưa cần gửi lại ZIP nghiên cứu. Ưu tiên xem bản sửa học viện và đối chiếu màn hình trước khi sản xuất nhiều ảnh. Câu 11 chưa trả lời.
 
 ## 0.26 · 24/12/2026
 

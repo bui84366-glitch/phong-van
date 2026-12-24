@@ -1,5 +1,7 @@
 # Tài nguyên hình · đợt 1
 
+[Tư liệu phục hồi](DOI-CHIEU.md) gồm hai ảnh AI cũ, ảnh kiểm tra, và minh họa nhiệm vụ đã rút. Dùng để đối chiếu lịch sử.
+
 **Sửa mẫu 0.26** · [Xem lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
 
 Ngày 24/12/2026. Vẽ bằng AI theo bốn ảnh mẫu và tài liệu của dự án. Nhân vật, cảnh và ký hiệu là thiết kế riêng của Phong Vân, không lấy hình từ Naruto hay NRO. Giấy phép phát hành chưa rà.

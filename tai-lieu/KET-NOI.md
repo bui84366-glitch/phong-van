@@ -1,5 +1,7 @@
 # Kiểm tra kết nối ngày 24/12/2026 · Mốc 0.20
 
+**Lượt 0.27** · Đọc GitHub và đẩy nhánh được. Google Drive không có kết quả khi tìm theo tên dự án. Hai kết nối Figma đọc được thông tin tài khoản. UiProbe không có bản so phù hợp. UX Prototype kiểm lại hai cặp màu. Coding Agent và Code Generator trả trạng thái khả dụng. Các lệnh kiểm tra này không tạo thiết kế, tài khoản hay máy chủ. Dùng ImageGen cho ảnh sửa. 32 hướng dẫn là 32 vai trò, không tương ứng với 32 dịch vụ ngoài.
+
 Có 32 [hướng dẫn công việc](BO-KY-NANG.md) trong kho. Đã kiểm lại 32 tệp và đối chiếu từng vai trò với giai đoạn hiện tại. Các dịch vụ bên ngoài có quyền truy cập riêng theo phiên. Không có danh sách 32 tài khoản cần đăng nhập trong hai ZIP.
 
 | Công cụ | Thao tác và kết quả thực tế |
