@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.31
+# Lỗi và trở ngại · 0.32
+
+## 0.32 · 24/12/2026
+
+Đã sửa chỉ dẫn mâu thuẫn về nơi lưu. Không có lỗi mới.
 
 ## 0.31 · 24/12/2026
 

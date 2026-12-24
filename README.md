@@ -1,6 +1,6 @@
 # Phong Vân
 
-**Claude và AI tiếp quản** · Đọc [CLAUDE.md](CLAUDE.md) và [bàn giao](quan-ly/HANDOFF.md) trên nhánh `codex/phoi-hop-game` trước khi làm tiếp.
+**Claude và AI tiếp quản** · Đọc [CLAUDE.md](CLAUDE.md) và [bàn giao](quan-ly/HANDOFF.md) trên nhánh `main` trước khi làm tiếp.
 
 **Game nhập vai ninja 2D màn hình ngang.** Người chơi chọn làng và gia tộc, vào học viện rồi trưởng thành cùng đồng đội.
 
@@ -27,7 +27,7 @@
 
 ## Chạy bản chơi thử trên máy tính
 
-1. Chọn nhánh `codex/phoi-hop-game`, bấm **Code → Download ZIP**, rồi giải nén.
+1. Chọn nhánh `main`, bấm **Code → Download ZIP**, rồi giải nén.
 2. Mở cửa sổ lệnh trong thư mục vừa giải nén (máy cần có Python).
 3. Gõ `python -m http.server 4173 --bind 127.0.0.1 --directory ban-thu`
 4. Mở trình duyệt, vào `http://127.0.0.1:4173`

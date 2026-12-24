@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.31
+# Kiểm tra bàn giao · 0.32
+
+## 0.32 · 24/12/2026
+
+`git log` hai chiều giữa `main` và `codex/phoi-hop-game` đều trống, cùng mã d7a7c95. Kiểm tra bàn giao đạt trước khi đẩy.
 
 ## 0.31 · 24/12/2026
 

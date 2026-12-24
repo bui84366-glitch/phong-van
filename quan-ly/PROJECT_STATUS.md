@@ -1,4 +1,8 @@
-# Tiến độ 0.31 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.32 · Giai đoạn 01 · 24/12/2026
+
+## 0.32 · 24/12/2026
+
+Giai đoạn 01. Chủ dự án yêu cầu chuyển tất cả về `main` và xóa nhánh `codex/phoi-hop-game`. Hai nhánh trùng mã d7a7c95 khi gộp nên không mất nội dung. Bản chơi đơn giữ nguyên.
 
 ## 0.31 · 24/12/2026
 
@@ -17,7 +21,7 @@ Giai đoạn 01. Đã nối 38 dải tập với mục tiêu chơi và điều k
 | Đã chốt | Android, iPhone, Windows, web. Làng trước gia tộc, thiên hướng kín, tự luyện khi chờ bạn và bài chung ở học viện, lập tổ sau tốt nghiệp, hợp tác tùy nhiệm vụ. Thử mở tự do với mục tiêu hơn 1.000 người thật đồng thời trên toàn thế giới. [Yêu cầu](../tai-lieu/YEU-CAU.md). |
 | Đã kiểm | [Hai ZIP](../input/README.md), 41 URL, [720 ghi chú từ tóm tắt](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv), 38 phần, 10 phim và 9 mục bổ trợ ở mức danh mục, [NRO](../tai-lieu/NRO.md), [32 hướng dẫn đã rà theo từng vai trò](../tai-lieu/BO-KY-NANG.md) và [bản chơi đơn](TEST_REPORT.md). Chưa xem trọn phim hay chơi trực tiếp NRO. |
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
-| GitHub | Kho công khai khi kiểm tra. Nhánh [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) kế thừa bản 0.24 ở 5339323. Chỉ đẩy nhánh làm việc. |
+| GitHub | Kho công khai khi kiểm tra. Một nhánh duy nhất là [main](https://github.com/bui84366-glitch/phong-van). |
 | Còn thiếu | [Tệp của bốn ảnh đã xem](../input/anh-mau/README.md), bản xuất hội thoại đầy đủ, chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
 | Điểm dừng | Đã chốt [câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md). Đối chiếu bộ học viên với phong cách đã chọn. Còn mở cách ghi nhận lượt dở. |
 
@@ -37,7 +41,7 @@ Giai đoạn 01. Đã nối 38 dải tập với mục tiêu chơi và điều k
 | 10 · Bản tương tác | Có bản web chơi đơn cũ. | Chưa có bản tương tác theo luồng mới. |
 | 11 · Trải nghiệm | Có ghi nhận vấn đề tương phản cũ. | Chưa quan sát người chơi mới hiểu mục tiêu và biết khi nào phối hợp. |
 | 12 · Dữ liệu mẫu | Có tình huống A, B trên giấy. | Có hình tĩnh. Chưa có giao diện tương tác dùng dữ liệu mẫu theo yêu cầu mới. |
-| 13 · Git | Nhánh riêng, lịch sử, ZIP và kiểm mã. | Tiếp tục sau mỗi mốc. Không tự nhập vào main. |
+| 13 · Git | Nhánh main, lịch sử, ZIP và kiểm mã. | Tiếp tục sau mỗi mốc. |
 | 14 · Lưu trữ | Bản cũ lưu trên trình duyệt. | Chưa có thiết kế lưu tài khoản, quyền sở hữu, khôi phục hay thời gian giữ dữ liệu. |
 | 15 · Máy chủ | Chưa có máy chủ game. | Sau khi duyệt cần xác định nơi xác nhận hành động, tổ và nhiệm vụ. |
 | 16 · Dữ liệu thật | Chưa nối. | Kiểm bằng dữ liệu mẫu trước, sau đó mới thử đồng bộ hai máy thật. |

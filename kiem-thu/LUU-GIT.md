@@ -1,6 +1,6 @@
 # Lưu từng mốc mà vẫn khôi phục được
 
-**Trước khi sửa** xem `git status -sb`, `git remote -v`, `git log -1 --oneline`. Dùng kho công khai bui84366-glitch/phong-van, nhánh codex/phoi-hop-game. Khi kết nối được, chạy `git fetch origin` và so hai đầu bằng `git log --oneline --left-right origin/codex/phoi-hop-game...HEAD`. Nếu bên trái có mốc riêng, giữ cả hai, đối chiếu trước khi ghép. Không ghi đè nhánh.
+**Trước khi sửa** xem `git status -sb`, `git remote -v`, `git log -1 --oneline`. Dùng kho công khai bui84366-glitch/phong-van, nhánh main. Khi kết nối được, chạy `git fetch origin` và so hai đầu bằng `git log --oneline --left-right origin/main...HEAD`. Nếu bên trái có mốc riêng, giữ cả hai, đối chiếu trước khi ghép. Không ghi đè nhánh.
 
 | Nên lưu trong kho | Để ngoài kho |
 |---|---|
@@ -21,20 +21,20 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 Commit có mô tả riêng, thử trên bản sao sạch và ZIP theo [hướng dẫn](README.md), rồi đẩy từng mốc ngay. So mã đầy đủ bằng hai lệnh cuối.
 
 ```sh
-git push origin HEAD:refs/heads/codex/phoi-hop-game
+git push origin HEAD:refs/heads/main
 git rev-parse HEAD
-git ls-remote origin refs/heads/codex/phoi-hop-game
+git ls-remote origin refs/heads/main
 ```
 
 **Khi mất kết nối** giữ commit ở máy và tạo bản sao lịch sử ngoài kho. Có thể kiểm tra và khôi phục ở thư mục trống như sau.
 
 ```sh
-git bundle create ../phong-van.bundle refs/heads/codex/phoi-hop-game
+git bundle create ../phong-van.bundle refs/heads/main
 git bundle verify ../phong-van.bundle
-git clone -b codex/phoi-hop-game ../phong-van.bundle ../phong-van-khoi-phuc
+git clone -b main ../phong-van.bundle ../phong-van-khoi-phuc
 ```
 
-Bản sao từ bundle có origin là đường dẫn tệp. Kiểm tra rồi đặt lại bằng `git remote set-url origin https://github.com/bui84366-glitch/phong-van.git` trong bản vừa khôi phục. Khi có mạng, kiểm lại lịch sử hai phía. Chỉ khi đầu GitHub là tổ tiên của HEAD mới đẩy tiếp các commit còn thiếu theo thứ tự cũ đến mới. Nếu cần lưu lại từng mốc, thay HEAD ở lệnh đẩy bằng từng mã đầy đủ và xác nhận sau mỗi lần. Không đẩy main hoặc ép ghi. Giữ bundle trong nơi riêng tư vì có cả lịch sử. ZIP chỉ chứa một mốc.
+Bản sao từ bundle có origin là đường dẫn tệp. Kiểm tra rồi đặt lại bằng `git remote set-url origin https://github.com/bui84366-glitch/phong-van.git` trong bản vừa khôi phục. Khi có mạng, kiểm lại lịch sử hai phía. Chỉ khi đầu GitHub là tổ tiên của HEAD mới đẩy tiếp các commit còn thiếu theo thứ tự cũ đến mới. Nếu cần lưu lại từng mốc, thay HEAD ở lệnh đẩy bằng từng mã đầy đủ và xác nhận sau mỗi lần. Không ép ghi. Giữ bundle trong nơi riêng tư vì có cả lịch sử. ZIP chỉ chứa một mốc.
 
 **Tài nguyên lớn** theo dõi dung lượng, thời gian tải và tốc độ tăng của lịch sử. Đánh giá Git LFS, hạn mức và chi phí khi cần trước khi đổi cách lưu. Hiện dùng Git thường. Không tự chuyển lịch sử hay mua dung lượng. Tệp văn bản dùng LF, định dạng ảnh, âm thanh, ZIP và phông được đánh dấu nhị phân. Nếu có tệp nguồn cần giữ nguyên từng byte, kiểm `git check-attr -a` và mã băm trước và sau khi lấy lại.
 

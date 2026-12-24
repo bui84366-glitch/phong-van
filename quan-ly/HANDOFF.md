@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.31
+# Tiếp quản Phong Vân · 0.32
+
+## 0.32 · 24/12/2026
+
+Nhánh duy nhất là `main`. Nhánh `codex/phoi-hop-game` đã được chủ dự án yêu cầu xóa. AI nào còn bản cũ thì chạy `git fetch --prune` rồi chuyển sang `main`.
 
 ## 0.31 · 24/12/2026
 
@@ -6,20 +10,20 @@
 
 ## 0.30 · 24/12/2026
 
-Đọc [thiết kế tổng thể](../game/THIET-KE-TONG-THE.md), chín bài, hành trình và nhánh phụ. Giữ 01–11, mẫu 2 và giới hạn nội dung. Tên chặng và điều kiện qua bài là đề xuất. Các mục dưới mốc này ghi lại lịch sử. Sau mỗi mốc kiểm xong, lưu ngay lên codex/phoi-hop-game và xác minh lại.
+Đọc [thiết kế tổng thể](../game/THIET-KE-TONG-THE.md), chín bài, hành trình và nhánh phụ. Giữ 01–11, mẫu 2 và giới hạn nội dung. Tên chặng và điều kiện qua bài là đề xuất. Các mục dưới mốc này ghi lại lịch sử. Sau mỗi mốc kiểm xong, lưu ngay lên main và xác minh lại.
 
 ## 0.29 · 24/12/2026
 
-Mở [CLAUDE.md](../CLAUDE.md) trên nhánh `codex/phoi-hop-game`. Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) cho nét vẽ và bố cục. Dùng [ba hình thử](../tai-nguyen/ban-sua/README.md) để đối chiếu chi tiết, giữ học viên chưa nhận băng trán. Số 3/10 trong ảnh không quyết định chỉ tiêu đánh mộc nhân. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn tham khảo game Naruto](../tai-lieu/NGUON-WEB.md), [hình tìm lại](../tai-nguyen/DOI-CHIEU.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
+Mở [CLAUDE.md](../CLAUDE.md) trên nhánh `main`. Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) cho nét vẽ và bố cục. Dùng [ba hình thử](../tai-nguyen/ban-sua/README.md) để đối chiếu chi tiết, giữ học viên chưa nhận băng trán. Số 3/10 trong ảnh không quyết định chỉ tiêu đánh mộc nhân. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn tham khảo game Naruto](../tai-lieu/NGUON-WEB.md), [hình tìm lại](../tai-nguyen/DOI-CHIEU.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
 
 **Đang phân tích giai đoạn 01.** Đọc [nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) theo tên câu. Câu 09 về phối hợp ở học viện đã duyệt. Đề xuất hộ tống người đưa thư trong 09-nhiệm-vụ đã rút. Câu 10 cho phép tự luyện khi chờ bạn. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) đã chốt vào bài chung ngay khi thầy gọi, không chờ hết lượt. Bạn đến sân chưa tự ngắt lượt. Giữ thứ tự [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
 
 ## Bắt đầu đúng nhánh
 
-Dùng [bui84366-glitch/phong-van](https://github.com/bui84366-glitch/phong-van), nhánh `codex/phoi-hop-game`, kế thừa 0.24 từ `5339323`. Không tự đẩy vào main.
+Dùng [bui84366-glitch/phong-van](https://github.com/bui84366-glitch/phong-van), nhánh `main`. Đây là nhánh duy nhất.
 
 ```sh
-git clone --single-branch --branch codex/phoi-hop-game https://github.com/bui84366-glitch/phong-van.git
+git clone https://github.com/bui84366-glitch/phong-van.git
 cd phong-van
 git status -sb
 git log -1 --oneline

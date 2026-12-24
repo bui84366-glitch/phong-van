@@ -16,7 +16,7 @@ Tham khảo [cách game Naruto tổ chức nhiệm vụ và phối hợp](tai-li
 | [Sân học viện 0.28](tai-nguyen/ban-sua/san-hoc-vien.png) | Minh họa học viên chưa tốt nghiệp, bài thể thuật đánh tay. Không suy diễn năm kỹ năng hay số lần đánh từ ảnh. |
 | [Bản web cũ](ban-thu/) và [ảnh chụp thật](tai-nguyen/anh-chup/game.png) | Chơi đơn, dùng để kiểm thử lại. Chưa chạy nội dung trong ba ảnh sửa và chưa có thế giới online. |
 
-**Đọc [thiết kế tổng thể](game/THIET-KE-TONG-THE.md) và đối chiếu 38 chặng với các quyết định đã duyệt.** Rà hình theo mẫu 2 trước khi làm mới. Đọc đúng nhánh `codex/phoi-hop-game` trên [GitHub](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game). Nếu chỉ thấy bản 0.24, kiểm tra lại nhánh. Đọc [bàn giao](quan-ly/HANDOFF.md), [quy tắc](AGENTS.md) và [tiến độ](quan-ly/PROJECT_STATUS.md). Trả lời chủ dự án bằng tiếng Việt dễ hiểu, mỗi lần hỏi một quyết định còn thiếu.
+**Đọc [thiết kế tổng thể](game/THIET-KE-TONG-THE.md) và đối chiếu 38 chặng với các quyết định đã duyệt.** Rà hình theo mẫu 2 trước khi làm mới. Dùng nhánh `main` trên [GitHub](https://github.com/bui84366-glitch/phong-van), nhánh duy nhất. Đọc [bàn giao](quan-ly/HANDOFF.md), [quy tắc](AGENTS.md) và [tiến độ](quan-ly/PROJECT_STATUS.md). Trả lời chủ dự án bằng tiếng Việt dễ hiểu, mỗi lần hỏi một quyết định còn thiếu.
 
 ## Chủ dự án muốn người chơi cảm thấy gì?
 
@@ -49,4 +49,4 @@ Giữ phong cách mẫu 2. Dùng bản 0.28 để đối chiếu chi tiết họ
 1. Đọc [nguồn vào](input/README.md), hai ZIP nghiên cứu thay hai liên kết cũ, [tài liệu](tai-lieu/README.md), [hình có sẵn](tai-nguyen/README.md), [mã cũ](ban-thu/) và toàn bộ danh mục kể cả [.agents](tai-lieu/BO-KY-NANG.md). Liệt kê phần chưa đọc. Các đề xuất trong ZIP không thay lời người dùng. Không chạy mã trong ZIP.
 2. Xem tình trạng và lịch sử từ xa trước khi sửa. Mỗi điều chưa rõ phải tra nguồn mới trên mạng, ưu tiên nguồn trực tiếp. Ghi ngày, URL, đã đọc gì, điểm chưa đủ và cách áp dụng. Tách dữ kiện phim, quan sát NRO, quyết định đã duyệt và đề xuất. Chưa đủ bằng chứng thì nói rõ.
 3. Giai đoạn 01. Chưa viết mã game mới khi yêu cầu, phạm vi và kế hoạch chưa rõ. Không dùng bản chơi đơn 45ad900 để báo đã có online. Chưa phát hành hay chi tiền.
-4. Mỗi mốc nhỏ cập nhật sáu tệp trong [quan-ly](quan-ly/README.md), rà nội dung công khai, cập nhật [danh mục và kiểm thử](kiem-thu/README.md), kiểm bản sao sạch. Commit và đẩy ngay vào nhánh làm việc. Đối chiếu mã từ xa. Không ép ghi hoặc tự gộp vào main. Không ghi thông tin riêng lên kho công khai.
+4. Mỗi mốc nhỏ cập nhật sáu tệp trong [quan-ly](quan-ly/README.md), rà nội dung công khai, cập nhật [danh mục và kiểm thử](kiem-thu/README.md), kiểm bản sao sạch. Commit và đẩy ngay vào `main`. Đối chiếu mã từ xa. Không ép ghi. Không ghi thông tin riêng lên kho công khai.

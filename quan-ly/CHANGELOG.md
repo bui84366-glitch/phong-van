@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.32 · 24/12/2026
+
+Sửa chỉ dẫn đang dùng trong AGENTS, CLAUDE, README, HANDOFF, LUU-GIT, QUY-TRINH và Copilot để lưu vào `main`. Giữ nguyên các mục lịch sử có nhắc nhánh cũ. Không đổi hình hay mã game.
+
 ## 0.31 · 24/12/2026
 
 Cập nhật hai mục lục, lịch sử yêu cầu, kết nối và hướng dẫn lưu. Thêm quy tắc LF, tệp nhị phân và loại tệp bí mật, bộ nhớ đệm khỏi danh sách mới. Bản ghép 34 văn bản đã được dọn trước 0.30. Không xóa bằng chứng hay nguồn độc nhất.

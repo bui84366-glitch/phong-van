@@ -1,6 +1,6 @@
 # Áp dụng quy trình vào Phong Vân
 
-Kho công khai tại thời điểm 0.27. Chỉ đẩy nhánh làm việc, bảo vệ dữ liệu riêng tư.
+Kho công khai tại thời điểm 0.27. Lưu thẳng vào `main`, bảo vệ dữ liệu riêng tư.
 
 Xem [mẫu 24 giai đoạn và 30 nguyên tắc](../input/TRO-CHUYEN.md). Bảng này giữ cách kiểm và những điểm cần điều chỉnh.
 
@@ -51,4 +51,4 @@ Dùng chung một phiên bản cho sáu tệp, giữ đủ 16 mục mà không c
 | [TODO.md](../quan-ly/TODO.md) | 15–16. Việc kế tiếp, điều kiện đạt và quyết định cần chủ dự án. |
 | [HANDOFF.md](../quan-ly/HANDOFF.md) | Điểm bắt đầu, nguồn, tài nguyên còn thiếu, nhánh và cách người khác kiểm lại. |
 
-Sau khi kiểm tra, lưu thay đổi vào Git và đẩy lên nhánh làm việc `codex/phoi-hop-game`. So mã commit tại máy với đầu nhánh trên GitHub, đọc lại từ bản sao mới và báo thiếu sót nếu có. Không tự gộp vào `main`, phát hành hay trả phí. Chỉ lưu tư liệu được phép, loại khóa truy cập và dữ liệu cá nhân. Ghi rõ đường dẫn, nguồn gốc, quyền dùng và cách đối chiếu từng tệp để tránh nhầm ảnh mẫu với ảnh thử.
+Sau khi kiểm tra, lưu thay đổi vào Git và đẩy lên `main`. So mã commit tại máy với đầu nhánh trên GitHub, đọc lại từ bản sao mới và báo thiếu sót nếu có. Không tự phát hành hay trả phí. Chỉ lưu tư liệu được phép, loại khóa truy cập và dữ liệu cá nhân. Ghi rõ đường dẫn, nguồn gốc, quyền dùng và cách đối chiếu từng tệp để tránh nhầm ảnh mẫu với ảnh thử.
