@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.1
+# Việc tiếp theo · 0.40.2
+
+## 0.40.2 · 25/12/2026
+
+Thử thêm loa điện thoại thật và tai nghe. So âm lượng khi đông người sau khi có bản tích hợp. Chưa nghiệm thu giao tranh hoặc độ trễ.
 
 ## 0.40.1 · 25/12/2026
 

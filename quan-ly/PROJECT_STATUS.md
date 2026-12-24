@@ -1,4 +1,8 @@
-# Tiến độ 0.40.1 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.2 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.2 · 25/12/2026
+
+Giai đoạn 01. Thử được 128 thuật theo từng bước, 60 tiếng và bốn đoạn nhạc riêng. Giữ nguyên bản chơi đơn. Đối chiếu main với mã commit sau mỗi lần đẩy.
 
 ## 0.40.1 · 25/12/2026
 

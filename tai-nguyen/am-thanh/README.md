@@ -4,6 +4,16 @@
 
 **Tài nguyên rời để thử.** Giữ quyết định [không dùng giọng nói](../../game/QUYET-DINH.md). Chưa nối với vòng chơi. Bản web cũ vẫn dùng âm thanh riêng. Không phát cả hai bộ cho cùng sự kiện.
 
+## Thử hình và tiếng cùng nhau
+
+1. Giải nén toàn bộ. Mở [index.html](index.html) trong thư mục này. Bấm **Xem và nghe**. Trang trên GitHub chỉ hiện mã nguồn.
+2. Gõ `phi tieu` để so trúng với hụt. Thử ngắt ấn ở Ngàn Chim. Chọn nhạc, chỉnh hai thanh âm lượng riêng. Bấm **Dừng tất cả** để tắt cả nhạc. Trang không tự phát tiếng.
+3. Nếu trình duyệt chặn mở tệp trực tiếp, từ thư mục gốc đã giải nén chạy `python -m http.server 4173 --bind 127.0.0.1` rồi mở [phòng nghe trên máy](http://127.0.0.1:4173/tai-nguyen/am-thanh/). Dừng bằng Ctrl+C. Không cần Internet.
+
+Trình xem tách từng bước cho dễ so. Ngắt ấn minh họa bằng dấu ấn vỡ và tiếng báo thiếu điều kiện. Truyền Chakra và Hóa Nước có bước kết thúc riêng nhưng không phải đòn đánh, nên chỉ thử kích hoạt. Bật giảm chuyển động trên máy để xem một hình đại diện mỗi bước. Độ trễ giữa các bước chỉ phục vụ nghe thử.
+
+Người bảo trì chạy `node tai-nguyen/am-thanh/danh-muc.cjs` ở gốc kho để so hai bảng thuật với luật, các ảnh, định dạng WAV và dữ liệu của trang. Sau khi sửa nguồn, thêm `--xuat` để lập lại `nghe.js`, kiểm lần nữa.
+
 ## Học viện và cận chiến · 0.39
 
 | Tình huống | Nghe và cách đặt |

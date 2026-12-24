@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.40.1
+# Lỗi và trở ngại · 0.40.2
+
+## 0.40.2 · 25/12/2026
+
+Đã khóa Hụt ở Hóa Nước và Truyền Chakra vì bước cuối là hiệu lực. Xóa hình cũ nếu tìm không thấy. Trình duyệt thử chặn mở trực tiếp tệp cục bộ, chạy qua địa chỉ nội bộ được.
 
 ## 0.40.1 · 25/12/2026
 

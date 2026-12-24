@@ -1,6 +1,6 @@
 # Phong Vân
 
-**[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · Hiệu ứng và cách đặt tiếng trong game
+**[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · [Phòng nghe 128 thuật sau khi tải](tai-nguyen/am-thanh/index.html)
 
 **[Thư viện hiệu ứng hình](tai-nguyen/hieu-ung/README.md)** · [Trang xem sau khi tải](tai-nguyen/hieu-ung/index.html)
 

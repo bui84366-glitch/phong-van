@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.1
+# Tiếp quản Phong Vân · 0.40.2
+
+## 0.40.2 · 25/12/2026
+
+Mở [phòng nghe](../tai-nguyen/am-thanh/README.md) từ toàn bộ gói. Đây là trang thử tài nguyên. Dùng main, mốc hình 729be4b đã đối chiếu GitHub.
 
 ## 0.40.1 · 25/12/2026
 

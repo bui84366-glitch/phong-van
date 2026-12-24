@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Phòng nghe</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:radial-gradient(ellipse at 15% 0,#193348 0%,transparent 54%),#0c1421;color:#f6f2df;font:16px/1.45 system-ui,sans-serif;min-height:100vh}
+main{max-width:1120px;margin:auto;padding:24px}header,.line,.actions,.tracks,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin:0 0 24px}a{color:#93e5d5;text-decoration:none}a:hover{text-decoration:underline}.logo{font-weight:850;letter-spacing:.12em;color:#ffd584}.logo:before{content:"✦";margin-right:10px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.035em;line-height:1.18;margin:5px 0}h2{font-size:20px}p,small,label{color:#bdcbd9}label{font-size:14px;display:block}.line{justify-content:space-between}
+section,aside{border:1px solid #344355;background:#142133;border-radius:18px;overflow:hidden}
+.split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(290px,1fr);gap:18px}
+.pad,aside{padding:18px}button,input,select{font:inherit;border:1px solid #425166;border-radius:10px;background:#1c2e44;color:#f6f2df;padding:10px 13px;min-height:44px;max-width:100%;cursor:pointer}input[type=text]{cursor:text}button:hover,select:hover{border-color:#79dac8}button:disabled{opacity:.5;cursor:default}button.on,button[aria-pressed=true]{border-color:#72d9c5;background:#1f4c51;color:#c4fbee}button.primary{background:#ffd17b;color:#211b17;font-weight:800;border-color:#fbd29a;flex:1}
+:focus-visible{outline:3px solid #ffd17b;outline-offset:2px}input[type=range]{accent-color:#7be1cb;padding:0;width:100%;min-height:24px;margin:5px 0 14px}input[type=text],select{display:block;width:100%;margin:5px 0 13px}
+#stage{height:308px;display:grid;place-items:center;position:relative;isolation:isolate;background-color:#122036;background-image:radial-gradient(ellipse,#28425c,transparent 73%),linear-gradient(#32445b52 1px,transparent 1px),linear-gradient(90deg,#32445b52 1px,transparent 1px);background-size:auto,32px 32px,32px 32px}
+#tag:empty,#step:empty{display:none}#stage.light{background:#e8e3c3}#stage.yard{background:center center/cover url('../canh/san-hoc-vien.png')}#stage.yard canvas{filter:drop-shadow(0 3px 3px #14233477)}
+canvas{width:248px;height:248px;image-rendering:pixelated}#tag,#step{position:absolute;top:12px;left:14px;background:#081828d9;padding:5px 10px;border-radius:8px;font-size:13px;color:#f5e9bc}#step{left:auto;right:14px;top:auto;bottom:12px;color:#9feedf}
+.tabs{gap:7px;margin:9px 0 15px}.tabs button{font-size:14px;flex:1;white-space:nowrap;padding:8px 10px}.actions{margin:13px 0}.tracks button{flex:1;min-width:125px}.tracks{margin:12px 0}#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(152px,1fr));gap:8px}.quiet{font-size:14px}.muted{font-size:13px;color:#94a9be}.eyebrow{font-size:12px;font-weight:700;color:#79decb;letter-spacing:.14em}.gap{margin:18px 0}.ok{color:#9debd6}#status{min-height:22px}output{color:#b5f3de}#list button{text-align:left;font-size:14px}#list button:before{content:'▷';color:#7be1cb;margin-right:8px}#list button.playing{border-color:#ffcf75;background:#403c33}
+@media(max-width:760px){main{padding:14px}.split{display:flex;flex-direction:column;gap:12px}#stage{height:232px}canvas{width:186px;height:186px}header{margin-bottom:14px}.actions{gap:6px}.actions button{font-size:14px;padding:9px 8px}.actions .primary{min-width:123px}#tag{font-size:12px}.pad,aside{padding:14px}.line{gap:5px}}
+</style>
+<main>
+<header><div class="logo">PHONG VÂN</div><a href="../hieu-ung/index.html">Xem tất cả hiệu ứng hình</a></header>
+<div class="split">
+<section><div class="pad"><div class="eyebrow">PHÒNG NGHE &nbsp; / &nbsp; 128 THUẬT</div><h1 id="title">Chọn thuật</h1><p class="quiet" id="meta"></p></div>
+<div id="stage"><canvas width="128" height="128" aria-label="Khung hình minh họa"></canvas><span id="tag"></span><span id="step"></span></div>
+<div class="pad"><div class="line"><small>Nền xem</small><div id="back" class="line"><button class="on">Tối</button><button>Sáng</button><button>Sân</button></div></div>
+<div class="actions"><button class="primary" id="play">Xem và nghe</button><button id="pause">Dừng</button><button id="flip" aria-pressed="false">Lật hướng</button></div>
+<p id="status" class="quiet ok" role="status">Sẵn sàng</p><p class="muted">Minh họa từng bước. Thời gian giữa các bước chỉ để so hình và tiếng.</p>
+</div></section>
+<aside><h2>Chọn tình huống</h2>
+<label for="query" style="margin-top:14px">Tìm theo tên hoặc mã</label><input type="text" id="query" placeholder="Ví dụ · cau xoay">
+<label for="skills">Thuật <output id="count"></output></label><select id="skills"></select>
+<div class="tabs" id="mode"><button id="hit" aria-pressed="true">Trúng</button><button id="miss" aria-pressed="false">Hụt</button><button id="cancel" aria-pressed="false">Ngắt ấn</button></div>
+<label for="vol">Tiếng hiệu ứng <output id="volOut"></output></label><input id="vol" type="range" value="74" min="0" max="100">
+<h2>Nhạc nền</h2><div class="tracks" id="tracks"></div><label for="gain">Âm lượng nhạc <output id="gainOut"></output></label><input type="range" id="gain" min="0" max="100" value="42"><p id="song" class="quiet">Chọn một bản để nghe. Bấm lại để tắt.</p>
+</aside></div>
+<section class="pad gap"><div class="line"><h2>60 hiệu ứng riêng</h2><button id="stop">Dừng tất cả</button></div><p class="quiet">Bấm một tiếng để so với nhạc đang phát.</p><div id="list" class="gap"></div><a href="README.md">Cách dùng và nguồn âm thanh</a></section>
+</main>
+<script src="../../bo-tai-nguyen/data.js"></script>
+<script src="../hieu-ung/manifest.js"></script>
+<script src="nghe.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), {label,music,data}=window.THU_AM
+const cv=document.querySelector('canvas'), ctx=cv.getContext('2d'), pool=new Map(), active=new Set(), bg=new Audio()
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/-/g,' ')
+const statusText=s=>$('status').textContent=s
+let key='ngan-chim', mode='hit', token=0, mark=null, timer=0, current='', reversed=false, raf
+const reduce=matchMedia('(prefers-reduced-motion: reduce)')
+function setVolumes(){
+  bg.volume=$('gain').value/100
+  bg.muted=$('gain').value==='0'
+  for(const id of ['vol','gain'])$(id+'Out').textContent=$(id).value+'%'
+  for(const a of active){a.volume=$('vol').value/100;a.muted=$('vol').value==='0'}
+}
+for (const id of ['vol','gain'])$(id).oninput=setVolumes
+setVolumes()
+function stop(){
+  token++; clearTimeout(timer);cancelAnimationFrame(raf)
+  for(const a of active)a.pause()
+  active.clear()
+  if(mark)mark.classList.remove('playing')
+  mark=null
+}
+function still(){
+  stop()
+  const d=data[key], p=d[3], id=token
+  $('title').textContent=d[0]; $('meta').textContent=d[1]+'  ·  '+d[2]+'  ·  '+key
+  const canMiss=!!p[2] && d[4]==='ra-don'
+  $('miss').disabled=!canMiss;$('cancel').disabled=!p[0]
+  if($(mode).disabled)mode='hit'
+  $('hit').textContent=canMiss?'Trúng':d[4]==='buoc'?'Bước chân':'Kích hoạt'
+  for(const b of $('mode').children)b.setAttribute('aria-pressed',String(mode===b.id))
+  const seq=path()
+  statusText(seq.map(o=>label[o[1]]).join(' → '))
+  const show=mode==='cancel'?seq.at(-1):p[1]
+  load(show[0]).then(x=>{if(id===token)draw(x,6)}).catch(()=>{if(id===token)fail()})
+}
+function path(){
+  const [prep,main,impact]=data[key][3]
+  return mode==='cancel'?[prep,['an-vo','thieu']]:[prep,main,mode==='hit'?impact:null].filter(Boolean)
+}
+function load(id){
+  if(pool.has(id))return pool.get(id)
+  const old=id.startsWith('cu/'), info=old?FX.clips[id.slice(3)]:PVFX.clips[id]
+  const img=new Image()
+  const task=new Promise((ok,no)=>{img.onload=()=>ok({info,img});img.onerror=()=>{pool.delete(id);no()}})
+  img.src=(old?'../../bo-tai-nguyen/hieu-ung/':'../hieu-ung/')+info.src
+  pool.set(id,task);return task
+}
+function draw(x,i){
+  ctx.save();ctx.clearRect(0,0,128,128);ctx.imageSmoothingEnabled=false
+  if(reversed){ctx.translate(128,0);ctx.scale(-1,1)}
+  ctx.drawImage(x.img,i%4*128,Math.floor(i/4)*128,128,128,0,0,128,128)
+  ctx.restore();$('tag').textContent=x.info.label;$('step').textContent='Khung '+(i+1)+' / 12'
+}
+function fail(){statusText('Không mở được tệp. Hãy giải nén cả gói và giữ nguyên các thư mục.')}
+function sound(code){
+  const a=new Audio('tieng/'+code+'.wav'), id=token
+  active.add(a);setVolumes()
+  a.onended=()=>{active.delete(a);if(!active.size&&mark)mark.classList.remove('playing')}
+  a.play().catch(e=>{active.delete(a);if(id===token&&e.name!=='AbortError')fail()})
+}
+function list(){
+  $('skills').replaceChildren()
+  for(const [id,d] of Object.entries(data)){
+    if(fold(d[0]+' '+id+' '+d[1]).includes(fold($('query').value.trim())))$('skills').add(new Option(d[0],id))
+  }
+  const n=$('skills').length
+  $('count').textContent='· '+n
+  $('play').disabled=!n
+  $('skills').disabled=$('flip').disabled=$('pause').disabled=$('hit').disabled=!n
+  if(!n){
+    stop();ctx.clearRect(0,0,128,128)
+    for(const name of ['meta','tag','step'])$(name).textContent=''
+    $('title').textContent='Chưa có kết quả'
+    $('miss').disabled=$('cancel').disabled=true
+    for(const b of $('mode').children)b.setAttribute('aria-pressed','false')
+    statusText('Không tìm thấy, thử tên ngắn hơn.');return
+  }
+  if([...$('skills').options].some(o=>o.value===key))$('skills').value=key
+  key=$('skills').value; still()
+}
+$('skills').onchange=()=>{key=$('skills').value;mode='hit';still()}
+$('query').oninput=list
+for(const b of $('mode').children)b.onclick=()=>{mode=b.id;still()}
+$('flip').onclick=()=>{reversed=!reversed;$('flip').setAttribute('aria-pressed',String(reversed));still()}
+;[...$('back').children].forEach((b,i)=>b.onclick=()=>{for(const btn of $('back').children)btn.classList.toggle('on',btn===b);$('stage').className=['','light','yard'][i]})
+$('play').onclick=async()=>{
+  stop();const id=token, seq=path()
+  try{
+    const slides=await Promise.all(seq.map(([k])=>load(k)))
+    function step(j){
+      if(id!==token)return
+      const x=slides[j],dur=Math.max(330,x.info.durationMs),start=performance.now()
+      statusText((j+1)+' / '+seq.length+'  ·  '+label[seq[j][1]])
+      sound(seq[j][1])
+      function paint(now){
+        if(id!==token)return
+        const f=reduce.matches?6:Math.min(11,Math.max(0,Math.floor((now-start)*12/dur)))
+        draw(x,f)
+        if(f<11&&!reduce.matches)raf=requestAnimationFrame(paint)
+      }
+      paint(start)
+      timer=setTimeout(()=>{if(j+1<seq.length)step(j+1);else if(token===id)statusText(seq.map(o=>label[o[1]]).join(' → '))},dur+65)
+    }
+    step(0)
+  }catch{if(id===token)fail()}
+}
+$('pause').onclick=()=>{stop();statusText('Đã dừng hiệu ứng.')}
+function stopSong(){
+  bg.pause();current=''
+  for(const b of $('tracks').children)b.setAttribute('aria-pressed','false')
+  $('song').textContent='Nhạc đã tắt.'
+}
+bg.onended=stopSong
+$('stop').onclick=()=>{stopSong();$('pause').click()}
+for(const [k,n] of Object.entries(music)){
+  const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed','false')
+  b.onclick=()=>{
+    const prev=current;stopSong();if(k===prev)return
+    current=k;bg.src='nhac/'+k+'.wav';bg.loop=k!=='sau-mua'
+    b.setAttribute('aria-pressed','true');$('song').textContent=n+(bg.loop?' · Lặp':' · Một lần')
+    bg.play().catch(e=>{if(current===k&&e.name!=='AbortError'){stopSong();fail()}})
+  }
+  $('tracks').append(b)
+}
+for(const [k,n] of Object.entries(label)){
+ const b=document.createElement('button');b.textContent=n
+ b.onclick=()=>{stop();mark=b;b.classList.add('playing');sound(k);statusText(n)}
+ $('list').append(b)
+}
+list()
+</script>
+</html>

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.2 · 25/12/2026
+
+Thêm trang nghe, danh-muc.cjs và nghe.js trong tai-nguyen/am-thanh. Nối hai trang xem thử và cập nhật hướng dẫn. Không đổi luật hoặc bản chơi.
+
 ## 0.40.1 · 25/12/2026
 
 Thêm tu-thuat.cjs và sáu bảng PNG, danh mục và chỉ dẫn. Không sửa thông số chiến đấu.

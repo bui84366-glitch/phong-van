@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.1
+# Kiểm tra bàn giao · 0.40.2
+
+## 0.40.2 · 25/12/2026
+
+Node kiểm 128 mã, định dạng 64 WAV, 76 bảng mới và 11 trạng thái. Chromium qua HTTP nội bộ, tắt loa hệ thống, đọc 53 bảng hình dùng trong 128 thuật và thông tin 64 WAV. Sự kiện phát đúng cho phi tiêu trúng, hụt và Ngàn Chim bị ngắt. Đạt khi thử tìm sai, khóa Hụt, giảm chuyển động, tắt âm, đổi trang và chiều rộng 360 px. Chưa thử Safari và máy thật.
 
 ## 0.40.1 · 25/12/2026
 
