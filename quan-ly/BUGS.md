@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.10
+# Lỗi và trở ngại · 0.37.11
+
+## 0.37.11 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Sửa phi tiêu thứ hai và thời gian va chạm. Chưa đối chiếu trong trận thật.
 
 ## 0.37.10 · 25/12/2026
 

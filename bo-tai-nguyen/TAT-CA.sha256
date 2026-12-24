@@ -124,15 +124,7 @@ b2f98be9cda865d0c503c569071995a2400e8c58661c7e2ce28ee195c393cf51  ./atlas/src/ex
 c36fa9e632e58e7b42cd486aed30efdf9667cf120e85bf070a952c242bd4cc93  ./atlas/src/pack.cjs
 fa7719a717975cf5d7b0a5bd60087ffc6e161c804758255b706d73ef0731975c  ./atlas/src/regions.json
 7dfe0080d07ca693526720e043d0fa3b978edf3d070dce87280d0e0452037b98  ./data.js
-a39080494f22d1573adb03b7de6bcba142251d557d8679faf933d41cba54d8f2  ./doi-chieu/anh-dung-lai/bieu-tuong.png
-470910c5d254adaeb3d5f25edfffe99ffa0da6bd16c1fedb807b22e9d332838b  ./doi-chieu/anh-dung-lai/lang.png
-dc879075d9f03eb637af9279d4b640f6aa9b99e31d3c86f4c508e58956f0995f  ./doi-chieu/anh-dung-lai/nhan-vat.png
-989df9bb99b408eed947d8b7b33c5afe724e948c20d94deb26413f11df1d9954  ./doi-chieu/anh-dung-lai/rung-dem.png
-1ab9d1ab4bd7ad471d8a54fc398572cacc850499da3038b487b823af4f0102c6  ./doi-chieu/ban-thu/hero.png
-51ae47312550392a9ddad27c25af2cbcdc3b69e5d97fa0a14d7714e95376083d  ./doi-chieu/ban-thu/land.png
-8998f3b4569dbd4bba38f256db86be523d74f58858541e740a38950ea23b4d5c  ./doi-chieu/ban-thu/moon.png
-f58a11c73c807e7ce965715a0c14176fd539f9d7ab4c696c20b06aae5e4f799f  ./doi-chieu/ban-thu/village.png
-9441e855d326a1e773fbe7778b3eb3ed57706704e38691777796e0f9ea03dfb5  ./hieu-ung/README.md
+b5f14bcd44610df16f34fd8da97b547ee68a532e7c4eb83b68c9cb44c0d37383  ./hieu-ung/README.md
 7448a6a88261d472533be0bb9815835c3346a28313c76920a175e9c0689947d6  ./hieu-ung/frames/bolt/00.png
 5d1ddc8e6c85e8cef73a468b3f9c1b3305bbf50a6c46e02bfb8b8cf7718c7595  ./hieu-ung/frames/bolt/01.png
 4d84a1a26df67ae37a5e3fbd912397868a7f37a5e1330de2959f40c014321652  ./hieu-ung/frames/bolt/02.png
@@ -486,5 +478,5 @@ a16971ea138f06b30ba422823fa4735bb36a4ce8b6b1edfd20c92e02a762bc95  ./hinh/sprites
 d95589aed6874f5251d11766f626ad5eb880f7f6ca626c94fdd43d3361e76309  ./hinh/sprites/vendor.png
 4625ad2399e00733d3f7765cf80046be9352aec838520ae040bdd6cf8046e924  ./hinh/sprites/wisp.png
 7934bfa007eafb3b904a1b84d657dd97a38bc0e652f5b178c4d2ee4cf506bb31  ./hinh/xem.html
-17fdf29bb72b106961eee7e369304c0969c12401834ae84f3dd9fea590140fc7  ./index.html
+9730b6106468f89b4ce7e3228155b1077caaea5422f3081fd08265f579b2a7ed  ./index.html
 1606786cc0657d631f4ac0f2a21c8ac005077c7619a32dfecf0e3e009daf614b  ./kiem-ke.csv

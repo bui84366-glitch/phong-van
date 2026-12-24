@@ -44,19 +44,42 @@ function effect(k,i,x,y,size){
  let a=sheet(k),m=FX.clips[k];if(!a.naturalWidth)return
  ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(a,i%4*128,Math.floor(i/4)*128,128,128,x-m.anchor[0]*size/128,y-m.anchor[1]*size/128,size,size);ctx.restore()
 }
+// Mỗi vật phóng có thời điểm rời tay riêng. Tốc độ bay trong sân chỉ để thử hình.
+const flightMs=650, gapMs=130, leadMs=275, restMs=705
+const travels=k=>['star','fire','wind','water','kunai'].includes(k)
+const previewMs=k=>travels(k)?flightMs:FX.clips[k].durationMs*(k==='charge'?2:1)
+function frameAt(k,age){
+ const {durationMs,loop}=FX.clips[k]
+ const t=Math.max(0,age)
+ return Math.min(FX.frames-1,Math.floor(FX.frames*(loop?t%durationMs:t)/durationMs))
+}
+function projectile(age,y,size,contact,manualFrame){
+ if(age<0)return
+ if(age<flightMs||manual){
+  const i=manual?manualFrame:frameAt(key,age)
+  effect(key,i,555+(907-555)*age/flightMs,y,size)
+ }else{
+  const sinceHit=age-flightMs
+  if(sinceHit<FX.clips[contact].durationMs)effect(contact,frameAt(contact,sinceHit),907,y,170)
+ }
+}
 function draw(now){
- let m=FX.clips[key],paper=key.startsWith('paper'),travel=['star','fire','wind','water','kunai'].includes(key)
- let dur=m.durationMs,show=travel?650:key==='charge'?1440:dur,span=show+980
+ const paper=key.startsWith('paper'),travel=travels(key)
+ const contact=key==='fire'?'burst':'hit'
+ const show=previewMs(key),end=show+(key==='star'?gapMs:0)
+ const span=leadMs+end+(travel?FX.clips[contact].durationMs:0)+restMs
  if(running)elapsed+=Math.min(60,now-last)*Number($('rate').value)
  last=now
- if(elapsed>=span){elapsed=0;played=false}
- let ms=elapsed-275,u=Math.max(0,Math.min(1,ms/show)),i=manual?Number($('pos').value):Math.max(0,Math.min(11,Math.floor(12*(m.loop&&u<1?Math.max(0,ms)%dur/dur:u))))
+ if(elapsed>=span){elapsed%=span;played=false}
+ const ms=elapsed-leadMs,u=Math.max(0,Math.min(1,ms/show))
+ const age=key==='star'&&ms>=flightMs?ms-gapMs:ms
+ const i=manual?Number($('pos').value):age>=show?FX.frames-1:frameAt(key,age)
  if(!manual)$('pos').value=i
  $('counter').value=String(i+1).padStart(2,'0')+' / 12'
  if(ms>=0&&running&&!played){played=true;sound()}
  let bg=$('scene').value;ctx.fillStyle=bg==='light'?'#ffeecf':'#152235';ctx.fillRect(0,0,1366,768)
  if(!['dark','light'].includes(bg)){let img=asset('hinh/scenes/'+bg+'.png');if(img.naturalWidth)ctx.drawImage(img,0,0,1366,768)}
- let active=manual||ms>=0&&ms<=show
+ const active=manual||ms>=0&&ms<end
  ctx.save();if(mirror&&!paper){ctx.translate(1366,0);ctx.scale(-1,1)}
  if(paper){ctx.fillStyle='#10173099';ctx.fillRect(0,0,1366,768);effect(key,i,683,372,485)}
  else{
@@ -65,20 +88,20 @@ function draw(now){
  if(['clone','shadow'].includes(key)&&u>.3)actor('seal',822,174,Math.min(.74,2*(u-.3)))
  if(key==='substitute'&&u>.44)heroX=935
  actor(key==='transform'&&u>.5?'cat':active?(travel||key==='dash'||key==='slash'?'strike':'seal'):'idle',heroX,key==='transform'&&u>.5?98:174)
- if(active){
- if(travel){effect(key,i,555+u*341,497,key==='water'?186:144)
- if(key==='star'&&ms>=130)effect(key,(i+7)%12,555+(u-.2)*341,474,115)}
- else if(target)effect(key,i,907,key==='bolt'?549:500,key==='bolt'?386:217)
+ if(travel){
+  projectile(ms,497,key==='water'?186:144,contact,i)
+  if(key==='star')projectile(ms-gapMs,474,115,contact,frameAt(key,ms-gapMs))
+ }else if(active){
+ if(target)effect(key,i,907,key==='bolt'?549:500,key==='bolt'?386:217)
  else if(key==='slash')effect(key,i,697,500,185)
  else if(key==='dash')effect(key,i,heroX-21,503,212)
  else effect(key,i,683,570,202)
  }
- if(travel&&!manual&&ms>show&&ms<show+260)effect(key==='fire'?'burst':'hit',Math.floor((ms-show)*12/260),907,503,170)
  }
  ctx.restore();requestAnimationFrame(draw)
 }
 $('play').onclick=()=>{running=!running;if(running&&manual){elapsed=0;manual=false;played=false}if(!running)voice.pause();$('play').textContent=running?'Tạm dừng':'Phát'}
-$('pos').oninput=()=>{manual=true;running=false;voice.pause();let k=Number($('pos').value)/11;elapsed=275+k*(['star','fire','wind','water','kunai'].includes(key)?650:key==='charge'?1440:FX.clips[key].durationMs);$('play').textContent='Phát'}
+$('pos').oninput=()=>{manual=true;running=false;voice.pause();let k=Number($('pos').value)/11;elapsed=leadMs+k*previewMs(key);$('play').textContent='Phát'}
 $('flip').onclick=()=>{mirror=!mirror;$('flip').setAttribute('aria-pressed',mirror)}
 $('audio').onclick=()=>{audible=!audible;$('audio').setAttribute('aria-pressed',audible);$('audio').textContent=audible?'Tắt âm':'Bật âm';if(!audible)voice.pause();else{sound();played=true}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause()})

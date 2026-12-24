@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.11 · 25/12/2026
+
+Bổ sung Sửa phi tiêu thứ hai và thời gian va chạm trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.10 · 25/12/2026
 
 Bổ sung Trận ấn, trói, khóa, gọi thú, vũng độc và khiên trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.

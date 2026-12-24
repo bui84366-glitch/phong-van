@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.10
+# Việc tiếp theo · 0.37.11
+
+## 0.37.11 · 25/12/2026
+
+Nối bảng mới và cũ để kiểm toàn bộ, xác nhận 128 mã thuật.
 
 ## 0.37.10 · 25/12/2026
 

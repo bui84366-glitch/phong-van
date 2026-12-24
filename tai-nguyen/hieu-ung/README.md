@@ -75,3 +75,7 @@ Ba lớp ảo giác gồm gợn lệch pha, bóng đôi và dấu mê. Tách h�
 ### Trận ấn, trói, khóa, gọi thú, vũng độc và khiên · 0.37.10
 
 Phần này hoàn thành 36 hình nền tảng theo đề xuất. Phong ấn có ba cách đọc. Trận nằm dưới chân, dây siết vào người, khóa khép ở tâm. Dấu gọi thú dùng sau khi học được thuật, không đặt vào học viện. Giữ rõ viền độc bán kính 78 và hướng đỡ của khiên.
+
+### Sửa phi tiêu thứ hai và thời gian va chạm · 0.37.11
+
+Trong [sân cũ](../../bo-tai-nguyen/index.html), hai phi tiêu lệch nhau 130 ms. Mỗi viên bay đủ 650 ms. Viên đầu chạm ở 650 ms, viên sau ở 780 ms tính từ lúc phóng viên đầu. Dấu trúng tồn tại 200 ms cho từng viên. Vụ nổ sau cầu lửa dùng đúng 480 ms. Không thay WAV hoặc luật sát thương.

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.10
+# Kiểm tra bàn giao · 0.37.11
+
+## 0.37.11 · 25/12/2026
+
+Linux, Node. Đối chiếu 64 bảng với 768 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Bản xem cũ đã thử tách biệt khi tắt âm trên 6.005 mốc, 264 khung khi kéo tay và tám chu kỳ. Xác minh 482 tệp của gói cũ, bỏ tám đường dẫn không còn tồn tại khỏi danh mục phụ. Chưa thử với tài khoản online.
 
 ## 0.37.10 · 25/12/2026
 

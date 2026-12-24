@@ -1,4 +1,8 @@
-# Tiến độ 0.37.10 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.37.11 · Giai đoạn 01 · 25/12/2026
+
+## 0.37.11 · 25/12/2026
+
+Đã có 64 bảng trong thư viện mới. Thử tách biệt với game. Lưu theo từng phần trên main, kiểm tra lại mã GitHub sau khi đẩy.
 
 ## 0.37.10 · 25/12/2026
 
