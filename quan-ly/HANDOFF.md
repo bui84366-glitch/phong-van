@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.2
+# Tiếp quản Phong Vân · 0.40.3
+
+## 0.40.3 · 25/12/2026
+
+Đọc [hành trình](../game/HANH-TRINH.md) cùng QUYET-DINH.md và luat/. Phòng nghe f112741 đã kiểm lại trên main và trong ZIP. Giữ phần dựng cảnh ở mức thiết kế.
 
 ## 0.40.2 · 25/12/2026
 

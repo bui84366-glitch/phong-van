@@ -10,8 +10,8 @@
 | 2 | Cách chuyển thể: phim có gì, NRO làm gì, game làm gì | [Đánh nhau và di chuyển](he-thong/DANH-NHAU.md) đã ghi. Các hệ thống khác nằm trong ghi chú của từng tệp luật, chưa thành bài riêng. |
 | 3 | Mười bốn hệ thống ở bảng dưới | Tám tệp luật xong. Còn năm: trận đấu, đồ và tiền, chế độ chơi, bản đồ, nhiệm vụ. |
 | 4 | Hỏi chủ dự án những chỗ chưa rõ | **Xong**: [106 câu](../input/CHAT-2026-12-24-LAM-GAME.md), gom lại ở [bảng quyết định](QUYET-DINH.md). |
-| 5 | Sửa các tài liệu cũ cho khớp | **Xong** ngày 25/12. Bảng quái, trùm, thuật nay lấy thẳng từ mã. |
-| 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | [Đã ghép 128 mã thuật với hình cơ sở](../tai-nguyen/hieu-ung/README.md). [Danh sách nhân vật và cảnh](CAN-HINH.md) còn thiếu. [60 hiệu ứng và 4 đoạn nhạc](../tai-nguyen/am-thanh/README.md), có bảng ghép 128 thuật, chưa nối trận. |
+| 5 | Sửa các tài liệu cũ cho khớp | Bảng quái, trùm, thuật lấy từ luật. Đã sửa hướng dẫn đi thi, cứu người và đánh trùm trong [38 chặng](HANH-TRINH.md). Còn thử đường ít người và nhánh cứu thầy. |
+| 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | [Đã ghép 128 mã thuật với hình cơ sở](../tai-nguyen/hieu-ung/README.md). [Danh sách nhân vật và cảnh](CAN-HINH.md) còn thiếu. [60 hiệu ứng và 4 đoạn nhạc](../tai-nguyen/am-thanh/README.md), có [phòng nghe 128 thuật](../tai-nguyen/am-thanh/index.html), chưa nối trận. |
 | 7 | Tạo nốt hình bằng ChatGPT của chủ dự án | Chờ bước 6. Làm cùng đoạn chat vẽ hình. |
 | 8 | **Sân thử** để nhìn thấy quái, trùm, nhân vật đi lại và đánh nhau. Sau đó dựng màn Học viện | Chưa có màn hình nào. |
 | 9 | Thử trên máy tính và điện thoại nằm ngang | Chưa |

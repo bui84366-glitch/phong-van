@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.2
+# Kiểm tra bàn giao · 0.40.3
+
+## 0.40.3 · 25/12/2026
+
+Trên máy, đối chiếu 38 mã và dải tập với arcs.json, tổng 720 tập. Đường ngắn nhất khớp thứ tự 21 chặng sau HV trong suc-manh.js. Node chạy 168 bài, 136 đạt, 0 lỗi, 32 bỏ qua do chưa có tran.js. Chưa chạy thực tế nhiệm vụ, cảnh cứu hoặc giao tranh mạng.
 
 ## 0.40.2 · 25/12/2026
 

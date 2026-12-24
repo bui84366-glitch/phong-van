@@ -1,4 +1,8 @@
-# Tiến độ 0.40.2 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.3 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.3 · 25/12/2026
+
+Giai đoạn 01. Rà 38 phần, 21 chặng chính và 17 phần khác. 22 mốc sức mạnh vì học viện có dòng riêng. Dự tính 189 giờ, chưa đo thời gian chơi.
 
 ## 0.40.2 · 25/12/2026
 

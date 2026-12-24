@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.40.2
+# Lỗi và trở ngại · 0.40.3
+
+## 0.40.3 · 25/12/2026
+
+Mô tả cũ buộc nộp cuộn kể cả khi đi cứu, nhầm thứ tự hạ Sáu thân và hứa bản đơn riêng cho P27. Đã sửa tài liệu theo quyết định về bản đồ chung. Còn rủi ro chờ trùm và thiếu người đánh đuôi. Có 11 chuỗi cứu trong luật, chưa đủ để khẳng định cứu được tất cả.
 
 ## 0.40.2 · 25/12/2026
 

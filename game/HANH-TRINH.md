@@ -2,11 +2,15 @@
 
 **Viết lại 24/12/2026, soát lại 25/12/2026** cho khớp [điều chủ dự án đã chọn](QUYET-DINH.md) và luật trong `luat/`. Hướng đi đã duyệt. Tên, số lượng, mẹo của từng trùm vẫn là đề xuất, chưa chơi thử.
 
+**Cách đếm** · 21 chặng chính, 6 nhiệm vụ phụ, 2 cuộc săn chung, 6 truyện trong sách và 3 phần sau chiến tranh. [Luật sức mạnh](luat/suc-manh.js) tách học viện HV khỏi P01 nên có 22 dòng, tổng cộng 189 giờ **dự tính**. Không cộng thêm 7 giờ học viện lần nữa. Dải tập dùng để tra cứu, không yêu cầu người chơi làm 720 nhiệm vụ.
+
 ## Câu chuyện trong năm dòng
 
 Bạn là một học viên bình thường của làng mình chọn. Lãnh Phong là người giỏi nhất khóa: ở Làng Lá thì cùng lớp từ nhỏ, làng khác thì gặp cậu ở kỳ thi Trung nhẫn. Hai bạn vừa ganh đua vừa quý nhau. Lãnh Phong bỏ làng đi tìm sức mạnh và bạn không giữ được. Bạn lớn lên qua từng người thầy, từng trận thua và từng người ngã xuống. Cuối cùng bạn gặp lại cậu ở đúng thác nước năm xưa, đấu trận cuối rồi chìa tay làm hòa.
 
 Lãnh Phong là người trong truyện, **không chiếm chỗ** của người chơi thật trong tổ. Làng, gia tộc và danh hiệu mang tên như phim, từng người mang tên riêng của Phong Vân.
+
+Các cảnh chia tay dưới đây kể theo đường chung. Theo [quyết định về cứu người](QUYET-DINH.md), người được cứu lui về ở ẩn. Chỉ hiện kết quả riêng khi đã xác nhận đủ bước. Không báo một người đã mất cho người vừa cứu họ. [Luật cứu người](luat/hang.js) mới liệt kê 11 chuỗi. Khi còn hạn, không chốt thất bại sớm theo lời kể.
 
 ## Mỗi chặng chính chơi thế nào
 
@@ -72,7 +76,7 @@ Ba màn, trả bài riêng, lưu riêng. Năm làng có ba màn khác nhau, ph�
 
 - **Phim:** trượt phân thân, bị xúi lấy cuộn thuật cấm rồi được thầy bảo vệ [tập 1](https://naruto-official.com/en/anime/naruto1/list/01_225).
 - **Quái:** mộc nhân, lợn rừng, cáo rừng.
-- **Trùm:** **Thầy Hắc Vân**, kẻ xúi học trò lấy trộm cuộn thuật. Hắn ném phi tiêu to, có vạch báo. Dùng thế thân đúng lúc để tránh rồi phản đòn.
+- **Trùm:** **Thầy Hắc Vân**, kẻ xúi học trò lấy trộm cuộn thuật. Hỏi chuyện ngày nhập học để nhận ra kẻ giả thầy. Hắn ném phi tiêu to, có vạch báo. Dùng thế thân đúng lúc để tránh rồi phản đòn.
 - **Mở ra:** băng trán, khi đã được công nhận đỗ. Đêm cuộn thuật xảy ra sau đó.
 
 **P01B · Bài thử của thầy.**
@@ -88,7 +92,7 @@ Ba màn, trả bài riêng, lưu riêng. Năm làng có ba màn khác nhau, ph�
 - **Phim:** nhận hộ tống người xây cầu [tập 6](https://naruto-official.com/en/anime/naruto1/list/01_230). Sát thủ chặn đường [tập 7](https://naruto-official.com/en/anime/naruto1/list/01_231). Tập giữ chakra bằng cách leo cây [tập 10](https://naruto-official.com/en/anime/naruto1/list/01_234). Cậu bé dùng gương băng [tập 13](https://naruto-official.com/en/anime/naruto1/list/01_237). Kẻ địch cũng biết khóc [tập 19](https://naruto-official.com/en/anime/naruto1/list/01_243).
 - **Bạn làm:** đưa ông thợ cầu qua sông, tập chạy lên thân cây, rồi giữ cầu cho thợ làm.
 - **Quái:** cướp đường, lính thuê, tên cầm đầu lính thuê.
-- **Trùm:** **Kiếm khách sương mù** ẩn trong sương, tiếng nước báo hướng chém. Lần đầu chỉ cần cứu thầy khỏi quả cầu nước. Lần sau gặp thêm **cậu bé gương băng**, thân thật là tấm gương có hơi thở mờ.
+- **Trùm:** **Kiếm khách sương mù** ẩn trong sương, tiếng bước chân và gợn nước báo hướng chém. Lần đầu chỉ cần cứu thầy khỏi quả cầu nước. Lần sau gặp thêm **cậu bé gương băng**, tấm gương có bóng người và hơi thở mờ chỉ ra thân thật.
 - **Xong khi:** ông thợ an toàn và cầu nối xong. Cuối màn, người chơi chôn hai kẻ địch cạnh nhau.
 - **Làng khác gặp ai:** Làng Sương Mù gặp cùng kiếm khách này. Làng Cát gặp Trùm cướp ảo ảnh, Làng Mây gặp Kẻ trộm cuộn phong ấn, Làng Đá gặp Học trò đất sét bỏ làng.
 - **Mở ra:** chạy trên cây. Kỳ thi Trung nhẫn, vòng viết [tập 24](https://naruto-official.com/en/anime/naruto1/list/01_248), câu hỏi cuối [tập 25](https://naruto-official.com/en/anime/naruto1/list/01_249).
@@ -100,18 +104,18 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 ### P02 · Rừng tử thần · Naruto 27–52
 
 - **Phim:** Mỗi tổ giữ một loại cuộn và phải giành loại còn lại [tập 27](https://naruto-official.com/en/anime/naruto1/list/01_251). Có kẻ giả dạng bạn mình [tập 28](https://naruto-official.com/en/anime/naruto1/list/01_252). Một kẻ quá mạnh đột nhập [tập 30](https://naruto-official.com/en/anime/naruto1/list/01_254). Mở trộm cuộn là phạm luật [tập 35](https://naruto-official.com/en/anime/naruto1/list/01_259).
-- **Bạn làm:** Vào rừng năm chặng, tìm cuộn còn thiếu, giữ cuộn của mình rồi tới tháp giữa rừng. Có lúc một đồng đội giả xuất hiện, phải hỏi ám hiệu đã đặt ở cửa rừng.
+- **Bạn làm:** Người đang thi đi qua năm chặng rừng, giữ cuộn của tổ và tìm cuộn còn thiếu. Người chưa thi hoặc đã trượt vào cùng khu rừng để tìm thí sinh lạc. Có lúc một đồng đội giả xuất hiện, phải hỏi ám hiệu đã đặt ở cửa rừng.
 - **Quái:** Rết và hổ rừng, hổ đầu đàn, ba tổ làng khác.
-- **Trùm:** **Xà Nhân.** Ba lần quật đuôi có báo trước. Không thể hạ ở chặng này. Mục tiêu là sống sót và kéo bạn bị thương ra khỏi vùng độc.
-- **Xong khi:** Tới tháp với đủ hai cuộn còn nguyên niêm phong.
-- **Mở ra:** Chạy trên nước, học ở thầy. Vòng đấu loại.
+- **Trùm:** **Xà Nhân.** Ba lần quật đuôi có báo trước. Không thể hạ ở chặng này. Cả hai đường đều phải cầm cự 90 giây và kéo bạn ra khỏi vùng độc trước khi bị nuốt.
+- **Xong khi:** Sau khi thoát Xà Nhân, tổ đang thi tới tháp với đủ hai cuộn còn nguyên niêm phong. Người đi cứu đưa thí sinh lạc về an toàn, không phải nộp cuộn.
+- **Mở ra:** Cả hai đường đều tới P03 và được học chạy trên nước. Chỉ thí sinh qua vòng rừng vào đấu loại. Cứu người không thay kết quả thi.
 
 ### P03 · Ngày làng bốc cháy · Naruto 53–80
 
 - **Phim:** Người bị coi là kém cỏi thắng thiên tài [tập 62](https://naruto-official.com/en/anime/naruto1/list/01_286). Làng bị đánh giữa trận chung kết [tập 68](https://naruto-official.com/en/anime/naruto1/list/01_292). Tổ đuổi theo người mang quái thú [tập 69](https://naruto-official.com/en/anime/naruto1/list/01_293). Thủ lĩnh làng hy sinh [tập 80](https://naruto-official.com/en/anime/naruto1/list/01_304).
-- **Bạn làm:** Đấu một trận có khán giả. Còi báo động vang lên thì bỏ trận, mở lối thoát dưới khán đài, đưa dân ra, rồi đuổi vào rừng.
+- **Bạn làm:** Người lọt vào vòng đấu lên sân. Những người khác giữ lối thoát dưới khán đài. Khi có báo động, trận đấu dừng. Hai đường nhập lại để đưa dân ra rồi đuổi vào rừng.
 - **Quái:** Ninja xâm nhập, rắn triệu hồi, người chỉ huy toán đánh cửa bắc.
-- **Trùm:** **Cậu bé cát và quái thú trong người.** Dạng một có lớp cát che, đòn nhanh từ phía sau mới lọt. Dạng hai to bằng ngọn đồi, phải leo lên đánh thức cậu bé đang ngủ trên trán.
+- **Trùm:** **Cậu bé cát và quái thú trong người.** Dạng một có lớp cát che. Đánh nhanh ba đòn liên tiếp hoặc làm ướt cát trước khi ra thuật. Dạng hai to bằng ngọn đồi, phải leo lên đánh thức cậu bé đang ngủ trên trán.
 - **Xong khi:** Dân ra hết và cậu bé tỉnh lại. Thắng trận mà dân còn kẹt thì chưa xong. Kết bằng lễ tiễn thủ lĩnh làng.
 - **Mở ra:** Kết quả thi lưu riêng để xét hạng. Cậu bé cát thành bạn ở P05 và P10.
 
@@ -120,7 +124,7 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 - **Phim:** Học một thuật khó qua nhiều bước [tập 87](https://naruto-official.com/en/anime/naruto1/list/01_311), tập trung vào một điểm [tập 88](https://naruto-official.com/en/anime/naruto1/list/01_312). Tìm người đứng đầu mới [tập 90](https://naruto-official.com/en/anime/naruto1/list/01_314). Nhận lời thách học thuật [tập 91](https://naruto-official.com/en/anime/naruto1/list/01_315). Ba cao thủ đấu nhau bằng thú triệu hồi [tập 96](https://naruto-official.com/en/anime/naruto1/list/01_320).
 - **Bạn làm:** Đi qua ba thị trấn tìm nữ y sư. Tập **Cầu Xoáy** ba bước: làm nổ bóng nước, làm nổ bóng cao su, rồi giữ lực trong một quả bóng mà không làm vỡ.
 - **Quái:** Cướp đường, tay chân sòng bạc, chủ sòng bạc.
-- **Trùm:** **Y sư phản làng.** Hắn tự lành khi được yên. Đánh liên tục không cho nghỉ, rồi kết bằng Cầu Xoáy lúc hắn vừa chữa xong.
+- **Trùm:** **Y sư phản làng.** Hắn tự lành nếu đứng yên ba giây. Bám sát và dùng Cầu Xoáy vừa tập để ngắt hồi máu.
 - **Xong khi:** Y sư đồng ý về làng và cứu người bị thương.
 - **Mở ra:** Cầu Xoáy, thuật không thuộc hệ nào. Nhà thương của làng.
 
@@ -140,7 +144,7 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 - **Phim:** Thủ lĩnh làng bạn bị bắt [SP 7](https://naruto-official.com/en/anime/naruto2/list/01_451). Người đuổi theo trúng độc lạ [SP 10](https://naruto-official.com/en/anime/naruto2/list/01_454). Kết giới năm lá bùa phải gỡ cùng lúc [SP 18](https://naruto-official.com/en/anime/naruto2/list/01_462). Trận với người múa rối [SP 21](https://naruto-official.com/en/anime/naruto2/list/01_465), [SP 26](https://naruto-official.com/en/anime/naruto2/list/01_470). Một người đổi mạng để cứu [SP 31](https://naruto-official.com/en/anime/naruto2/list/01_475).
 - **Bạn làm:** Cậu bé cát năm xưa, nay là thủ lĩnh, bị bắt. Vượt sa mạc, tìm ba vị thuốc giải độc, gỡ kết giới cùng tổ rồi vào hang. Người nhận lệnh giữ làng thì chặn toán đánh úp ở cổng.
 - **Quái:** Bọ cạp cát, rối gỗ, bản sao canh cửa hang.
-- **Trùm:** **Người múa rối.** Ba lớp: vỏ rối cồng kềnh có đuôi độc, người thật điều khiển cát sắt, rồi cả đàn rối. Lớp nào cũng phải cắt dây trước khi đánh. Trúng độc thì có ít thời gian để dùng thuốc giải.
+- **Trùm:** **Người múa rối.** Ba lớp: rối bọ cạp có đuôi độc, rối sắt, cuối cùng mới lộ người thật điều khiển đàn rối. Lớp nào cũng phải cắt dây trước khi đánh. Trúng độc thì có ít thời gian để dùng thuốc giải.
 - **Xong khi:** Đưa được thủ lĩnh về làng. Người giữ làng xong khi cổng còn đứng. Một trong hai việc đều mở P11.
 - **Mở ra:** Thuốc giải độc, học ở y sư. Đường sang làng Cát.
 
@@ -149,7 +153,7 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 - **Phim:** Tổ có người thay ca [SP 34](https://naruto-official.com/en/anime/naruto2/list/01_478). Cuộc hẹn trên cầu với tay trong [SP 39](https://naruto-official.com/en/anime/naruto2/list/01_483). Sức mạnh bên trong mất kiểm soát [SP 42](https://naruto-official.com/en/anime/naruto2/list/01_486). Người mới khai nhiệm vụ thật [SP 48](https://naruto-official.com/en/anime/naruto2/list/01_492). Gặp lại bạn cũ [SP 51](https://naruto-official.com/en/anime/naruto2/list/01_495), [SP 52](https://naruto-official.com/en/anime/naruto2/list/01_496).
 - **Bạn làm:** Tới cầu gặp tay trong, theo dấu vào căn cứ dưới đất. Bạn học mới hay vẽ tranh giữ một bức bỏ dở, ghép lại để biết cậu theo phe nào.
 - **Quái:** Rắn trắng, bẫy hành lang, lính gác căn cứ.
-- **Trùm:** **Xà Nhân trở lại.** Lần này đủ sức đánh. Hắn lột da để thoát đòn mạnh, nên phải để dành thuật cho lúc vừa lột xong.
+- **Trùm:** **Xà Nhân trở lại.** Lần này đủ sức đánh. Phải hạ hắn ba lần. Đốt lớp da cũ để chặn hồi phục, để dành thuật cho lúc hắn vừa lột xong.
 - **Xong khi:** Gặp Lãnh Phong. Cậu mạnh hơn hẳn, chỉ một đòn là cả tổ ngã. Đưa mọi người về.
 - **Mở ra:** Họa sĩ thành bạn đồng hành trong truyện. Lý do để luyện tiếp ở P12.
 
@@ -167,7 +171,7 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 - **Phim:** Đối thủ nối thân mình với người bị nguyền [SP 78](https://naruto-official.com/en/anime/naruto2/list/01_522). Người thầy mất [SP 80](https://naruto-official.com/en/anime/naruto2/list/01_524). Học trò lo tang rồi bày kế [SP 82](https://naruto-official.com/en/anime/naruto2/list/01_526). Kẻ có nhiều trái tim [SP 84](https://naruto-official.com/en/anime/naruto2/list/01_528). Nhốt kẻ bất tử [SP 87](https://naruto-official.com/en/anime/naruto2/list/01_531). Thuật mới [SP 88](https://naruto-official.com/en/anime/naruto2/list/01_532).
 - **Bạn làm:** Thầy của một tổ bạn mất. Dự lễ tang, đọc ghi chép thầy để lại, chọn chỗ đặt bẫy rồi tách hai kẻ địch ra hai nơi.
 - **Quái:** Kẻ săn tiền thưởng, bóng mặt nạ bốn hệ.
-- **Trùm:** **Kẻ nguyền rủa:** bị hắn lấy máu thì đánh hắn cũng đau mình, phải kéo ra khỏi vòng vẽ rồi dụ xuống hố. **Kẻ nhiều tim:** hạ từng mặt nạ bằng hệ khắc, sau đó mới hạ được hắn.
+- **Trùm:** **Kẻ bất tử dùng lời nguyền.** bị hắn lấy máu thì đánh hắn cũng đau mình, phải kéo ra khỏi vòng vẽ rồi dụ xuống hố. **Kẻ nhiều tim:** hạ từng mặt nạ bằng hệ khắc, sau đó mới hạ được hắn.
 - **Xong khi:** Một kẻ bị nhốt, một kẻ bị hạ. Báo tin cho gia đình người thầy.
 - **Mở ra:** Ghép hệ với Cầu Xoáy. Thuật có giá, dùng nhiều sẽ đau tay. Đường học hệ thứ hai, khó bằng cả năm cửa Sharingan cộng lại.
 
@@ -185,7 +189,7 @@ Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như 
 - **Phim:** Giải mật tin [SP 154](https://naruto-official.com/en/anime/naruto2/list/01_598). Luyện đứng yên với thiên nhiên [SP 155](https://naruto-official.com/en/anime/naruto2/list/01_599). Làng bị đánh [SP 157](https://naruto-official.com/en/anime/naruto2/list/01_601) rồi thành bình địa [SP 163](https://naruto-official.com/en/anime/naruto2/list/01_607). Nói chuyện với kẻ chủ mưu [SP 172](https://naruto-official.com/en/anime/naruto2/list/01_616). Hắn trả lại mạng sống cho dân [SP 175](https://naruto-official.com/en/anime/naruto2/list/01_619).
 - **Bạn làm:** Giải mật tin, lên núi tập đứng yên để hút khí trời. Tin dữ tới, quay về. Cứu dân ở ba khu rồi vào giữa làng.
 - **Quái:** Rết khổng lồ, chó nhiều đầu, tê giác triệu hồi.
-- **Trùm:** **Sáu thân.** Thân hút thuật chỉ đánh bằng tay. Thân gọi thú phải hạ trước. Thân máy có điểm hở sau lưng. Thân hồi sinh đứng xa, còn nó thì thân khác sống lại. Thân đọc hồn phải ngắt đòn. Thân đẩy có quãng nghỉ ngắn giữa hai lần đẩy.
+- **Trùm:** **Sáu thân.** Thân hút thuật chỉ đánh bằng tay. Hạ thân hồi sinh trước, rồi ngăn thân gọi thú. Thân máy có điểm hở sau lưng. Thân hồi sinh đứng xa, còn nó thì thân khác sống lại. Thân đọc hồn phải ngắt đòn. Thân đẩy có quãng nghỉ ngắn giữa hai lần đẩy.
 - **Xong khi:** Hạ đủ sáu thân, đi gặp người điều khiển và nghe hết chuyện của hắn. Trận kết bằng lời nói, không phải đòn cuối.
 - **Mở ra:** Dạng Hiền Nhân, đứng yên để nạp. Làng dựng lại dần theo truyện của mỗi người.
 
@@ -208,8 +212,8 @@ Các trạm trong chiến tranh thuộc thế giới chung. Mỗi tổ xong vi�
 - **Phim:** Mực khổng lồ chặn tàu [SP 243](https://naruto-official.com/en/anime/naruto2/list/01_687). Đối mặt sức mạnh trong mình [SP 245](https://naruto-official.com/en/anime/naruto2/list/01_689). Biết chuyện cha mẹ [SP 247](https://naruto-official.com/en/anime/naruto2/list/01_691). Liên quân chưa tin nhau [SP 261](https://naruto-official.com/en/anime/naruto2/list/01_705). Chiến tranh nổ ra [SP 262](https://naruto-official.com/en/anime/naruto2/list/01_706). Đấu lại người thầy đã mất [SP 274](https://naruto-official.com/en/anime/naruto2/list/01_718).
 - **Bạn làm:** Ra đảo luyện tâm. Vào hang gặp cái bóng nói những điều mình giấu. Sau đó vào đội mở đường, làm quen lính làng khác và đánh trận đầu.
 - **Quái:** Mực khổng lồ, bản sao trắng, ninja được gọi về từ cõi chết.
-- **Trùm:** **Bóng của mình.** Dùng đúng chỉ số và thuật của người chơi. Thắng bằng cách ngừng đánh rồi nhận nó. **Người thầy ở P13 được gọi về.** Ông vừa đánh vừa chỉ chỗ hở, xin học trò ngăn mình lại.
-- **Xong khi:** Bóng nhập lại làm một. Người thầy được yên nghỉ. Mở được cứ điểm liên quân.
+- **Trùm:** **Bóng của mình.** Dùng đúng chỉ số và thuật của người chơi. Thắng bằng cách ngừng đánh rồi nhận nó. **Cảnh người thầy ở P13.** Theo đường chung, ông được gọi về, vừa đánh vừa chỉ chỗ hở, xin học trò ngăn mình lại. Nếu đã cứu thầy, cần kể lại cùng bài học mà không xác nhận thầy đã chết.
+- **Xong khi:** Bóng nhập lại làm một, kết thúc cảnh người thầy và mở được cứ điểm liên quân.
 - **Mở ra:** Nội Lực, nguồn chakra dự phòng. Bản đồ chiến trường.
 
 ### P22 · Bảy thanh kiếm · Shippuden 276–289
@@ -226,7 +230,7 @@ Các trạm trong chiến tranh thuộc thế giới chung. Mỗi tổ xong vi�
 - **Phim:** Trinh sát tìm ra kẻ giả dạng [SP 296](https://naruto-official.com/en/anime/naruto2/list/01_740). Trai khổng lồ tạo ảo ảnh [SP 300](https://naruto-official.com/en/anime/naruto2/list/01_744). Lớp giáp không gì xuyên nổi [SP 301](https://naruto-official.com/en/anime/naruto2/list/01_745). Kẻ địch bằng hơi nước [SP 302](https://naruto-official.com/en/anime/naruto2/list/01_746).
 - **Bạn làm:** Trong trại có lính giả. So vết thương, ám hiệu và lời kể để tìm ra. Sau đó ra bờ biển giúp thủ lĩnh làng Cát.
 - **Quái:** Bản sao trắng giả dạng lính, ảo ảnh, lính cõi chết.
-- **Trùm:** **Thủ lĩnh sương cũ.** Con trai khổng lồ thổi ảo ảnh. Trùm ảo không để lại dấu chân trên cát. Tìm và phá con trai trước. Dạng hai là bóng hơi nước phồng to thì nổ, phồng nhỏ mới đánh được.
+- **Trùm:** **Thủ lĩnh sương cũ.** Con ngao khổng lồ tạo ảo ảnh. Trùm ảo không để lại dấu chân trên cát. Tìm và phá con ngao trước. Dạng hai là bóng hơi nước phồng to thì nổ, phồng nhỏ mới đánh được.
 - **Xong khi:** Bắt đúng ba kẻ giả và phong ấn trùm. Chỉ lính trong truyện bị giả dạng, người chơi thật thì không.
 - **Mở ra:** Cảm nhận, thấy chỗ địch ẩn trong tầm gần.
 
@@ -244,16 +248,16 @@ Các trạm trong chiến tranh thuộc thế giới chung. Mỗi tổ xong vi�
 - **Phim:** Quái thú mười đuôi xuất hiện [SP 363](https://naruto-official.com/en/anime/naruto2/list/01_807). Nó bắn vào nơi rất xa [SP 364](https://naruto-official.com/en/anime/naruto2/list/01_808). Một người bạn ngã xuống khi che cho người khác [SP 365](https://naruto-official.com/en/anime/naruto2/list/01_809).
 - **Bạn làm:** Cùng nhiều tổ khác giữ chiến tuyến. Chọn một việc: đánh, dựng tường đất, hoặc đưa người bị thương về sau.
 - **Quái:** Mảnh thịt quái thú, con lớn đẻ con nhỏ.
-- **Trùm:** **Quái thú khổng lồ, dạng một.** Thanh máu chung cho cả khu. Trước đòn lớn, đủ người cùng dựng tường ở năm chỗ sáng thì đỡ được. Đi một mình vẫn có bản truyện nhỏ hơn.
+- **Trùm:** **Quái thú khổng lồ, dạng một.** Thanh máu chung cho cả khu. Trước đòn lớn, đủ người cùng dựng tường ở năm chỗ sáng thì đỡ được. Trận này ở bản đồ chung. Phân biệt mục tiêu giữ tuyến của tổ với điều kiện hạ trùm của cả khu.
 - **Xong khi:** Qua ba đợt đánh và cứu đủ người. Người ngã xuống được nhớ tên.
 - **Mở ra:** Chakra chung, đứng gần đồng đội thì hồi nhanh hơn.
 
 ### P28 · Sau lớp mặt nạ · Shippuden 373–393
 
 - **Phim:** Tổ cũ tái hợp [SP 373](https://naruto-official.com/en/anime/naruto2/list/01_817). Hai người bạn cũ đấu nhau [SP 375](https://naruto-official.com/en/anime/naruto2/list/01_819). Kẻ đeo mặt nạ thành vật chứa quái thú [SP 378](https://naruto-official.com/en/anime/naruto2/list/01_822). Hai bạn phối hợp đánh [SP 384](https://naruto-official.com/en/anime/naruto2/list/01_828). Người ta gọi tên thật của hắn [SP 385](https://naruto-official.com/en/anime/naruto2/list/01_829).
-- **Bạn làm:** Lãnh Phong trở lại, đứng cùng phía. Đuổi theo kẻ đeo mặt nạ qua nơi trống rỗng của hắn, nhặt ba ký ức để biết hắn là ai.
+- **Bạn làm:** Lãnh Phong trở lại, đứng cùng phía. Đuổi theo kẻ đeo mặt nạ qua nơi trống rỗng của hắn, nhặt cả ba ký ức ngay tại P28 để biết hắn là ai. Không yêu cầu đã đọc sách P26.
 - **Quái:** Phân thân gai gỗ, mảnh quái thú.
-- **Trùm:** **Kẻ đeo mặt nạ.** Đòn xuyên qua người hắn. Hắn chỉ có thân thật lúc đang ra tay, nên phải đợi rồi phản đòn. Dạng hai phải gọi đòn đôi cùng Lãnh Phong, bấm theo nhịp.
+- **Trùm:** **Kẻ đeo mặt nạ.** Đòn xuyên qua người hắn. Hắn chỉ có thân thật lúc đang ra tay, nên phải đợi rồi phản đòn. Dạng hai phối hợp Đòn Đôi với Lãnh Phong theo dấu nhịp trong cảnh. Không yêu cầu đã mở thuật lâu dài trước khi xong P28.
 - **Xong khi:** Gọi đúng tên thật từ ba ký ức. Hắn dừng tay.
 - **Mở ra:** Đòn đôi với bạn trong truyện. Người chơi cùng tổ cũng dùng được với nhau.
 
@@ -262,7 +266,7 @@ Các trạm trong chiến tranh thuộc thế giới chung. Mỗi tổ xong vi�
 - **Phim:** Người thầy thể thuật mở hết tám cổng [SP 418](https://naruto-official.com/en/anime/naruto2/list/01_862), [SP 420](https://naruto-official.com/en/anime/naruto2/list/01_864). Vị tổ của ninja trao sức mạnh [SP 421](https://naruto-official.com/en/anime/naruto2/list/01_865). Tổ nhớ lại bài học đầu tiên [SP 425](https://naruto-official.com/en/anime/naruto2/list/01_869). Cả thế giới vào mộng [SP 426](https://naruto-official.com/en/anime/naruto2/list/01_870).
 - **Bạn làm:** Giữ chân kẻ mạnh nhất cho thầy thể thuật mở cổng. Khi trăng đỏ lên, dùng lại bài phối hợp đầu tiên của tổ để che cho nhau.
 - **Quái:** Cầu đen bay quanh trùm, rễ cây quấn người.
-- **Trùm:** **Kẻ mạnh nhất.** Chỉ thể thuật và dạng Hiền Nhân làm hắn đau. Cầu đen xóa mọi thuật nó chạm vào. Cuối trận hắn không thua, mục tiêu là sống qua ánh trăng.
+- **Trùm:** **Kẻ mạnh nhất.** Hắn hút nhẫn thuật phóng tới. Dùng thể thuật để đánh trúng. Cầu đen xóa mọi thuật nó chạm vào. Cuối trận hắn không thua, mục tiêu là sống qua ánh trăng.
 - **Xong khi:** Cả tổ ở trong vòng che khi trăng sáng nhất.
 - **Mở ra:** Nhánh mộng ở Thư viện làng. Mở Cổng Cơ Thể thì ai luyện đủ bảy cấp thể thuật đều mở được, không chờ tới chặng này.
 
@@ -294,7 +298,7 @@ Có thể bỏ qua, không giữ chìa khóa của truyện chính. Mở sau ch�
 | P07 | Naruto 161–186 | Kẻ giả dạng vào làng [tập 161](https://naruto-official.com/en/anime/naruto1/list/01_385) | Hỏi ba người gác, tìm hai chi tiết không khớp | Kẻ giả dạng đổi mặt khi khuất sau cột |
 | P08 | Naruto 187–212 | Đoàn buôn bị tập kích [tập 187](https://naruto-official.com/en/anime/naruto1/list/01_411) | Đi trước dọn đường cho xe dược liệu | Ba tên cướp đi cùng nhau, giữ xe quan trọng hơn đuổi |
 | P09 | Naruto 213–220 | Cứu viện [tập 216](https://naruto-official.com/en/anime/naruto1/list/01_440), rời làng tu luyện [tập 220](https://naruto-official.com/en/anime/naruto1/list/01_444) | Giúp làng Cát rồi chào mọi người trước khi đi xa | Thú giáp cát, lật bụng mới đánh được |
-| P20 | Shippuden 222–242 | Tàu kẹt ở bến [SP 223](https://naruto-official.com/en/anime/naruto2/list/01_667) | Lặn gỡ lưới, cho tàu ra khơi trước P21 | Cua khổng lồ, đánh càng trước |
+| P20 | Shippuden 222–242 | Tàu kẹt ở bến [SP 223](https://naruto-official.com/en/anime/naruto2/list/01_667) | Lặn gỡ lưới cho tàu ra khơi. Bỏ qua vẫn đi từ P19 tới P21 | Cua khổng lồ, đánh càng trước |
 | P23 | Shippuden 290–295 | Đánh gần nơi dân trốn [SP 291](https://naruto-official.com/en/anime/naruto2/list/01_735) | Dụ địch ra xa hầm rồi đưa dân đi | Võ sĩ hút sức, không đứng gần lâu |
 
 ## Vĩ thú ngoài bản đồ chung
@@ -304,7 +308,7 @@ Cả khu cùng săn, ra bất ngờ như mọi trùm khác. Người đánh cú 
 | Mã | Dải tập | Phim | Con và mẹo |
 |---|---|---|---|
 | P14 | Shippuden 89–112 | Quái thú ba đuôi trong hồ [SP 99](https://naruto-official.com/en/anime/naruto2/list/01_543) | **Tam Vĩ, rùa ba đuôi.** Lăn tròn thì né lên bậc cao, đánh lúc nó ngửa bụng. Sương gọi nỗi sợ, đứng gần bạn để tan sương |
-| P16 | Shippuden 144–151 | Người mang quái thú sáu đuôi [SP 147](https://naruto-official.com/en/anime/naruto2/list/01_591) | **Lục Vĩ, sên bong bóng.** Bong bóng nhốt người, bạn bên ngoài phải chọc vỡ. Đánh để cứu người bên trong |
+| P16 | Shippuden 144–151 | Người mang quái thú sáu đuôi [SP 147](https://naruto-official.com/en/anime/naruto2/list/01_591) | **Lục Vĩ, sên bong bóng.** Phá bong bóng trước khi chạm đồng đội. Nếu đã bị nhốt thì cần bạn bên ngoài chọc vỡ. Đánh để cứu người bên trong |
 
 ## Thư viện làng
 
@@ -331,12 +335,14 @@ Mở sau P34, chơi thứ tự nào cũng được.
 
 ## Đường ngắn nhất và các trường hợp cần thử
 
+Thử theo từng mục tiêu dưới đây trước khi dựng toàn bộ cảnh. Giữ riêng ba kết quả là hoàn thành việc của tổ, thắng trận để lấy đồ và đỗ kỳ thi. Trùm hạ trên bản đồ chung vẫn theo [luật chia đồ](QUYET-DINH.md).
+
 P01 → P02 → P03 → P04 → P05 → P10 → P11 → P12 → P13 → P15 → P17 → P19 → P21 → P22 → P24 → P25 → P27 → P28 → P30 → P33 → P34.
 
 - **Chưa qua kỳ thi:** đi đường tìm thí sinh lạc, tới được P04.
 - **Trùm chưa ra:** làm bước khác của chặng trước, không đứng chờ không.
 - **P10 chia nhánh:** xong cứu viện hoặc giữ làng đều mở P11. Chơi lại nhánh kia không nhận thưởng truyện lần hai.
-- **P27 vắng người:** sức trùm tính theo số người đánh, ít nhất như bốn người.
+- **P27 vắng người:** sức trùm tính theo số người đánh, ít nhất như bốn người. Đây là cách tính máu và sát thương, không tự thay điều kiện 20 người đánh một đuôi trong 10 giây ở [luật quái](luat/quai.js). Thử với 1, 4, 19 và 20 người. Giữ điều kiện qua truyện là ba đợt và cứu đủ người, không tự thêm yêu cầu hạ cả mười đuôi.
 - **Mất mạng ở P28:** vào lại đúng bước đang làm, thưởng chỉ nhận một lần.
 - **Rời sách ở P31:** về đúng chỗ, đúng hạng, đúng đồ.
 - **Trận phải thua ở P02, P11, P15, P30:** báo rõ mục tiêu là sống sót hoặc rút lui, tránh để người chơi tưởng mình chơi dở.

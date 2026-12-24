@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.2
+# Việc tiếp theo · 0.40.3
+
+## 0.40.3 · 25/12/2026
+
+Thử nhánh thi và cứu ở P02–03, vào P21 khi bỏ P20, kiểm cờ cứu người khi gặp lại thầy. Đo P27 với ít người trước khi xin điều chỉnh bất kỳ ngưỡng nào.
 
 ## 0.40.2 · 25/12/2026
 

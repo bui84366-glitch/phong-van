@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.3 · 25/12/2026
+
+Sửa game/HANH-TRINH.md và game/KE-HOACH.md. Làm rõ mục tiêu thi, trùm, nhánh phụ và cứu thầy. Dùng gợn nước kèm tiếng chân ở cầu. Không đổi mã luật, tính năng hay bản chơi.
+
 ## 0.40.2 · 25/12/2026
 
 Thêm trang nghe, danh-muc.cjs và nghe.js trong tai-nguyen/am-thanh. Nối hai trang xem thử và cập nhật hướng dẫn. Không đổi luật hoặc bản chơi.
