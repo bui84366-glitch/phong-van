@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.23 · 24/12/2026 · Nhận bộ ảnh 05
+
+- Thêm [Phong-Van.zip](../input/README.md) nguyên bản và ảnh xem nhanh vào `input/`. Ghi nguồn, ngày, phiên bản, quyền dùng và SHA-256.
+- Ghi chỉ đạo mới của chủ dự án: tạo tài nguyên trước, làm game sau. Cập nhật trang chính, sáu báo cáo và danh mục.
+- Không đổi mã game trong `ban-thu/`, không đổi hai ZIP nghiên cứu và bốn ảnh dựng.
+
 ## 0.22 · 24/12/2026 · Sắp xếp lại
 
 - Gộp nhánh làm việc vào `main` theo yêu cầu chủ dự án.

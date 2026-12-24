@@ -14,6 +14,7 @@
 | 📖 Đọc về game | [tai-lieu/](tai-lieu/README.md) |
 | 📋 Xem tiến độ, lỗi, việc cần làm | [quan-ly/](quan-ly/README.md) |
 | 📥 Xem đề bài và trao đổi gốc | [input/](input/README.md) |
+| 🎨 Xem bộ ảnh mới cho game | [Ảnh xem nhanh](input/Phong-Van-xem-nhanh.png), [tải cả bộ](input/Phong-Van.zip) (66 MB) |
 | 🧪 Kiểm tra dự án | [kiem-thu/](kiem-thu/README.md) |
 | 🤖 Giao việc cho AI | [AGENTS.md](AGENTS.md), rồi [bàn giao](quan-ly/HANDOFF.md) |
 

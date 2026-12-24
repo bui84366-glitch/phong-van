@@ -1,6 +1,6 @@
 # Tư liệu chủ dự án cung cấp
 
-[Bắt đầu từ bàn giao hiện hành](../quan-ly/HANDOFF.md). Thư mục này giữ nguyên lời chủ dự án và hai ZIP. Các hướng dẫn, mục tiêu số lượng và trạng thái cũ trong nguồn có thể đã được thay thế. Chỉ áp dụng sau khi đối chiếu [quyết định](../tai-lieu/NHAT-KY-CAU-HOI.md) và [luật hiện hành](../tai-lieu/YEU-CAU.md).
+[Bắt đầu từ bàn giao hiện hành](../quan-ly/HANDOFF.md). Thư mục này giữ nguyên lời chủ dự án, hai ZIP nghiên cứu và một ZIP tài nguyên game. Các hướng dẫn, mục tiêu số lượng và trạng thái cũ trong nguồn có thể đã được thay thế. Chỉ áp dụng sau khi đối chiếu [quyết định](../tai-lieu/NHAT-KY-CAU-HOI.md) và [luật hiện hành](../tai-lieu/YEU-CAU.md).
 
 | Cần tìm | Tệp nguồn | Nơi dùng khi làm tiếp |
 |---|---|---|
@@ -9,6 +9,24 @@
 | Bốn ảnh nhìn thấy trong tin nhắn | [Bảng nhận diện](anh-mau/README.md) | [Bốn bản dựng tham khảo](../tai-lieu/anh-dung-lai/README.md) |
 | N · Nghiên cứu phim và NRO | [Gói 01–20](Naruto_NRO_Nghien_cuu_01-20.zip) · 23 văn bản, 2 CSV | [Đối chiếu](../tai-lieu/DOI-CHIEU.md) và [NRO](../tai-lieu/NRO.md) |
 | R · Tài liệu sản xuất game | [Gói V1–V11](RY_AI_Game_Studio_V1-V11.zip) · 11 văn bản, 1 CSV | [32 hướng dẫn](../tai-lieu/BO-KY-NANG.md) và [kiểm thử](../kiem-thu/README.md) |
+
+## Bộ ảnh 05 · nhận ngày 24/12/2026
+
+[![Xem nhanh bộ ảnh 05](Phong-Van-xem-nhanh.png)](Phong-Van.zip)
+
+| Mục | Ghi nhận |
+|---|---|
+| Tệp | [Phong-Van.zip](Phong-Van.zip), giữ nguyên tên và nội dung. 66.415.820 byte. |
+| SHA-256 | `b84fd6239c68ad9063ea732090cb6ac4cf48e4b5f63d12ad631d438b5721a13f` |
+| Nguồn | ChatGPT làm cho dự án theo bốn ảnh mẫu của chủ dự án. Tải từ cuộc trò chuyện của chủ dự án theo yêu cầu “tải phong van zip luu github”. |
+| Phiên bản | Mốc 05 theo ghi chú trong gói. |
+| Quyền dùng | Dùng thử trong dự án. Chưa xác nhận quyền phát hành, đúng như ghi chú trong gói. |
+| Bên trong | 491 tệp. 4 cảnh nền 1672 × 941 (học viện, làng, rừng, đêm trăng), 16 hình nhân vật và 16 tư thế, 38 biểu tượng, 22 hiệu ứng × 12 khung, 6 âm thanh, bảng ghép kèm JSON. |
+| Nơi dùng | Nguồn hình chính để làm tài nguyên game mới. Chưa ghép vào [bản chơi đơn](../ban-thu/). |
+
+- Nhân vật trong gói đeo đai trán đỏ có hình thoi vàng. Theo [quyết định 04](../tai-lieu/NHAT-KY-CAU-HOI.md) chỉ tốt nghiệp mới được nhận băng trán. Dùng các tư thế này cho giai đoạn sau tốt nghiệp. Học viên cần hình riêng không đeo đai.
+- Năm hiệu ứng giấy thử khớp [đối chiếu 01](../tai-lieu/DOI-CHIEU.md): cháy, tách đôi, nhăn, vụn, ướt.
+- Gói có mã nguồn để xem và xuất ảnh. Không chạy mã trong ZIP khi chưa rà.
 
 ## Bảng nào dùng để tra cứu?
 

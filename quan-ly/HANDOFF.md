@@ -1,6 +1,6 @@
-# Tiếp quản Phong Vân · 0.21
+# Tiếp quản Phong Vân · 0.23
 
-**Đang phân tích giai đoạn 01.** Đã chốt các quyết định 01–10. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) còn chờ về thời điểm chuyển từ tự luyện sang bài chung. Hai tin nhắn mới nhất chỉ yêu cầu dọn tài liệu. Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
+**Đang phân tích giai đoạn 01.** Đã chốt các quyết định 01–10. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) còn chờ về thời điểm chuyển từ tự luyện sang bài chung. Chỉ đạo mới nhất là [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
 
 ## Bắt đầu trong kho riêng
 
@@ -28,6 +28,7 @@ Nếu đã có kho, kiểm tra nhánh và thay đổi chưa lưu trước khi c�
 | Mục đích | Nguồn ưu tiên và giới hạn |
 |---|---|
 | Chọn phong cách | [Bốn ảnh dựng](../tai-lieu/anh-dung-lai/README.md) và [nhận diện mẫu gốc](../input/anh-mau/README.md). Chưa thu hồi bốn tệp gốc, hai bản thử AI cũ gồm làng 1672 × 941 và bảng nhân vật 1254 × 1254. Kích thước trùng chưa chứng minh cùng tệp. |
+| Làm tài nguyên game mới | [Bộ ảnh 05](../input/README.md) gồm cảnh nền, nhân vật, biểu tượng, hiệu ứng, âm thanh. Đọc phần ghi nhận trước khi dùng. Hình học viên trong gói đeo đai trán nên chỉ hợp giai đoạn sau tốt nghiệp. |
 | Chạy lại bản web | Dùng nguyên [17 tệp bản cũ](../ban-thu/) ở `45ad900` cùng giấy phép phông chữ. Không thay nhân vật nền trong suốt bằng bảng minh họa nền trắng. Tiến độ `phongvan-save-v1` nằm tại trình duyệt, không đưa lên kho. |
 | Nghiên cứu | [Bảng 720 tập](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv) và [nguồn web](../tai-lieu/NGUON-WEB.md) có ghi chú và giới hạn. Hai bảng tập trong ZIP còn trống phần nghiên cứu. |
 | Khôi phục | Thiếu toàn văn 01–06, một số tệp nghiên cứu, ảnh chụp, thẻ prototype-0.1 và bản gốc test_audio.py, icons.py, check-enemies.js. [Bài kiểm tra hiện hành](../kiem-thu/test-assets.py) kiểm lại ba nhóm tài nguyên. [Tải đúng ZIP 0.15 từ lịch sử](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip) khi cần phục hồi. |

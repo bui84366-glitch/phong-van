@@ -1,4 +1,19 @@
-# Kiểm tra bàn giao · 0.21
+# Kiểm tra bàn giao · 0.23
+
+## 0.23 · Nhận bộ ảnh 05
+
+Kiểm trên Windows 11 với Python 3.14 và Git. Chỉ đọc nội dung ZIP, không chạy mã bên trong.
+
+| Phép kiểm | Kết quả |
+|---|---|
+| ZIP nguyên vẹn | Đạt. 491 tệp qua kiểm CRC. 490/490 tệp khớp danh sách SHA-256 đi kèm, tệp còn lại là chính danh sách đó. Không có đường dẫn trỏ ra ngoài gói. |
+| Thông tin riêng | Không tìm thấy khóa, mật khẩu, địa chỉ thư hoặc đường dẫn máy cá nhân theo các mẫu đã quét. Trang xem trong gói không gọi ra mạng. |
+| Trùng với kho | Tám ảnh trong thư mục `doi-chieu` của ZIP giống từng byte với tám ảnh đang có. |
+| Hình | Đã xem ảnh tổng, cảnh học viện, 16 hình nhân vật, 16 tư thế, 38 biểu tượng và năm hiệu ứng giấy. Biểu tượng và nhân vật sạch viền trên nền tối và nền sáng. Có lỗi [ART-01](BUGS.md). |
+| Âm thanh | Sáu WAV 48 kHz, dài 0,6–1,2 giây, không vỡ tiếng khi đo. Chưa nghe thử bằng tai. |
+| Chưa thử | Ba cảnh nền còn lại ở cỡ đầy đủ, các hiệu ứng khác, chuyển động trong game và trên điện thoại. |
+
+## 0.21 · Sau khi dọn kho
 
 **Mốc đối chiếu** · Nhánh `codex/phoi-hop-game` tại `1316507` và bản ZIP 0.20. Kiểm trên Linux với Git và Python. [Cách kiểm lại](../kiem-thu/README.md).
 
