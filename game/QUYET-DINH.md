@@ -2,6 +2,24 @@
 
 Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lại. Các câu 01–11 nằm ở [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md).
 
+## 24/12/2026 · Tạo nhân vật, tên làng, mắt đỏ, kiếm tiền
+
+| Câu hỏi | Chủ dự án chọn | Nghĩa là |
+|---|---|---|
+| Lúc tạo nhân vật được chọn gì? | **Giống NRO và dựa trên phim** | Đặt tên, chọn làng, gia tộc, nam hoặc nữ, một trong ba kiểu tóc. Dấu gia tộc hiện trên người như phim. |
+| Tên năm làng? | **Giống hệt phim** | Làng Lá, Làng Cát, Làng Sương Mù, Làng Mây, Làng Đá. Đã báo rủi ro bản quyền khi phát hành. Mọi tên nằm ở một chỗ trong mã để đổi được nhanh. |
+| Người chơi có lấy được mắt đỏ không? | **Muốn có đường phản làng, phải đồ sát nhiều người trong làng** | Đang tra thêm và đưa gợi ý. |
+| Kiếm tiền sau này? | **Giống NRO, cần tìm hiểu thêm** | Đang tra thêm và đưa gợi ý. |
+
+## 24/12/2026 · Bốn cơ chế làm game đa dạng hơn
+
+| Câu hỏi | Chủ dự án chọn | Nghĩa là |
+|---|---|---|
+| Tự ghép ra thuật của riêng mình? | **Không, chỉ học thuật có sẵn** (lúc đầu chọn có, sau đó chọn lại) | Ai cũng học từ thầy, cuộn thuật và gia tộc. Khác nhau ở gia tộc, hệ chakra, thú triệu hồi và cách ghép năm ô thuật. |
+| Nhận sức mạnh cấm như ấn nguyền? | **Cả hai cách đầu, nhưng phải đúng phim** | Ai cũng có thể bị đóng ấn bậc một và phải trả giá. Bậc hai chỉ dành cho người bỏ làng, giống Sasuke. |
+| Việc trong làng ngoài đánh nhau? | **Giống NRO** | Nhà riêng có cây cho đồ hồi sức, rương đồ, nâng cấp trang bị, chợ ký gửi, việc hằng ngày, nấu bánh theo mùa lễ. |
+| Trò chơi nhóm? | **Theo phim, theo cốt truyện** | Mỗi trò sinh ra từ một sự kiện trong truyện và mở sau chặng đó. |
+
 ## 24/12/2026 · Thú triệu hồi, thua trận, đánh nhau, bỏ làng
 
 | Câu hỏi | Chủ dự án chọn | Nghĩa là |
