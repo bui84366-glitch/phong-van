@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.39
+# Việc tiếp theo · 0.39.1
+
+## 0.39.1 · 25/12/2026
+
+Âm thanh phân biệt tiếng dùng chiêu thường và chiêu diện rộng. Đối chiếu nhạc theo bối cảnh, không lồng giọng.
 
 ## 0.39 · 25/12/2026
 

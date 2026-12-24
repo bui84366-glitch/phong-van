@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.39.1 · 25/12/2026
+
+Thêm 16 WAV cho năm hệ, trạng thái và thông báo. Không sửa hình, luật thuật hay dữ liệu người chơi.
+
 ## 0.39 · 25/12/2026
 
 Thêm 14 WAV mới và bảng tình huống sử dụng, cập nhật hai mục lục và lời chủ dự án. Giữ sáu tiếng cũ cùng lịch sử.

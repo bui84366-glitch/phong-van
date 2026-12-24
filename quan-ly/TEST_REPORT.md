@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.39
+# Kiểm tra bàn giao · 0.39.1
+
+## 0.39.1 · 25/12/2026
+
+Bản sao và ZIP 0.39 đạt 798 mã kiểm. Đã nghe 16 mẫu riêng và hai nhóm sau cắt, kiểm PCM 48 kHz mono. Chưa thử loa ngoài điện thoại.
 
 ## 0.39 · 25/12/2026
 

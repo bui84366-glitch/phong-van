@@ -1,4 +1,8 @@
-# Tiến độ 0.39 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.39.1 · Giai đoạn 01 · 25/12/2026
+
+## 0.39.1 · 25/12/2026
+
+Có 30 hiệu ứng mới tách rời. Đã so bản gốc với bản cắt. Chưa có âm thanh chạy trong trận.
 
 ## 0.39 · 25/12/2026
 

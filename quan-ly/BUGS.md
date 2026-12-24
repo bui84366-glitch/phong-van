@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.39
+# Lỗi và trở ngại · 0.39.1
+
+## 0.39.1 · 25/12/2026
+
+AUD-02 · Tiếng lửa nhỏ thiên về tàn lửa. Dùng cho chiêu nhẹ. Cần tiếng bùng mạnh hơn cho diện rộng. Không dùng tiếng kim loại làm mặc định mọi chạm.
 
 ## 0.39 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.39
+# Tiếp quản Phong Vân · 0.39.1
+
+## 0.39.1 · 25/12/2026
+
+Nghe [năm hệ và âm báo](../tai-nguyen/am-thanh/README.md). Dùng thuat.json của thư viện hình làm chuẩn mã. ac74815 đã khớp main.
 
 ## 0.39 · 25/12/2026
 
