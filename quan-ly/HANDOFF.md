@@ -1,10 +1,10 @@
-# Tiếp quản Phong Vân · 0.28
+# Tiếp quản Phong Vân · 0.29
 
-## 0.28 · 24/12/2026
+## 0.29 · 24/12/2026
 
-Đọc [CLAUDE.md](../CLAUDE.md) trên nhánh `codex/phoi-hop-game`. Xem [ba mẫu đã sửa](../tai-nguyen/ban-sua/README.md) và [hình đã tìm lại](../tai-nguyen/DOI-CHIEU.md). Chờ duyệt nét vẽ, chưa làm hàng loạt. Đừng chèn ảnh sân có sẵn chữ, nút và người vào lớp nền. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn đã tra](../tai-lieu/NGUON-WEB.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
+Mở [CLAUDE.md](../CLAUDE.md) trên nhánh `codex/phoi-hop-game`. Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) cho nét vẽ và bố cục. Dùng [ba hình thử](../tai-nguyen/ban-sua/README.md) để đối chiếu chi tiết, giữ học viên chưa nhận băng trán. Số 3/10 trong ảnh không quyết định chỉ tiêu đánh mộc nhân. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn tham khảo game Naruto](../tai-lieu/NGUON-WEB.md), [hình tìm lại](../tai-nguyen/DOI-CHIEU.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
 
-**Đang phân tích giai đoạn 01.** Đọc [nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) theo tên câu. Câu 09 về phối hợp ở học viện đã duyệt. Đề xuất hộ tống người đưa thư trong 09-nhiệm-vụ đã rút. Câu 10 cho phép tự luyện khi chờ bạn. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) còn chờ về thời điểm chuyển từ tự luyện sang bài chung. Chỉ đạo mới nhất là [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
+**Đang phân tích giai đoạn 01.** Đọc [nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) theo tên câu. Câu 09 về phối hợp ở học viện đã duyệt. Đề xuất hộ tống người đưa thư trong 09-nhiệm-vụ đã rút. Câu 10 cho phép tự luyện khi chờ bạn. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) đã chốt vào bài chung ngay khi thầy gọi, không chờ hết lượt. Bạn đến sân chưa tự ngắt lượt. Giữ thứ tự [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
 
 ## Bắt đầu đúng nhánh
 
@@ -31,7 +31,7 @@ Nếu đã có kho, kiểm tra nhánh và thay đổi chưa lưu trước khi c�
 
 | Mục đích | Nguồn ưu tiên và giới hạn |
 |---|---|
-| Chọn phong cách | [Bốn ảnh dựng](../tai-lieu/anh-dung-lai/README.md) và [nhận diện mẫu gốc](../input/anh-mau/README.md). Còn thiếu bốn tệp gốc. [Hai ảnh thử AI](../tai-nguyen/DOI-CHIEU.md) đã tìm lại. Kích thước trùng chưa chứng minh cùng tệp. |
+| Đối chiếu hình | [Mẫu 2 đã chọn](../game/THIET-KE.md) là chuẩn chính. [Bốn ảnh dựng](../tai-lieu/anh-dung-lai/README.md) và [nhận diện mẫu gốc](../input/anh-mau/README.md). Còn thiếu bốn tệp gốc. [Hai ảnh thử AI](../tai-nguyen/DOI-CHIEU.md) đã tìm lại. Kích thước trùng chưa chứng minh cùng tệp. |
 | Làm tài nguyên game mới | Trước tốt nghiệp, dùng [16 tư thế học viên](../tai-nguyen/nhan-vat/hoc-vien/) để đối chiếu. [Bộ 05](../input/README.md) là tư liệu tham khảo, nhân vật có đai trán chỉ hợp sau tốt nghiệp. Tệp hai biểu tượng mới chỉ thay hai ô, không thay cả bảng 16 ô. |
 | Chạy lại bản web | Dùng nguyên [17 tệp bản cũ](../ban-thu/) ở `45ad900` cùng giấy phép phông chữ. Không thay nhân vật nền trong suốt bằng bảng minh họa nền trắng. Tiến độ `phongvan-save-v1` nằm tại trình duyệt, không đưa lên kho. |
 | Nghiên cứu | [Bảng 720 tập](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv) và [nguồn web](../tai-lieu/NGUON-WEB.md) có ghi chú và giới hạn. Hai bảng tập trong ZIP còn trống phần nghiên cứu. |

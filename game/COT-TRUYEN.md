@@ -42,7 +42,7 @@ Chỉ làm chương 1 ở bản này. Khoảng tập là gần đúng, có tập
 | Nhiệm vụ | Chuyện | Người chơi tự làm | Căn cứ |
 |---|---|---|---|
 | 1. Ngày nhập học | Gặp thầy và ba bạn cùng lớp | Đi, nhảy, nói chuyện | Hồi tưởng học viện |
-| 2. Mộc nhân | Thầy thử thể lực | Đánh ngã 5 mộc nhân, cộng tiềm năng | NRO |
+| 2. Mộc nhân | Thầy thử thể lực | Tập đánh mộc nhân, cộng tiềm năng. Đề xuất 5 mộc nhân chưa chốt, xem [mẫu 2](THIET-KE.md) | NRO |
 | 3. Chiếc lá | Lớp học tập trung | Giữ lá trên trán | Naruto 88 |
 | 4. Bia gỗ | Cả lớp nhìn, bạn giỏi ném trúng hết | Ném kunai, shuriken | Shippuden 177 |
 | 5. Ba thuật cơ bản | Học kết ấn | Phân thân, biến thân, thế thân | Naruto 1 và thiết kế game |

@@ -11,7 +11,7 @@ Xem [mẫu 24 giai đoạn và 30 nguyên tắc](../input/TRO-CHUYEN.md). Bảng
 - **Đã chốt.** Game nhập vai ninja 2D màn hình ngang, pixel art và nhân vật chibi. Nhiều người gặp nhau trong thế giới chung trên Android, iPhone, Windows và web. Đợt thử online đầu dự kiến mở tự do, hướng tới trên 1.000 người đồng thời trên toàn thế giới game. Làng chia khu khoảng 30–50 người, bạn bè có thể chuyển về cùng khu. Đây là mục tiêu cần đo.
 - **Vấn đề cần giải quyết.** Người chơi phải thấy cả quá trình học nghề và giá trị của đồng đội thật. Cần xác định tình huống nào khiến ba Hạ nhẫn muốn phối hợp dưới sự hướng dẫn của thầy. Đã rút phương án hộ tống người đưa thư ở câu 09. Mọi lựa chọn phụ thuộc phương án này cần xét lại.
 - **Thứ tự tham khảo.** Tra cứu Naruto, Naruto Shippuden cùng các phim và ngoại truyện thuộc phạm vi, loại trừ Boruto. Đối chiếu Ngọc Rồng Online về cách đưa cơ chế nhập vai vào thế giới chung. Dùng nội dung gốc và tài nguyên có quyền sử dụng. Đổi vài chi tiết không bảo đảm có quyền chuyển thể.
-- **Còn mở.** Trải nghiệm chung đầu tiên, phạm vi bản nhỏ nhất có thể chơi, thứ tự nền tảng, thiết bị tối thiểu, kinh phí vận hành, thời gian và tên thương mại. Công nghệ trong ảnh là phương án để đánh giá. Chưa viết mã game mới khi yêu cầu, phạm vi hoặc kế hoạch còn chưa rõ. Câu 10 đã chốt tự luyện, câu 11 còn chờ.
+- **Còn mở.** Trải nghiệm chung đầu tiên, phạm vi bản nhỏ nhất có thể chơi, thứ tự nền tảng, thiết bị tối thiểu, kinh phí vận hành, thời gian và tên thương mại. Công nghệ trong ảnh là phương án để đánh giá. Chưa viết mã game mới khi yêu cầu, phạm vi hoặc kế hoạch còn chưa rõ. Câu 10 cho tự luyện khi chờ. Câu 11 đã chốt vào bài chung ngay khi thầy gọi.
 
 ### Điều chỉnh đề xuất và lý do
 

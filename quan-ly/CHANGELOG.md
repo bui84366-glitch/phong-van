@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.29 · 24/12/2026
+
+Đặt mẫu 2 lên README và CLAUDE. Ghi lời đáp ở input, yêu cầu, thiết kế học viện, nhật ký, luồng và đối chiếu. Cập nhật nguồn game Naruto, hướng dẫn dùng hình, sáu báo cáo và danh mục. Chỉ đổi tài liệu và mã kiểm tệp, không thay mã chơi đơn hoặc ảnh.
+
 ## 0.28 · 24/12/2026
 
 Thêm `tai-nguyen/ban-sua/san-hoc-vien.png`. Bổ sung bảng đối chiếu bốn mẫu trong [thư mục ảnh sửa](../tai-nguyen/ban-sua/README.md). Cập nhật README ở gốc và thư mục tài nguyên, kiểm kê ảnh, thiết kế học viện, hướng dẫn Claude, AGENTS, sáu báo cáo và danh mục. Giữ nguyên toàn bộ hình cũ và mã trò chơi.

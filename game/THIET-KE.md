@@ -1,6 +1,6 @@
 # Thiết kế màn Học viện ninja
 
-**Trạng thái ngày 24/12/2026: chờ chủ dự án duyệt.** Chưa lập trình màn học viện mới. [Bản chơi đơn cũ](../ban-thu/) vẫn giữ nguyên. Nguyên tắc chủ dự án nêu: “tất cả đều phải giống phim naruto dựa trên game nro”. Nội dung bám Naruto và Naruto Shippuden, cách chơi và giao diện bám Ngọc Rồng Online (NRO). Loại Boruto.
+**Ngày 24/12/2026 · Đã chốt phong cách ảnh 2.** Các giả định về cách chơi bên dưới vẫn chờ duyệt. Chưa lập trình màn học viện mới. [Bản chơi đơn cũ](../ban-thu/) vẫn giữ nguyên. Nguyên tắc chủ dự án nêu: “tất cả đều phải giống phim naruto dựa trên game nro”. Nội dung bám Naruto và Naruto Shippuden, cách chơi và giao diện bám Ngọc Rồng Online (NRO). Loại Boruto.
 
 [Sân học viện 0.28](../tai-nguyen/ban-sua/README.md) cho thấy học viên chưa có băng trán và bài thể thuật dùng nắm đấm. Chỉ dùng để duyệt hình. Các con số, tên và ô kỹ năng trong ảnh chưa phải luật chơi.
 
@@ -15,7 +15,7 @@
 
 Phản hồi nguyên văn về ảnh mẫu 1: “làm giao diện giống nro thế này k đẹp”. Ảnh mẫu 2 vẽ lại theo bố cục NRO.
 
-Phản hồi nguyên văn về ảnh mẫu 2: “ok nhân vật và phong cách hình ảnh giống nro hơn”. Hiểu là bố cục giao diện được, còn nhân vật và nét vẽ cần gần NRO hơn. Đây là chỉ đạo mới hơn bốn ảnh mẫu ban đầu, cần thử hình trước khi vẽ cả bộ.
+Phản hồi nguyên văn về ảnh mẫu 2: “ok nhân vật và phong cách hình ảnh giống nro hơn”. Chủ dự án gửi lại đúng bố cục này và chọn cả phong cách hình. Phản hồi mới thay cho cách hiểu trước đây chỉ duyệt bố cục.
 
 Quan sát từ [ảnh NRO](https://gomobi.vn/home/images/screenshot/1458721603_screen640x640-2.jpeg), chỉ để tham khảo, không chép hình:
 
@@ -30,7 +30,9 @@ Quan sát từ [ảnh NRO](https://gomobi.vn/home/images/screenshot/1458721603_s
 3. Tập ở trường trước, thầy cho phép mới vào rừng làm bài thực địa và đánh thú.
 4. Từ nhập học tới tốt nghiệp khoảng 30 phút.
 
-Câu 11 về lúc chuyển từ tự luyện sang bài chung vẫn chờ chủ dự án. Bản này chơi một mình nên không quyết thay.
+### Quy tắc đã duyệt khi có bạn cùng tập
+
+[Câu 10 và 11](../tai-lieu/NHAT-KY-CAU-HOI.md) cho phép tự luyện khi chờ. Ví dụ, học viên đang đánh mộc nhân thì bạn vào sân. Bạn đến chưa làm gián đoạn buổi tập. Học viên dừng tự luyện và vào bài chung ngay khi thầy gọi, không đợi đánh xong lượt. Cách tính lượt dở chưa chốt. Bản chơi đơn cũ chưa có luồng này.
 
 Chủ dự án trả lời các câu hỏi cốt truyện: “làm giống phim naruto”. Xem [cốt truyện và chín nhiệm vụ của chương 1](COT-TRUYEN.md). Các điều tạm tính ở trên áp dụng theo đó.
 
@@ -64,7 +66,18 @@ Chủ dự án trả lời các câu hỏi cốt truyện: “làm giống phim 
 
 ## Giao diện theo NRO
 
-![Ảnh mẫu 2](anh-mau/man-hinh-2.png)
+![Mẫu 2 · Chuẩn phong cách đã chọn](anh-mau/man-hinh-2.png)
+
+### Dấu hiệu nhận đúng mẫu
+
+| Khi nhìn vào ảnh | Điều giữ khi làm các màn khác |
+|---|---|
+| Tháp chuông ở xa, núi xanh nhạt dần, cây và võ đường ở hai bên | Giữ chiều sâu và lối đi thoáng. Mỗi vùng có công trình, cây và ánh sáng riêng. |
+| Học viên nhỏ, tóc chàm buộc cao, khăn đỏ, viền rõ | Giữ tỉ lệ nhân vật với cảnh. So tư thế đứng, chạy, đánh tại cùng độ lớn. Học viên chưa nhận băng trán. |
+| Bảng tên xanh nối thanh đỏ và xanh dương, chữ nhiệm vụ trên nền mờ | Giữ phần nhìn ra khung cảnh. Mẫu 0.28 với khung xanh sẫm viền vàng chỉ để đối chiếu. |
+| Cần di chuyển bên trái, các ô chiêu nhỏ ở giữa, nút đánh tròn nổi bật bên phải | Để tay người chơi ở dưới lối đi, không che chân và mục tiêu. Hình trong nút phù hợp với bài đang học. |
+
+Chỉ duyệt phong cách. Con số 3/10 minh họa tiến độ, còn 5 mộc nhân trong [đề cương](COT-TRUYEN.md) là đề xuất. Chưa chốt số lần đánh, số mục tiêu, sát thương, tên nhân vật hay bộ chiêu. Tách nền, người, nút và chữ khi triển khai.
 
 Bảng tên và sức mạnh ở góc trái nối với thanh máu, thanh chakra. Tên khu và nhiệm vụ trên nền mờ. Năm ô chiêu nhỏ ở giữa đáy. Nút tròn để đánh, nhảy và ăn cơm nắm hồi sức. Khung và nút tự vẽ, không lấy hình của NRO. Băng trán của học viên trong ảnh chỉ là hình tạm. [Ảnh mẫu 1](anh-mau/man-hinh-1.png) giữ để so sánh.
 

@@ -1,8 +1,8 @@
-# Tiến độ 0.28 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.29 · Giai đoạn 01 · 24/12/2026
 
-## 0.28 · 24/12/2026
+## 0.29 · 24/12/2026
 
-**Đang chờ duyệt hình.** Đã xác minh `6a76d46` trên nhánh làm việc. [Ba ảnh thử](../tai-nguyen/ban-sua/README.md) gồm sân, lớp học và hai biểu tượng trên cùng một tệp. Đây là ba bản thiết kế tĩnh. Giữ nguyên [bản chạy cũ](../ban-thu/). [Hướng dẫn Claude](../CLAUDE.md) chỉ rõ cách đọc các nguồn và các quyết định đã rút.
+**Chủ dự án chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) và vào bài chung ngay khi thầy gọi.** Đã cập nhật thiết kế, chỉ dẫn cho Claude và tình huống kiểm tra. Các quyết định này chưa được lập trình. Bản chơi đơn giữ nguyên.
 
 | Phần việc | Kết quả |
 |---|---|
@@ -11,7 +11,7 @@
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
 | GitHub | Kho công khai khi kiểm tra. Nhánh [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) kế thừa bản 0.24 ở 5339323. Chỉ đẩy nhánh làm việc. |
 | Còn thiếu | [Tệp của bốn ảnh đã xem](../input/anh-mau/README.md), bản xuất hội thoại đầy đủ, chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
-| Điểm dừng | Đã chốt [câu 10](../tai-lieu/NHAT-KY-CAU-HOI.md). Câu 11 đang chờ về thời điểm chuyển sang bài chung. Có thể tiếp tục phân tích trong lúc thiếu ảnh gốc. |
+| Điểm dừng | Đã chốt [câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md). Đối chiếu bộ học viên với phong cách đã chọn. Còn mở cách ghi nhận lượt dở. |
 
 ## Kiểm tra 24 giai đoạn trên nhánh dự án
 
@@ -19,13 +19,13 @@
 |---|---|---|
 | 01 · Ý tưởng | Game ninja 2D ngang, thế giới chung, xuất phát ở học viện. | Làm rõ buổi đầu của người mới và nguyên nhân dễ bỏ cuộc. |
 | 02 · Nghiên cứu | [Nguồn phim](../tai-lieu/NGHIEN-CUU-TV.md), [NRO](../tai-lieu/NRO.md), [hai ZIP](../input/README.md). | Thiếu quan sát người chơi thật và thử trực tiếp NRO. Chưa xem trọn các tập. |
-| 03 · Phỏng vấn | Các câu 01–10 có ghi nhận. Tách 08-khu và 09-nhiệm-vụ khỏi hai câu cùng số. | Hỏi từng điểm còn mở, gồm nhóm người chơi, thời gian và ngân sách. |
+| 03 · Phỏng vấn | Các câu 01–11 có ghi nhận. Tách 08-khu và 09-nhiệm-vụ khỏi hai câu cùng số. | Hỏi từng điểm còn mở, gồm nhóm người chơi, thời gian và ngân sách. |
 | 04 · Bản đầu | Hai ZIP đề xuất quy mô khác nhau. | Duyệt phạm vi tối thiểu và điều kiện đạt. Không tự chọn số bản đồ, nhân vật hay nhiệm vụ. |
 | 05 · Kế hoạch | Có thứ tự các bước và rủi ro. | Xác định nguồn lực, thời gian, giới hạn chi phí, rủi ro và cách lùi phiên bản. |
 | 06 · Công nghệ | [Phương án để so sánh](../tai-lieu/LUONG-CHOI.md). | Đánh giá đủ bốn nền tảng. Chưa chọn engine hoặc máy chủ. |
 | 07 · Quy tắc | Có AGENTS, bàn giao, nhật ký, sáu báo cáo và danh mục. | Duy trì từ đầu và kiểm mỗi mốc. |
-| 08 · Luồng chơi | Có sơ đồ và 10 tình huống trên giấy. | Thiếu sơ đồ màn hình và kiểm tra điều hướng với người mới. |
-| 09 · Hình ảnh | Nhận diện bốn mẫu, có bốn bản dựng riêng và [bộ ảnh 05](../input/README.md). | Chờ chủ dự án duyệt ảnh thử. Chưa có hệ thống giao diện duyệt cho game mới. Kiểm lại quyền dùng và chữ trên màn hình nhỏ. |
+| 08 · Luồng chơi | Có sơ đồ và 11 tình huống trên giấy. | Thiếu sơ đồ màn hình và kiểm tra điều hướng với người mới. |
+| 09 · Hình ảnh | Nhận diện bốn mẫu, có bốn bản dựng riêng và [bộ ảnh 05](../input/README.md). | Dùng phong cách mẫu 2 đã duyệt. Các chi tiết chức năng trong ảnh chỉ minh họa. Kiểm lại quyền dùng và chữ trên màn hình nhỏ. |
 | 10 · Bản tương tác | Có bản web chơi đơn cũ. | Chưa có bản tương tác theo luồng mới. |
 | 11 · Trải nghiệm | Có ghi nhận vấn đề tương phản cũ. | Chưa quan sát người chơi mới hiểu mục tiêu và biết khi nào phối hợp. |
 | 12 · Dữ liệu mẫu | Có tình huống A, B trên giấy. | Có hình tĩnh. Chưa có giao diện tương tác dùng dữ liệu mẫu theo yêu cầu mới. |
@@ -35,7 +35,7 @@
 | 16 · Dữ liệu thật | Chưa nối. | Kiểm bằng dữ liệu mẫu trước, sau đó mới thử đồng bộ hai máy thật. |
 | 17 · Đăng nhập | Chưa chốt. | Xác định cách giữ nhân vật, lấy lại quyền truy cập và phân quyền trước khi dùng dữ liệu người chơi. |
 | 18 · Dịch vụ | [Đã thử quyền đọc](../tai-lieu/KET-NOI.md). | Chỉ tích hợp khi cần. Đồng đội do game điều khiển không mặc nhiên cần dịch vụ AI trả phí. |
-| 19 · Kiểm chức năng | Có ca Q01–Q10 dự kiến và kết quả bản cũ. | Thiếu sản phẩm mới để thử chức năng và giao diện. |
+| 19 · Kiểm chức năng | Có ca Q01–Q11 dự kiến và kết quả bản cũ. | Thiếu sản phẩm mới để thử chức năng và giao diện. |
 | 20 · Tự động, độc lập | Có kiểm tra bàn giao và bài thử cũ. | Chưa có kiểm thử độc lập game online. |
 | 21 · Sửa lỗi | Đã sửa tài liệu và kiểm tra lại. | Giữ [lỗi mở](BUGS.md), kiểm hồi quy sau khi được phép sửa game. |
 | 22 · Hiệu năng, an toàn | Có mục tiêu hơn 1.000 người thật. | Chưa đo tải, độ trễ, chi phí, mất kết nối, quyền riêng tư, rủi ro lạm dụng hoặc an toàn cho người chơi nhỏ tuổi. |

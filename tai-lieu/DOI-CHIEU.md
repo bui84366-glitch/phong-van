@@ -13,7 +13,7 @@
 
 **Trình tự đã sửa** · Nhập học → rèn cá nhân và phối hợp trong lớp → dự thi → được công nhận tốt nghiệp, nhận băng trán và trở thành Hạ nhẫn → xếp tổ → thầy kiểm tra phối hợp → nhận việc phù hợp. Học biến đổi tính chất và thử giấy ở giai đoạn rèn luyện về sau. Thi Trung nhẫn là một mốc riêng.
 
-[Hồ sơ yêu cầu](YEU-CAU.md) và [10 tình huống kiểm tra](LUONG-CHOI.md) đã áp dụng các điều chỉnh sau. Giữ [nguyên văn và nguồn gốc các quyết định](NHAT-KY-CAU-HOI.md). Mỗi dòng ghi rõ giới hạn của dẫn chứng.
+[Hồ sơ yêu cầu](YEU-CAU.md) và [11 tình huống kiểm tra](LUONG-CHOI.md) đã áp dụng các điều chỉnh sau. Giữ [nguyên văn và nguồn gốc các quyết định](NHAT-KY-CAU-HOI.md). Mỗi dòng ghi rõ giới hạn của dẫn chứng.
 
 | Câu | Chi tiết có thể kiểm lại | Cách xử lý trong thiết kế |
 |---|---|---|
@@ -27,7 +27,8 @@
 | 08 · Thử mở | [Chủ dự án](NHAT-KY-CAU-HOI.md), `31e3407`. Đây là cách tổ chức thử. | Giữ mở tự do. Không tự cấp bậc, quyền tham gia nhiệm vụ hoặc quyền phát hành. |
 | 08-khu và 09-nhiệm-vụ | [Phản hồi bổ sung](NHAT-KY-CAU-HOI.md) và [kiểm phim](KIEM-CHUNG-PHIM.md) | Khi đông, mục tiêu 30–50 người mỗi khu, chuyển cùng bạn. Không dùng đề xuất người đưa thư. |
 | 09 · Học nhóm | [Naruto 26](https://naruto-official.com/en/anime/naruto1/list/01_250) có nhóm làm báo. [158 bản Nhật](https://naruto-official.com/anime/naruto1/list/01_382) ghi người tốt nghiệp dẫn nhóm học viên qua bài tập do giáo viên chuẩn bị. | Cho phối hợp trước khi tốt nghiệp. Tách người giao bài và người dẫn nhóm. Hoàn thành bài chung vẫn là học viên. Không suy ra đây là tổ Hạ nhẫn cố định. |
-| 10 · Chờ bạn | [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) mô tả tự luyện một mình trong rừng. [Lời đáp của chủ dự án](../input/CHAT-2026-12-23.md) xác nhận cách vận dụng. | Cho phép tự luyện trong khi chờ bạn. Phim không mô tả hàng đợi trực tuyến. Chưa chốt lời mời, thời điểm chuyển bài, cách ghi điểm hoặc phần thưởng. Không dùng 5B cho lớp. |
+| 10 · Chờ bạn | [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) mô tả tự luyện một mình trong rừng. [Lời đáp của chủ dự án](../input/CHAT-2026-12-23.md) xác nhận cách vận dụng. | Cho phép tự luyện trong khi chờ bạn. Phim không mô tả hàng đợi trực tuyến. Chưa chốt cách ghi điểm hoặc phần thưởng. Không dùng 5B cho lớp. |
+| 11 · Chuyển bài | [Nguồn phim và game](NGUON-WEB.md) cho thấy tự luyện và làm việc nhóm. [Lựa chọn của chủ dự án](NHAT-KY-CAU-HOI.md) quyết định lúc chuyển. | Vào bài chung ngay khi thầy gọi. Không chờ hết lượt, cũng không ngắt chỉ vì bạn tới sân. |
 
 **Những điều vẫn cần duyệt.** Chưa ấn định đề thi, cách thầy kiểm tra tổ, nhiệm vụ đầu tiên hoặc cách xử lý khi bạn đến giữa bài. Các ví dụ trong phim dùng để kiểm trình tự và vai trò. Không chuyển nguyên cảnh, nhân vật hay tài sản của phim hoặc NRO vào game.
 

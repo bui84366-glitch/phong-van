@@ -1,7 +1,7 @@
 # Từ nhập học tới nhiệm vụ chung
 
 **Bản thiết kế để thảo luận · 01**
-Các mã Q01–Q10 dưới đây kiểm tra mười quyết định đầu trong [hồ sơ yêu cầu](YEU-CAU.md). Chưa có chương trình online để chạy các ca này. Mã A, B là tên tạm cho dữ liệu mẫu.
+Các mã Q01–Q11 dưới đây kiểm tra 11 quyết định đầu trong [hồ sơ yêu cầu](YEU-CAU.md). Chưa có chương trình online để chạy các ca này. Mã A, B là tên tạm cho dữ liệu mẫu.
 
 ## Người chơi trải nghiệm gì?
 
@@ -62,6 +62,7 @@ Việc một người không đủ điều kiện nhận nhiệm vụ không là
 | Q08 | Người mới không nằm trong danh sách mời | Mở thử không yêu cầu thư mời. Điều kiện của từng nhiệm vụ vẫn có hiệu lực | Bản cục bộ chưa có thử mở. |
 | Q09 | Hai học viên hoàn thành bài chung | Cả hai vẫn là học viên. Chưa trao băng hay tự lập tổ Hạ nhẫn | Chưa có hai người thật. |
 | Q10 | Một học viên tới sớm, người khác tới muộn | Người đầu được tự luyện trong lúc chờ. Không dùng 5B để bù bạn học | Chưa thử ghép người. |
+| Q11 | A đang tập, B đến sân, sau đó thầy gọi | B đến chưa làm ngắt lượt. Vào bài chung ngay khi thầy gọi, không chờ hết lượt. | Đã rà trên giấy, chưa thử online. |
 
 ## Đề xuất kiến trúc để duyệt ở bước 06
 
@@ -125,5 +126,7 @@ Ví dụ, 1.000 người đang chơi và 50 người xếp hàng ngoài thế gi
 | Tình huống | Điều kiểm được trên giấy | Còn phải làm rõ |
 |---|---|---|
 | A tới trước, chưa có ai cùng tập | A có thể tự luyện. Thiếu bạn không khóa quyền này. | Bài cụ thể và cách ghi nhận kết quả. |
-| B tới khi A đang luyện | Chưa thể suy ra A đồng ý dừng bài. Hai người vẫn là học viên. | Câu 11 chờ về thời điểm chuyển bài. Cách thể hiện lời mời còn mở. |
+| B tới khi A đang luyện, thầy chưa gọi | A được tiếp tục tập. Chỉ gặp B không tự ngắt lượt. | Điều kiện để thầy gọi. |
+| Thầy gọi khi A đang đánh mộc nhân | A dừng lượt riêng và vào bài chung ngay. Không đợi đủ số lần đánh. | Tiến độ và điểm của lượt bị ngắt. |
+| Thầy gọi khi A đang đứng chờ | A vào bài chung ngay. Không cần bắt đầu một lượt riêng. | Cách hiển thị lời thầy. |
 | B mất mạng sau khi bài chung đã bắt đầu | Trường hợp này nằm ngoài câu 10. | Cách tiếp tục buổi tập và giữ tiến độ khi B trở lại. |

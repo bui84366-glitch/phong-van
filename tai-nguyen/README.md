@@ -6,7 +6,7 @@
 
 Ngày 24/12/2026. Vẽ bằng AI theo bốn ảnh mẫu và tài liệu của dự án. Nhân vật, cảnh và ký hiệu là thiết kế riêng của Phong Vân, không lấy hình từ Naruto hay NRO. Giấy phép phát hành chưa rà.
 
-**Trạng thái: dùng tạm.** Chủ dự án vừa góp ý ở phần làm game: “ok nhân vật và phong cách hình ảnh giống nro hơn”. Bộ này vẽ theo bốn ảnh mẫu, điểm ảnh to. Mẫu 0.28 thử nét nhân vật gọn hơn và bậc gỗ cạnh lớp học. Chưa thử bản đồ có nhiều tầng chơi. Chưa vẽ lại cả bộ trước khi chọn.
+**Chuẩn phong cách đã chốt** · [Mẫu 2](../game/anh-mau/man-hinh-2.png) là căn cứ chính về nét vẽ và bố cục. So bộ 16 tư thế ở kích thước trong cảnh, đối chiếu [các dấu hiệu](../game/THIET-KE.md) trước khi dùng cả bảng. Giữ các bản vẽ thử để kiểm chi tiết.
 
 ## Học viên đã cắt, chờ kiểm trong game
 

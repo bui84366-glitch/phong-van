@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.28
+# Lỗi và trở ngại · 0.29
+
+## 0.29 · 24/12/2026
+
+**DOC-07** · Đã thay ảnh đầu trang và các chỉ dẫn chờ chọn phong cách bằng mẫu 2. Bỏ trạng thái chờ câu 11 ở tài liệu hiện hành. **DESIGN-01** · Hình ghi 3/10, đề cương ghi 5 mộc nhân. Đã tách ví dụ khỏi luật, số đích và cách ghi nhận lượt dở chưa chốt.
 
 ## 0.28 · 24/12/2026
 

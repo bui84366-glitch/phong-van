@@ -1,10 +1,14 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.27 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.29 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
-**Phạm vi** · Câu 01–10 đã chốt theo mức ghi dưới từng mục. Câu 11 đang chờ. Hai yêu cầu dọn thư mục ở [mục 8 của cuộc trao đổi](../input/CHAT-2026-12-23.md) không quyết định cách chuyển bài. Xem [hướng dẫn cập nhật](../AGENTS.md) và [các chỉ đạo trước đây](../input/TRO-CHUYEN.md).
+**Phạm vi** · Câu 01–11 đã chốt theo mức ghi dưới từng mục. Vào bài chung ngay khi thầy gọi. Hai yêu cầu dọn thư mục ở [mục 8 của cuộc trao đổi](../input/CHAT-2026-12-23.md) không quyết định cách chuyển bài. Xem [hướng dẫn cập nhật](../AGENTS.md) và [các chỉ đạo trước đây](../input/TRO-CHUYEN.md).
 
 **Mức độ đầy đủ.** Các mục trước 07 được phục dựng từ lịch sử Git, có mã để truy lại nội dung. Chưa có bản trò chuyện nguyên văn của các mốc ấy. Từ 07 có lời chủ dự án trong phiên này. Chỉ phần ghi “nguyên văn” là trích trực tiếp. Bản nháp, ví dụ, lựa chọn gợi ý và câu hỏi chưa trả lời không có giá trị phê duyệt.
+
+## Quyết định về hình ảnh · 24/12/2026
+
+Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi được đề nghị so các phong cách. Đã ghi [lời đáp kèm ngữ cảnh](../input/CHAT-2026-12-23.md) và [tiêu chí đối chiếu](../game/THIET-KE.md). Không hỏi lại về nét vẽ. Số mộc nhân và mức sát thương chưa được duyệt.
 
 ## Trước 01 · Dự án, nền tảng và quy trình
 
@@ -136,7 +140,7 @@
 
 **Trả lời** — Nguyên văn “Cho tự luyện trong lúc chờ”.
 
-**Trạng thái** — Đã duyệt ngày 24/12/2026. Chỉ duyệt quyền tự luyện khi chờ. Chưa chọn cách ghép, chuyển bài, tính điểm, tính hoàn thành hoặc phần thưởng. Không áp dụng 5B cho học viện. Cập nhật [hồ sơ](YEU-CAU.md), [luồng chơi](LUONG-CHOI.md) và [đối chiếu](DOI-CHIEU.md).
+**Trạng thái** — Đã duyệt ngày 24/12/2026. Chỉ duyệt quyền tự luyện khi chờ. Cách chuyển bài đã chốt riêng ở câu 11. Chưa chọn cách ghép, tính điểm, tính hoàn thành hoặc phần thưởng. Không áp dụng 5B cho học viện. Cập nhật [hồ sơ](YEU-CAU.md), [luồng chơi](LUONG-CHOI.md) và [đối chiếu](DOI-CHIEU.md).
 
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
 
@@ -149,8 +153,12 @@
 - Cho tập xong lượt rồi chuyển. Đề xuất này giúp tránh ngắt động tác, nhưng người đến sau có thể cần đợi.
 - Chuyển ngay khi thầy gọi. Cả nhóm bắt đầu sớm hơn, nhưng có thể gián đoạn lượt đang tập.
 
-**Trả lời** — Chưa có.
+**Trả lời** — Nguyên văn “Vào bài chung ngay khi thầy gọi”.
 
-**Trạng thái** — Chờ chủ dự án. Đưa ra cùng báo cáo 0.20 sau khi kiểm tra GitHub. Chỉ xác định thời điểm chuyển bài. Chưa quyết định cách ghép, thời gian chờ tối đa, tự động nhận lời, chấm điểm hoặc thưởng.
+**Trạng thái** — Đã duyệt ngày 24/12/2026. Đang tự luyện thì dừng ngay khi thầy gọi và vào bài chung, không đợi hết lượt. Chỉ có bạn đến chưa phải là hiệu lệnh. Chưa quyết định cách ghép, thời gian chờ tối đa, cách tính lượt dở, điểm hay thưởng.
 
-**Căn cứ** — [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382) có bài thực địa được tổ chức theo nhóm. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có tự luyện. Hai tập không xác định cách chuyển giữa hai hoạt động trực tuyến. Xem [tình huống A đang tập, B vừa đến](LUONG-CHOI.md). Sau khi có phản hồi, cập nhật nhật ký, yêu cầu, luồng chơi và bàn giao.
+**Căn cứ** — [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382) có bài thực địa được tổ chức theo nhóm. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có tự luyện. Hai tập không xác định cách chuyển giữa hai hoạt động trực tuyến. Xem [tình huống A đang tập, B vừa đến](LUONG-CHOI.md). Quyết định này là luật của Phong Vân do chủ dự án chọn.
+
+**Lần hỏi lại ngày 24/12/2026** · “Câu 11. Em đang tập đánh mộc nhân thì bạn cùng tập đến. Em muốn vào bài chung lúc nào? Mình đề xuất tập xong lượt để khỏi bị ngắt giữa chừng, dù bạn kia phải chờ một chút.” Hai lựa chọn là “Tập xong lượt rồi vào bài chung” và “Vào bài chung ngay khi thầy gọi”.
+
+Đã ghi [hướng tham khảo game Naruto và câu trả lời trực tiếp](../input/CHAT-2026-12-23.md). [Nguồn tham khảo](NGUON-WEB.md) không quy định thời điểm chuyển. Lời đáp trực tiếp thay cho đề xuất chờ hết lượt.

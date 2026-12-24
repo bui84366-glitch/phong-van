@@ -1,5 +1,17 @@
 # Nhật ký tra nguồn ngày 24/12/2026
 
+## Đối chiếu game Naruto · 0.29
+
+Chủ dự án chưa nêu phiên bản cụ thể. Chọn hai nguồn để so một game nhập vai online và một game đối kháng. Ngày 24/12/2026 đã đọc các trang sau, đều trả HTTP 200. Chưa thử trực tiếp các trò chơi.
+
+| Nguồn | Điều có thể kiểm chứng | Áp dụng vào thiết kế Phong Vân |
+|---|---|---|
+| [Naruto Online · Hướng dẫn người mới của nhà phát hành](https://naruto.narutowebgame.com/en/strategy/tutorial/how_to_play_naruto_online_a_beginners_guide) | Nhiệm vụ chính mở dần nội dung. Thành viên có thế mạnh bổ sung nhau và có thể phối hợp chiêu. | Tham khảo cách thầy giao từng bài để học viên luyện rồi phối hợp. Không suy ra phải tuyển nhân vật hay khóa lớp. |
+| [Bandai Namco · Ultimate Ninja Storm 4, phần Change Leader System](https://en.bandainamcoent.eu/naruto/naruto-shippuden-ultimate-ninja-storm-4) | Người chơi có thể đổi nhân vật đang điều khiển trong trận. | Nhận xét về vai trò đồng đội. Phong Vân ưu tiên người chơi thật tự điều khiển nhân vật của mình. Chưa đề xuất cơ chế đổi người. |
+| [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) và [Shippuden 480, tập 700 nếu đếm liên tục](https://naruto-official.com/en/anime/naruto2/list/01_924) | Một bài sinh tồn có người dẫn nhóm và một cảnh tự luyện. | Hai hình thức tập có căn cứ. Không nguồn nào trong bảng mô tả lúc bạn vào giữa lượt ở học viện. Chủ dự án đã quyết ở câu 11, vào bài chung ngay khi thầy gọi. |
+
+## Các nguồn đã rà trước đó
+
 **Tra sâu hơn ở mốc 0.27.** [Tập 3–6, 11 và quyết định 09](KIEM-CHUNG-PHIM.md) · [Tra 38 phần](MUC-LUC-PHIM.md) · [Khu làng và NRO](NGOC-RONG-ONLINE.md) · [Chuyển thể và sách](NGUON-CHUYEN-THE.md) · [Công nghệ](NGUON-CONG-NGHE.md) · [Đồ họa và âm thanh](NGUON-DO-HOA.md)
 
 Lần đọc bổ sung 24/12 kiểm 41 đầu mối của hai ZIP. TV Tokyo chuyển đến trang Shippuden. VIZ có danh mục. Pierrot, Shueisha và Bandai Mỹ là trang giới thiệu. Crunchyroll chỉ hiện khung trang. Narutopedia trả 402, trang chủ NRO trả 403, Kenney trả 403. Giữ các kết quả lịch sử khác thời điểm bên dưới. Đã đọc riêng các trang tập của hai loạt và nguồn nhà phát hành game khi có thể. Không suy từ trang chủ hoặc mã HTTP rằng đã xem nội dung đầy đủ.

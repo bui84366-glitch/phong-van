@@ -27,7 +27,7 @@ Giữ cả [nhật ký từ GitHub](NHAT-KY-CAU-HOI.md) và đính chính mới.
 | **08-khu** trong cuộc trao đổi này | Khoảng 30–50 người mỗi khu và cho bạn bè chuyển sang cùng khu. Quy mô toàn thế giới của 07 vẫn trên 1.000 người đồng thời. Chưa có kết quả thử tải. |
 | **09 · Học viện** ở Git | [Naruto 26](https://naruto-official.com/en/anime/naruto1/list/01_250) ghi hoạt động chung cho báo trường. [Tập 158](https://naruto-official.com/en/anime/naruto1/list/01_382) ghi buổi tập nhóm có người dẫn dắt. Giữ khả năng cùng tập trước tốt nghiệp. |
 | **09-nhiệm-vụ** trong cuộc trao đổi này | Chưa chốt hoạt động đầu tiên sau tốt nghiệp. Câu trả lời về 09A không hủy việc học viên có thể phối hợp. |
-| **10 · Thiếu bạn tập** ở Git | [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh luyện một mình. Đã chốt tự luyện ở 10. Câu 11 về lúc chuyển bài vẫn chờ. |
+| **10 · Thiếu bạn tập** ở Git | [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh luyện một mình. Đã chốt tự luyện ở 10. Câu 11 đã chốt vào bài chung ngay khi thầy gọi. Đây là quyết định của chủ dự án. |
 
 ## Nguồn kiểm chéo cho các quyết định trước
 

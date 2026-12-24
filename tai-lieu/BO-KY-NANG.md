@@ -25,7 +25,7 @@ Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thi�
 
 | Số | Vai trò và tệp hướng dẫn | Khi nào cần dùng | Kết quả rà hồ sơ |
 |---|---|---|---|
-| 01 | [Game Director](../.agents/skills/game-director/SKILL.md) | Điều phối một mốc phát triển, chọn vai trò và phân công tệp. | Chỉ kiểm kê và bàn giao. Không mở câu 11. |
+| 01 | [Game Director](../.agents/skills/game-director/SKILL.md) | Điều phối một mốc phát triển, chọn vai trò và phân công tệp. | Theo dõi lựa chọn mẫu 2 và câu 11 đã duyệt. Giữ riêng các giả định chưa chốt. |
 | 02 | [Game Research](../.agents/skills/game-research/SKILL.md) | Kiểm chứng tư liệu về phim và game tham khảo để đưa ra lựa chọn có căn cứ. | Đã đối chiếu tập, nhân vật và nguồn NRO. |
 | 03 | [Game Design](../.agents/skills/game-design/SKILL.md) | Chuyển ý tưởng đã duyệt thành luật chơi có thể nghiệm thu. | Đã chốt 01–10. Tự luyện trong lúc chờ chưa quyết định cách tính kết quả. |
 | 04 | [Game Architecture](../.agents/skills/game-architecture/SKILL.md) | Xác định phần việc của máy người chơi, máy chủ, nơi lưu và giao diện giữa chúng. | Chưa chọn công nghệ. Ngăn hiểu nhầm danh sách công nghệ trong ZIP là quyết định. |

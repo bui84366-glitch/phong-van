@@ -1,12 +1,18 @@
 # Claude đọc trước khi tiếp tục Phong Vân
 
+**Quyết định 0.29 · Đã chốt phong cách [Sân học viện, mẫu 2](game/anh-mau/man-hinh-2.png).** Giữ nét chibi nhỏ gọn, cảnh sáng nhiều lớp, bảng tên xanh, nền nhiệm vụ mờ, nút tròn và các ô chiêu nhỏ. Dùng mẫu này khi hình 0.28 khác về nét vẽ hoặc giao diện. Đừng hỏi lại chủ dự án chọn mẫu nào.
+
+[![Mẫu 2 đã chọn](game/anh-mau/man-hinh-2.png)](game/THIET-KE.md)
+
+Tham khảo [cách game Naruto tổ chức nhiệm vụ và phối hợp](tai-lieu/NGUON-WEB.md). Chủ dự án chưa chỉ định phiên bản game cụ thể. Giữ luật học viện đã duyệt và thế giới chung của Phong Vân. Đọc [câu 11](tai-lieu/NHAT-KY-CAU-HOI.md) trước khi thiết kế thời điểm chuyển bài.
+
 Đọc thêm [các nguồn đã kiểm](tai-lieu/NGUON-WEB.md), [quy trình tinh gọn](tai-lieu/QUY-TRINH.md) và [tư liệu tìm lại](tai-nguyen/DOI-CHIEU.md). Hai ZIP trong input đã thay hai liên kết, dùng bảng 720 tập và 101 tên có sẵn. Không tạo thêm bảng trùng.
 
-**Việc đầu tiên khi nhận dự án** · Báo lại nhánh, mã commit mới nhất và kết quả kiểm danh mục. Nếu chỉ có ZIP, nói rõ chưa kiểm được lịch sử Git. Phân biệt ba thứ dưới đây trước khi thay bất cứ tệp nào.
+**Việc đầu tiên khi nhận dự án** · Báo lại nhánh, mã commit mới nhất và kết quả kiểm danh mục. Nếu chỉ có ZIP, nói rõ chưa kiểm được lịch sử Git. Phân biệt các nguồn dưới đây trước khi thay bất cứ tệp nào.
 
 | Mở đúng phần | Dùng để làm gì |
 |---|---|
-| [Bốn mẫu dựng và ba ảnh sửa](tai-nguyen/ban-sua/README.md) | Chủ dự án duyệt nét vẽ, nhân vật và cách bố trí. Cần đọc cả phần ghi chú. Thiếu tệp gốc của bốn mẫu. |
+| [Bốn mẫu dựng và ba ảnh sửa](tai-nguyen/ban-sua/README.md) | Bổ sung chi tiết cảnh, nhân vật và vật phẩm cho mẫu 2. Mỗi hình vẫn cần kiểm tra trước khi dùng. Thiếu tệp gốc của bốn mẫu. |
 | [Sân học viện 0.28](tai-nguyen/ban-sua/san-hoc-vien.png) | Minh họa học viên chưa tốt nghiệp, bài thể thuật đánh tay. Không suy diễn năm kỹ năng hay số lần đánh từ ảnh. |
 | [Bản web cũ](ban-thu/) và [ảnh chụp thật](tai-nguyen/anh-chup/game.png) | Chơi đơn, dùng để kiểm thử lại. Chưa chạy nội dung trong ba ảnh sửa và chưa có thế giới online. |
 
@@ -29,12 +35,12 @@ Người chơi tự lớn lên từ học viên trong một thế giới ninja c
 
 Bốn liên kết trên là **bản dựng đối chiếu**. [Mô tả mẫu của chủ dự án](input/anh-mau/README.md) ưu tiên khi có sai khác. Nhớ đối chiếu theo nội dung vì hai lần gửi có thứ tự khác nhau. Không ghi nhãn “ảnh gốc” lên ảnh dựng.
 
-[Ảnh màn hình 2](game/anh-mau/man-hinh-2.png) chỉ dùng tham khảo bố cục cũ. Bản 0.28 đã sửa đai trán và nút kiếm. Đợi duyệt phong cách trước khi vẽ đồng loạt. Khi thu nhỏ nhân vật, ưu tiên nét gọn, mảng màu rõ, nhân vật dễ nhìn và đường đi có bậc khi phù hợp. Thử ít mẫu trước, tránh vẽ hàng loạt. Giữ ảnh đã đạt, tạo bản sửa cạnh bản cũ và chỉ rõ cần duyệt gì. Không đưa hình thử vào game trước khi kiểm.
+Giữ phong cách mẫu 2. Dùng bản 0.28 để đối chiếu chi tiết học viên chưa nhận băng trán và bài thể thuật đánh tay. Khi thu nhỏ nhân vật, ưu tiên nét gọn, mảng màu rõ, nhân vật dễ nhìn và đường đi có bậc khi phù hợp. Thử ít mẫu trước, tránh vẽ hàng loạt. Giữ ảnh đã đạt, tạo bản sửa cạnh bản cũ và chỉ rõ cần duyệt gì. Không đưa hình thử vào game trước khi kiểm.
 
 ## Những gì đã quyết và đang chờ
 
 - [Yêu cầu](tai-lieu/YEU-CAU.md) và [nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) ghi các quyết định. Mục tiêu Android, iPhone, Windows, web. Đợt thử mở hướng đến trên 1.000 người thật đồng thời toàn thế giới. Làng đông chia khu khoảng 30–50 người. Bạn bè chuyển về cùng khu. Chưa đo tải.
-- Có thể tự luyện khi đợi bạn. **Câu 11** về lúc chuyển sang bài chung còn chờ. Không tự ghép, tự tính hoàn thành hay áp dụng bù AI cho học viên.
+- Có thể tự luyện khi đợi bạn. **Câu 11 đã chốt. Vào bài chung ngay khi thầy gọi**, kể cả đang đánh mộc nhân. Chỉ thấy bạn đến chưa đủ để chuyển. Không chờ hết lượt. Không tự ghép, tự tính hoàn thành hay áp dụng bù AI cho học viên.
 - [Thiết kế học viện](game/THIET-KE.md) tách bốn lựa chọn đã ghi khỏi giả định. Khi học và thi, người chơi tự kết ấn. Khi đã thành thạo, dùng một nút. Thi ném, đấu tập rồi phân thân. Tách thi tốt nghiệp, bài thử của thầy và thi Trung nhẫn.
 - **Bỏ đề xuất người đưa thư ở câu 09-nhiệm-vụ.** Không xóa quyết định khác cũng mang số 09 về học viện. Tham khảo [tập 5](https://naruto-official.com/en/anime/naruto1/list/01_229), [6](https://naruto-official.com/en/anime/naruto1/list/01_230) và [11](https://naruto-official.com/en/anime/naruto1/list/01_235). Tổ học phối hợp, làm việc nhỏ rồi mới hộ tống người xây cầu. Chưa chốt nhiệm vụ mới.
 

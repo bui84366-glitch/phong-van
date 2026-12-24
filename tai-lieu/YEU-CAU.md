@@ -20,7 +20,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Nội dung | AI tự tìm và đối chiếu tư liệu công khai về Naruto, Naruto Shippuden cùng các phim điện ảnh và ngoại truyện trong phạm vi hai loạt này. Ghi nguồn và những điểm còn chưa chắc chắn. Chủ dự án duyệt các lựa chọn thiết kế. |
 | Phát triển nhân vật | Đã đồng ý về hướng thiết kế với năm thuộc tính chakra cơ bản gồm Hỏa, Phong, Lôi, Thổ và Thủy. Nhân vật có thể học thêm thuộc tính, phối hợp nhẫn thuật, thể thuật, phân thân và thế thân. Người chơi không bị khóa vào một lớp nhân vật. |
 | Nhân vật và lời thoại | Tham khảo phim khi xây dựng vai trò, tính cách, quan hệ thầy trò và đồng đội, trang phục, biểu cảm, cách nói và phong cách chiến đấu. |
-| Hình ảnh | Bám phong cách bốn ảnh do chủ dự án gửi. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
+| Hình ảnh | Lấy [mẫu sân học viện 2](../game/THIET-KE.md) làm chuẩn nét vẽ và bố cục từ mốc 0.29. Bốn ảnh đầu bổ sung chi tiết theo từng loại tài nguyên. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
 | Chuyển động và hiệu ứng | Đối chiếu tư thế di chuyển, kết ấn, thi triển thuật, né tránh và phản ứng trúng đòn với logic của phim. Mỗi thuật cần có dấu hiệu hình ảnh và âm thanh nhất quán. |
 | Âm thanh | Tham khảo không khí và nhịp cảm xúc trong phim khi thiết kế nhạc nền, tiếng môi trường, bước chân, vũ khí và nhẫn thuật. Nếu có lồng tiếng, áp dụng cùng nguyên tắc cho diễn xuất giọng nói. |
 | Giao diện và vật phẩm | Thiết kế bản đồ, biểu tượng, trang bị, túi đồ và sổ nhiệm vụ theo thế giới nhẫn giả. Giữ thông tin dễ đọc trên điện thoại và máy tính. |
@@ -97,13 +97,19 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 
 Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trước tốt nghiệp. Trong [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382), giáo viên chuẩn bị bài thực địa, một người đã tốt nghiệp dẫn nhóm học viên. Người giao bài và người dẫn nhóm có thể khác nhau. Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi được công nhận tốt nghiệp, ba Hạ nhẫn được xếp thành tổ với một thầy Thượng nhẫn theo 5B.
 
-Xem [căn cứ và tình huống kiểm tra](LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, cách bắt đầu bài chung hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
+Xem [căn cứ và tình huống kiểm tra](LUONG-CHOI.md). Tham khảo [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) cho tổ sau tốt nghiệp. Chưa chốt bài tập cụ thể, số học viên mỗi nhóm, điều kiện để thầy gọi hoặc thứ tự triển khai kỹ thuật. Quy tắc bù đồng đội AI cho nhiệm vụ cốt truyện của tổ Hạ nhẫn không tự áp dụng cho lớp học.
 
 ### 10 · Tự luyện trong lúc chờ · Đã duyệt ngày 24/12/2026
 
 Học viên chưa có bạn cùng tập được phép tự luyện trong lúc chờ. Phân biệt việc một người rèn thao tác với việc đã chứng minh khả năng phối hợp cùng bạn. Quyết định này không chốt cách ghép nhóm, khi nào chuyển bài, kinh nghiệm, phần thưởng hay cách tính hoàn thành. Không tự thêm đồng đội AI vào lớp. [Lời đáp](NHAT-KY-CAU-HOI.md).
 
-## 3. Bốn ảnh mẫu cần giữ làm chuẩn
+### 11 · Vào bài chung ngay khi thầy gọi · Đã duyệt ngày 24/12/2026
+
+Bạn cùng tập đến chưa tự động ngắt lượt. Khi thầy gọi, học viên dừng tự luyện và vào ngay bài chung dù đang tập dở. Không đợi kết thúc lượt. Giữ riêng quyết định về điểm, tiến độ và thưởng của lượt dở. [Lời đáp](NHAT-KY-CAU-HOI.md) · [Tình huống kiểm tra](LUONG-CHOI.md).
+
+## 3. Mẫu đã chọn và bốn ảnh tham khảo
+
+Chủ dự án chọn [Sân học viện 2](../game/anh-mau/man-hinh-2.png). Khi có khác biệt, dùng nét vẽ và bố cục của mẫu này. Giữ luật tốt nghiệp, trang phục và điều kiện dùng thuật theo các quyết định riêng. Học thêm cách xây dựng nhiệm vụ và phối hợp từ [các game Naruto](NGUON-WEB.md). Chưa chọn một tựa duy nhất.
 
 Dùng [bảng nhận diện](../input/anh-mau/README.md) để đối chiếu mẫu chủ dự án. Khi cần minh họa, dùng [bốn ảnh dựng và giới hạn sử dụng](anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
 

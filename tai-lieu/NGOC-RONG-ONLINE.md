@@ -25,7 +25,7 @@ Giả sử một làng có khu A và B. Đặt tạm giới hạn B là 40 ngư�
 | K1 | B còn chỗ. Bạn chuyển từ A sang B. | Hai người thấy nhau tại B, không còn bản sao ở A. Nhân vật giữ nguyên tiến độ cá nhân. |
 | K2 | B đã có 39 người. Hai người khác nhau cùng xin vào. | Chỉ một người nhận chỗ cuối cùng. Người còn lại vẫn ở khu cũ và biết lý do. Phương án chờ hoặc đổi sang khu khác còn mở. |
 | K3 | Người chuyển bị rớt mạng sau khi máy chủ đã nhận yêu cầu. | Khi vào lại, chỉ có một nhân vật tại một khu. Không nhân đôi chỗ, tiến độ hay phần thưởng. |
-| K4 | Hai học viên gặp nhau, một bạn đang luyện riêng, một bạn đã nhận bài chung. | Hiển thị rõ điều kiện vào bài. Chưa tự áp dụng cơ chế bù đồng đội AI của tổ Hạ nhẫn. Được tự luyện khi chờ. Lúc chuyển sang bài chung còn mở. |
+| K4 | Hai học viên gặp nhau, một bạn đang luyện riêng, một bạn đã nhận bài chung. | Hiển thị rõ điều kiện vào bài. Chưa tự áp dụng cơ chế bù đồng đội AI của tổ Hạ nhẫn. Được tự luyện khi chờ. Theo câu 11, vào bài chung ngay khi thầy gọi. |
 
 Nếu 1.200 người cùng về một làng và mỗi khu có 40 người thì cần 30 khu. Đây chỉ là phép chia số người. Phải đo riêng thời gian chuyển khu, lỗi kết nối lại, độ trễ và độ mượt trên điện thoại. [Bản thử cũ](../ban-thu/game.js) lưu tiến độ trên trình duyệt. Chưa chạy được K1–K4 bằng bản đó. Xem [luồng chơi và kế hoạch đo tải](LUONG-CHOI.md).
 

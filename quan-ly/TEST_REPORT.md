@@ -1,4 +1,11 @@
-# Kiểm tra bàn giao · 0.28
+# Kiểm tra bàn giao · 0.29
+
+## 0.29 · 24/12/2026
+
+- Đối chiếu bằng mắt ảnh gửi với `game/anh-mau/man-hinh-2.png`. Cùng bố cục, màu, nhân vật và chữ. Tệp có sẵn có SHA-256 `35875189d3451f00bbd0b25f9c0d5c05a54d184290c864429cac60d20660dd14`. Chưa có tệp tin nhắn riêng để so mã. Xác nhận hình đầu README, CLAUDE và thiết kế đều trỏ mẫu 2.
+- Lần rà cụm “ngay khi thầy gọi” đầu tiên không khớp vì thiết kế dùng cách diễn đạt khác. Đã thống nhất câu chữ và kiểm lại đạt ở 7 tệp, bảng tình huống có đủ Q01–Q11.
+- Rà [Q11](../tai-lieu/LUONG-CHOI.md) trên giấy. Bạn tới khi chưa có hiệu lệnh thì được tiếp tục luyện. Thầy gọi giữa lượt hoặc khi đang đứng chờ đều chuyển ngay. Chưa thử trên máy chủ, chưa tính điểm lượt dở.
+- Kiểm nhánh làm việc, main và danh sách issue, pull request trên GitHub. Không thấy trao đổi mới qua hai danh sách. [Nguồn tham khảo](../tai-lieu/NGUON-WEB.md) đã đọc riêng. Không kiểm tra được tin nhắn riêng của Claude. Không chạy lại sáu bài chơi đơn ở mốc tài liệu này.
 
 ## 0.28 · 24/12/2026
 

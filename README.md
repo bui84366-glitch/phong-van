@@ -6,9 +6,9 @@
 
 > Đang ở giai đoạn 01 (phân tích). Phần online chưa làm. Bản web hiện có chỉ chơi đơn.
 
-[![Sân học viện · Bản thiết kế 0.28](tai-nguyen/ban-sua/san-hoc-vien.png)](tai-nguyen/ban-sua/README.md)
+[![Sân học viện · Phong cách đã chọn](game/anh-mau/man-hinh-2.png)](game/THIET-KE.md)
 
-**Ảnh trên là thiết kế chờ duyệt.** [So ba ảnh sửa với mẫu cũ](tai-nguyen/ban-sua/README.md) · [Xem bản web đang chạy được](tai-nguyen/anh-chup/game.png) · [Bốn hình dựng theo mẫu](tai-lieu/anh-dung-lai/README.md)
+**Đã chọn phong cách của mẫu 2.** Đây là ảnh minh họa. [Xem ghi chú thiết kế](game/THIET-KE.md) · [So với các bản thử](tai-nguyen/ban-sua/README.md) · [Xem bản web đang chạy được](tai-nguyen/anh-chup/game.png) · [Bốn hình dựng theo mẫu](tai-lieu/anh-dung-lai/README.md)
 
 ## Bạn cần gì?
 

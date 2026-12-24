@@ -1,4 +1,6 @@
-# Học viện · Ba ảnh chờ duyệt · 24/12/2026
+# Học viện · Ba ảnh thử để đối chiếu · 24/12/2026
+
+**Cập nhật 0.29** · Chủ dự án chọn [mẫu 2](../../game/anh-mau/man-hinh-2.png) làm chuẩn phong cách. Ảnh thử bên dưới giúp đối chiếu đai trán, bài đánh tay, sàn và hai biểu tượng. Ưu tiên khung tên xanh, nền chữ mờ và nút tròn trong mẫu 2.
 
 **Bản thiết kế 0.28.** Đây là hình tĩnh do ChatGPT tạo từ hình của dự án. Chưa đưa vào game, chưa xác minh quyền phát hành. Giữ các tệp cũ để đối chiếu. Xem [chỉ dẫn cho Claude](../../CLAUDE.md).
 
@@ -6,7 +8,7 @@
 
 [![Sân học viện mới, học viên đang đứng nhìn mộc nhân](san-hoc-vien.png)](san-hoc-vien.png)
 
-| [Bố cục cũ](../../game/anh-mau/man-hinh-2.png) | [Mẫu 0.28](san-hoc-vien.png) |
+| [Mẫu 2 đã chọn](../../game/anh-mau/man-hinh-2.png) | [Mẫu 0.28](san-hoc-vien.png) |
 |---|---|
 | ![Hình cũ với băng trán, số sát thương và nút kiếm](../../game/anh-mau/man-hinh-2.png) | ![Học viên trán trần với nút đấm](san-hoc-vien.png) |
 
@@ -44,7 +46,7 @@ Bỏ đá và rêu trong lớp. Giữ cửa nhìn ra thác, tán anh đào, nét
 | Hàng 2 cột 2 | Giấy Thủy vẫn có màu giấy, vết ngấm nâu sẫm và giọt nước xanh. | Ở 32 điểm ảnh còn nhận ra giấy ướt, không đọc thành băng. |
 | Hàng 4 cột 2 | Ba học viên không có băng trán, tóc buộc cao, khăn đỏ ở cổ. | Nhìn rõ ba gương mặt. Đây là nhóm tập chứ chưa lập tổ Hạ nhẫn. |
 
-Ảnh PNG trong suốt 1774 × 887. Hai ô vuông 887 × 887, góc trái trên lần lượt tại (0,0) và (887,0). Khe giữa 16 cột có alpha tối đa 1/255. Dùng vùng ảnh độc lập, giữ 14 ô còn lại của bảng cũ. Đã xem trên nền xanh đen và vàng nhạt. Ở 24 điểm ảnh, nhóm tập khó phân biệt. Ở 32, thấy giọt nước và cụm người. Cỡ 48 và 64 thấy rõ ba gương mặt hơn. Đề xuất thử cỡ 48 trước, chờ duyệt nét vẽ và kiểm trên máy thật.
+Ảnh PNG trong suốt 1774 × 887. Hai ô vuông 887 × 887, góc trái trên lần lượt tại (0,0) và (887,0). Khe giữa 16 cột có alpha tối đa 1/255. Dùng vùng ảnh độc lập, giữ 14 ô còn lại của bảng cũ. Đã xem trên nền xanh đen và vàng nhạt. Ở 24 điểm ảnh, nhóm tập khó phân biệt. Ở 32, thấy giọt nước và cụm người. Cỡ 48 và 64 thấy rõ ba gương mặt hơn. Đề xuất thử cỡ 48 trước, so hai biểu tượng với mẫu 2 và kiểm trên máy thật.
 
 ## Nhận diện tệp
 
