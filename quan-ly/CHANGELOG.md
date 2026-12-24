@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.34 · 25/12/2026
+
+Bỏ `input/Phong-Van.zip`, `input/Phong-Van-xem-nhanh.png` và `tai-nguyen/doi-chieu-lan-hai/`. Thêm `tai-nguyen/gemini-24-12/canh-rung-nhieu-bac.png` và `tai-nguyen/cong-cu/`. Bổ sung lời nhắn ở `input/CHAT-2026-12-23.md`, sửa các liên kết tới tệp đã bỏ. Không đổi mã game.
+
 ## 0.33 · 24/12/2026
 
 Thêm `bo-tai-nguyen/` (giải nén từ Phong-Van.zip, bỏ thư mục `doi-chieu/` đã có trong kho) và `tai-nguyen/gemini-24-12/`. Không đổi mã game.

@@ -1,4 +1,11 @@
-# Việc tiếp theo · 0.32
+# Việc tiếp theo · 0.34
+
+## 0.34 · 25/12/2026
+
+1. Lấy ảnh còn trong đoạn ChatGPT của chủ dự án: ít nhất cô ninja tóc tím, cáo con, lợn rừng, sói xanh, quạ, pháp sư áo trùm và cảnh lâu đài trăng đỏ.
+2. Hỏi lại ChatGPT về bộ tài nguyên và bộ câu hỏi. Hai lần hỏi ngày 24/12 đều dừng giữa chừng vì hết lượt, chưa có câu trả lời.
+3. Lập danh sách hình, hiệu ứng, âm thanh từ số liệu trong `game/luat/` (bước 6 của [kế hoạch](../game/KE-HOACH.md)).
+4. Vẽ một màn thử theo mẫu 2 cho chủ dự án xem trước khi vẽ cả bộ.
 
 ## 0.33 · 24/12/2026
 

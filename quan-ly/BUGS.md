@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.32
+# Lỗi và trở ngại · 0.34
+
+## 0.34 · 25/12/2026
+
+TN-01 còn mở: ảnh trong đoạn ChatGPT của chủ dự án vẫn chưa lấy đủ. GEM-01 · Bảng 8 tư thế học viên nhờ Gemini vẽ ngày 24/12 không ra hình, đoạn chat chỉ còn lời nhắc.
 
 ## 0.33 · 24/12/2026
 

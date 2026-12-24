@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.32
+# Kiểm tra bàn giao · 0.34
+
+## 0.34 · 25/12/2026
+
+Trên Windows. So SHA-256 cả 491 tệp trong ZIP với phần còn lại của kho sau khi bỏ tệp trùng: không thiếu tệp nào. Tám ảnh chụp lần hai khác bản giữ lại từ 0 đến 2,4% số điểm ảnh, cùng màn hình và cùng cỡ. Cắt lại 16 tư thế bằng công cụ vừa lưu: 15 hình giống hệt bản trong kho, `nem` khác vì đã tách phi tiêu. Kiểm bàn giao đạt trước khi đẩy. Chưa thử hình nào trong game.
 
 ## 0.33 · 24/12/2026
 

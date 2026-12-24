@@ -1,6 +1,6 @@
 # Tư liệu chủ dự án cung cấp
 
-[Bắt đầu từ bàn giao hiện hành](../quan-ly/HANDOFF.md). Thư mục này giữ nguyên lời chủ dự án, hai ZIP nghiên cứu và một ZIP tài nguyên game. Các hướng dẫn, mục tiêu số lượng và trạng thái cũ trong nguồn có thể đã được thay thế. Chỉ áp dụng sau khi đối chiếu [quyết định](../tai-lieu/NHAT-KY-CAU-HOI.md) và [luật hiện hành](../tai-lieu/YEU-CAU.md).
+[Bắt đầu từ bàn giao hiện hành](../quan-ly/HANDOFF.md). Thư mục này giữ nguyên lời chủ dự án và hai ZIP nghiên cứu. ZIP tài nguyên game đã giải nén vào [bo-tai-nguyen](../bo-tai-nguyen/README.md). Các hướng dẫn, mục tiêu số lượng và trạng thái cũ trong nguồn có thể đã được thay thế. Chỉ áp dụng sau khi đối chiếu [quyết định](../tai-lieu/NHAT-KY-CAU-HOI.md) và [luật hiện hành](../tai-lieu/YEU-CAU.md).
 
 | Cần tìm | Tệp nguồn | Nơi dùng khi làm tiếp |
 |---|---|---|
@@ -12,11 +12,11 @@
 
 ## Bộ ảnh 05 · nhận ngày 24/12/2026
 
-[![Xem nhanh bộ ảnh 05](Phong-Van-xem-nhanh.png)](Phong-Van.zip)
+[![Xem nhanh bộ ảnh 05](../bo-tai-nguyen/XEM-NHANH.png)](../bo-tai-nguyen/README.md)
 
 | Mục | Ghi nhận |
 |---|---|
-| Tệp | [Phong-Van.zip](Phong-Van.zip), giữ nguyên tên và nội dung. 66.415.820 byte. |
+| Tệp | Phong-Van.zip, 66.415.820 byte. Ngày 25/12/2026 chủ dự án bảo bỏ phần trùng nên đã gỡ ZIP: cả 491 tệp bên trong đều có sẵn trong kho, đã so SHA-256 từng tệp. Lấy lại nguyên bản bằng `git show 3409a14:input/Phong-Van.zip > Phong-Van.zip`. |
 | SHA-256 | `b84fd6239c68ad9063ea732090cb6ac4cf48e4b5f63d12ad631d438b5721a13f` |
 | Nguồn | ChatGPT làm cho dự án theo bốn ảnh mẫu của chủ dự án. Tải từ cuộc trò chuyện của chủ dự án theo yêu cầu “tải phong van zip luu github”. |
 | Phiên bản | Mốc 05 theo ghi chú trong gói. |

@@ -40,9 +40,8 @@ Hai ảnh giữ nguyên dữ liệu nguồn do công cụ AI xuất. Chưa có q
 
 **Lưu ý về lối chơi.** Ảnh chọn thuộc tính ghi lại cách chơi cũ. Theo [quyết định 01](../tai-lieu/LUONG-CHOI.md), bản online sẽ xác định thiên hướng ngẫu nhiên một lần, giữ kín rồi cho người chơi khám phá qua giấy thử.
 
-## Bản chụp lần hai và ý tưởng đã rút
+## Ý tưởng đã rút
 
-- [Tám ảnh chụp đối chiếu](doi-chieu-lan-hai/) lấy từ thư mục kiểm tra chuyển máy cũ. Tên tệp trùng với tám ảnh ở trên nhưng dữ liệu khác. Không dùng làm bằng chứng vừa kiểm thử trên thiết bị thật.
 - [Minh họa hộ tống trong rừng trúc](thu-nghiem/ho-tong-rung-truc.png) là bản nháp AI của 09A đã rút, 1672×941. Chỉ lưu lịch sử. Không lấy người đưa thư, phục kích hay vị trí của tổ trong ảnh làm yêu cầu. Xem [đính chính](../tai-lieu/KIEM-CHUNG-PHIM.md).
 - [Bốn ảnh dựng lại](../tai-lieu/anh-dung-lai/README.md) ở mốc 0.15 thuộc bộ riêng. Cả ảnh dựng và bản nháp đều không thay thế bốn tệp gốc.
 

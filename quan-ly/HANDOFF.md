@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.32
+# Tiếp quản Phong Vân · 0.34
+
+## 0.34 · 25/12/2026
+
+Ba đoạn chat chia việc: hình ở `tai-nguyen/`, game ở `game/`, gom ảnh ChatGPT vào `tai-nguyen/`. Đọc [quyết định của game](../game/QUYET-DINH.md) trước khi vẽ, vì nhân vật nay ghép từ bộ phận. Chạy [công cụ tìm trùng](../tai-nguyen/cong-cu/README.md) trước khi thêm ảnh. ZIP bộ ảnh 05 đã gỡ, cách lấy lại ghi ở [input](../input/README.md).
 
 ## 0.33 · 24/12/2026
 

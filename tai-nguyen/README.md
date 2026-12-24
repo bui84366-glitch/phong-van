@@ -2,7 +2,11 @@
 
 [Tư liệu phục hồi](DOI-CHIEU.md) gồm hai ảnh AI cũ, ảnh kiểm tra, và minh họa nhiệm vụ đã rút. Dùng để đối chiếu lịch sử.
 
-**Gói thêm ngày 24/12/2026** · [Bộ tài nguyên ChatGPT](../bo-tai-nguyen/README.md) gồm hình, atlas, hiệu ứng và âm thanh. [Năm ảnh Gemini](gemini-24-12/README.md) gồm cảnh, nhân vật và vật phẩm. Cả hai chưa thử trong game.
+**Gói thêm ngày 24/12/2026** · [Bộ tài nguyên ChatGPT](../bo-tai-nguyen/README.md) gồm hình, atlas, hiệu ứng và âm thanh. [Sáu ảnh Gemini](gemini-24-12/README.md) gồm cảnh, nhân vật và vật phẩm. Cả hai chưa thử trong game.
+
+**Chưa đạt.** Ngày 24/12 chủ dự án xem các hình ở trang này và nói chưa hình nào đạt. Chỉ dùng làm hình tạm. Hình mới phải theo mẫu 2 và theo [quyết định của game](../game/QUYET-DINH.md): nhân vật ghép từ từng bộ phận, đồ mặc nhìn thấy trên người.
+
+**Công cụ** · [Cắt bảng, ghép tờ duyệt, tìm tệp trùng](cong-cu/README.md).
 
 **Sửa mẫu 0.26–0.28** · [So sân học viện, lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
 
@@ -42,4 +46,4 @@ Mặt đường nằm ở khoảng 74% chiều cao. Ảnh Gemini còn dấu ngô
 | [lang-sa-mac.png](canh/lang-sa-mac.png) | Gemini | Làng sa mạc | 2720×1530 | `ab5ff0e83974fa337ea98e8ac66a51f8920e9168556d6f20e946c2677d8978ae` |
 | [thanh-pho-mua.png](canh/thanh-pho-mua.png) | Gemini | Thành phố mưa đêm | 2688×1512 | `23efd1e5f94692bfa3e2ca964bcf1e01eb8eec5548eb8f574fa6860f7a520741` |
 
-Kho hình cũ nằm trong [Phong-Van.zip](../input/README.md). Bộ có băng trán ở đó dành cho sau tốt nghiệp.
+Kho hình cũ nằm trong [bo-tai-nguyen](../bo-tai-nguyen/README.md). Bộ có băng trán ở đó dành cho sau tốt nghiệp.

@@ -1,4 +1,8 @@
-# Tiến độ 0.32 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.34 · Giai đoạn 01 · 25/12/2026
+
+## 0.34 · 25/12/2026
+
+Giai đoạn 01. Đã bỏ 10 tệp trùng (66 MB ZIP đã giải nén sẵn, ảnh xem nhanh, tám ảnh chụp lần hai), thêm một cảnh rừng theo mẫu 2, ba công cụ làm hình và 18 lời nhắn còn thiếu. Chưa có hình nào được chủ dự án duyệt.
 
 ## 0.33 · 24/12/2026
 
