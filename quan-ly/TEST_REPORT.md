@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.11
+# Kiểm tra bàn giao · 0.38
+
+## 0.38 · 25/12/2026
+
+Linux, Node. Đối chiếu 64 bảng với 768 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Trình xem mới đã nhận cả 86 mục ở 320, 390 và 1280 px. Mã, tên, chuỗi có ấn và tệp hình của 128 thuật khớp danh sách. Chưa thử với tài khoản online.
 
 ## 0.37.11 · 25/12/2026
 

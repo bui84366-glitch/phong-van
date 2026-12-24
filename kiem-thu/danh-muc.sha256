@@ -1,4 +1,4 @@
-# Phong Van · 782 files
+# Phong Van · 783 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -540,7 +540,7 @@ d95589aed6874f5251d11766f626ad5eb880f7f6ca626c94fdd43d3361e76309  bo-tai-nguyen/
 9eb58eed5f61edcf37c771158f8380f2fa0092736f21f2642c01975ab4d4b349  game/CAN-HINH.md
 e9bfc5f5dffae6ddd534d1f48ca89df7d8a624a7821216890c11977bf6bb3dd2  game/COT-TRUYEN.md
 6558df85afc5baf34ee4274f79d257eb91189dcf5ba00732027144a475204def  game/HANH-TRINH.md
-fce93badbad0533003c047ffc4f5df5d7886636b53cc13c2834c15585ab25a18  game/KE-HOACH.md
+89a2a0bc93682100bb85b8e4410f506c84e1e98803af36e4516ed000032b8a25  game/KE-HOACH.md
 81b646828bff9b058fee9f6f8197ebcf2e6e00740eae35ace5982bf3f7f41057  game/NGOAI-TRUYEN.md
 8c09a74c415aa5df47fa32065d685a19695ee5554c3ba985a5e66113d7fc75b5  game/NHAT-KY.md
 73aaf06bf81d1411eadc3a4dd71d35ac94dc8db871aefcd99c527a5955dbbe92  game/QUYET-DINH.md
@@ -570,7 +570,7 @@ f37d4695c3024884bd78e299111a343ca52a6a39e6241b479fd8be0b400b9f77  game/luat/suc-
 1077e7a5184514e662d728248f3b83ae3b25d42eb14ae8448cb8a531c379ba58  game/luat/thu.js
 079c6947e0ab435eb29290b6cb8dc9b3a90a97591344c3e16a5121a5f59001b4  game/luat/thuat.js
 aad03a67bebaa1e88eb71e589f2e223515b229b90bdf63768ff4176ca3e55845  input/CHAT-2026-12-23-DOAN-CU.md
-cc4b6869ae2430d902cec154a3026c4893d601401831727c7d9c5f3fa3345067  input/CHAT-2026-12-23.md
+b264ac37c413e4b29ea9c879c349a7b1a4f373cf55052a44d414d2a9392cd0ba  input/CHAT-2026-12-23.md
 0acfc82fa3dd453a03e30095604a9e0919db437636641c535aef1f4bace19fac  input/CHAT-2026-12-24-LAM-GAME.md
 d6eb2b9dd0109ad17a26b3709501b2b5744d0883bbd82cce0f6c7d2c90132cd0  input/DOI-CHIEU-NRO-23-12.md
 52c36595ab201772e28c8372452504c0d2d364cd33719d8a8d3fb9f031848cf2  input/Naruto_NRO_Nghien_cuu_01-20.zip
@@ -591,13 +591,13 @@ ec753ba552a57128fd0471074d0a9d3d7b9ee56df6653a85743e4e1d7d81e652  kiem-thu/test-
 816ed415c2fb1bd7defe7effb6c3eada028dcc8084ab12174bda1a0ac2f83566  kiem-thu/test-battle-edges.js
 7d18088de9002f04573365e19449be9a314fb356b0a0f93b2e2f43425f31642b  kiem-thu/test-battle.js
 bf9ecaaf7d315fae794f4ae4da96098ddd1f82a30427aaf2e3affc405d725c44  kiem-thu/test_audio.py
-5dcd5450f022bba649ad222988cf7981d506233dd4edad32f36b0b027d85d55f  quan-ly/BUGS.md
-f7511f16d4f94776ed8c47cffab2b5171ab275d6c737a07a9006bb720168c185  quan-ly/CHANGELOG.md
-c87d74d4f40980b03dea46eef3c4b89654c3f2e2c4be3a3311d886bf480757c9  quan-ly/HANDOFF.md
-c6799626164957c2317a5212d9762a15e66a18026441dd0dc31a3bae01d66d26  quan-ly/PROJECT_STATUS.md
+90dbe38c80c3035e8cb0b23436f9086447aebe25910425292e5ce8d1aa4c120c  quan-ly/BUGS.md
+7a00e8b4dc55e66dac545f6a4a400447aa912d605b1b30c4a170058f02b6f998  quan-ly/CHANGELOG.md
+c7c95eaca9defb5bda04763b12478a3635e3d6494db1610ee0736cffa2d22fef  quan-ly/HANDOFF.md
+1908d2357e58effad48b632f367a836299c4e1f9fc1ffe7bb8868a5fedb61570  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-c9e65bcbcd69cc37427068c4f4e058e10c77d1407f349b3bd202f324f4e8e78e  quan-ly/TEST_REPORT.md
-eeb79f1f28fcd26423c4b7baacc42cd11fc5509cbd06320ef2fbdf7e3a4d0845  quan-ly/TODO.md
+5565eb079e0deab988fe1b9bf072f43eae5109492a08cb5557404bbb4c56d86c  quan-ly/TEST_REPORT.md
+9f8b4b1594f71b99772e96e8c6fe65246cea6644bfa486b4645eb375b2c3d8fd  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -684,11 +684,11 @@ d3b245fd198b9fb9497d5825457330b39fa7a583c3476d47448fd284b9fca529  tai-nguyen/cha
 48aeccfc59fb81e7c737504692d35af165a2c33c0a24f98d8e8ec30a0f0c98de  tai-nguyen/gemini-24-12/canh-san-tap-rung.png
 0f05548525b6b5dc4f116117715ce983fb639abd1edd72ddea264b3209087792  tai-nguyen/gemini-24-12/giay-thu-phi-tieu-bang-vai.png
 01c278ac031058ed58ea75dcd21c02dcda795999a756e4735ede909cac2eaaff  tai-nguyen/gemini-24-12/nhan-vat-bon-ban.png
-74ec463756ab2140d0c9c1124766a10fc8a3bd9922d8363250426677f2d0c21d  tai-nguyen/hieu-ung/NGUON.md
-e40bc53a37bb17d9264fe747b1c733933a02fdc715eb6d2d40d97541c8a81baf  tai-nguyen/hieu-ung/README.md
+8832dc7d903960c93aeb11598fb8f2ac52700dd7675a5c7034040557d56eebb1  tai-nguyen/hieu-ung/NGUON.md
+f4da8476acd3cc91f5a7fd1bba83ff0b49734b3e43f557af47ccc7d04fa40ea9  tai-nguyen/hieu-ung/README.md
 adfce8ffadeae17af03b3610de9832a2968a10f2ba58a0beeb83dd9d11ccf03d  tai-nguyen/hieu-ung/dung.cjs
-31acb1312378b0e9bf5226d2ee708e85c1af58513612c350755f57a0c28ef978  tai-nguyen/hieu-ung/index.html
-f5262fca3a9241b335da475809f74676e6567442cc05d3827d3ceb6edf024417  tai-nguyen/hieu-ung/kiem.cjs
+3145556429012a9b2024586d855f0c367d795c0f9013b0a7a7ca3b47e841bbe1  tai-nguyen/hieu-ung/index.html
+77dcec1e742da0f8e1107b9497846c7aafd6d9ca0f5d948e75ebaf09eb3ec532  tai-nguyen/hieu-ung/kiem.cjs
 f8cd64911df489d00b547b0ce8265b9536cb92d49f8a6412aa43feeb67cad4a9  tai-nguyen/hieu-ung/manifest.js
 9855d41e1af4d5a74188ebbe9b60e2c685d062d43fd7f00285cf5b751132f04a  tai-nguyen/hieu-ung/sheets/an-vo.png
 6e83afe2059cccdb5ede1b763eacf241af81dd2343b9d6513994c2baab4a4b36  tai-nguyen/hieu-ung/sheets/bao-chem.png
@@ -754,6 +754,7 @@ b10b26f536657255ed14ab20edfe1b2d450f75a9287aada927888ce826293cb1  tai-nguyen/hie
 55cac8b6430966328f745687a6248f3e880803fee4377ec688d503d71abf5c4b  tai-nguyen/hieu-ung/sheets/tu-tay.png
 b0063d5b7c15b2962bbb5305d07aafcf96d8ec2440e59c2f4b24da6e75cc78a0  tai-nguyen/hieu-ung/sheets/va-dap.png
 fa0568113c41596087c332e76d9a4e148dee3d6272bd2135c290fe76e9200e59  tai-nguyen/hieu-ung/sheets/vet-lao.png
+9676cec41ab833d9a44b0efc8af0751be53c6d63a0710250340bd865a91fe1c9  tai-nguyen/hieu-ung/thuat.json
 20e933c50cbee9ee130df8b88c1cc33b46002323919f419694e63d82b233b1be  tai-nguyen/hieu-ung/trang-thai.cjs
 9450367d238acb51ed7beda14e6540c0dea48589f6eee6c292433e03bc9a60f9  tai-nguyen/nhan-vat/hoc-vien/chay-a.png
 2128e5e7f9e25abcd6c14fc0fde80d371e2b3b055ccc3542b4e7148292353880  tai-nguyen/nhan-vat/hoc-vien/chay-b.png

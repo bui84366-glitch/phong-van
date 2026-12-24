@@ -193,6 +193,7 @@ aside .row { margin:8px 0 18px }
 </aside>
 </main>
 <script src="manifest.js"></script>
+<script src="../../bo-tai-nguyen/data.js"></script>
 <script>
 'use strict';
 const byId = id => document.getElementById(id);
@@ -380,7 +381,20 @@ function start(data) {
   filter();
   show(items[0][0]);
 }
-try { start(window.PVFX); }
+try {
+  // Dùng lại bảng gốc của bản cũ. Không cần mạng hoặc máy chủ khi mở từ ZIP.
+  if(typeof FX !== 'undefined'){
+    for(const [id,c] of Object.entries(FX.clips)){
+      const paper=id.startsWith('paper-');
+      window.PVFX.clips['cu/'+id]={...c,group:paper?'Giấy thử · Bộ cũ':'Đối chiếu · Bộ cũ',
+        src:'../../bo-tai-nguyen/hieu-ung/'+c.src,at:paper?'Giấy thử':'Bản thử cũ',
+        note:paper?'Thử giấy sau khi học, hệ đầu do người chơi chọn.':
+          id==='dash'?'Bản cũ dùng 320 ms. Dùng Vệt né 260 ms cho luật mới.':
+          'Hình gốc để so sánh. Giữ thời gian theo bản cũ.'};
+    }
+  }
+  start(window.PVFX);
+}
 catch {
   byId('title').textContent = 'Thiếu dữ liệu';
   problem('Mở trang này cùng manifest.js và thư mục sheets.');

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.11
+# Tiếp quản Phong Vân · 0.38
+
+## 0.38 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Trình xem chung và bảng đối chiếu 128 thuật. Mốc trước 0.37.11. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.11 · 25/12/2026
 

@@ -11,7 +11,7 @@
 | 3 | Mười bốn hệ thống ở bảng dưới | Tám tệp luật xong. Còn năm: trận đấu, đồ và tiền, chế độ chơi, bản đồ, nhiệm vụ. |
 | 4 | Hỏi chủ dự án những chỗ chưa rõ | **Xong**: [106 câu](../input/CHAT-2026-12-24-LAM-GAME.md), gom lại ở [bảng quyết định](QUYET-DINH.md). |
 | 5 | Sửa các tài liệu cũ cho khớp | **Xong** ngày 25/12. Bảng quái, trùm, thuật nay lấy thẳng từ mã. |
-| 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | Chưa. [Danh sách cũ](CAN-HINH.md) chỉ đủ cho học viện. |
+| 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | [Đã ghép 128 mã thuật với hình cơ sở](../tai-nguyen/hieu-ung/README.md). [Danh sách nhân vật và cảnh](CAN-HINH.md) còn thiếu. Âm thanh chưa đủ. |
 | 7 | Tạo nốt hình bằng ChatGPT của chủ dự án | Chờ bước 6. Làm cùng đoạn chat vẽ hình. |
 | 8 | **Sân thử** để nhìn thấy quái, trùm, nhân vật đi lại và đánh nhau. Sau đó dựng màn Học viện | Chưa có màn hình nào. |
 | 9 | Thử trên máy tính và điện thoại nằm ngang | Chưa |
@@ -81,7 +81,7 @@
 | 06. Nhiệm vụ nội bộ và liên làng | Nguyên tắc | Luật nhận việc |
 | 09–11. Tự luyện khi chờ, thầy gọi thì vào bài ngay | Nguyên tắc | Cần phần mạng |
 | Hình theo [mẫu 2](anh-mau/man-hinh-2.png) | Có hình tạm, chủ dự án chưa ưng | Theo bước 6 và 7 |
-| Mỗi thuật có dấu hiệu hình và tiếng riêng | 22 hiệu ứng, 6 âm thanh | Hiệu ứng, âm thanh còn lại |
+| Mỗi thuật có dấu hiệu hình và tiếng riêng | 64 hiệu ứng mới, 22 cũ, 6 âm thanh cũ | Hình riêng của từng thuật, âm thanh còn lại và thử trong trận |
 | Không dùng Boruto, không chép hình, nhạc, lời của phim và NRO | Đang giữ | Rà quyền trước khi phát hành |
 
 ## Giới hạn

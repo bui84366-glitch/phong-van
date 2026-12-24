@@ -43,3 +43,21 @@ for(const [k,v] of Object.entries(motion.DON))assert.equal(clips['bao-'+k].durat
 console.log('Đạt',n,'bảng,',total,'khung và thời gian né, báo đòn.');
 const {HIEU,THUAT}=require('../../game/luat/thuat.js');
 for(const [id,name] of Object.entries(HIEU))assert.equal(clips['tt-'+id].label,name);
+const legacy=path.resolve(__dirname,'../../bo-tai-nguyen');
+const before=JSON.parse(fs.readFileSync(path.join(legacy,'hieu-ung/manifest.json')));
+assert.deepEqual(JSON.parse(fs.readFileSync(path.join(legacy,'data.js'),'utf8').replace(/^const FX =\s*/,'')),before);
+const map=JSON.parse(fs.readFileSync(path.join(__dirname,'thuat.json')));
+assert.deepEqual(Object.keys(map).sort(),Object.keys(THUAT).sort());
+for(const [id,t] of Object.entries(THUAT)){
+  const m=map[id];
+  assert.equal(m.ten,t.ten,id);assert.equal(m.chuanBi,t.an.length?'ket-an':null,id);
+  assert(m.chinh && m.rieng.trim().length>0,id);
+  for(const key of [m.chuanBi,m.chinh,m.cham]){
+    if(key===null)continue;
+    if(key.startsWith('cu/')){
+      const old=before.clips[key.slice(3)];
+      assert(old && fs.existsSync(path.join(legacy,'hieu-ung',old.src)),key);
+    }else assert(Object.hasOwn(clips,key),id+' '+key);
+  }
+}
+console.log('Đã đối chiếu',Object.keys(map).length,'mã thuật và',Object.keys(HIEU).length,'trạng thái.');

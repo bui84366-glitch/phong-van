@@ -26,3 +26,19 @@ Ngày 24/12/2026 theo UTC, đã đọc văn bản trên 10 trang tập chính th
 | [Riot Games · Clarity in League, mục Abilities](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/) ưu tiên đòn cần né, đường biên vùng trúng và hướng bay đọc được khi đứng hình. | Giữ đầu đạn sáng và đuôi thuôn. Trong `zap`, giữ hai khúc gãy chính tương đối ổn định, cho nhánh nhỏ bật nhanh rồi tắt trước lõi. Khi đông, bớt tia phụ trước khi giảm độ rõ của cảnh báo. |
 | [Godot · Hạt 2D, mục Damping và Color Curves](https://docs.godotengine.org/en/stable/tutorials/2d/particle_process_material_2d.html) hướng dẫn hãm hạt bắn nhanh và đổi màu theo tuổi. | Trong phần Hỏa, cho các đốm rời đầu lửa ở nhịp khác nhau, ban đầu lao nhanh rồi chậm dần, cuộn lên và tắt ở đuôi. Kiểm cả chuyển tiếp từ khung cuối về khung đầu. |
 | [Godot · Thuộc tính hạt, mục Animation](https://docs.godotengine.org/en/stable/tutorials/3d/particles/process_material_properties.html) nói về bảng khung khói, lửa và quan hệ giữa thời gian sống với nhịp phát. | Trong `cloud`, thử ba cụm lớn cùng vài cụm nhỏ lệch nhịp. Cho khói bung nhanh, tách phần giữa để thấy người, sau đó nổi chậm và tan dần. Dồn nét đậm ra biên ngoài để tránh các vòng tròn chồng nhau. |
+
+## Rà hiệu ứng cũ và mới trên màn hình nhỏ
+
+Đã đọc bảy tài liệu kỹ thuật ngày 25/12/2026 theo giờ Việt Nam. Đây là căn cứ để kiểm hình. Dự án chưa chọn công nghệ dựa vào các ví dụ này.
+
+| Nguồn | Cách kiểm cho Phong Vân |
+|---|---|
+| [W3C · PNG 3, IHDR](https://www.w3.org/TR/png-3/) | Loại màu 6 có ba kênh màu và một kênh trong suốt. Với bộ này kiểm thêm độ sâu 8 bit mỗi kênh. Giá trị màu trong tệp chưa nhân với alpha. So viền trên nền sáng và tối để phát hiện quầng màu. |
+| [MDN · Hiển thị pixel art](https://developer.mozilla.org/en-US/docs/Games/Techniques/Crisp_pixel_art_look) | Nét có thể không đều khi tỉ lệ điểm ảnh màn hình không nguyên. Thử cả kích thước chơi và phóng nguyên lần, đặc biệt là tia sét mảnh trên điện thoại nằm ngang. |
+| [PixiJS · Anchor và pivot](https://pixijs.com/8.x/guides/components/scene-objects) | Điểm neo trong kho là tọa độ theo pixel từ góc trên trái. Nếu công cụ dùng tỉ lệ thì chia từng trục cho 128. Lật quanh điểm gắn để mũi kunai vẫn bám đường bay. |
+| [Godot · AnimatedSprite2D](https://docs.godotengine.org/en/stable/classes/class_animatedsprite2d.html) | Phân biệt kết thúc với lặp. So khung 11 sang 0 khi đạn đang bay. Khi đạn biến mất phải dừng lặp. Trình xem có thể phát lại để duyệt. |
+| [Godot · Area2D](https://docs.godotengine.org/en/stable/classes/class_area2d.html) | Kiểm va chạm bằng hình do luật quy định. So mép báo giáng với bán kính đòn thực tế. Tàn lửa ngoài mép không mở rộng vùng trúng. |
+| [MDN · Giảm chuyển động](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Khi thiết bị yêu cầu giảm chuyển động, kiểm trình xem mở ở hình tĩnh và vẫn cho xem từng khung. Giữ dấu nguy hiểm dễ đọc. |
+| [W3C · WCAG 2.2, mục 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html) | Ưu tiên tránh nháy. Rà mọi khoảng một giây trên cả cảnh, kể cả nhiều đòn chồng lên nhau. Nếu vượt ba lần phải kiểm thêm ngưỡng nháy chung và nháy đỏ. Tốc độ phát khung không cho biết số lần nháy. |
+
+**Kiểm độc lập tại mốc `0f75606`.** Đọc trực tiếp tệp trong Git. Có 22 bảng cũ và 58 bảng mới ở mốc này. Cả 80 bảng đều là PNG 512 × 384 RGBA8. Tất cả 960 ô có hình và có biên trong suốt. 264 khung rời cũ khớp từng điểm ảnh với bảng tương ứng. Danh mục có 29 hiệu ứng lặp và 20 điểm neo lệch tâm theo chiều ngang. Chưa đo nháy trên cảnh ghép, độ khớp va chạm trong trận hay độ rõ trên điện thoại thật.

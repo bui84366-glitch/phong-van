@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.11
+# Lỗi và trở ngại · 0.38
+
+## 0.38 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Trình xem chung và bảng đối chiếu 128 thuật. Chưa đối chiếu trong trận thật.
 
 ## 0.37.11 · 25/12/2026
 

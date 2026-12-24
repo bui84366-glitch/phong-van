@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.11
+# Việc tiếp theo · 0.38
+
+## 0.38 · 25/12/2026
+
+Kiểm vị trí tay, chân, hướng báo và vùng trúng trong cảnh khi có sân thử. Đánh giá tải trên điện thoại và hoàn thiện chi tiết riêng theo thuat.json.
 
 ## 0.37.11 · 25/12/2026
 

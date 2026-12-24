@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.38 · 25/12/2026
+
+Bổ sung Trình xem chung và bảng đối chiếu 128 thuật trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.11 · 25/12/2026
 
 Bổ sung Sửa phi tiêu thứ hai và thời gian va chạm trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.

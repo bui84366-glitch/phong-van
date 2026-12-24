@@ -1,6 +1,8 @@
 # Phong Vân · Hiệu ứng hình
 
-**[Mở trình xem](index.html)** sau khi tải và giải nén. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
+**64 hiệu ứng mới và 22 hiệu ứng cũ · 1.032 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
+
+**[Mở trình xem](index.html)** sau khi tải và giải nén. Giữ nguyên cấu trúc của cả tai-nguyen và bo-tai-nguyen để so đủ hai bộ. Chọn nhóm Đối chiếu hoặc Giấy thử để xem bản cũ. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
 
 Đồ họa chuyển động gốc do Codex thực hiện ngày 25/12/2026, giờ Việt Nam. Vẽ bằng [mã dựng](dung.cjs), không lấy hình từ game hay phim. Chuẩn tham khảo là [mẫu 2](../../game/anh-mau/man-hinh-2.png), [luật di chuyển](../../game/luat/di-chuyen.js), [quyết định mới](../../game/QUYET-DINH.md) và [đề xuất mỹ thuật](../DE-XUAT-CHATGPT.md). Đây là tài nguyên thử hình, chưa tích hợp hay duyệt phát hành. Giữ nguyên [bộ cũ](../../bo-tai-nguyen/hieu-ung/README.md) và âm thanh cũ. Bài giấy theo quyết định mới cho tự chọn hệ đầu.
 
@@ -79,3 +81,7 @@ Phần này hoàn thành 36 hình nền tảng theo đề xuất. Phong ấn có
 ### Sửa phi tiêu thứ hai và thời gian va chạm · 0.37.11
 
 Trong [sân cũ](../../bo-tai-nguyen/index.html), hai phi tiêu lệch nhau 130 ms. Mỗi viên bay đủ 650 ms. Viên đầu chạm ở 650 ms, viên sau ở 780 ms tính từ lúc phóng viên đầu. Dấu trúng tồn tại 200 ms cho từng viên. Vụ nổ sau cầu lửa dùng đúng 480 ms. Không thay WAV hoặc luật sát thương.
+
+### Trình xem chung và bảng đối chiếu 128 thuật · 0.38
+
+Mở nguyên bộ sẽ thấy 86 hiệu ứng. Chọn nhóm hoặc gõ tên không dấu. Các nhóm cũ dùng đường dẫn tới ảnh sẵn có. Xem [nguồn và giới hạn](NGUON.md) trước khi chỉnh màu, thời lượng và điểm đặt.
