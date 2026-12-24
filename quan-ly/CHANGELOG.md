@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 0.24 · 24/12/2026 · Đợt hình đầu
+
+- Thêm [tài nguyên](../tai-nguyen/README.md): 16 tư thế học viên đã cắt, 8 bảng gốc, 6 cảnh, kèm nguồn và SHA-256.
+- Ghi góp ý mới: hình cần gần NRO hơn. Bộ này dùng tạm cho tới khi chủ dự án chọn kiểu.
+- Chưa thử hình trong game.
+
 ## 0.23 · 24/12/2026 · Nhận bộ ảnh 05
 
 - Thêm [Phong-Van.zip](../input/README.md) nguyên bản và ảnh xem nhanh vào `input/`. Ghi nguồn, ngày, phiên bản, quyền dùng và SHA-256.
