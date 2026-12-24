@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37
+# Tiếp quản Phong Vân · 0.37.1
+
+## 0.37.1 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · 11 dấu trạng thái. Mốc trước 0.37. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37 · 25/12/2026
 

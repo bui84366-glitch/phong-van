@@ -279,6 +279,149 @@ window.PVFX = {
       ],
       "at": "Trên đầu đối thủ",
       "note": "Giữ cả khi giảm hiệu ứng. Lấy thời gian từ luật của từng loài."
+    },
+    "tt-chay": {
+      "label": "Cháy",
+      "group": "Trạng thái",
+      "src": "sheets/tt-chay.png",
+      "durationMs": 840,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Lửa bốc lên, tàn lửa tách khỏi ngọn."
+    },
+    "tt-cham": {
+      "label": "Chậm",
+      "group": "Trạng thái",
+      "src": "sheets/tt-cham.png",
+      "durationMs": 1440,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Cát chảy qua eo đồng hồ, báo di chuyển chậm."
+    },
+    "tt-te": {
+      "label": "Tê",
+      "group": "Trạng thái",
+      "src": "sheets/tt-te.png",
+      "durationMs": 720,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Tia sét gãy khúc với hai nhánh điện nhỏ."
+    },
+    "tt-troi": {
+      "label": "Trói",
+      "group": "Trạng thái",
+      "src": "sheets/tt-troi.png",
+      "durationMs": 1080,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Hai sợi dây siết chéo, nút thắt ở giữa."
+    },
+    "tt-choang": {
+      "label": "Choáng",
+      "group": "Trạng thái",
+      "src": "sheets/tt-choang.png",
+      "durationMs": 1080,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Ba sao vàng xoay thành vành quanh đầu."
+    },
+    "tt-doc": {
+      "label": "Độc",
+      "group": "Trạng thái",
+      "src": "sheets/tt-doc.png",
+      "durationMs": 1200,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Đầu lâu tím và bọt độc nổi lên hai bên."
+    },
+    "tt-mu": {
+      "label": "Mù",
+      "group": "Trạng thái",
+      "src": "sheets/tt-mu.png",
+      "durationMs": 1120,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Mắt bị gạch chéo, đường chéo luôn còn khi giảm hiệu ứng."
+    },
+    "tt-hat": {
+      "label": "Hất văng",
+      "group": "Trạng thái",
+      "src": "sheets/tt-hat.png",
+      "durationMs": 360,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Hai mũi tên theo hướng hất. Lật khi bị hất sang trái."
+    },
+    "tt-hut": {
+      "label": "Hút chakra",
+      "group": "Trạng thái",
+      "src": "sheets/tt-hut.png",
+      "durationMs": 960,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Các đốm chakra màu lam bị kéo vào miệng hút tím."
+    },
+    "tt-ao": {
+      "label": "Rối trí",
+      "group": "Trạng thái",
+      "src": "sheets/tt-ao.png",
+      "durationMs": 1140,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Vòng xoắn hồng đảo hướng nhìn, hai đốm sáng chạy ngoài mép."
+    },
+    "tt-lun": {
+      "label": "Lún",
+      "group": "Trạng thái",
+      "src": "sheets/tt-lun.png",
+      "durationMs": 1200,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trên đầu",
+      "note": "Mũi tên hướng xuống, đất nứt và bùn dâng quanh chân."
     }
   }
 };

@@ -35,3 +35,7 @@ node kiem.cjs
 ~~~
 
 Trong kho chỉ giữ bảng và danh mục dùng được khi mở ngoại tuyến. Khi xuất rời có thêm manifest.json và frames theo từng mã. Mã SHA-256 nằm trong [danh mục dự án](../../kiem-thu/danh-muc.sha256). Chưa kiểm trên điện thoại thật, chưa nghiệm thu sát thương, đồng bộ hay hiệu năng trận đông người.
+
+### 11 dấu trạng thái · 0.37.1
+
+[Nguồn vẽ](trang-thai.cjs) lấy đủ tên từ HIEU của luật thuật. Thu nhỏ về 32 px bằng điểm ảnh gần nhất, không che tên. Hất văng chỉ phát một lần theo hướng lực. Mười dấu còn lại chỉ lặp khi trạng thái tương ứng còn hiệu lực. Tốc độ biểu tượng độc không phải tốc độ trừ máu.

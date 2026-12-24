@@ -246,6 +246,7 @@ clip('bao-nem','Báo ném ba hướng',BAO,600,false,'Gốc đạn','Xoay theo h
 clip('bao-chung','Dấu báo nguy hiểm',BAO,550,false,'Trên đầu đối thủ','Giữ cả khi giảm hiệu ứng. Lấy thời gian từ luật của từng loài.',(c,t)=>{
   warning(c,t);for(let j=0;j<3;j++)line(c,white,3,[[45+j*16,92],[49+j*16+13*t,92]]);
 });
+require('./trang-thai.cjs')(clip);
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

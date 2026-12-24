@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37
+# Việc tiếp theo · 0.37.1
+
+## 0.37.1 · 25/12/2026
+
+Tiếp tục ba dạng chuyển động cho mỗi hệ.
 
 ## 0.37 · 25/12/2026
 

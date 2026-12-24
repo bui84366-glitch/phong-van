@@ -41,3 +41,5 @@ const motion=require('../../game/luat/di-chuyen.js');
 assert.equal(clips['vet-lao'].durationMs,1000*motion.NGUOI.neGiay);
 for(const [k,v] of Object.entries(motion.DON))assert.equal(clips['bao-'+k].durationMs,1000*v.bao);
 console.log('Đạt',n,'bảng,',total,'khung và thời gian né, báo đòn.');
+const {HIEU,THUAT}=require('../../game/luat/thuat.js');
+for(const [id,name] of Object.entries(HIEU))assert.equal(clips['tt-'+id].label,name);

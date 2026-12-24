@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37
+# Lỗi và trở ngại · 0.37.1
+
+## 0.37.1 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần 11 dấu trạng thái. Chưa đối chiếu trong trận thật.
 
 ## 0.37 · 25/12/2026
 

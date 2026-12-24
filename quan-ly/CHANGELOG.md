@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.1 · 25/12/2026
+
+Bổ sung 11 dấu trạng thái trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37 · 25/12/2026
 
 Thêm tai-nguyen/hieu-ung, trình xem, nguồn dựng và kiểm, cập nhật README, lời nhắn, báo cáo và danh mục.
