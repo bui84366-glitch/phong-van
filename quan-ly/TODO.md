@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.1
+# Việc tiếp theo · 0.37.2
+
+## 0.37.2 · 25/12/2026
+
+Đối chiếu hình Phong với Hỏa trên nền sáng và tối.
 
 ## 0.37.1 · 25/12/2026
 

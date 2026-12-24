@@ -247,6 +247,54 @@ clip('bao-chung','Dấu báo nguy hiểm',BAO,550,false,'Trên đầu đối th�
   warning(c,t);for(let j=0;j<3;j++)line(c,white,3,[[45+j*16,92],[49+j*16+13*t,92]]);
 });
 require('./trang-thai.cjs')(clip);
+
+// Năm hệ có cùng ba loại điểm gắn. Thời gian lặp chỉ quyết định nét vẽ.
+function element(id,name,desc,flight,ray,area){
+  const labels=['Khối bay','Đường phóng','Vùng tác động'];
+  [flight,ray,area].forEach((paint,k)=>clip(id+'-'+['cau','duong','vung'][k],
+    name+' · '+labels[k],name+' Độn',[480,360,620][k],k===0,
+    ['Tâm vật bay','Gốc luồng','Tâm mặt nền'][k],desc[k],paint,[[82,64],[10,64],[64,99]][k]));
+}
+function flame(c,x,y,w,h,a){
+  // Ba lớp lửa cùng uốn theo gió, phần lõi thấp hơn đầu ngọn.
+  for(let j=0;j<3;j++){
+    const ww=w*(1-.26*j),hh=h*(1-.235*j),dx=sin(a)*ww*.56;
+    const pt=(u,v)=>[x+u*ww+v*dx,y-v*hh];
+    poly(c,[red,orange,gold][j],[pt(-.97,.11),pt(-.74,.52),pt(-.45,.41),
+      pt(-.25,.66+.07*sin(a)),pt(-.5,1),pt(.19,.75),pt(.41,.44),pt(.86,.67),
+      pt(.77,.45),pt(1,.18),pt(.62,.02),pt(0,-.01),pt(-.59,.02)],j?null:ink,2);
+  }
+  poly(c,white,[[x-w*.3,y-2],[x-1,y-h*.32],[x+w*.33,y-3]],null);
+}
+element('hoa','Hỏa',['Đầu tròn nặng, đuôi lửa cuốn lên.','Dòng lửa gấp khúc, đầu tiến theo luồng.','Lửa bám đất rồi lan hai bên.'],
+(c,t,i)=>{
+  const a=phase(i);
+  glow(c,78,64,46,orange);
+  around(c,110,65,-PI/2,()=>flame(c,0,0,27,92+6*sin(a),a));
+  oval(c,83,64,29,28,'#e2572b',ink,3);
+  oval(c,83,64,25,24,orange,null);
+  flame(c,85,85,19,48,a);oval(c,87,69,11,12,white,null);
+  for(let j=0;j<4;j++){
+    let u=(i+j*3)%12/12;blade(c,63-u*49,44-25*u+6*sin(j),-.32,10,3,[red,gold]);
+  }
+  sweep(c,82,63,36,36,-1.9+.26*sin(a),1.41,5,[orange,white]);
+},(c,t)=>{
+  const x=40+74*sqrt(t), pts=[];
+  for(let j=0;j<22;j++)pts.push([15+(x-15)*j/21,64+10*sin(j*.42-7*t)]);
+  [ink,red,orange,gold,white].forEach((color,j)=>line(c,color,[22,19,14,8,3][j],pts));
+  for(let j=0;j<5;j++)flame(c,18+(x-21)*j/5,64+10*sin(j*1.78-7*t),8,22+11*sin(j*3+9*t),j+7*t);
+  for(let j=0;j<4;j++)blade(c,x,49+11*j,0,16+6*j,4,[red,gold]);
+},(c,t)=>{
+  const r=8+39*sqrt(t),f=.24+.76*sin(PI*t);
+  oval(c,64,99,r+6,8,'#84202b',ink);
+  for(const j of [-3,3,-2,2,-1,1,0]){
+    const x=64+j*r*.31;
+    flame(c,x,99+4*cos(j),10+(3-abs(j))*2,(77-abs(j)*13)*f*(.87+.13*sin(14*t+j*5)),13*t+j*3);
+    const u=(t+.17*(j+3))%1;
+    spark(c,x+6*sin(j*19+u),85-70*u,3+2*sin(t*3),gold);
+  }
+});
+
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.1
+# Kiểm tra bàn giao · 0.37.2
+
+## 0.37.2 · 25/12/2026
+
+Linux, Node. Đối chiếu 35 bảng với 420 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Đã phát hiện và sửa luồng chạm biên trái bằng cách đưa điểm đầu vào trong 4 px. Chưa thử với tài khoản online.
 
 ## 0.37.1 · 25/12/2026
 

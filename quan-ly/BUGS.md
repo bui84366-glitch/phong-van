@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.1
+# Lỗi và trở ngại · 0.37.2
+
+## 0.37.2 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Hỏa Độn · Cầu lửa, luồng lửa và lửa lan. Chưa đối chiếu trong trận thật.
 
 ## 0.37.1 · 25/12/2026
 

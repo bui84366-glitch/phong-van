@@ -422,6 +422,45 @@ window.PVFX = {
       ],
       "at": "Trên đầu",
       "note": "Mũi tên hướng xuống, đất nứt và bùn dâng quanh chân."
+    },
+    "hoa-cau": {
+      "label": "Hỏa · Khối bay",
+      "group": "Hỏa Độn",
+      "src": "sheets/hoa-cau.png",
+      "durationMs": 480,
+      "loop": true,
+      "anchor": [
+        82,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Đầu tròn nặng, đuôi lửa cuốn lên."
+    },
+    "hoa-duong": {
+      "label": "Hỏa · Đường phóng",
+      "group": "Hỏa Độn",
+      "src": "sheets/hoa-duong.png",
+      "durationMs": 360,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Gốc luồng",
+      "note": "Dòng lửa gấp khúc, đầu tiến theo luồng."
+    },
+    "hoa-vung": {
+      "label": "Hỏa · Vùng tác động",
+      "group": "Hỏa Độn",
+      "src": "sheets/hoa-vung.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        99
+      ],
+      "at": "Tâm mặt nền",
+      "note": "Lửa bám đất rồi lan hai bên."
     }
   }
 };

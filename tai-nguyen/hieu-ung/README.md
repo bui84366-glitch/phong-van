@@ -39,3 +39,7 @@ Trong kho chỉ giữ bảng và danh mục dùng được khi mở ngoại tuy�
 ### 11 dấu trạng thái · 0.37.1
 
 [Nguồn vẽ](trang-thai.cjs) lấy đủ tên từ HIEU của luật thuật. Thu nhỏ về 32 px bằng điểm ảnh gần nhất, không che tên. Hất văng chỉ phát một lần theo hướng lực. Mười dấu còn lại chỉ lặp khi trạng thái tương ứng còn hiệu lực. Tốc độ biểu tượng độc không phải tốc độ trừ máu.
+
+### Hỏa Độn · Cầu lửa, luồng lửa và lửa lan · 0.37.2
+
+Cầu Lửa có tâm sáng, đầu nặng và đuôi tàn ngược hướng bay. Luồng uốn theo hướng tay. Vùng lửa lan từ chân ngọn giữa ra hai mép. Dùng nhiều khối nhỏ khi cần Hoa Lửa. Rồng Lửa còn cần chi tiết đầu và thân riêng.
