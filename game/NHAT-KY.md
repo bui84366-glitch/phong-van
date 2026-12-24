@@ -28,3 +28,5 @@ Việc tiếp theo: `game/index.html` và phần vẽ, điều khiển phím và
 
 - Thêm [bản rà 38 chặng, trùm, quái, chiêu và nhiệm vụ NRO](KIEM-TRA-38-CHANG.md). Chưa sửa `HANH-TRINH.md`, chờ chủ dự án duyệt.
 - `luat/luat.js` viết theo chín bài cũ, có đêm cuộn thuật cấm. `COT-TRUYEN.md` bản 0.30 đã đổi bài 7 và bỏ đêm đó. Hai bên còn lệch, sửa sau khi chủ dự án chọn.
+- Thêm [danh sách hình cần vẽ](CAN-HINH.md). Chia việc theo lời chủ dự án: phiên này làm `game/`, phiên kia làm `tai-nguyen/`.
+- Bổ sung bốn chỗ dễ kẹt hoặc lặp vào bản rà 38 chặng.

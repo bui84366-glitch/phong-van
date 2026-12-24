@@ -131,6 +131,19 @@ Người chơi là ninja riêng, cùng thời với nhóm nhân vật chính. Gi
 
 Mạch đèn nên giữ ở bài ba đèn P01 và lúc trở về P38, không dùng làm chuyện chính.
 
+## Bốn chỗ có thể làm người chơi kẹt hoặc chán
+
+Phiên phụ trách hình đọc chéo và nêu ra, đã kiểm lại trong tài liệu. Cách gỡ là đề xuất.
+
+| Vấn đề | Cách gỡ |
+|---|---|
+| P02 và P03 là kỳ thi theo tổ trên tuyến chính. [Yêu cầu](../tai-lieu/YEU-CAU.md) không cho AI thi thay, nên người thiếu tổ thật sẽ kẹt trước P04. | Tách hai việc. Kỳ thi cần tổ thật và có thể làm lúc nào cũng được. Người chưa có tổ nhận nhiệm vụ cốt truyện quanh kỳ thi: tuần tra rừng rồi sơ tán khán đài, được bù AI theo 5B. Cả hai đường đều mở P04. Chỉ người đã thi mới được xét lên Trung nhẫn. |
+| P10 chia nhánh cứu viện và giữ làng, chưa ghi nhánh nào mở P11. | Xong một trong hai nhánh là mở P11. Nhánh kia có thể chơi lại sau, không nhận thưởng truyện lần hai. |
+| 13 trong 38 chặng nhắc đèn hoặc tín hiệu ở phần việc phải làm: P01, 04, 05, 07, 10, 11, 12, 21, 30, 33, 34, 36, 38. | Chỉ giữ ở P01 và P38 như đã nêu. Chặng khác dùng thao tác riêng của trùm hoặc thuật. |
+| Giấy thử chakra nằm ở P12. | Từ P01 đến P11 không mở thuật Hỏa, Phong, Lôi, Thổ, Thủy cho người chơi. Mở thể thuật, phi tiêu, ba thuật cơ bản, thuật khó không thuộc hệ ở P04 và thuật của gia tộc nếu không lộ hệ. Địch vẫn được dùng thuật hệ. |
+
+Mỗi chặng chính cũng cần một chỗ luyện: hai loại quái thường, một con đầu đàn, rồi thuộc hạ và trùm.
+
 ## Điểm khác nhau cần chủ dự án biết
 
 [Chương học viện](COT-TRUYEN.md) bản mới đã bỏ đêm mất cuộn thuật cấm và thay bằng bài đọc gió. Chủ dự án từng nói “làm giống phim naruto”. Đề nghị đưa đêm đó trở lại **sau** kỳ thi, vì đây là sự kiện của [tập 1](https://naruto-official.com/en/anime/naruto1/list/01_225) và cho học viện một trùm đầu tiên. Nó không thay bài thi, không tự cho đỗ.
