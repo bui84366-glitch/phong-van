@@ -79,3 +79,9 @@ So sánh sau khi gộp khoảng trắng và chuyển chữ thường cho 720 tó
 | Shippuden 494–495 | Lịch làm nhiệm vụ trùng ngày cưới, sau đó tìm quà. |
 
 Các trường hợp riêng gồm Naruto 8 có văn bản bị ghép lỗi, Shippuden 3 ghi nhầm đồng đội ở bản Anh và Shippuden 242 ghi nhầm tên sứ giả. Bản Nhật lần lượt ghi việc mắc thủy lao, Sakura cùng Naruto và cặp Akatsuchi, Kurotsuchi. [TV Tokyo](https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html) gộp mô tả hai phần 596–597. [Mục 689](https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes39/index.html) chỉ hé lộ có bí mật. Giữ giới hạn này ngay trong bảng. Chưa kiểm hết bản Nhật của toàn bộ hai loạt.
+
+### Đối chiếu tên và mã tập
+
+[Danh mục TV Tokyo](https://www.tv-tokyo.co.jp/anime/naruto/episodes/back.js) dẫn tới 41 trang, từ episodes01 đến episodes41. Sau khi sửa cách ghi số trang 01–09, đã tìm được đủ 500 số từ 221 đến 720 trong HTML. Đây là cách phân trang khác với 29 phần truyện Shippuden. Bảng tập dẫn đến trang chứa đúng số, không khẳng định mỗi tập có một tóm tắt riêng.
+
+[Bảng 101 nhân vật](NHAN-VAT-101.csv) giữ nguyên thứ tự, tên và nhóm trong ZIP. Dùng số tập riêng khi đọc, cộng 220 với Shippuden khi đối chiếu mã chung. Ví dụ, [Naruto 196](https://naruto-official.com/anime/naruto1/list/01_420) không xác nhận Thủy ảnh, cần dùng [TV Tokyo 676](https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes38/index.html). Phân biệt [lực lượng Zetsu Trắng](https://naruto-official.com/en/anime/naruto2/list/01_705) với [Zetsu Đen](https://naruto-official.com/en/anime/naruto2/list/01_907). [Shippuden 323](https://naruto-official.com/en/anime/naruto2/list/01_767) nêu cả tên Ohnoki và chức danh. Các tên Rasa, Gengetsu, Yugito, Roshi, Han, Ao, C, Izuna và Miina còn dựa vào bảng tập cộng đồng cho chi tiết ghi trong CSV. Cột trang tập dẫn tới đúng tập để tìm tiếp, không dùng nó như chứng cứ cho phần chỉ có ở nguồn cộng đồng.

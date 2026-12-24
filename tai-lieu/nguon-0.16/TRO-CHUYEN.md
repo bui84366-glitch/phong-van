@@ -276,3 +276,11 @@ Các cập nhật trước khi chốt phạm vi dưới đây là lịch sử. K
 > Đọc lain tất cả yêu cầu trong đoạn chat này xem phần nào thiếu làm tiếp
 
 Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè kết quả lịch sử ở trên. Xem [báo cáo mới](../../PROJECT_STATUS.md).
+
+### Phản hồi tiến độ trong lượt rà soát
+
+1. Mình sẽ đọc lại toàn bộ yêu cầu và đối chiếu với bản mới nhất trên GitHub. Mình sẽ bổ sung những phần hồ sơ còn thiếu, lưu từng mốc và giữ nguyên chỉ đạo chưa làm game.
+2. Mình tìm thấy ba khoảng trống trong hồ sơ. Còn 656 tập chưa có ghi chú, 101 tên nhân vật chưa gắn nguồn và phần cuối cuộc trò chuyện trước chưa được lưu. Mình cũng đã kiểm tra thêm các mục phát hành, tệp kiểm thử tự động, báo lỗi và đề nghị thay đổi trên GitHub. Cả bốn mục đều trống, nên chưa tìm lại được sáu ảnh gốc ở đó.
+3. Mình đã bổ sung ghi chú cho 656 tập còn thiếu. Khi đối chiếu, mình phát hiện sáu cặp tập có cùng tóm tắt tiếng Anh. Bản tiếng Nhật giúp phân biệt từng tập và sửa hai chỗ dễ nhầm tên nhân vật. Mình đã gắn đường dẫn đối chiếu vào từng dòng liên quan. Đây là nghiên cứu qua tóm tắt, chưa phải kết quả xem trọn phim.
+4. Mốc `6d4d5cf` đã lên GitHub. Mình cũng tìm được đủ 500 số tập Shippuden trong mục lục TV Tokyo. Khi rà tên nhân vật, mình phát hiện tên Yagura ở Naruto tập 196 chỉ một người giả danh. Mình sẽ tách trường hợp này khỏi hồ sơ Thủy ảnh và đánh dấu rõ những tên mới có nguồn cộng đồng.
+5. Mình đã gắn nguồn cho 101 tên nhân vật. Có 92 dòng dựa trên nguồn chính thức và 9 dòng vẫn cần kiểm chứng thêm. Lượt kiểm tra độc lập cũng phát hiện nguồn cũ cho Onoki chỉ xác nhận tên. Mình đã tìm được tập xác nhận cả chức danh và sẽ thay đường dẫn trước khi đóng gói.

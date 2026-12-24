@@ -2,6 +2,7 @@
 
 ## 0.17 · Rà soát sau bàn giao ngày 24/12/2026
 
+- Sau 6d4d5cf, thêm NHAN-VAT-101.csv, bổ sung đường dẫn TV Tokyo cho 500 tập, chỉnh ghi chú mã 257, 312, 689 sau rà độc lập. Cập nhật BO-KY-NANG, KET-NOI, hồ sơ nguồn, sáu báo cáo và danh mục.
 - Bổ sung phần cuối trao đổi, kết quả tra lại nguồn, 656 ghi chú còn thiếu và nguồn giải quyết nhầm lẫn vào tai-lieu/nguon-0.16. Giữ đường dẫn ổn định và hai ZIP nguyên gốc. Cập nhật hồ sơ, nhật ký, báo cáo, danh mục và chỉ dẫn đọc bảng TV. Không thay mã game.
 
 ## 0.16 · Bàn giao và kiểm chứng nguồn · 24/12/2026

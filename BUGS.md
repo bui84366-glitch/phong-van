@@ -8,8 +8,11 @@
 | UX-01 | Kiểm chữ trắng ở hai màu thành phần của thanh máu và chakra cho kết quả thấp hơn 4,5 trên 1. Có nguy cơ khó đọc chữ nhỏ. | Chưa xác định lỗi hiển thị của toàn thanh vì có viền và nền nhiều màu. Kiểm trên cảnh sáng, tối, thanh gần cạn và đầy. Nếu cần, đề xuất nền chữ ổn định rồi đo lại sau khi duyệt. |
 | ASSET-01 | [Tệp máy cũ](HANDOFF.md) vắng trong lịch sử hai nhánh và hai ZIP. | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
 | DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu các tin mới. Chỉ bổ sung khi có bản gốc. |
+| SRC-02 | 9/101 dòng có chi tiết mới dựa vào nguồn cộng đồng. Cách ghi C và Cee còn cần kiểm. | Giữ nhãn nguồn, không đồng nhất người chỉ vì trùng tên. Xem [bảng 101 tên](tai-lieu/nguon-0.16/NHAN-VAT-101.csv). |
 
 ## Đã xử lý về tài liệu
+
+- SRC-03 · Yagura trong Naruto 196 là danh tính giả của Genho. Đã tách khỏi Thủy ảnh được nêu ở Shippuden 456. Bản Anh của Shippuden 242 dùng Akatsuki thay vì Akatsuchi. Đã đối chiếu tên theo bản Nhật.
 
 - SRC-01 · Khi so 720 tóm tắt Anh, có sáu cặp trùng, một bản ghép câu và hai tên dễ nhầm. [Đã đối chiếu tiếng Nhật](tai-lieu/nguon-0.16/NGUON-WEB.md) và ghi riêng vào CSV. Mã 689 có quá ít chi tiết để kết luận. Năm URL gốc vẫn chưa đọc trực tiếp được.
 
