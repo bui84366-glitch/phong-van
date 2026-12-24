@@ -1,4 +1,4 @@
-# Phong Van · 95 files
+# Phong Van · 99 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -51,6 +51,10 @@ dd06a3b064bd3e8e0111e874c226967a27d180a52afb13b1bc0d29de308709ed  ban-thu/index.
 87c31f36362cdf942fbaee30c41bdd0239b0b956a20425c6e0eb5bf46e1dd3d2  ban-thu/tick.js
 6f334e8bd6fca75da883723939498b22fe14e921ae9dc6db9e95631ddf156806  ban-thu/ui.js
 b6236a5c00d037e19295f5ccdeed740d7e3eb461272d4d30dcbc8c3653d0a7aa  ban-thu/world.js
+ac9077822f3db3ddd16bd31dfb5865286344b963a924131d64d957e55184392c  game/NHAT-KY.md
+3992e775c836de7ae2d77666e8ff34f3881938ff1f88ac7e6b737397fdf09b7a  game/THIET-KE.md
+c170ed44506b08a8193f7543ce7d4bd1c952ebd14f6a565b7356bcc0d1fb6241  game/anh-mau/man-hinh-1.png
+35875189d3451f00bbd0b25f9c0d5c05a54d184290c864429cac60d20660dd14  game/anh-mau/man-hinh-2.png
 34d8003030f20a9ff2a3413a78b063b2e15f38d10b46195f1d34aea8d2cd2658  input/CHAT-2026-12-23.md
 52c36595ab201772e28c8372452504c0d2d364cd33719d8a8d3fb9f031848cf2  input/Naruto_NRO_Nghien_cuu_01-20.zip
 afde98f79cd57ba379abb8566329fac5a08ae814328c5e7536f02d6c89f1b06e  input/Phong-Van-xem-nhanh.png
