@@ -539,6 +539,45 @@ window.PVFX = {
       ],
       "at": "Tâm mặt nền",
       "note": "Điện đánh xuống rồi phân nhánh sát đất."
+    },
+    "tho-cau": {
+      "label": "Thổ · Khối bay",
+      "group": "Thổ Độn",
+      "src": "sheets/tho-cau.png",
+      "durationMs": 480,
+      "loop": true,
+      "anchor": [
+        82,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Khối đá có mặt vát, vụn nhỏ theo sau."
+    },
+    "tho-duong": {
+      "label": "Thổ · Đường phóng",
+      "group": "Thổ Độn",
+      "src": "sheets/tho-duong.png",
+      "durationMs": 360,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Gốc luồng",
+      "note": "Các phiến lần lượt trồi dọc mặt đất."
+    },
+    "tho-vung": {
+      "label": "Thổ · Vùng tác động",
+      "group": "Thổ Độn",
+      "src": "sheets/tho-vung.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        99
+      ],
+      "at": "Tâm mặt nền",
+      "note": "Ba mũi đá trồi nặng, mảnh vụn văng rồi rơi."
     }
   }
 };

@@ -359,6 +359,65 @@ element('loi','Lôi',['Tâm điện đan nhánh vàng, viền tím.','Nhánh ch�
   zap(c,66+22*cos(5*t),13,64,97,i*2,11);
   spark(c,64,96,19+6*sin(t*3),white);
 });
+function rock(c,x,y,r,a,stretch=1){
+  around(c,x,y,a,()=>{
+    c.scale(1,stretch);
+    const p=arr=>arr.map(([a,b])=>[a*r,b*r]);
+    poly(c,'#744238',p([[-1,-.4],[-.45,-1],[.58,-.87],[1,-.2],[.69,.86],[-.43,.95],[-.91,.55]]),ink,3);
+    poly(c,'#a87c4f',p([[-.89,-.32],[.03,-.53],[.65,-.23],[.5,.66],[-.31,.76],[-.81,.44]]),null);
+    poly(c,'#dda461',p([[-.98,-.38],[-.43,-.91],[.57,-.78],[.9,-.27],[.24,-.1]]),null);
+    line(c,'#ffdb8e',2,p([[-.8,-.47],[-.38,-.86],[.39,-.75]]));
+    if(r>10){
+      poly(c,'#54323d',p([[.59,-.21],[.95,-.24],[.63,.82],[-.39,.88],[.35,.53]]),null);
+      poly(c,'#c58d58',p([[-.89,-.32],[-.53,-.24],[-.7,.27],[-.81,.36]]),null);
+      poly(c,'#85533f',p([[-.63,.56],[-.35,-.15],[.41,-.07],[.04,.11],[-.08,.5]]),null);
+      const fault=p([[.22,-.76],[.09,-.32],[-.23,-.08],[.00,.17],[-.32,.69]]);
+      line(c,'#472c35',3,fault);line(c,'#ffc14e',1.45,fault);
+      line(c,'#ffea90',1.2,p([[-.22,-.08],[-.47,-.18],[-.56,-.38]]));
+      line(c,'#ffe09c',1,p([[.39,.35],[.49,.04]]));
+    }
+  });
+}
+function stones(c,t){
+  for(let j=0;j<8;j++){
+    const dx=(j%2?1:-1)*(21+j*4),h=25+(j*31)%53;
+    rock(c,64+dx*(.25+.75*t),98-h*4*t*(1-t)+t*j,4+2*sin(j*2),j+4*t);
+  }
+}
+element('tho','Thổ',['Khối đá có mặt vát, vụn nhỏ theo sau.','Các phiến lần lượt trồi dọc mặt đất.','Ba mũi đá trồi nặng, mảnh vụn văng rồi rơi.'],
+(c,t,i)=>{
+  let a=phase(i);
+  for(let j=-1;j<2;j++){
+    blade(c,67,64+j*14,0,55+5*sin(j+a),3,[mud,sand]);
+    rock(c,36+8*sin(a+j),65+j*24,6+2*cos(a+j),a+j);
+  }
+  glow(c,79,64,43,orange);rock(c,82,64,31,a);
+  for(let j=0;j<3;j++)sweep(c,82,64,39,41,a+j*2.1,a+j*2.1+1.21,4,[orange,gold]);
+  spark(c,82+36*cos(a),64+36*sin(a),5,gold);
+},(c,t)=>{
+  for(let j=0;j<6;j++){
+    let u=M.min(1,M.max(0,t*2-.21*j)),h=7+25*sin(u*PI*.88);
+    if(u>0||!j){
+      rock(c,17+j*18,94-h,11,.19,h/11);
+      puff(c,15+j*18,93+3*sin(j),4+5*sin(PI*u),earth);
+      if(h>15)blade(c,14+j*18,84-h*2,-1.4,h*.8,2,[orange,gold]);
+    }
+  }
+},(c,t)=>{
+  const f=M.min(1,.17+1.15*sin(M.min(t*2,1)*1.56))*(1-.33*t*t);
+  oval(c,64,99,51,7,mud);
+  for(const j of [-1,1,0]){
+    let h=(j?29:43)*f;
+    rock(c,64+j*30,99-h,17,j*.17,h/17);
+  }
+  for(let j=0;j<9;j++){
+    const a=PI*j/8;
+    puff(c,64+46*cos(a),99+8*sin(a)-5*t,3+6*sin(t*PI)*(.85+.25*sin(j*9)),earth);
+  }
+  for(let h of [-1,1])blade(c,64+h*53,85-33*f,h>0?-1.21:-1.93,30*f,3,[orange,gold]);
+  stones(c,t);
+});
+
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

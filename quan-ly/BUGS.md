@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.4
+# Lỗi và trở ngại · 0.37.5
+
+## 0.37.5 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Thổ Độn · Đá xoáy, dải đá và mũi đá trồi. Chưa đối chiếu trong trận thật.
 
 ## 0.37.4 · 25/12/2026
 

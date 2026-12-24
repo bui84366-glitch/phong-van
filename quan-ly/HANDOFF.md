@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.4
+# Tiếp quản Phong Vân · 0.37.5
+
+## 0.37.5 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Thổ Độn · Đá xoáy, dải đá và mũi đá trồi. Mốc trước 0.37.4. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.4 · 25/12/2026
 

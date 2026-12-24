@@ -51,3 +51,7 @@ Giữ khoảng rỗng ở giữa. Đường phóng có ba vệt mảnh, không �
 ### Lôi Độn · Điện cầu, tia phân nhánh và sét giáng · 0.37.4
 
 Ba dạng có lõi vàng theo màu Lôi trong luật, viền tím và tia gãy góc. Chỉ đổi nhánh trong vùng nhỏ, tránh nháy toàn màn hình. Đường phóng là mẫu hình dự phòng, không tự thêm thuật vào luật.
+
+### Thổ Độn · Đá xoáy, dải đá và mũi đá trồi · 0.37.5
+
+Vết rạn sáng chạy trên phiến tối. Các mũi mọc lệch nhịp theo hướng tấn công. Vụn đá có điểm cao nhất rồi rơi lại, bụi xòe tại chân. Mép bụi không mở rộng vùng đánh.

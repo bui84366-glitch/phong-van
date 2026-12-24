@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.4
+# Kiểm tra bàn giao · 0.37.5
+
+## 0.37.5 · 25/12/2026
+
+Linux, Node. Đối chiếu 44 bảng với 528 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Chưa thử với tài khoản online.
 
 ## 0.37.4 · 25/12/2026
 

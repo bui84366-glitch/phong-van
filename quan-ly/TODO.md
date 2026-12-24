@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.4
+# Việc tiếp theo · 0.37.5
+
+## 0.37.5 · 25/12/2026
+
+Đối chiếu dòng nước và bọt văng với khối nặng của Thổ.
 
 ## 0.37.4 · 25/12/2026
 
