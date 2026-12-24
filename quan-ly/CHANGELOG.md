@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.4 · 25/12/2026
+
+Bổ sung Lôi Độn · Điện cầu, tia phân nhánh và sét giáng trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.3 · 25/12/2026
 
 Bổ sung Phong Độn · Vành gió, cánh cắt và lốc cuốn trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.

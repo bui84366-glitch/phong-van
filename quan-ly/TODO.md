@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.3
+# Việc tiếp theo · 0.37.4
+
+## 0.37.4 · 25/12/2026
+
+Tiếp theo thử trọng lượng và mảnh rơi của Thổ.
 
 ## 0.37.3 · 25/12/2026
 

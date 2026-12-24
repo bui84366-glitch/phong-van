@@ -47,3 +47,7 @@ Cầu Lửa có tâm sáng, đầu nặng và đuôi tàn ngược hướng bay.
 ### Phong Độn · Vành gió, cánh cắt và lốc cuốn · 0.37.3
 
 Giữ khoảng rỗng ở giữa. Đường phóng có ba vệt mảnh, không đồng nghĩa ba lần gây sát thương. Lá cuốn từ dưới lên chỉ hướng gió khi không phân biệt được màu.
+
+### Lôi Độn · Điện cầu, tia phân nhánh và sét giáng · 0.37.4
+
+Ba dạng có lõi vàng theo màu Lôi trong luật, viền tím và tia gãy góc. Chỉ đổi nhánh trong vùng nhỏ, tránh nháy toàn màn hình. Đường phóng là mẫu hình dự phòng, không tự thêm thuật vào luật.

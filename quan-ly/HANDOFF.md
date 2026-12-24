@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.3
+# Tiếp quản Phong Vân · 0.37.4
+
+## 0.37.4 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Lôi Độn · Điện cầu, tia phân nhánh và sét giáng. Mốc trước 0.37.3. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.3 · 25/12/2026
 

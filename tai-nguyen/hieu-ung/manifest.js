@@ -500,6 +500,45 @@ window.PVFX = {
       ],
       "at": "Tâm mặt nền",
       "note": "Lốc cuốn lá từ đất lên cao."
+    },
+    "loi-cau": {
+      "label": "Lôi · Khối bay",
+      "group": "Lôi Độn",
+      "src": "sheets/loi-cau.png",
+      "durationMs": 480,
+      "loop": true,
+      "anchor": [
+        82,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Tâm điện đan nhánh vàng, viền tím."
+    },
+    "loi-duong": {
+      "label": "Lôi · Đường phóng",
+      "group": "Lôi Độn",
+      "src": "sheets/loi-duong.png",
+      "durationMs": 360,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Gốc luồng",
+      "note": "Nhánh chính gãy góc, tách hai nhánh nhỏ."
+    },
+    "loi-vung": {
+      "label": "Lôi · Vùng tác động",
+      "group": "Lôi Độn",
+      "src": "sheets/loi-vung.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        99
+      ],
+      "at": "Tâm mặt nền",
+      "note": "Điện đánh xuống rồi phân nhánh sát đất."
     }
   }
 };

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.3
+# Lỗi và trở ngại · 0.37.4
+
+## 0.37.4 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Lôi Độn · Điện cầu, tia phân nhánh và sét giáng. Chưa đối chiếu trong trận thật.
 
 ## 0.37.3 · 25/12/2026
 

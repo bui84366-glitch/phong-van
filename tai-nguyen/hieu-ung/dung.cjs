@@ -329,6 +329,36 @@ element('phong','Phong',['Vành gió rỗng, lá cuốn quanh mép.','Cánh gió
 });
 
 
+function zap(c,x,y,X,Y,a,w){
+  const dx=X-x,dy=Y-y,d=M.hypot(dx,dy)||1,pts=[];
+  for(let k=0;k<=8;k++){
+    let f=k/8,r=(k===0||k===8)?0:(k%2?1:-1)*(4.5+2.5*sin(a+k*4));
+    pts.push([x+dx*f-r*dy/d,y+dy*f+r*dx/d]);
+  }
+  [ink,'#6658cd','#f2c94c',white].forEach((col,j)=>line(c,col,w*(1-.27*j),pts));
+}
+element('loi','Lôi',['Tâm điện đan nhánh vàng, viền tím.','Nhánh chính gãy góc, tách hai nhánh nhỏ.','Điện đánh xuống rồi phân nhánh sát đất.'],
+(c,t,i)=>{
+  const a=phase(i);glow(c,82,64,44,violet);
+  for(let j=0;j<7;j++){
+    const b=a+j*tau/7, dx=cos(b),dy=sin(b);
+    zap(c,82+6*dx,64+6*dy,82+34*dx,64+37*dy,3*a+j*11,6);
+  }
+  zap(c,10,69+16*sin(a),78,64,5*a,8);
+  spark(c,82,64,21+4*cos(3*a),white);
+},(c,t,i)=>{
+  const x=58+55*sqrt(t);
+  for(const h of [-1,1])zap(c,39,65,x-13,64+h*(28+9*cos(8*t+h)),i+h,6);
+  zap(c,10,64,x,64,i*2.1,11);spark(c,x,64,9,gold);
+},(c,t,i)=>{
+  glow(c,64,79,43,orange);
+  for(const h of [-1,1]){
+    zap(c,64,50,64+h*(30+11*t),26+9*sin(t*7+h),i*h,6);
+    zap(c,64,97,64+h*51,94-8*sin(t*8+h),i*2,5);
+  }
+  zap(c,66+22*cos(5*t),13,64,97,i*2,11);
+  spark(c,64,96,19+6*sin(t*3),white);
+});
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');
