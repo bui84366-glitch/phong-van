@@ -1,6 +1,6 @@
 # Phong Vân · Kiểm tra những gì đã chốt và những gì thực sự chạy
 
-**Mốc 0.15 · 23/12/2026.** Hồ sơ đúng hướng học viện, trưởng thành và hợp tác. Bản web cũ cho chọn hệ, nhận băng trán ngay và tăng hạng theo tiến độ truyện. Ba hành vi này chưa thể dùng để nghiệm thu bản online.
+**Rà lại 0.16 · 24/12/2026.** [Kết quả kiểm tra nguồn](nguon-0.16/README.md). Hồ sơ đúng hướng học viện, trưởng thành và hợp tác. Bản web cũ cho chọn hệ, nhận băng trán ngay và tăng hạng theo tiến độ truyện. Ba hành vi này chưa thể dùng để nghiệm thu bản online.
 
 ## Phạm vi nguồn
 

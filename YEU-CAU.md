@@ -1,6 +1,6 @@
 # Game nhập vai ninja online nhiều người
 
-**Hồ sơ yêu cầu 0.15 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.16 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -156,11 +156,13 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối 
 
 ## 7. Quy tắc làm việc và bàn giao
 
+[Lời chủ dự án và yêu cầu bổ sung](tai-lieu/nguon-0.16/TRO-CHUYEN.md) lưu đủ 24 giai đoạn, 30 nguyên tắc và mẫu báo cáo. Bảng ở mục 6 tóm tắt các giai đoạn. Git và việc ghi chép áp dụng ngay từ bước đầu.
+
 - AI hỗ trợ quản lý sản phẩm, phân tích yêu cầu, kiến trúc, trải nghiệm và giao diện, phát triển, kiểm thử, tối ưu, quản lý tài liệu. Giải thích rõ phần chủ dự án cần tự thao tác.
 - Giữ nguyên mục tiêu. Ghi rõ đề xuất, lý do, chi phí và rủi ro trước khi thêm, bỏ hoặc thay đổi chức năng. Ưu tiên cách làm đơn giản và bền vững.
 - Làm từng bước nhỏ, kiểm tra sau mỗi bước. Dùng dữ liệu mẫu trước khi kết nối thật. Phân biệt thiết kế, mô phỏng, bản chạy thật và bản phát hành. Không dùng tính năng giả để nghiệm thu bản hoàn thiện.
 - Lưu từng câu hỏi, lựa chọn, câu trả lời, đính chính và tư liệu theo [quy trình](AGENTS.md), kể cả khi câu còn chờ. Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
-- Chủ dự án đã cho phép và yêu cầu cập nhật sáu tệp, commit và đẩy nhánh làm việc vào đúng kho GitHub riêng tư sau mỗi giai đoạn. Không tự gộp vào main. Nếu chưa có kho đích hoặc thiếu quyền, lưu commit tại máy và báo rõ. Xem [quy trình](AGENTS.md).
+- Chủ dự án đã cho phép và yêu cầu cập nhật sáu tệp, commit và đẩy nhánh làm việc vào đúng kho GitHub riêng tư sau mỗi mốc nhỏ đã kiểm tra. Không tự gộp vào main. Nếu chưa có kho đích hoặc thiếu quyền, lưu commit tại máy và báo rõ. Xem [quy trình](AGENTS.md).
 - Cập nhật tiến độ, lỗi, cách xử lý, bằng chứng kiểm thử và quyết định quan trọng vào tệp để người khác tiếp tục được. Không báo hoàn thành khi chưa kiểm chứng. Tận dụng phần đã đạt yêu cầu sau khi đối chiếu với phạm vi mới.
 - Báo cáo sau mỗi giai đoạn cần ghi mục tiêu, công việc, kết quả, tệp thay đổi, chức năng, kiểm thử, lỗi đã phát hiện và đã sửa, lỗi còn lại, phần chưa kiểm tra, phiên bản, Git, GitHub, việc tiếp theo và quyết định cần xác nhận.
 

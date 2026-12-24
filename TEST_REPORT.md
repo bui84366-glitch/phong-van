@@ -1,4 +1,14 @@
-# Kiểm thử thực tế · Hồ sơ 0.15
+# Kiểm thử thực tế · Hồ sơ 0.16
+
+## 24/12/2026 · Đối chiếu nguồn và bản chơi đơn
+
+- Nhận nhánh 2594351. Kiểm tra bàn giao đạt 81 mã SHA-256. Git có hai nhánh, không thấy thẻ. Xét đối tượng tệp trong lịch sử hai nhánh, có bốn PNG đang dùng và bốn bản dựng, chưa thấy sáu ảnh nguyên gốc cần tìm.
+- Hai ZIP khớp từng byte với tệp nhận, kiểm CRC đạt 37 tệp. Hai CSV đủ 220 + 500 theo thứ tự, bảng còn lại 101 tên khác nhau. [Nguồn và giới hạn](tai-lieu/nguon-0.16/NGUON-WEB.md). Kiểm số tập, tiêu đề, mã trang, mã phần và tóm tắt không trống trên 720 trang. Không suy ra đã xem phim.
+- Node.js 24.22.3 chạy hai bài trong [hướng dẫn](kiem-thu/README.md). 25/25 lượt tới thưởng, đạt kiểm tra tình huống biên gồm tải lại và 11 ô kỹ năng. Git không có khác biệt ban-thu so với 45ad900.
+- Lần đầu chạy test-assets.py bị chặn mở cổng cục bộ. Chạy lại có quyền, Chromium 156.0.8078.79 đạt 32 biểu tượng riêng, 280 lượt vẽ đối thủ với tối thiểu 565 điểm ảnh và kiểm tra tín hiệu âm thanh. Chưa đánh giá nghe nhìn trực tiếp, màn hình điện thoại, UX-01, máy chủ hay tải.
+- Git và web ban đầu gặp lỗi mạng giới hạn. Thử lại với quyền kết nối, xác nhận 7a78c10 ở cả hai đầu. Bản sao Git sạch mốc này đạt 88 mã SHA-256 và 345 liên kết nội bộ. Đã bỏ một dòng trống thừa cuối bản trích xuất sau kiểm tra khác biệt. Chưa có kiểm thử độc lập cho sản phẩm online.
+
+## Lịch sử trước 0.16
 
 ## 0.15 · Nguồn và bàn giao ngày 23/12/2026
 

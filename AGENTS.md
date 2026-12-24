@@ -1,6 +1,9 @@
 # Quy tắc làm việc của dự án ninja online
 
-## Chỉ đạo của chủ dự án từ mốc 0.15
+## Chỉ đạo hiện hành
+
+- Đọc [lời chủ dự án](tai-lieu/nguon-0.16/TRO-CHUYEN.md) và [bàn giao](HANDOFF.md) trên đúng nhánh trước khi bắt đầu. Kiểm kê toàn bộ dự án theo danh mục, đối chiếu mọi tài nguyên với mục tiêu đã duyệt. [Hai ZIP](tai-lieu/nguon-0.16/README.md) và bản văn trích xuất chỉ dùng tra cứu. Yêu cầu mới nhất và đính chính của chủ dự án có ưu tiên. Gặp điểm chưa rõ phải tra nguồn, ghi bằng chứng và mức chắc chắn.
+- Từ 24/12/2026, lưu và đẩy sau từng mốc nhỏ đã kiểm tra. Dọn hướng dẫn thừa, giữ nguyên dữ liệu, nguồn, quyết định và bằng chứng. Không tự đổi phạm vi. Xác minh GitHub trước khi tiếp tục phần game.
 
 - Mọi câu hỏi, đề xuất và phần làm tiếp đều phải bám logic **Naruto và Naruto Shippuden**. Không nghiên cứu, dùng ví dụ hay lấy tài nguyên từ **Boruto**, kể cả phim điện ảnh. Quy định này thay phạm vi rộng hơn trong lịch sử Git. Phân biệt mạch chính, ngoại truyện, phim điện ảnh và tình huống giả định.
 - Đọc [nhật ký câu hỏi](tai-lieu/NHAT-KY-CAU-HOI.md), [đối chiếu](tai-lieu/DOI-CHIEU.md) và [nghiên cứu NRO](tai-lieu/NRO.md) trước khi đề xuất. Tự tra trước khi hỏi. Dẫn tập hoặc nguồn phù hợp, chỉ rõ chi tiết nào từ phim, bài học nào từ game, phần nào là lựa chọn riêng của Phong Vân. Với tải, chi phí, lưu dữ liệu hay ghép người, trình bày căn cứ kỹ thuật. Không gán câu trả lời cho phim.
@@ -31,5 +34,5 @@
 
 - Chạy kiểm tra phù hợp, gồm kiểm tra lại sau sửa. Dùng [hướng dẫn kiểm thử](kiem-thu/README.md). Không công bố hoàn thành khi chưa kiểm chứng. Nếu nội dung nào không đổi, ghi đã rà lại trong mốc và kết quả thực tế.
 - Xem phần khác biệt, chỉ đưa đúng tệp vào commit. Kiểm tra `git diff --cached --check`, liệt kê tệp và rà bí mật. Tạo commit trước thay đổi lớn và sau mốc. Không gộp nhánh, không ép ghi, không xóa lịch sử.
-- Chủ dự án đã yêu cầu đồng bộ GitHub sau từng giai đoạn. Khi biết đúng kho Private, xác minh chủ kho, quyền ghi, nhánh làm việc và lịch sử trước khi đẩy. Dùng đúng nhánh đó. Đối chiếu mã commit đầu nhánh từ xa với `git rev-parse HEAD`. Nếu không có kho, lệch lịch sử hoặc bị từ chối, giữ commit cục bộ, báo nguyên nhân và kiểm tra lại khi có thay đổi. Không chọn kho khác chỉ vì có quyền.
+- Chủ dự án đã yêu cầu đồng bộ GitHub sau từng mốc nhỏ. Khi biết đúng kho Private, xác minh chủ kho, quyền ghi, nhánh làm việc và lịch sử trước khi đẩy. Dùng đúng nhánh đó. Đối chiếu mã commit đầu nhánh từ xa với `git rev-parse HEAD`. Nếu không có kho, lệch lịch sử hoặc bị từ chối, giữ commit cục bộ, báo nguyên nhân và kiểm tra lại khi có thay đổi. Không chọn kho khác chỉ vì có quyền.
 - Trạng thái ghi trong tệp tính đến lúc soạn. Xác nhận sau khi đẩy bằng mã commit thực tế và đường dẫn trong báo cáo cho chủ dự án. Không tạo một commit mới chỉ để ghi mã của chính nó.
