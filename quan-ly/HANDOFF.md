@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.7
+# Tiếp quản Phong Vân · 0.40.8
+
+## 0.40.8 · 25/12/2026
+
+Mốc 983975b đã khớp GitHub. Đọc [luật trận](../game/luat/tran.js), [đánh nhau](../game/he-thong/DANH-NHAU.md) và [bài kiểm](../game/kiem-thu/tran.test.js) trước khi ghép sân thử.
 
 ## 0.40.7 · 25/12/2026
 

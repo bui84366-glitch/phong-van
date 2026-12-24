@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.8 · 25/12/2026
+
+Thêm tran.js, bỏ điều kiện bỏ qua khi thiếu tệp, bổ sung kiểm ngắt nạp và hai đòn kết liễu. Đồng bộ tài liệu trong game.
+
 ## 0.40.7 · 25/12/2026
 
 Sửa hang.js, quai.js, thuat.js và ba tệp kiểm tương ứng. Sửa nút dừng trong [phòng nghe](../tai-nguyen/am-thanh/index.html). Không thay bản chơi đơn.

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.7
+# Việc tiếp theo · 0.40.8
+
+## 0.40.8 · 25/12/2026
+
+Ghép đầu vào chuột, phím và cảm ứng với 60 bước mỗi giây. Đồ họa và âm thanh đọc sự kiện của trận. Kiểm riêng chạm, hụt và ngắt ấn. Đo thời gian chiến đấu thực trước khi chỉnh sức mạnh.
 
 ## 0.40.7 · 25/12/2026
 

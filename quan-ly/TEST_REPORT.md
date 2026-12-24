@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.7
+# Kiểm tra bàn giao · 0.40.8
+
+## 0.40.8 · 25/12/2026
+
+Node 24.22.3 đạt đủ 32 ca gốc rồi 34/34 sau khi mở rộng. Khi mô phỏng người chơi chỉ đánh tay và né trong tối đa 240 giây, né giúp sống sót và gây thêm sát thương. Chưa chứng minh thắng trùm. Tổng bộ luật và tài liệu đạt 175, bỏ qua 0. Chưa đo thiết bị thật.
 
 ## 0.40.7 · 25/12/2026
 

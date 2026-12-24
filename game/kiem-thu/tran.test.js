@@ -1,8 +1,6 @@
 // Trận đấu: ra đòn, kết ấn, thuật, quái và boss đánh trả. Chạy: node --test --test-isolation=none "game/kiem-thu/*.test.js"
-// Viết bài kiểm trước, mã sau. Khi chưa có luat/tran.js thì cả tệp này được bỏ qua, có rồi thì tự chạy.
-const nt = require('node:test'), a = require('node:assert/strict'), coTran = require('node:fs').existsSync(require('node:path').join(__dirname, '../luat/tran.js'));
-const test = (ten, lam) => nt(ten, { skip: coTran ? false : 'chờ luat/tran.js' }, lam);
-const Tr = coTran ? require('../luat/tran.js') : null, T = require('../luat/thuat.js'), Q = require('../luat/quai.js'), M = require('../luat/suc-manh.js'), D = require('../luat/di-chuyen.js');
+const {test} = require('node:test'), a = require('node:assert/strict');
+const Tr = require('../luat/tran.js'), T = require('../luat/thuat.js'), Q = require('../luat/quai.js'), M = require('../luat/suc-manh.js'), D = require('../luat/di-chuyen.js');
 
 const SAN = { rong: 2400, cao: 1200, bac: [{ a: 0, b: 2400, y: 1000, day: true }, { a: 1500, b: 1800, y: 820 }], vach: [], cay: [], nuoc: [] };
 const DU = Object.fromEntries(Object.keys(T.THUAT).map(id => [id, 1]));
@@ -95,7 +93,7 @@ test('cả 128 thuật bấm được và đều làm được gì đó', () => 
   a.equal(Object.keys(kq).length, Object.keys(T.KIEU).length - 1);
 });
 test('học rồi thì chạy được trên cây, trên nước', () => { const w = the(); a.ok(w.biet.cay && w.biet.nuoc); const z = the({ thuat: {} }); a.ok(!z.biet.cay && !z.biet.nuoc); });
-test('nạp chakra: đứng yên giữ nút, bị đánh thì ngắt', () => { const w = the(); w.p.ck = 0; const ev = chay(w, 1.5, { nap: true }); a.ok(ev.some(e => e.k === 'nap')); a.ok(w.p.ck > w.p.ckMax * .3, 'nạp được ' + w.p.ck); const z = the(); z.p.ck = 0; chay(z, 1.5); a.ok(z.p.ck < z.p.ckMax * .1); });
+test('nạp chakra: đứng yên giữ nút hồi nhanh hơn để yên', () => { const w = the(); w.p.ck = 0; const ev = chay(w, 1.5, { nap: true }); a.ok(ev.some(e => e.k === 'nap')); a.ok(w.p.ck > w.p.ckMax * .3, 'nạp được ' + w.p.ck); const z = the(); z.p.ck = 0; chay(z, 1.5); a.ok(z.p.ck < z.p.ckMax * .1); });
 test('tường chắn được đạn của địch', () => { const w = the({ x: 500, o: ['tuong-dat'], he: ['tho'], sm: 1e6 }); w.d.push({ x: 800, y: 945, vx: -420, vy: 0, ta: false, sat: 50, t: 3 }); w.p.h = 1; const ev = chay(w, 1.6, mot({ o: 0 })); a.equal(w.p.hp, w.p.hpMax); a.ok(ev.some(e => e.k === 'chan')); });
 test('cơm nắm hồi máu, phải chờ mới ăn tiếp', () => { const w = the(); w.p.hp = 10; w.p.com = 2; a.ok(Tr.anCom(w)); a.ok(w.p.hp > 10); a.equal(w.p.com, 1); a.equal(Tr.anCom(w), false); });
 
@@ -109,9 +107,31 @@ test('boss khó bị khống chế: choáng ngắn hơn quái và không choáng
   const dem = b => { const { w, b: e } = boss(), q = b ? e : thu(w, 'vo', 900, { bac: 'trum' }); let n = 0; for (let i = 0; i < 300; i++) { Tr.gay(w, q, 'choang', 1, 1); w.p.hp = w.p.hpMax; Tr.buoc(w, {}); if (q.tt === 'choang') n++; } return n; }; const b = dem(true), q = dem(false); a.ok(b < q * .3, b + ' so với ' + q); a.ok(b > 5);
 });
 test('boss nổi giận khi còn nửa máu, báo cho người chơi biết', () => { const { w, b } = boss(); Tr.danhTrung(w, b, b.max * .55, {}); const ev = chay(w, .5); a.ok(ev.some(e => e.k === 'noi-gian')); a.ok(b.ti < .5); });
-test('biết né thì đấu tay đôi thắng được boss, đứng yên đánh thì thua', () => {
+test('biết né thì gây nhiều sát thương lên boss hơn, đứng yên đánh thì thua', () => {
   // Người chơi máy: thấy boss giơ tay thì lướt qua lưng nó, còn lại giữ nút đánh.
   const dau = khon => { const { w, b } = boss({ x: 800, thuat: {}, o: [] }); let t = 0; const max = 240; for (; t < max * 60 && b.hp > 0 && w.p.hp > 0; t++) { const nguy = b.tt === 'bao' && b.ts < .1 || (b.tt === 'danh' && b.don === 'lao' && !b.trung && Math.abs(b.x - w.p.x) < 150), dan = w.d.some(d => !d.ta && Math.abs(d.x - w.p.x) < 70); const h = b.x > w.p.x ? 1 : -1; Tr.buoc(w, khon && (nguy || dan) ? { x: h, ne: true } : { giu: true }); } return { thang: b.hp <= 0, giay: t / 60, hp: w.p.hp / w.p.hpMax, boss: b.hp / b.max }; };
-  const khon = dau(true), dai = dau(false); a.ok(!dai.thang, 'đứng yên vẫn thắng'); a.ok(khon.boss < dai.boss, JSON.stringify([khon, dai]));
+  const khon = dau(true), dai = dau(false); a.ok(!dai.thang, 'đứng yên vẫn thắng'); a.equal(dai.hp, 0); a.ok(khon.hp > 0, 'né vẫn gục'); a.ok(khon.boss < dai.boss, JSON.stringify([khon, dai]));
 });
 test('cùng hạt giống, cùng cách bấm thì ra đúng một kết quả', () => { const lam = () => { const w = the({ x: 600 }); thu(w, 'vo', 760, { du: true }); thu(w, 'ban', 1000, { du: true }); chay(w, 8, (t, n) => ({ giu: n % 90 < 60, x: n % 200 < 20 ? -1 : 0, o: n % 150 === 0 ? 3 : undefined })); return JSON.stringify([w.p.x, w.p.hp, w.q.map(q => [q.x, q.hp])]); }; a.equal(lam(), lam()); });
+
+test('bị đánh ngắt nạp chakra kể cả khi vẫn giữ nút', () => {
+  const w = the({ x: 700 });
+  w.p.ck = 0;
+  thu(w, 'vo', 770, { du: true });
+  const ev = chay(w, 3, { nap: true }, (w, t, v) => v.some(e => e.k === 'bi-danh'));
+  a.ok(ev.some(e => e.k === 'nap'));
+  a.ok(ev.some(e => e.k === 'bi-danh'));
+  a.equal(w.p.nap, false);
+  chay(w, .2, { nap: true });
+  a.equal(w.p.nap, false);
+});
+
+test('một lần hạ chỉ phát một kết quả và cộng điểm một lần', () => {
+  const w = the(), q = Tr.themQuai(w, 'cao-rung', 550, 1000);
+  Tr.danhTrung(w, q, q.max, {});
+  Tr.danhTrung(w, q, q.max, {});
+  const ev = Tr.buoc(w, {});
+  a.equal(ev.filter(e => e.k === 'ha').length, 1);
+  a.equal(q.hp, 0);
+  a.equal(w.p.diem, M.diem('HV').quai);
+});

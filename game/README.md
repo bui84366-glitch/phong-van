@@ -27,6 +27,7 @@
 | `quai.js`, `thu.js` | Quái, trùm, thú triệu hồi, vĩ thú |
 | `hang.js` | Hạng, kỳ thi, phản làng, Sharingan, biến hình, cứu người |
 | `di-chuyen.js` | Người, quái, trùm đi lại |
+| [tran.js](luat/tran.js) | Trận đấu 60 bước/giây, sát thương, trạng thái, gục và hồi phục |
 
 ## Kiểm
 
@@ -35,4 +36,4 @@ node --test --test-isolation=none "game/kiem-thu/*.test.js"
 node game/kiem-thu/bang.js
 ```
 
-Dùng Node.js 24 từ gốc kho. Lệnh đầu liệt kê từng ca. Đọc cả dòng skipped, vì các ca chiến đấu sẽ bị bỏ qua nếu chưa có `game/luat/tran.js`. Lệnh sau ghi lại các bảng trong tài liệu theo luật, chạy khi đổi luật.
+Dùng Node.js 24 từ gốc kho. Lệnh đầu liệt kê từng ca. Kiểm cả dòng skipped. Thiếu tệp trận đấu sẽ báo lỗi. Lệnh sau ghi lại các bảng trong tài liệu theo luật, chạy khi đổi luật.

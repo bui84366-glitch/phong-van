@@ -1,4 +1,8 @@
-# Tiến độ 0.40.7 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.8 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.8 · 25/12/2026
+
+Đã triển khai mô phỏng trận đơn, 14 kiểu quái và bốn đòn chung của trùm. Các thuật dùng chung cách xử lý theo nhóm. Chưa phải bản hoàn chỉnh cho từng thuật và từng trùm.
 
 ## 0.40.7 · 25/12/2026
 

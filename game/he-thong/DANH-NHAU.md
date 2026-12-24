@@ -1,6 +1,6 @@
 # Đánh nhau và di chuyển
 
-Trả lời hai câu của chủ dự án: quái, trùm, nhân vật có di chuyển như NRO không, và cách dùng thuật có giống phim không. **Phần di chuyển đã có mã** ở `luat/di-chuyen.js`, 31 bài kiểm đạt. **Phần trận đấu mới có 32 bài kiểm viết sẵn** ở `kiem-thu/tran.test.js`, chưa có mã.
+Trả lời hai câu của chủ dự án: quái, trùm, nhân vật có di chuyển như NRO không, và cách dùng thuật có giống phim không. **Phần di chuyển đã có mã** ở `luat/di-chuyen.js`, 31 bài kiểm đạt. **Luật trận** ở [tran.js](../luat/tran.js) có [34 ca mô phỏng](../kiem-thu/tran.test.js).
 
 ## NRO làm thế nào
 
@@ -53,9 +53,11 @@ Như NRO: đi loanh quanh chỗ đứng, tầm đi lấy đúng tỉ lệ của 
 
 ### Trùm, đã có mã phần đi lại
 
-Bốn đòn chung: chém gần, lao tới, nhảy giáng, ném xa. Trùm chọn đòn theo khoảng cách và ít lặp lại một đòn. Đòn nào cũng báo trước ít nhất nửa giây. Còn nửa máu thì ra tay nhanh hơn. Mánh riêng của 43 trùm nằm trong `luat/quai.js`, sẽ chồng thêm khi viết trận đấu.
+Bốn đòn chung: chém gần, lao tới, nhảy giáng, ném xa. Trùm chọn đòn theo khoảng cách và ít lặp lại một đòn. Đòn nào cũng báo trước ít nhất nửa giây. Còn nửa máu thì ra tay nhanh hơn. Mánh riêng của 43 trùm nằm trong `luat/quai.js`, chưa nối vào trận chung.
 
-### Trận đấu, chờ viết mã
+### Trận đấu trong mô phỏng
+
+Mỗi bước 1/60 giây. Truyền thao tác vào `Tran.buoc`, nhận danh sách sự kiện cho hình và tiếng. Chỉ cộng điểm khi thực sự hạ mục tiêu. Hồi đòn tay 0,42 giây và cơm nắm hồi 35% máu, chờ 8 giây là số thử. Các thuật dùng chung cách xử lý theo nhóm. Chưa kiểm riêng mọi hiệu ứng, điều kiện học hay khả năng phối hợp online.
 
 | Phần | Luật |
 |---|---|

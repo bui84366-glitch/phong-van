@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.40.7
+# Lỗi và trở ngại · 0.40.8
+
+## 0.40.8 · 25/12/2026
+
+Bài né trùm mang tên thắng nhưng chỉ so sát thương. Sửa tên và kiểm cả sinh tồn. Bài giữ nạp chưa kiểm bị đánh, đã có ca riêng. Cần đo thời lượng đánh Hắc Vân, luật hiện tính độ bền tối thiểu cho bốn người ngay cả khi chơi một mình.
 
 ## 0.40.7 · 25/12/2026
 

@@ -8,7 +8,7 @@
 |---|---|---|
 | 1 | Đọc phim và NRO | **Xong phần tóm tắt**: 720 tập, 945 nhân vật. Ghi chép thô không đưa lên kho công khai vì bản quyền, chỉ đưa kết luận. |
 | 2 | Cách chuyển thể: phim có gì, NRO làm gì, game làm gì | [Đánh nhau và di chuyển](he-thong/DANH-NHAU.md) đã ghi. Các hệ thống khác nằm trong ghi chú của từng tệp luật, chưa thành bài riêng. |
-| 3 | Mười bốn hệ thống ở bảng dưới | Tám tệp luật xong. Còn năm: trận đấu, đồ và tiền, chế độ chơi, bản đồ, nhiệm vụ. |
+| 3 | Mười bốn hệ thống ở bảng dưới | Chín tệp đã có mã, gồm luật trận cơ bản. Còn đồ và tiền, chế độ chơi, bản đồ, nhiệm vụ và phần mạng riêng. |
 | 4 | Hỏi chủ dự án những chỗ chưa rõ | **Xong**: [106 câu](../input/CHAT-2026-12-24-LAM-GAME.md), gom lại ở [bảng quyết định](QUYET-DINH.md). |
 | 5 | Sửa các tài liệu cũ cho khớp | Bảng quái, trùm, thuật lấy từ luật. Đã sửa hướng dẫn đi thi, cứu người và đánh trùm trong [38 chặng](HANH-TRINH.md). Còn thử đường ít người và nhánh cứu thầy. |
 | 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | [Đã ghép 128 mã thuật với hình cơ sở](../tai-nguyen/hieu-ung/README.md). [Danh sách nhân vật và cảnh](CAN-HINH.md) còn thiếu. [60 hiệu ứng và 4 đoạn nhạc](../tai-nguyen/am-thanh/README.md), có [phòng nghe 128 thuật](../tai-nguyen/am-thanh/index.html), chưa nối trận. |
@@ -18,7 +18,7 @@
 | 10 | Làm tiếp các chặng sau | Chưa |
 | 11 | Chơi mạng nhiều người | Chưa, cần máy chủ |
 
-**Việc kế tiếp khi chủ dự án bảo làm tiếp:** viết `luat/tran.js` cho đạt 32 bài kiểm viết sẵn, rồi dựng sân thử.
+**Việc kế tiếp khi chủ dự án bảo làm tiếp:** dựng sân thử web với ba đối thủ, đo nhịp trước khi mở rộng.
 
 ## Mười bốn hệ thống
 
@@ -32,14 +32,14 @@
 | Thú triệu hồi, vĩ thú | `thu.js` | Xong: 8 loài thú, 9 vĩ thú |
 | Hạng, kỳ thi, phản làng, Sharingan, biến hình, hệ thứ hai, cứu người | `hang.js` | Xong |
 | Di chuyển | `di-chuyen.js` | Xong |
-| Trận đấu | `tran.js` | Có 32 bài kiểm, chưa có mã |
+| Trận đấu | `tran.js` | Có luật và 34 bài kiểm, chưa có mánh riêng của từng trùm |
 | Đồ, nâng đồ, tiền, báu vật | `do.js` | Có thiết kế ở dưới |
 | Chế độ chơi theo giờ | `che-do.js` | Có thiết kế ở dưới |
 | Bản đồ | `ban-do.js` | Có thiết kế ở dưới |
 | Nhiệm vụ | `viec.js` | Có thiết kế ở dưới |
 | Hội nhóm, chơi mạng | | Sau cùng, cần máy chủ |
 
-## Thiết kế năm phần luật còn lại
+## Luật trận và bốn phần còn lại trước khi nối mạng
 
 Đề xuất để làm theo, dựa trên các quyết định đã có. Con số có thể đổi khi chơi thử.
 
