@@ -1,0 +1,337 @@
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/01.md =====
+# Phần 01 — Chuyen the phim thanh game
+
+Naruto 220 tap + Shippuden 500 tap. NRO la tham chieu cau truc MMORPG man ngang: tu luyen, tiem nang, nhiem vu, ky nang, bang hoi, de tu, PvP. Chuyen quy luat phim thanh co che, khong sao chep tai san.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/02.md =====
+# Phần 02 — Kien truc game 2D
+
+Godot: CharacterBody2D, TileMapLayer, parallax, AnimationPlayer, state machine. Vertical slice truoc khi mo rong. Nakama va PostgreSQL la phuong an may chu.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/03.md =====
+# Phần 03 — Nguyen ly VFX
+
+Doc ro vung nguy hiem, silhouette, mau sac, gia tri sang toi, timing. Sprite flipbook ket hop particle, shader va Line2D. Phan biet hieu ung trang tri voi thong tin chien dau.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/04.md =====
+# Phần 04 — Thu vien hieu ung
+
+Di chuyen, va cham, nam nguyen to, phan than, the than, trieu hoi, ao thuat, phong an, hoi mau, bien hinh, boss, moi truong, UI. Tao thanh phan tai su dung thay vi ve rieng moi ky nang.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/05.md =====
+# Phần 05 — Pipeline VFX
+
+Krita, GIMP, Blender, OpenToonz; texture atlas, blend mode, layer order, attachment point, pooling, smear frame, impact frame. Dong bo animation event voi am thanh va hitbox.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/06.md =====
+# Phần 06 — Toi uu VFX
+
+Phan cap chat luong, gioi han particle, giam overdraw, kiem thu nhieu nguoi choi. RGBA8 = rong x cao x 4 byte; mipmap va bo dem tinh rieng.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/07.md =====
+# Phần 07 — Hinh anh va am thanh NRO
+
+Chibi, vien ro, do bong don gian, dia hinh ngang, canh nen phan lop, UI gon. NRO tung ho tro Java S40/S60. Chua do sprite, toc do, pho am hay nhac goc. OBS, FFmpeg, Audacity, Sonic Visualiser de khao sat.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/08.md =====
+# Phần 08 — My thuat va am nhac Naruto
+
+Lang La, Lang Cat, Lang Mua, Rung Chet, Xu Song, Thung lung Tan Cung, Myoboku. Toshio Masuda va Yasuharu Takanashi la tham chieu am nhac; trong, sao, nhac cu day va rock. Tao nhac nguyen ban.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/09.md =====
+# Phần 09 — Bible san xuat
+
+Character Bible, Art Bible, Animation Bible, VFX Bible, Audio Bible. Ho so nhan vat theo giai doan; Foley, mixer, giay phep va danh muc tai san. Moi tham chieu can nguon va moc phim neu da xem.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/10.md =====
+# Phần 10 — Dia hinh va Foley
+
+Parallax, bang mau theo vung, buoc chan tren dat/co/da/go/nuoc/cat/tuyet/bun/kim loai. Am loi nhieu lop: nap, phong, duong bay, va cham, du am. Vital, Surge, Audacity, Bfxr, Sonniss.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/11.md =====
+# Phần 11 — Boss Shippuden
+
+Sasori: roi va doc; Deidara: dat set; Pain: nhieu thuc the va trong luc; Konan: giay. Tien thuat, giap chakra, khong gian, bien doi ban do sau su kien. Uu tien am thanh canh bao.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/12.md =====
+# Phần 12 — Vi thu va huyet ke
+
+Chin vi thu, Jinchuriki, nhan thuat, Bat Mon, gia toc, vu khi, combo to doi. Bien hinh nhieu cap la de xuat, khong phai thong so phim.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/13.md =====
+# Phần 13 — Nhiem vu va the gioi
+
+Hoc vien, lang, nhiem vu ho tong, ky thi, chien tranh, NPC, nghe nghiep, vat pham, linh thu. Vong lap nhan nhiem vu > chien dau > thuong > tu luyen > mo khoa.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/14.md =====
+# Phần 14 — UI UX
+
+HUD gon, HP/chakra, muc tieu, thanh ky nang, tui do, nhiem vu, chat. Chat lieu giay/go/vai/kim loai. Safe area mobile, Control/Container/CanvasLayer. Thu 640x360 hoac 1280x720.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/15.md =====
+# Phần 15 — Di chuyen va chien dau
+
+Leo cay, di tren nuoc, nhay, luot, hitbox/hurtbox/collider rieng. Prototype 70–100 px/s di, 140–200 chay, 300–450 luot tai 640x360; 60 FPS client, 20–30 Hz server la muc tieu chua benchmark.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/16.md =====
+# Phần 16 — AI quai va combat
+
+AI tuan tra > phat hien > danh gia > ap sat/nhan thuat/phong thu. Hoa > Phong > Loi > Tho > Thuy > Hoa. Thu he so 1.25/1/0.8. Boss nhieu loi theo Kakuzu; Hidan can phong an; phan than danh lac huong. Tach PvE/PvP.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/17.md =====
+# Phần 17 — MMORPG va may chu
+
+Godot client, Nakama, PostgreSQL. Phan khu lang, rung, phu ban, dau truong. Server authoritative cho sat thuong, chakra, cooldown, giao dich. AOI, snapshot, luu dinh ky, giao dich nguyen tu, idempotency. Khong query DB dong bo trong tick.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/18.md =====
+# Phần 18 — Quy trinh AI
+
+ChatGPT thiet ke, Claude/Codex trien khai, Gemini nghien cuu, Antigravity kiem toan. GitHub dung chung; branch, test, review, handoff. Prototype de xuat 3 nhan vat, 5 map, 10 quai, 2 boss, 15 ky nang, 20 quest, 30 item, 50 SFX, 5 nhac.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/19.md =====
+# Phần 19 — He thong nhan vat
+
+Doi 7, doi 8, doi 10, doi Guy, Tam Nin, Akatsuki, Kage, Jinchuriki, cac lang va nhan vat rieng anime. Ho so theo ngoai hinh, trang phuc, tinh cach, vu khi, nang luc, animation, am thanh, giai doan.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/20.md =====
+# Phần 20 — My thuat nhan vat
+
+Tetsuya Nishio, Hirofumi Suzuki: tham chieu thiet ke anime. Chibi 2.5–3 dau la de xuat. Toc truoc/sau/mai/duoi, mat, mieng, than, tay chan tach lop. 12 ket an, 16 bieu cam, 100 animation dung chung. Ket hop rig va frame-by-frame.
+
+**Trạng thái:** Bản tổng hợp phục dựng từ nội dung hội thoại còn truy xuất được, không phải bản chép nguyên văn. Các thông số thiết kế chưa được kiểm thử.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/HANDOFF.md =====
+# Chỉ dẫn bàn giao
+
+1. Đọc toàn bộ hồ sơ, phân biệt dữ kiện phim, quan sát NRO, suy luận và đề xuất.
+2. Xác minh nguồn, lập hồ sơ từng tập và từng nhân vật; không bịa timestamp.
+3. Chốt GDD, ART_BIBLE, CHARACTER_BIBLE, ANIMATION_BIBLE, VFX_BIBLE, AUDIO_BIBLE, UI_BIBLE, COMBAT_DESIGN, WORLD_DESIGN, SERVER_ARCHITECTURE, DATABASE_SCHEMA.
+4. Tạo vertical slice nhỏ: di chuyển, một bản đồ, một quái, một kỹ năng; thử cảm giác chơi trước khi sản xuất hàng loạt.
+5. Kiểm thử multiplayer, lưu dữ liệu, chống nhân đôi vật phẩm, cooldown, hitbox, âm thanh và hiệu năng.
+6. Dùng Git branch, review, TEST_REPORT, BUGS, PROJECT_STATUS, LICENSES, ASSET_REGISTRY. Không báo hoàn thành khi chưa chạy kiểm thử.
+7. Không sao chép tài nguyên Naruto/NRO; giữ bản sắc nguyên bản.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/README.md =====
+# Hồ sơ nghiên cứu Naruto × Ngọc Rồng Online — Phần 01–20
+
+Bàn giao cho Claude/Codex/Gemini. Giữ cấu trúc MMORPG 2D màn ngang của NRO, lấy Naruto làm nguồn cảm hứng về thế giới và quy luật. Nhân vật, tên, ký hiệu, cốt truyện, hình ảnh và âm thanh phải nguyên bản nếu chưa có quyền sử dụng IP.
+
+**Giới hạn:** Đây là bản tổng hợp phục dựng, không phải toàn văn lịch sử chat. Chưa xem trực tiếp 720 tập, chưa đo tài nguyên NRO, chưa benchmark, chưa tạo game hay tải ảnh/âm thanh gốc. Các URL là đầu mối nghiên cứu, không phải xác nhận từng phát biểu đã được kiểm chứng trong lượt đóng gói này.
+
+Đọc 01.md–20.md, SOURCES.md, HANDOFF.md và các bảng CSV. Không coi các đề xuất là yêu cầu đã chốt.
+
+===== Naruto_NRO_Nghien_cuu_01-20.zip / Naruto_NRO/SOURCES.md =====
+# Danh mục đầu mối nguồn
+
+- Naruto Official: https://naruto-official.com/en
+- TV Tokyo: https://www.tv-tokyo.co.jp/anime/naruto/
+- Studio Pierrot: https://pierrot.jp/
+- VIZ: https://www.viz.com/naruto
+- Shueisha: https://www.shueisha.co.jp/
+- Crunchyroll: https://www.crunchyroll.com/
+- Bandai Namco: https://www.bandainamcoent.com/
+- Narutopedia (nguồn cộng đồng): https://naruto.fandom.com/wiki/Narutopedia
+- NRO: https://ngocrongonline.com/
+- Godot: https://docs.godotengine.org/en/stable/
+- Nakama: https://heroiclabs.com/docs/nakama/
+- PostgreSQL: https://www.postgresql.org/docs/
+- GitHub: https://docs.github.com/
+- Riot VFX: https://www.riotgames.com/
+- Krita: https://krita.org/
+- LibreSprite: https://libresprite.github.io/
+- Tiled: https://www.mapeditor.org/
+- LDtk: https://ldtk.io/
+- Audacity: https://www.audacityteam.org/
+- Freesound: https://freesound.org/
+- FFmpeg: https://ffmpeg.org/
+- OBS: https://obsproject.com/
+
+Các liên kết chi tiết và citation ID của các lượt cũ không được phục hồi đầy đủ; cần kiểm tra lại nguồn trước khi trích dẫn chính thức.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/01_NRO_Gameplay.md =====
+# Khung NRO và game ninja
+NRO tham khảo: điều khiển đơn giản PC/mobile, màn hình ngang, bản đồ liên thông, NPC, chọn mục tiêu, kỹ năng, sức mạnh/tiềm năng, nhiệm vụ, trang bị, đệ tử, bang hội, võ đài, boss, sự kiện. Không xác minh mã nguồn hay công thức nội bộ.
+| NRO | Thiết kế ninja đề xuất |
+|---|---|
+| Hành tinh/chủng tộc | Làng/trường phái |
+| KI | Chakra |
+| Đậu hồi phục | Dược phẩm |
+| Sức mạnh/tiềm năng | Sức mạnh/điểm tu luyện |
+| Chiêu thức | Nhẫn thuật/thể thuật/ảo thuật |
+| Đệ tử | Đồng đội hỗ trợ |
+| Biến hình | Cường hóa có đánh đổi |
+| Võ đài | Kỳ thi/PvP |
+| Bang hội | Tổ chức ninja |
+| Boss/phó bản | Truy nã/linh thú/raid |
+Vòng lặp: nhận nhiệm vụ → khám phá → chiến đấu → thưởng → tu luyện → mở khóa. Cấp bậc ninja phụ thuộc nhiệm vụ, kỳ thi và phối hợp, không chỉ sức mạnh.
+Chiến đấu: chọn mục tiêu → chọn kỹ năng → kiểm tra tầm/chakra/hồi chiêu → tiếp cận → kết ấn → thi triển → server xác nhận → phản hồi HP/VFX/SFX → thưởng. Phân thân có thời hạn; thế thân né một đòn hợp lệ; triệu hồi có giới hạn; nguyên tố có khắc chế. Hỏa > Phong > Lôi > Thổ > Thủy > Hỏa là tham khảo Naruto, cân bằng game riêng.
+20 phút mẫu: tạo nhân vật, gặp thầy, học di chuyển, học kỹ năng, đánh quái, nhận điểm, nâng chỉ số, trang bị, mở map, boss nhỏ (mỗi bước khoảng 2 phút, chỉ là giả thuyết playtest).
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/02_Anime_Adaptation.md =====
+# Chuyển thể phim
+Reflection: tái hiện; Intersection: giao thoa; Extension: mở rộng; Amalgamation: tổng hợp. Ưu tiên nguyên lý Extension/Amalgamation với IP riêng. MDA: Mechanics–Dynamics–Aesthetics; thiết kế từ trải nghiệm mong muốn rồi kiểm thử ngược lại.
+Quy trình: cảnh phim → ý nghĩa → cảm xúc → hành động người chơi → luật/giới hạn → tài nguyên → thưởng → playtest.
+12 hướng: narrative, character, world, mechanics, emotional, systemic, visual, audio, social, progression, transmedia, emergent narrative.
+Tham khảo Kakarot (đời sống giữa các saga), Shinobi Striker (avatar, thầy, đội, vai trò), Alien Isolation (cảm xúc thành luật), Shadow of Mordor (câu chuyện phát sinh), GoldenEye (mục tiêu màn chơi), Blade Runner (câu chuyện giao thoa).
+60 ý tưởng theo nhóm:
+- Thế giới: quốc gia, làng, học viện, rừng, hang, đền, biên giới, đấu trường, nhà, bệnh viện.
+- Năng lực: chakra, kết ấn, nhẫn thuật, thể thuật, ảo thuật, phân thân, thế thân, triệu hồi, phong ấn, tiên thuật.
+- Chiến đấu: hỏa, thủy, phong, lôi, thổ, phi tiêu, bùa, bẫy, y thuật, bí thuật.
+- Tiến triển: học viên, Genin, Chunin, Jonin, Kage, thầy, gia tộc, huyết kế, luyện tập, danh tiếng.
+- Xã hội: đội, tổ chức, truy nã, nhiệm vụ D/C/B/A/S, kỳ thi, đại chiến.
+- Đời sống: ăn, nghỉ, mua sắm, chế tạo, trang phục, pet, cuộn giấy, thu thập, hộ tống, điều tra.
+Các tên Naruto chỉ để nghiên cứu; đổi tên, thiết kế, biểu tượng và cốt truyện khi làm IP độc lập. Không dùng nhạc/sprite/phim gốc nếu chưa có quyền.
+Ví dụ kỳ thi: đội ba người, thu thập hai tín vật, PvPvE, giới hạn thời gian, đến đích, thưởng danh tiếng. Boss: phát hiện → thăm dò → chiến đấu → điểm yếu → đổi chiến thuật → phối hợp → kết thúc.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/03_Naruto_720.md =====
+# Phạm vi nghiên cứu 720 tập
+Naruto 1–220; Shippuden 1–500 (mã toàn bộ = số Shippuden +220). Không gồm Boruto, OVA, phim điện ảnh. Các cụm dưới là phân nhóm nghiên cứu, không phải xác nhận từng tập hay arc chính thức.
+## Naruto
+1–5 học viện/đội; 6–19 Sóng Quốc/hộ tống; 20–25 thi kiến thức; 26–52 sinh tồn/vòng loại; 53–67 huấn luyện/thi đấu; 68–80 phòng thủ làng; 81–100 Tsunade/y thuật; 101 đời sống; 102–106 Trà Quốc; 107–135 truy tìm Sasuke; 136–141 điều tra; 142–147 truy bắt; 148–151 côn trùng; 152–157 Raiga; 158–160 huấn luyện; 161–167 giả dạng/điều tra; 168 nấu ăn; 169–173 Hải Quốc; 174–176 nhiệm vụ phụ; 177–183 giao hàng/làng Sao; 184–186 sinh vật; 187–191 hộ tống; 192–194 đời sống; 195–196 thể thuật; 197–201 âm mưu; 202 tổng kết; 203–207 Kurama/ảo thuật; 208 vận chuyển; 209–212 Gantetsu; 213–215 Menma; 216–220 hỗ trợ làng Cát.
+## Shippuden (số riêng)
+1–32 giải cứu Kazekage; 33–53 hội ngộ/trinh sát; 54–71 hộ vệ; 72–88 Hidan/Kakuzu; 89–112 Tam Vĩ; 113–143 Sasuke/Itachi/Jiraiya; 144–151 Lục Vĩ; 152–175 Pain; 176–196 hồi tưởng; 197–222 hội nghị; 223–242 biển; 243–275 kiểm soát Vĩ thú/chiến tranh; 276–289 kiếm sĩ/chiến trường; 290–295 Power; 296–320 chiến tranh; 321–348 cao trào; 349–361 ANBU; 362–393 đại chiến; 394–413 kỳ thi; 414–450 đại chiến/ảo cảnh; 451–458 Itachi; 459–479 nguồn gốc/trận cuối; 480–483 tuổi thơ; 484–488 Sasuke; 489–493 Shikamaru; 494–500 lễ cưới.
+Filler cũng có giá trị: 170–171 kho báu, 313–315 thời tiết, 316–317 độc/côn trùng, 319 con rối, 376–377 máy móc, 389–390 gia tộc (cần đối chiếu từng tập).
+20 lớp phân tích: nhân vật, địa điểm, địa hình, sinh vật, kỹ năng, nguyên tố, vũ khí, trang bị, vật phẩm, tổ chức, nghề, cấp bậc, quy luật, chiến thuật, hoạt ảnh, VFX, âm thanh, nhiệm vụ, xã hội, tiến triển.
+30 nhiệm vụ: đánh quái, boss, đấu tay đôi, phòng thủ, giải cứu, phong ấn, theo dõi, xâm nhập, tình báo, phát hiện giả dạng, mất tích, truy nã, hộ tống, giao thư, vận chuyển, chữa trị, bảo vệ nhân chứng, tìm đồ, kiểm soát năng lượng, thể thuật, nguyên tố, leo cây, đi nước, thi, nấu ăn, dược liệu, chăm thú, kho báu, lễ hội, giải đố.
+File episode_tracker.csv có 720 dòng khung, tất cả CHƯA XÁC MINH. Không coi là 720 tập đã nghiên cứu.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/04_Architecture.md =====
+# Kiến trúc MMORPG
+Godot 4 client Windows/Android/iOS → gateway → authoritative server theo map/zone/instance → PostgreSQL. Godot dedicated server cho prototype; Nakama tùy chọn cho dịch vụ backend, không tự cung cấp toàn bộ gameplay MMORPG. ENet/WebSocket tùy nền tảng. Thử network/save sớm.
+Godot: CharacterBody2D, Camera2D, TileMapLayer, Sprite2D, AnimationPlayer, Skeleton2D, Area2D, Resource, Control/CanvasLayer, MultiplayerAPI, MultiplayerSpawner/Synchronizer. State machine idle/move/jump/cast/hit/CC/recover/death.
+Network: prediction, reconciliation, interpolation, interest management theo ô không gian, delta, reconnect, rate limit; server quyết định sát thương, loot, tiền. Giao dịch atomic, unique ID, idempotency, audit ledger, conditional write, backup/restore. Không tin client.
+DB đề xuất: accounts, characters, character_stats, character_skills, item_templates, item_instances, inventories, equipment, quests, quest_progress, maps, guilds, guild_members, friends, trades, currency_ledger, events, audit_logs.
+100 hệ thống (10 nhóm x10):
+1. Tài khoản: đăng ký, login, chọn server, tạo nhân vật, làng, ngoại hình, trường phái, hồ sơ, đổi tên, session.
+2. Điều khiển: đi, chạy, nhảy, leo, dash, target, NPC, loot, touch, camera.
+3. Thế giới: map, tileset, zone, portal, respawn, làng, nhà, safe zone, PvP zone, instance.
+4. Combat: đánh thường, nhẫn thuật, thể thuật, ảo thuật, kết ấn, chakra, damage, crit, status, element.
+5. Tiến triển: sức mạnh, tu luyện, rank, chỉ số chính, phụ, học, nâng cấp, đột phá, buff, thành tựu.
+6. Quái: thường, elite, world boss, instance boss, AI, aggro, respawn, drop, thưởng, đa giai đoạn.
+7. Vật phẩm: túi, kho, trang bị, vũ khí, thuốc, craft, enhance, shop, trade, tiền.
+8. Quest: chính, phụ, ngày, rank, hộ tống, thu thập, săn, điều tra, hội thoại, thưởng.
+9. Xã hội: bạn, chat riêng, chat chung, party, guild, duel, arena, kỳ thi, ranking, đồng đội AI.
+10. Vận hành: save, sync, reconnect, anti-cheat, ledger, admin, event, update, backup, restore.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/05_Art_Animation_VFX_Audio.md =====
+# Art Bible đề xuất
+Anime chibi 2D, 2.5–3 đầu, góc 3/4, ảnh nguồn cao 256–512px, hiển thị logic 48–80px, cel shading 1–2 cấp, ánh sáng trên trái, PNG/atlas, pivot giữa chân. Không phải thông số NRO đã đo. Hybrid: modular đầu/thân/tay/chân/trang bị + frame-by-frame cho kết ấn và chiêu đặc biệt. Khóa palette, line weight, anchor, layer order; kiểm tra lật hướng và trang bị.
+Map: sky/cloud/mountain/forest parallax, terrain, collision, platform, NPC, spawn, portal, foreground, VFX. Tốc độ thử nghiệm 0.1/0.2/0.3/0.5/0.7/1.0/1.1–1.2. Tiled hoặc TileMapLayer.
+30 animation: idle, walk, run, jump, fall, land, dash, climb, punch, kick, slash, throw, seals, charge, cast, defend, counter, hit, knockback, stun, clone, substitution, summon, buff, heal, meditate, NPC interact, eat, death, revive.
+40 VFX: hit spark, punch trail, kick trail, slash trail, crit, block, dodge, landing dust; fireball, explosion, lightning, arc, wave, wind blade, tornado, earth spike; seals, charge, clone, substitution, summon, seal, illusion, buff; burn, poison, stun, slow, heal, chakra heal, shield, cleanse; level up, reward, drop, enhance, portal, rain, leaves, boss spawn.
+VFX: anticipation → launch → travel → impact → decay; phân cấp độ sáng, kích thước và khả năng đọc hitbox; hạn chế flash/shake, tùy chọn giảm hiệu ứng. Đồng bộ damage, hit animation, SFX và số sát thương. Ví dụ 1s: kết ấn 0–250ms, charge 100–300, phóng 300–500, hit 500–650, SFX 500–850, recovery 650–1000 (chỉ mẫu).
+60 SFX: bước đất/đá/gỗ, chạy, nhảy, tiếp đất, dash, leo, rơi, tương tác; đấm hụt/trúng, đá hụt/trúng, vung kiếm, kiếm trúng, phi tiêu, block, crit, hit mạnh; kết ấn, charge, phóng, lửa, điện, nước, gió, đá, nổ, kết thúc; clone, substitution, summon, seal, illusion, biến đổi, heal, chakra, shield, cleanse; nút, mở/đóng menu, nhận/hoàn thành quest, loot, level, nâng skill, enhance thành công/thất bại; gió, lá, chim, nước, mưa, sấm, lửa, hang, chợ, portal.
+Âm thanh nhiều lớp: whoosh + impact + low end; 3–5 biến thể cho âm lặp; AudioStreamRandomizer, AudioStreamPlayer2D, giới hạn polyphony, bus Music/Combat/Skills/UI/Ambience/Voice → Master. Kiểm tra clipping, khoảng cách, mute riêng. Chưa nghe/đo từng âm NRO.
+Nhạc nguyên bản: shinobue, taiko, shamisen, koto. BPM thử nghiệm: làng 65–85, học viện 85–105, rừng 70–90, hang 55–80, combat 110–140, boss 130–160, kỳ thi 110–145, tu luyện 50–70, lễ hội 100–125, thắng 90–120.
+Pipeline: Art Bible → concept → model sheet → parts sheet → xử lý alpha/pivot → rig → animation → VFX/SFX → import → runtime QA → duyệt. Chỉ sản xuất hàng loạt sau khi mẫu đạt.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/06_Tools_Skills.md =====
+# Công cụ và skill đề xuất (chưa cài)
+Engine/IDE: Godot, Unity, Defold, Phaser, MonoGame, Intersect, VS Code, GitHub. AI: ChatGPT, Claude Code, Codex, Gemini, Antigravity, Cursor, Cline, Roo Code, Ollama, Context7. Nghiên cứu: NotebookLM, Obsidian, SQLite, Sheets, PySceneDetect, Whisper, FFmpeg (chỉ tư liệu được phép).
+Art: Krita, GIMP, Pixelorama, LibreSprite, Aseprite, Inkscape, Photopea, Piskel, Blender, ComfyUI, rembg, ImageMagick, Pillow, OpenCV, TexturePacker, Free Texture Packer, Upscayl, pngquant. Animation: AnimatedSprite2D, AnimationPlayer, Skeleton2D, AnimationTree, Spine, Synfig, Pencil2D, OpenToonz. Map: TileMapLayer, Tiled, LDtk, Sprite Fusion, Material Maker, Ogmo, Kenney, OpenGameArt. VFX/audio: GPUParticles2D, shader, Effekseer, Audacity, LMMS, Freesound, jsfxr, FFmpeg, Sonniss. UI/story: Figma, Penpot, Lunacy, Dialogic, Dialogue Manager, Yarn Spinner, Twine, Machinations. Backend: dedicated server, Nakama, PostgreSQL, SQLite, Redis, Docker, Agones, Grafana. QA: GUT, GdUnit4, profiler, Wireshark, k6, Locust, GitHub Actions, Git LFS, OBS, RenderDoc, DBeaver, Bruno. k6/Locust không thay thế bot game protocol.
+MCP ứng viên cần xác minh repo/giấy phép/tương thích: Godot MCP Toolkit, Godot Agent Kit, OREBRON, Vollkorn, Beckett, Godot MCP Bridge, Yanhuifair. Addon: LimboAI, Phantom Camera, Dialogue Manager, Dialogic, GUT, GdUnit4, Git Plugin. Không cần Jolt cho game 2D.
+60 skill cốt lõi (danh mục, không phải skill đã xây dựng):
+- Anime: episode research, canon verification, character analysis, worldbuilding, jutsu analysis, adaptation.
+- Design: GDD, NRO analysis, core loop, progression, economy, combat balance.
+- Godot: GDScript, scene architecture, component design, resources, state machine, runtime debug.
+- Art: art direction, character design, model sheet, parts sheet, sprite processing, assembly.
+- Animation: frame, skeletal, combat animation, hitbox sync, VFX, consistency.
+- RPG: controller, targeting, skills, inventory, equipment, progression.
+- World: map, NPC, monster AI, boss, quest, dialogue.
+- UI/audio: mobile HUD, UX, accessibility, sound, music, game feel.
+- Network: authority, sync, zones, transactions, anti-cheat, reconnect.
+- QA: playtesting, visual regression, profiling, security, Git/handoff, release.
+20 công cụ nội bộ đề xuất: Anime Analyzer, Film-to-Game Mapper, Character Creator, Sprite Cutter, Assembler, Animation Editor, Equipment Preview, Map Editor, Skill Editor, VFX Preview, Monster Editor, Boss Editor, NPC Editor, Quest Editor, Item Editor, Economy Simulator, Combat Simulator, Asset Validator, Multiplayer Bot, GM Dashboard.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/07_Production_QA.md =====
+# Quy trình và nghiệm thu
+8 bộ phận: design, engineering, art, audio, narrative, UX, QA/security, production. 12 bible: GDD, art, character, animation, combat, VFX, audio, world, UI, economy, technical, QA.
+30 bước: research, identity, GDD, architecture, repo; character sample, controls/camera, animation, map/collision, NPC; combat, chakra/skills, mobs, boss, drops; stats, skills, inventory/equip, quests, economy; accounts/save, sync, zones, chat/party, trade/guild; vertical slice, content, load/security, alpha/beta, release/ops. Prototype network sớm. Mốc: discovery/preproduction/prototype/vertical slice/production/alpha/beta/RC/release/live ops.
+Vertical slice đề xuất: 2 nhân vật, 1 làng, 3 map, 5 skill, 3 quái, 1 boss, 5 quest, 10 item, 2–5 người online. 60FPS mục tiêu thử nghiệm (16.67ms/frame), đo trên thiết bị thật.
+7 lớp test: unit, integration, gameplay, visual/audio, E2E, release, human playtest. Test concurrent loot, boss reward, disconnect trade, quit reward, duplicate login, zone transfer, cooldown/chakra, dupes, quest replay, restart, invalid position, đông quái, migration, restore.
+15 tiêu chí art/audio: mặt nhất quán, tỷ lệ, alpha sạch, không trượt chân, trang bị đúng, VFX đúng hitbox, SFX đúng hit, nguyên tố phân biệt, đông người không rối, không clipping, UI mobile, hiệu năng, mute riêng, license, gameplay thực tế.
+11 gate: scope, architecture, prototype, art, combat, vertical slice, content pipeline, integration, alpha, beta, release. Lỗi nghiêm trọng chặn release dù điểm cao. Thang 100 điểm đề xuất: gameplay25, art15, animation10, stability15, performance10, UI10, audio5, maintainability5, requirements5.
+Vận hành: launcher/patch, maintenance, status, GM, report/moderation, scheduler, economy monitor, crash reporter, backup/recovery, load test, content version. Kiểm tra chính sách store trước patch mobile.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/08_Sources.md =====
+# Danh mục nguồn để kiểm tra lại
+Các URL dưới đây là điểm vào công khai, không khẳng định đã đọc toàn văn hoặc kiểm chứng mọi tuyên bố trong các lượt chat trước. Các mã trích dẫn giao diện chat không phải URL bền vững nên không đưa vào ZIP.
+- https://ngocrongonline.com/ — NRO, hướng dẫn và thông tin chính thức.
+- https://naruto-official.com/en — danh mục anime chính thức.
+- https://www.viz.com/naruto — manga.
+- https://www.crunchyroll.com/ — anime/arc guide.
+- https://research.bond.edu.au/ — tìm Scott Knight, Playing with Movies; Films into Videogames.
+- https://dl.digra.org/ — nghiên cứu film-to-game adaptation.
+- https://www.gdcvault.com/ — game feel, adaptation, production, economy.
+- https://en.bandainamcoent.eu/ — Kakarot, Shinobi Striker, phỏng vấn.
+- https://blog.playstation.com/ — Kakarot developer interviews.
+- https://news.xbox.com/ — Shinobi Striker developer interviews.
+- https://docs.godotengine.org/en/stable/ — 2D, animation, parallax, audio, multiplayer, CLI, profiling.
+- https://gameprogrammingpatterns.com/ — kiến trúc.
+- https://www.gabrielgambetta.com/client-server-game-architecture.html — network.
+- https://gafferongames.com/ — network/game physics.
+- https://heroiclabs.com/docs/ — Nakama.
+- https://www.postgresql.org/docs/ — transactions.
+- https://www.mapeditor.org/ — Tiled.
+- https://github.com/ — tìm Source of Mana, Intersect, Godot MCP, LimboAI, GUT, GdUnit4.
+- https://www.anthropic.com/engineering — harness dài hạn.
+- https://agentskills.io/specification — skill format.
+- https://www.riotgames.com/en — art education, VFX, sound, clarity.
+- https://realtimevfx.com/ — VFX.
+- https://kenney.nl/assets ; https://opengameart.org/ ; https://freesound.org/ ; https://sonniss.com/ ; https://itch.io/game-assets — kiểm tra license từng asset.
+Sách: A Theory of Adaptation (Hutcheon), Convergence Culture (Jenkins), Building Imaginary Worlds (Wolf), Art of Game Design (Schell), Rules of Play, Game Feel (Swink), Animator’s Survival Kit, Game Engine Architecture. MDA: Hunicke, LeBlanc, Zubek (2004).
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/AGENTS.md =====
+# Quy tắc cho Claude / Codex / Gemini
+- Chủ dự án duyệt thiết kế. ChatGPT lập kế hoạch; Claude/Codex triển khai; Gemini nghiên cứu/phản biện; QA độc lập kiểm tra. Không giả định các AI tự kết nối.
+- Đọc yêu cầu và repo, xác định tiêu chí nghiệm thu, chia task nhỏ, tạo branch, triển khai, chạy game, ghi log và ảnh/video, kiểm thử hồi quy, review, commit, bàn giao.
+- Không báo hoàn thành khi chưa có bằng chứng; không tự suy diễn công thức NRO hoặc nội dung phim; ghi nguồn và giấy phép từng tài nguyên.
+- Duy trì PROJECT_STATUS.md, TASKS.md, DECISIONS.md, BUGS.md, TEST_REPORT.md, CHANGELOG.md, HANDOFF.md, ASSET_MANIFEST.json, PERFORMANCE.md.
+- Ưu tiên công cụ miễn phí, AI cloud nếu phù hợp; tránh nạp nhiều model trên GPU 6GB. Chỉ chọn một MCP Godot sau khi kiểm tra quyền và tương thích.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/HANDOFF.md =====
+# Bàn giao
+Đây là tổng hợp nghiên cứu, chưa có game chạy. Việc tiếp theo: (1) xác minh nguồn NRO và từng tập, điền tracker; (2) duyệt GDD và Art Bible; (3) kiểm tra repo thực tế nếu có; (4) prototype một nhân vật, một map, một đòn đánh đồng bộ animation/VFX/SFX; (5) kiểm thử 2 client và save; (6) vertical slice. Không tự sản xuất hàng loạt hoặc tuyên bố đã hoàn tất 720 tập. Các phiên bản V1–V11 là các lần mở rộng đề xuất, không phải release phần mềm.
+
+===== RY_AI_Game_Studio_V1-V11.zip / RY_Game_Studio/README.md =====
+# RY AI Game Studio V1–V11 — Tổng hợp bàn giao
+Mục tiêu: MMORPG ninja 2D màn hình ngang, tham khảo vòng lặp Ngọc Rồng Online (NRO), nghiên cứu Naruto nhưng xây dựng IP nguyên bản. Đây là bản tổng hợp nội dung cuộc trò chuyện, không phải bản chép nguyên văn hay mã nguồn game. Không có tài nguyên phim/game gốc. Các số liệu thiết kế là đề xuất; nguồn lịch sử chưa được kiểm tra lại trong lượt đóng gói.
+Đọc AGENTS.md, sau đó các chuyên đề đánh số. Chưa có 720 hồ sơ nghiên cứu hoàn chỉnh, chưa chạy prototype, chưa cài hoặc kiểm thử các skill/MCP.
