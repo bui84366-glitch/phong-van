@@ -1,4 +1,4 @@
-# Phong Van · 133 files
+# Phong Van · 136 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -33,7 +33,7 @@ a62305668d531c7e5ce00d20b23d885d1cfca25613454ef13ce71fcde9761835  .agents/skills
 977df89b22e8f8f5e2159fa1b2b9442da0baed0e9093d27a9d30a04bdc562218  .agents/skills/world-building/SKILL.md
 73a3f2e5cacb6a35f471c4cd87122344e14e58602f3025120b4f52568521cf0e  .github/copilot-instructions.md
 8949f0f5f7eb263d67ed4b20c9683b073957099d9134b22856a2696f4e7a4922  AGENTS.md
-189cb4624ef7a74a610890c9a11a47a6cef1ae17f029cebcd798ff671b9fd6c9  CLAUDE.md
+6232f42cf4daedba631b9d3c2f1c952e43cd076d745b621ad078cb8b8c841d8e  CLAUDE.md
 3f54dae275176468515c022e446ba925af640967d24e89f564bec0908075c980  README.md
 116124d76142998ec6b49b76b0024314d5f0ef910e8898fa75a5dc38f6f03c6a  ban-thu/assets/Bold.ttf
 cbf437bf71c8536a7aaed632dce2583ea5ec97c07efffc625c31991d1027ba3b  ban-thu/assets/Medium.ttf
@@ -72,13 +72,13 @@ cee0775b730bda6e9c5cfbe6e388f113556d27a39bcccf20c924d6e1236556e0  input/anh-mau/
 ec753ba552a57128fd0471074d0a9d3d7b9ee56df6653a85743e4e1d7d81e652  kiem-thu/test-assets.py
 816ed415c2fb1bd7defe7effb6c3eada028dcc8084ab12174bda1a0ac2f83566  kiem-thu/test-battle-edges.js
 7d18088de9002f04573365e19449be9a314fb356b0a0f93b2e2f43425f31642b  kiem-thu/test-battle.js
-5f74f84792d33408f99ec0dbb3ab269b3f95b9e67c86fff9f545d9e6a9b5b0a8  quan-ly/BUGS.md
-ca0faaecbd936cf4f4961b9f014c015dd8e07a744a2bdf3b80871c412d1cc11a  quan-ly/CHANGELOG.md
-4fdb97836fd40689ceb384be5fc37c393e41aea7af8b8d9f1084ea8ec29fdffd  quan-ly/HANDOFF.md
-3e61571aa9be7b1156221d5603ddf258f0cb642a24307b6de7d4f502d416c7eb  quan-ly/PROJECT_STATUS.md
+5c10dda269394487f44582b8be45758d9060f87f22b89ee798f54df0daf36ac4  quan-ly/BUGS.md
+fbea42643bdf8e0d39bd99b4d4dcf6fbdefac643b4ad69c655ba96b33accb163  quan-ly/CHANGELOG.md
+6e2d99a81d76b26a9dff3fcf4e47e655eedc9d2976ddd06ba9fbbff9822998a6  quan-ly/HANDOFF.md
+415e51101e5cfec93935dcb7da012b8337e4083abb3b524f5ef7b387237fa797  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-75dfdd302eaa56ed6bf2e3914876a06f9e33be4b9cad4230e952c2eda9d0f34b  quan-ly/TEST_REPORT.md
-64d7f84ae086fb6f23f8094714bb70dfe3ae6532d2a9c1a8ca567db356c4669e  quan-ly/TODO.md
+dd39d7608a25e817eddc69458cea9850f585da622eeaf613f2ebc45622206b6a  quan-ly/TEST_REPORT.md
+3a18255230104a057df519d8b8b374a59cc17d99ee280c8c57ad6249e3d26285  quan-ly/TODO.md
 2a7f01278e407accd618ffa19c4c5c0adb705740029c1c429c685ce5940cc00d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 14f56dcdada7f27bf3805c97753f2ab27c88ad99cf69dc0c15eae7642025ae86  tai-lieu/DOI-CHIEU.md
@@ -100,7 +100,10 @@ dc879075d9f03eb637af9279d4b640f6aa9b99e31d3c86f4c508e58956f0995f  tai-lieu/anh-d
 989df9bb99b408eed947d8b7b33c5afe724e948c20d94deb26413f11df1d9954  tai-lieu/anh-dung-lai/rung-dem.png
 e3fe6be162ed0fb58b2748a0a8b99c9fc3dad08cfe072b5da375889dc3e2ae01  tai-lieu/arcs.json
 92fbc30cc8b717cdd4636a218ca6c884a7142f107b0db2a4d7ab339b0924b0ea  tai-lieu/tap-phim.json
-0c79a21308ec9b316640a1ea6c46aff7d647a0c210d81c33b795555ff02a7214  tai-nguyen/README.md
+035f78405bc4c099d7a3adf8f3e3ea441e144cb589100d58cd262ea266c2825c  tai-nguyen/README.md
+9e05f875b48284ae5cd9a429c0b82adefd4527cb83000586b980d014ab1e54ec  tai-nguyen/ban-sua/README.md
+a322641acd53ed08b74c2e2e7646aad02f17feeb8d3b325a731e50e1c42ef1b8  tai-nguyen/ban-sua/giay-thuy-va-nhom-tap.png
+96537b989af9ec60edfabd9ecd72445f3f8c435af90dde289ef12f71b39d0fee  tai-nguyen/ban-sua/phong-hoc.png
 aacbd1a19aa4cf6c818188b2fead19875480772fc0ec8a772bccebc76340a7d0  tai-nguyen/bang-goc/ban-cung-lop.png
 6bfb018f1283a62a47ed9b92501bb0c4d57d7e0405096f2f110535eb44fab776  tai-nguyen/bang-goc/bieu-tuong-hoc-vien.png
 fc8e0cf998d6433459211d451f8934c3f24257eedd8aa050bcb49580d828dd4f  tai-nguyen/bang-goc/bon-ke-dich.png

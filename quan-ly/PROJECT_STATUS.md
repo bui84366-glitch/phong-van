@@ -1,4 +1,8 @@
-# Tiến độ 0.25 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.26 · Giai đoạn 01 · 24/12/2026
+
+## 0.26 · 24/12/2026
+
+Đã xác minh b755e27 trên nhánh làm việc. Có [hai PNG mới](../tai-nguyen/ban-sua/README.md) xử lý ba điểm sai. Giữ ảnh nền cũ và bộ biểu tượng cũ. Chưa đưa vào game.
 
 **0.25** · Bổ sung [hướng dẫn riêng cho Claude](../CLAUDE.md), sửa nhánh tiếp quản và cập nhật hai câu đã trùng số. Chưa thay hình hoặc mã ở mốc này.
 

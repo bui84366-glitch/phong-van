@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.25
+# Kiểm tra bàn giao · 0.26
+
+## 0.26 · 24/12/2026
+
+Giải mã thành công 1672 × 941 RGB và 1774 × 887 RGBA. Hai vùng 887 × 887 đều có hình, 16 cột giữa có độ đục tối đa 1/255. So trực quan với bản cũ thấy ván gỗ, giấy nâu ướt và ba trán không đeo đai. Chưa thử trực tiếp trong game.
 
 ## 0.25 · Chuyển giao cho Claude
 

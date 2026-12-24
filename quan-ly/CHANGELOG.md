@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.26 · 24/12/2026
+
+Thêm hai PNG, ghi nguồn, mã và vùng ảnh trong [bảng so](../tai-nguyen/ban-sua/README.md). Liên kết từ CLAUDE.md, tài nguyên và sáu báo cáo. Giữ mã 45ad900.
+
 ## 0.25 · 24/12/2026
 
 Thêm CLAUDE.md tại gốc, sửa hướng dẫn nhánh trong AGENTS, Copilot, README và sáu báo cáo. Ghi quyết định 08-khu, 09-nhiệm-vụ vào yêu cầu, luồng và nhật ký. Không đổi mã sản phẩm.

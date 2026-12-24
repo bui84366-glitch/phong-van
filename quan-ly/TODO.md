@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.25
+# Việc tiếp theo · 0.26
+
+## 0.26 · 24/12/2026
+
+Đối chiếu hình đã sửa trên nền thật, so chiều cao đường đi và nét của hai ô mới. Cần duyệt phong cách trước khi sản xuất đồng loạt.
 
 **0.25** · Kiểm ảnh học viện trước, sửa riêng biểu tượng giấy Thủy, nhóm tập sinh và sàn lớp học. So với bốn mẫu. Giữ nguyên các bản trước để xem lại.
 

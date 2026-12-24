@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.25
+# Tiếp quản Phong Vân · 0.26
+
+## 0.26 · 24/12/2026
+
+Đọc [bảng đối chiếu](../tai-nguyen/ban-sua/README.md). Không thay cả bảng 16 ô bằng tệp chỉ có hai hình. Cả hai là bản chờ duyệt.
 
 Mở [CLAUDE.md](../CLAUDE.md) trước. Kho **công khai** lúc kiểm. Yêu cầu mới là làm rõ mục tiêu, sửa các bản hình chưa đạt, kiểm rồi lưu ngay từng phần. Đọc [lựa chọn về học viện](../game/THIET-KE.md), [tài nguyên đợt 1](../tai-nguyen/README.md) và [mô tả bốn ảnh](../input/anh-mau/README.md).
 

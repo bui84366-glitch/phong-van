@@ -1,5 +1,7 @@
 # Tài nguyên hình · đợt 1
 
+**Sửa mẫu 0.26** · [Xem lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
+
 Ngày 24/12/2026. Vẽ bằng AI theo bốn ảnh mẫu và tài liệu của dự án. Nhân vật, cảnh và ký hiệu là thiết kế riêng của Phong Vân, không lấy hình từ Naruto hay NRO. Giấy phép phát hành chưa rà.
 
 **Trạng thái: dùng tạm.** Chủ dự án vừa góp ý ở phần làm game: “ok nhân vật và phong cách hình ảnh giống nro hơn”. Bộ này vẽ theo bốn ảnh mẫu, điểm ảnh to. Đang vẽ thử kiểu nét mịn, viền mảnh và màn nhiều bậc đất để chủ dự án so và chọn. Chưa vẽ lại cả bộ trước khi chọn.

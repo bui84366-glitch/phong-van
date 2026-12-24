@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.25
+# Lỗi và trở ngại · 0.26
+
+## 0.26 · 24/12/2026
+
+**ART-02, ART-03** · Bản sửa đã xử lý dải đá dưới lớp, giấy nhìn như băng và đai trán sai giai đoạn trong ô nhóm tập. Cần kiểm khi tích hợp. Chưa thay 14 ô còn lại.
 
 **0.25** · Chỉ dẫn cũ yêu cầu đẩy main và báo cáo ghi cả riêng tư lẫn công khai. Đã đối chiếu GitHub và sửa quy trình trên nhánh làm việc. Còn ba lỗi hình cần sửa mẫu gồm giấy Thủy dễ nhầm băng, trán học viên ở ô tổ và đá phủ rêu dưới sàn lớp.
 
