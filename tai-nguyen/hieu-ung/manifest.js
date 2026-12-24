@@ -578,6 +578,71 @@ window.PVFX = {
       ],
       "at": "Tâm mặt nền",
       "note": "Ba mũi đá trồi nặng, mảnh vụn văng rồi rơi."
+    },
+    "thuy-cau": {
+      "label": "Thủy · Khối bay",
+      "group": "Thủy Độn",
+      "src": "sheets/thuy-cau.png",
+      "durationMs": 480,
+      "loop": true,
+      "anchor": [
+        82,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Màng nước quay quanh tâm, hạt tách thành giọt."
+    },
+    "thuy-duong": {
+      "label": "Thủy · Đường phóng",
+      "group": "Thủy Độn",
+      "src": "sheets/thuy-duong.png",
+      "durationMs": 360,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Gốc luồng",
+      "note": "Sóng cuộn về trước với lớp bọt mỏng."
+    },
+    "thuy-vung": {
+      "label": "Thủy · Vùng tác động",
+      "group": "Thủy Độn",
+      "src": "sheets/thuy-vung.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        99
+      ],
+      "at": "Tâm mặt nền",
+      "note": "Hai ngọn sóng dâng lệch nhau rồi đổ xuống."
+    },
+    "nuoc-ban": {
+      "label": "Bọt chạm nước",
+      "group": "Di chuyển",
+      "src": "sheets/nuoc-ban.png",
+      "durationMs": 430,
+      "loop": false,
+      "anchor": [
+        64,
+        98
+      ],
+      "at": "Dưới chân",
+      "note": "Khi có sự kiện tom. Không lặp mỗi khung."
+    },
+    "gon-nuoc": {
+      "label": "Gợn dưới chân",
+      "group": "Di chuyển",
+      "src": "sheets/gon-nuoc.png",
+      "durationMs": 510,
+      "loop": false,
+      "anchor": [
+        64,
+        80
+      ],
+      "at": "Dưới chân",
+      "note": "Một lần mỗi bước khi đang chạy trên nước."
     }
   }
 };

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.5
+# Việc tiếp theo · 0.37.6
+
+## 0.37.6 · 25/12/2026
+
+Chỉnh khói, tàn lửa, tia điện. Rà các hình bổ trợ.
 
 ## 0.37.5 · 25/12/2026
 

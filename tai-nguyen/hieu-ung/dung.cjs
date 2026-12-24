@@ -418,6 +418,89 @@ element('tho','Thổ',['Khối đá có mặt vát, vụn nhỏ theo sau.','Các
   stones(c,t);
 });
 
+const water=['#263c87','#276aca','#37b4ee','#79effc',white];
+function drop(c,x,y,r,a){
+  around(c,x,y,a,()=>{
+    poly(c,'#399cf5',[[0,-r*1.6],[r*.91,-r*.05],[r*.7,r*.6],[0,r],[-r*.8,r*.5],[-r*.88,-r*.18]],navy,1.8);
+    oval(c,-r*.21,-r*.2,r*.37,r*.5,pale,null);
+  });
+}
+function foam(c,x,y,r){
+  oval(c,x,y,r,r*.89,'#a3eaff',navy,1.7);
+  oval(c,x,y-r*.17,r*.9,r*.67,white,null);
+}
+function crest(c,x,y,s,a){
+  around(c,x,y,a,()=>{
+    c.scale(s,s);
+    for(let j=0;j<4;j++){
+      c.beginPath();
+      c.moveTo(-44,30-j*2);
+      c.bezierCurveTo(-24,10,-36,-32,8,-35+j*4);
+      c.bezierCurveTo(31,-34+j*4,41,-11,23,1);
+      c.bezierCurveTo(28,-18,12,-19+j*3,9,-8);
+      c.bezierCurveTo(2,7,15,20,41,30-j*2);
+      c.closePath();c.fillStyle=water[j];c.fill();
+      if(!j){c.strokeStyle=ink;c.lineWidth=2.5;c.stroke()}
+    }
+    sweep(c,6,-3,26,28,-3.3,-.36,6,[pale,white]);
+    for(let k=0;k<6;k++)foam(c,2+6*k,-33+k*k*.68,3+(k%3));
+    foam(c,31,-9,4);foam(c,24,-1,3);
+    sweep(c,-43,-9,34,34,1.39,-.51,7,['#3a91e7',pale]);
+  });
+}
+element('thuy','Thủy',['Màng nước quay quanh tâm, hạt tách thành giọt.','Sóng cuộn về trước với lớp bọt mỏng.','Hai ngọn sóng dâng lệch nhau rồi đổ xuống.'],
+(c,t,i)=>{
+  const a=phase(i);
+  for(let j=-1;j<=1;j++){
+    sweep(c,48,61+j*13,41,15,3.3,-.18,10,water);
+    drop(c,21+8*sin(a+j*3),69+j*23,4,1.5);
+  }
+  oval(c,82,64,33,33,'#174f9b',ink);
+  oval(c,82,61,30,29,'#238ce5',null);
+  oval(c,81,59,25,22,'#4bcbef',null);
+  for(let j=0;j<3;j++){
+    const b=a+j*tau/3;
+    sweep(c,82,64,35,34,b,b+1.89,9,[navy,ice,white]);
+    foam(c,82+34*cos(b),64+33*sin(b),3.5);
+    sweep(c,82,64,20,19,b+2,b+.25,7,[sea,pale]);
+  }
+  oval(c,95,46,6,4,white,null);
+},(c,t)=>{
+  let x=39+42*t,s=.69+.31*sin(t*PI);
+  for(let j=0;j<3;j++)sweep(c,39,74+j*6,31,14,2.85,.18,7,water);
+  crest(c,x,66,s,.29*t);
+  for(let j=0;j<5;j++)drop(c,x+19+4*j,28+j*7+8*sin(5*t+j),2+j%3,2.2);
+},(c,t)=>{
+  const f=sin(t*PI),r=28+24*f;
+  oval(c,64,99,r,9,'#207ade');
+  for(let j=0;j<2;j++)arc(c,64,99,r-5*j,8-3*j,1+t*3+j,5+t*3+j,2,pale,null);
+  for(let h of [-1,1]){
+    const s=.32+f*(h===1?.35:.56);
+    around(c,64+h*(8+17*t),96-30*s,0,()=>{c.scale(h,1);crest(c,0,0,s,.08*h)});
+    for(let j=0;j<5;j++){
+      const u=M.min(1,t*(.87+j*.15));
+      drop(c,64+h*(7+u*(28+j*4)),92-(53+j*6)*u*(1-u)*4,2.6+1.4*cos(j*4),h*(.62+1.7*u));
+    }
+  }
+});
+clip('nuoc-ban','Bọt chạm nước','Di chuyển',430,false,foot,'Khi có sự kiện tom. Không lặp mỗi khung.',(c,t)=>{
+  for(let h of [-1,1]){
+    around(c,64,54,0,()=>{c.scale(h,1);sweep(c,0,0,15+39*t,43,1.51,.06,13*(1-t)+2,water)});
+    for(let j=0;j<6;j++){
+      const u=M.min(1,t*(1+j*.055));
+      drop(c,64+h*(2+u*(23+j*5)),95-4*u*(1-u)*(74-7*j),2+j%3,h*(.1+2.4*u));
+    }
+  }
+  arc(c,64,98,18+36*t,6,0,tau,3,pale,sea);
+},[64,98]);
+clip('gon-nuoc','Gợn dưới chân','Di chuyển',510,false,foot,'Một lần mỗi bước khi đang chạy trên nước.',(c,t)=>{
+  for(let j=0;j<3;j++){
+    const r=(9+45*sqrt(t))*(1-.25*j), a=j*.82+t;
+    for(let k=0;k<2;k++)arc(c,64,80,r,r*.34,a+k*PI,a+k*PI+2.75,4-2*t,j===1?ice:white,sea);
+  }
+  for(let j=0;j<4;j++)foam(c,64+(9+29*t)*cos(1.57*j+t),80+13*sin(1.57*j+t),3-1.4*t);
+},[64,80]);
+
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

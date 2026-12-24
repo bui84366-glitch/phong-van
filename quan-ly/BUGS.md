@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.5
+# Lỗi và trở ngại · 0.37.6
+
+## 0.37.6 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Thủy Độn · Khối nước, sóng, giọt văng và gợn chân. Chưa đối chiếu trong trận thật.
 
 ## 0.37.5 · 25/12/2026
 

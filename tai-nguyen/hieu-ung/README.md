@@ -55,3 +55,7 @@ Ba dạng có lõi vàng theo màu Lôi trong luật, viền tím và tia gãy g
 ### Thổ Độn · Đá xoáy, dải đá và mũi đá trồi · 0.37.5
 
 Vết rạn sáng chạy trên phiến tối. Các mũi mọc lệch nhịp theo hướng tấn công. Vụn đá có điểm cao nhất rồi rơi lại, bụi xòe tại chân. Mép bụi không mở rộng vùng đánh.
+
+### Thủy Độn · Khối nước, sóng, giọt văng và gợn chân · 0.37.6
+
+Sóng có mào bọt trắng, thân nhiều lớp và giọt rơi theo quỹ đạo. Tách gợn khi bước trên nước với bọt khi rơi xuống nước. Khối bay là mẫu dự phòng. [Đối chiếu 10 tập, NRO và bốn bài kỹ thuật](NGUON.md).

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.6 · 25/12/2026
+
+Bổ sung Thủy Độn · Khối nước, sóng, giọt văng và gợn chân trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.5 · 25/12/2026
 
 Bổ sung Thổ Độn · Đá xoáy, dải đá và mũi đá trồi trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
