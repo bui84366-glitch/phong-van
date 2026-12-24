@@ -6,7 +6,7 @@
 - [RY](RY_AI_Game_Studio_V1-V11.zip) có 11 Markdown và một bảng tập. [Naruto NRO](Naruto_NRO_Nghien_cuu_01-20.zip) có 23 Markdown và hai bảng. [Bản đọc trực tiếp](VAN-BAN-GOC.txt) gom 34 văn bản, giữ tên tệp để tìm lại. Ba CSV nằm trong hai ZIP nguyên gốc.
 - Hai bảng tập cùng đánh số 1–720 và chưa phân tích. Không cộng thành 1.440 tập. Bảng nhân vật có 101 tên cần xác minh. Không coi là danh sách nhân vật được phép đưa vào game.
 - [Tra cứu 41 URL](NGUON-WEB.md) và [kết quả từng tập](DOI-CHIEU-720.csv) bổ sung cho [danh mục chính](../tap-phim.json). Đối chiếu số cộng dồn, tên sau khi bỏ khoảng trắng hai đầu, mã đường dẫn và mã phần sau giải mã URL. 17 tiêu đề có khoảng trắng thừa, 11 URL phần dùng %2C thay dấu phẩy. Sau chuẩn hóa khớp 720/720. Không cần sửa mục lục.
-- Cột từ khóa được lọc tự động từ tóm tắt tiếng Anh cho tám nhóm. Có thể thiếu hoặc nhầm nghĩa. Cột ghi chú có 64 mục chọn lọc, gồm 38 ví dụ ở [bảng phần truyện](../NGHIEN-CUU-TV.md). Còn 656 dòng chưa ghi chú ở bảng này. Chưa xem trọn phim. Không tự điền mốc thời gian, thông số kỹ năng hay trạng thái đã xem.
+- Cột từ khóa được lọc tự động từ tóm tắt tiếng Anh cho tám nhóm. Có thể thiếu hoặc nhầm nghĩa. Bản 0.16 có 64 ghi chú. Bản 0.17 đã có ghi chú ngắn cho cả 720 tập dựa vào tóm tắt. Xem [38 ví dụ](../NGHIEN-CUU-TV.md) và [sáu cặp trùng nguồn, các tên dễ nhầm](NGUON-WEB.md). Cột cuối ghi nguồn bổ sung khi dùng để phân biệt nội dung. Chưa xem trọn phim. Không tự điền mốc thời gian, thông số kỹ năng hay trạng thái đã xem.
 
 ## Phần áp dụng sau khi rà hai ZIP
 

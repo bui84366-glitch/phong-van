@@ -1,4 +1,11 @@
-# Kiểm thử thực tế · Hồ sơ 0.16
+# Kiểm thử thực tế · Hồ sơ 0.17
+
+## 0.17 · Rà yêu cầu và nghiên cứu sau 0b726cf
+
+- Tải lại thông tin GitHub bằng Git và API. Hai nhánh giữ mã cũ. Không thấy bản phát hành, tệp kết quả Actions, issue hay PR. API cấu hình quyền Actions vẫn trả 403. Thư mục đính kèm chỉ có hai ZIP. Không có cách xác minh dữ liệu còn trên máy cũ trong phiên này.
+- Chạy lại kiểm tra bàn giao trước khi sửa, đạt 322 liên kết và 88 mã SHA-256. Đối chiếu 720 mã và nội dung tóm tắt. CSV mới có 720 ghi chú, 18 dòng có thêm liên kết đối chiếu. Số ghi chú không đo số tập đã xem hoặc độ chính xác từng cảnh.
+- Thử lại năm URL bị chặn, bốn lỗi truy cập và một chuyển hướng HTTP vẫn còn. Tra riêng trang con TV Tokyo, OpenAlex, Gomobi, Google Play và trang Kenney trên itch.io. Kho luận án chưa tải được. Một đường dẫn thử Shippuden và các mục TV Tokyo dùng số 1–9 không thêm số 0 trả 404. Xem [mức bằng chứng](tai-lieu/nguon-0.16/NGUON-WEB.md).
+- Mốc này chỉ kiểm tra hồ sơ. Không chạy lại sản phẩm hoặc dùng kết quả trước làm bằng chứng đã có MMORPG.
 
 ## 24/12/2026 · Đối chiếu nguồn và bản chơi đơn
 

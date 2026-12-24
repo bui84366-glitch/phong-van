@@ -1,4 +1,4 @@
-# Phong Vân · Bàn giao 0.16 · Giai đoạn 01
+# Phong Vân · Bàn giao 0.17 · Giai đoạn 01
 
 **Chỉ kiểm tra và bàn giao.** Theo [đính chính mới nhất](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tạm dừng phỏng vấn, thiết kế và phát triển game. Đẩy xong cũng chưa tự chuyển sang câu 10. Trước hết kiểm tra phiên bản, tài nguyên và phần thiếu bên dưới.
 
@@ -19,11 +19,11 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 
 ## Tài nguyên có thể khôi phục và phần còn thiếu
 
-| Nhóm | Tình trạng tại 0.16 |
+| Nhóm | Tình trạng tại 0.17 |
 |---|---|
 | Mẫu gốc của chủ dự án | Thiếu bốn tệp làng, rừng và đêm, nhân vật, biểu tượng. [Mô tả cũ](YEU-CAU.md) và [bốn ảnh dựng lại](tai-lieu/anh-dung-lai/README.md) chỉ giúp đối chiếu. |
 | Hai ảnh thử AI cũ | Thiếu cảnh làng hoa anh đào 1672×941 và bảng nhân vật 1254×1254 của máy ban đầu. Không xác nhận trùng bản dựng bằng kích thước. Không thay bảng nhân vật trong suốt bằng ảnh nền trắng. |
-| Nghiên cứu | [Hai ZIP gốc và bảng kiểm](tai-lieu/nguon-0.16/README.md) đã lưu. Dùng [38 phần](tai-lieu/arcs.json) và [720 tập](tai-lieu/tap-phim.json). Chưa có tệp nghiên cứu gốc của máy cũ. Không khôi phục phạm vi đã loại. |
+| Nghiên cứu | [Hai ZIP gốc và bảng kiểm](tai-lieu/nguon-0.16/README.md) đã lưu. Dùng [38 phần](tai-lieu/arcs.json) và [720 tập](tai-lieu/tap-phim.json). Mốc 0.17 đã bổ sung 720 ghi chú từ tóm tắt, kể cả [các trường hợp trùng và sai tên](tai-lieu/nguon-0.16/NGUON-WEB.md). Chưa có tệp nghiên cứu gốc của máy cũ. Không khôi phục phạm vi đã loại. |
 | Kiểm thử | Thiếu bản gốc test_audio.py, icons.py, check-enemies.js, ảnh chụp và tệp tạm cũ. [test-assets.py](kiem-thu/test-assets.py) kiểm lại ba nhóm tương ứng. Hai bài Node và [hướng dẫn](kiem-thu/README.md) có trong kho. |
 | Bản chơi đơn | [17 tệp](ban-thu/) ở 45ad900 gồm HTML, CSS, 8 JS, hero.png, village.png, land.png, moon.png, Bold.ttf, Medium.ttf và OFL.txt. Hai phông thực là Be Vietnam Pro 800 và 600 theo lần kiểm trước. Âm thanh, biểu tượng và đối thủ tạo bằng JS. Bản lưu phongvan-save-v1 nằm trong trình duyệt. Không xóa hoặc chép dữ liệu riêng lên kho. |
 | Lịch sử | Câu 01–06 phục dựng từ Git. Không có toàn văn chat cũ hoặc thẻ prototype-0.1 từ máy ban đầu. Kiểm tra quyền sử dụng từng tài sản trước khi tích hợp. |

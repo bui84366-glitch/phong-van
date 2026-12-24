@@ -1,6 +1,6 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.16 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.17 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Mức độ đầy đủ.** Các mục trước 07 được phục dựng từ lịch sử Git, có mã để truy lại nội dung. Chưa có bản trò chuyện nguyên văn của các mốc ấy. Từ 07 có lời chủ dự án trong phiên này. Chỉ phần ghi “nguyên văn” là trích trực tiếp. Bản nháp, ví dụ, lựa chọn gợi ý và câu hỏi chưa trả lời không có giá trị phê duyệt.
 
@@ -114,6 +114,8 @@
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
 
 ## Chỉ đạo ngày 24/12/2026
+
+Lượt sau 0b726cf, chủ dự án yêu cầu “Đọc lain tất cả yêu cầu trong đoạn chat này xem phần nào thiếu làm tiếp”. Đã lưu ở cuối [trao đổi](nguon-0.16/TRO-CHUYEN.md). Giữ nguyên phạm vi chỉ bổ sung hồ sơ và kiểm tra, không mở câu hỏi sản phẩm.
 
 [Các tin của chủ dự án](nguon-0.16/TRO-CHUYEN.md) yêu cầu rà lại GitHub, giữ nguồn, dọn tài liệu và lưu đến đâu đẩy đến đó. Đính chính mới nhất giới hạn đợt này ở hồ sơ và GitHub. Chưa làm game hoặc phỏng vấn.
 

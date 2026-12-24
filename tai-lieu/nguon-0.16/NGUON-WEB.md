@@ -52,3 +52,30 @@ Hai danh sách có 41 URL khác nhau. N là Naruto_NRO, R là RY_Game_Studio. K�
 - [10 phim và 9 phim ngắn, tập đặc biệt](../PHIM-VA-NGOAI-TRUYEN.md). Mở lại đủ 10 trang giới thiệu của VIZ và 9 trang danh mục MyAnimeList trong hai bảng. Tiêu đề tương ứng. MyAnimeList là nguồn cộng đồng. Chưa xác minh lại ngày chiếu, xem phim hay xác nhận danh mục bao quát mọi ấn phẩm.
 - [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) giới thiệu xuất thân, điều khiển và hoạt động chung. [Sao Pha Lê](https://gomobi.vn/home/tin-tuc-6.html) có nhiều bước tiêu nguyên liệu. [Trung thu](https://gomobi.vn/home/tin-tuc-4.html) và [Noel](https://gomobi.vn/home/tin-tuc-0.html) có nhiệm vụ theo đợt. Hai thông báo mở cùng máy chủ ghi [25/08](https://gomobi.vn/home/tin-tuc-5.html) và [28/08](https://gomobi.vn/home/tin-tuc-4.html). Không suy ra ngày mở thực tế. Xem [chín nhóm cơ chế](../NRO.md). Chưa chơi trực tiếp, đo tốc độ hay kiểm chứng mã nội bộ.
 - [Gambetta](https://www.gabrielgambetta.com/client-server-game-architecture.html) và [Nakama](https://heroiclabs.com/docs/nakama/concepts/multiplayer/authoritative/) giải thích việc máy chủ xác nhận hành động. [PostgreSQL](https://www.postgresql.org/docs/current/tutorial-transactions.html) mô tả giao dịch ghi trọn vẹn hoặc hủy toàn bộ. Gửi lại cùng một yêu cầu nhận thưởng vẫn cần nhận diện lần đã xử lý. Không nguồn nào xác nhận Phong Vân chịu được hơn 1.000 người.
+
+## Kiểm tra lại ngày 24/12 · Sau 0b726cf
+
+Thử lại đúng năm URL chưa đọc được. Cả năm giữ nguyên mã phản hồi. Các nguồn sau chỉ bổ sung cho kết luận cụ thể, không thay đổi kết quả HTTP gốc.
+
+| Vấn đề | Phần đã kiểm thêm |
+|---|---|
+| TV Tokyo | Đọc được [Naruto](https://www.tv-tokyo.co.jp/anime/narutoshonen/), [danh sách nhân vật Shippuden](https://www.tv-tokyo.co.jp/anime/naruto/chara/) và [tóm tắt theo tập](https://www.tv-tokyo.co.jp/anime/naruto/story/index.html) qua HTTPS. Dùng số cộng dồn trên TV Tokyo. |
+| NRO | [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html), [trang iOS](https://ios.gomobi.vn/game-ngoc-rong-online) và [Google Play](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi) đều mô tả nhập vai hành động, điều khiển trực tiếp. Hai trang Gomobi mô tả bản pixel cho máy yếu. Đây là thông tin phát hành, chưa đo trên thiết bị. |
+| Bond | Tra Crossref không thấy kết quả phù hợp trong ba mục đầu. [OpenAlex W2889197737](https://openalex.org/W2889197737) ghi Scott J. Knight, 2018, Playing with Movies: Film-to-Game Adaptation Form and Contexts. Chưa lấy được toàn văn từ kho luận án. Không gán khung phân loại của ZIP cho tác giả khi chưa đối chiếu. |
+| Kenney | Đọc được [trang tác giả](https://kenney.itch.io/). Chưa lấy tài nguyên, chưa xác nhận giấy phép riêng. |
+| Narutopedia | Giữ trạng thái chưa truy cập được. Ưu tiên nguồn phát hành và bản tiếng Nhật cho các điểm mâu thuẫn. |
+
+### Lỗi và giới hạn của tóm tắt
+
+So sánh sau khi gộp khoảng trắng và chuyển chữ thường cho 720 tóm tắt tiếng Anh. Có 714 văn bản khác nhau. Sáu cặp cùng văn bản có tập và tiêu đề riêng. Đã đối chiếu trang tiếng Nhật cùng số, gắn nguồn ngay trong [CSV](DOI-CHIEU-720.csv).
+
+| Loạt và tập riêng | Chi tiết phân biệt trong tiếng Nhật |
+|---|---|
+| Naruto 13–14 | Giao chiến trên cầu, sau đó kế đánh từ hai phía bị ảnh hưởng khi đồng đội xuất hiện. |
+| Shippuden 402–403 | Nhóm bị cướp cuộn, rồi tìm cách tiếp tục truy đuổi gần đích. |
+| Shippuden 422–423 | Xin thầy chỉ dạy, sau đó tự rèn trong tâm thế cạnh tranh. |
+| Shippuden 427–428 | Tỉnh trong cảnh mộng, rồi tìm đường thoát khỏi thế giới đảo lộn. |
+| Shippuden 433–434 | Lệnh tìm người trong truyện giả định, sau đó chạm trán các nhóm khác. |
+| Shippuden 494–495 | Lịch làm nhiệm vụ trùng ngày cưới, sau đó tìm quà. |
+
+Các trường hợp riêng gồm Naruto 8 có văn bản bị ghép lỗi, Shippuden 3 ghi nhầm đồng đội ở bản Anh và Shippuden 242 ghi nhầm tên sứ giả. Bản Nhật lần lượt ghi việc mắc thủy lao, Sakura cùng Naruto và cặp Akatsuchi, Kurotsuchi. [TV Tokyo](https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html) gộp mô tả hai phần 596–597. [Mục 689](https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes39/index.html) chỉ hé lộ có bí mật. Giữ giới hạn này ngay trong bảng. Chưa kiểm hết bản Nhật của toàn bộ hai loạt.

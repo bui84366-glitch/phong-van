@@ -1,4 +1,4 @@
-# Lỗi và trở ngại · 0.16
+# Lỗi và trở ngại · 0.17
 
 ## Đang mở
 
@@ -10,6 +10,8 @@
 | DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu các tin mới. Chỉ bổ sung khi có bản gốc. |
 
 ## Đã xử lý về tài liệu
+
+- SRC-01 · Khi so 720 tóm tắt Anh, có sáu cặp trùng, một bản ghép câu và hai tên dễ nhầm. [Đã đối chiếu tiếng Nhật](tai-lieu/nguon-0.16/NGUON-WEB.md) và ghi riêng vào CSV. Mã 689 có quá ít chi tiết để kết luận. Năm URL gốc vẫn chưa đọc trực tiếp được.
 
 - DOC-07 · Bản 0229fbd từng chỉ dẫn hỏi tiếp sau khi đồng bộ. Đã thay theo đính chính mới để AI dừng ở kiểm tra và bàn giao.
 
