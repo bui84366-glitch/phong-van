@@ -1,13 +1,15 @@
-# Tiếp quản Phong Vân · 0.23
+# Tiếp quản Phong Vân · 0.25
+
+Mở [CLAUDE.md](../CLAUDE.md) trước. Kho **công khai** lúc kiểm. Yêu cầu mới là làm rõ mục tiêu, sửa các bản hình chưa đạt, kiểm rồi lưu ngay từng phần. Đọc [lựa chọn về học viện](../game/THIET-KE.md), [tài nguyên đợt 1](../tai-nguyen/README.md) và [mô tả bốn ảnh](../input/anh-mau/README.md).
 
 **Đang phân tích giai đoạn 01.** Đã chốt các quyết định 01–10. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) còn chờ về thời điểm chuyển từ tự luyện sang bài chung. Chỉ đạo mới nhất là [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
 
-## Bắt đầu trong kho riêng
+## Bắt đầu đúng nhánh
 
-Dùng [bui84366-glitch/phong-van](https://github.com/bui84366-glitch/phong-van), nhánh `main`. Nhánh `codex/phoi-hop-game` giữ bản trước khi sắp xếp lại.
+Dùng [bui84366-glitch/phong-van](https://github.com/bui84366-glitch/phong-van), nhánh `codex/phoi-hop-game`, kế thừa 0.24 từ `5339323`. Không tự đẩy vào main.
 
 ```sh
-git clone https://github.com/bui84366-glitch/phong-van.git
+git clone --single-branch --branch codex/phoi-hop-game https://github.com/bui84366-glitch/phong-van.git
 cd phong-van
 git status -sb
 git log -1 --oneline

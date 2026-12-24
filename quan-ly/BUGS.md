@@ -1,4 +1,6 @@
-# Lỗi và trở ngại · 0.23
+# Lỗi và trở ngại · 0.25
+
+**0.25** · Chỉ dẫn cũ yêu cầu đẩy main và báo cáo ghi cả riêng tư lẫn công khai. Đã đối chiếu GitHub và sửa quy trình trên nhánh làm việc. Còn ba lỗi hình cần sửa mẫu gồm giấy Thủy dễ nhầm băng, trán học viên ở ô tổ và đá phủ rêu dưới sàn lớp.
 
 ## Đang mở
 

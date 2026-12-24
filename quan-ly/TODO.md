@@ -1,4 +1,6 @@
-# Việc tiếp theo · 0.23
+# Việc tiếp theo · 0.25
+
+**0.25** · Kiểm ảnh học viện trước, sửa riêng biểu tượng giấy Thủy, nhóm tập sinh và sàn lớp học. So với bốn mẫu. Giữ nguyên các bản trước để xem lại.
 
 | Ưu tiên | Phụ trách | Kết quả cần có |
 |---|---|---|

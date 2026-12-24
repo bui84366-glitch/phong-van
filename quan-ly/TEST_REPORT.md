@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.23
+# Kiểm tra bàn giao · 0.25
+
+## 0.25 · Chuyển giao cho Claude
+
+Đã lấy 5339323. Bản đầu vào đạt 132 mã SHA-256, 477 liên kết nội bộ, 11 mục nhật ký. Kiểm tra gói ảnh 05 bằng ZIP CRC không thấy lỗi. GitHub báo public và cho phép đẩy. Mở bảng gốc, sáu cảnh, hai màn hình và bốn ảnh dựng để so. Chưa kiểm thử hình sửa trong game.
 
 ## 0.23 · Nhận bộ ảnh 05
 

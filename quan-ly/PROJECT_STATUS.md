@@ -1,4 +1,6 @@
-# Tiến độ 0.23 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.25 · Giai đoạn 01 · 24/12/2026
+
+**0.25** · Bổ sung [hướng dẫn riêng cho Claude](../CLAUDE.md), sửa nhánh tiếp quản và cập nhật hai câu đã trùng số. Chưa thay hình hoặc mã ở mốc này.
 
 **Mục tiêu mốc này** · Chuẩn bị tài nguyên hình trước khi làm game, bắt đầu bằng 1–3 ảnh thử. Đã nhận [bộ ảnh 05](../input/README.md). [Nguồn đầu vào](../input/README.md) đã tách khỏi tài liệu đang dùng. [Bàn giao](HANDOFF.md) chỉ rõ điểm bắt đầu. [Kết quả kiểm tra](TEST_REPORT.md) ghi phạm vi kiểm chứng.
 
@@ -7,7 +9,7 @@
 | Đã chốt | Android, iPhone, Windows, web. Làng trước gia tộc, thiên hướng kín, tự luyện khi chờ bạn và bài chung ở học viện, lập tổ sau tốt nghiệp, hợp tác tùy nhiệm vụ. Thử mở tự do với mục tiêu hơn 1.000 người thật đồng thời trên toàn thế giới. [Yêu cầu](../tai-lieu/YEU-CAU.md). |
 | Đã kiểm | [Hai ZIP](../input/README.md), 41 URL, [720 ghi chú từ tóm tắt](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv), 38 phần, 10 phim và 9 mục bổ trợ ở mức danh mục, [NRO](../tai-lieu/NRO.md), [32 hướng dẫn đã rà theo từng vai trò](../tai-lieu/BO-KY-NANG.md) và [bản chơi đơn](TEST_REPORT.md). Chưa xem trọn phim hay chơi trực tiếp NRO. |
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
-| GitHub | Kho riêng [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) đã xác nhận mốc 1316507 trước khi dọn. Xác nhận mốc hiện tại bằng mã sau khi đẩy. Ngày 24/12/2026 GitHub báo kho đang **công khai**, ai cũng tải được mọi tệp. [Lịch sử từng mốc](https://github.com/bui84366-glitch/phong-van/commits/codex/phoi-hop-game). |
+| GitHub | Kho công khai khi kiểm tra. Nhánh [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) kế thừa bản 0.24 ở 5339323. Chỉ đẩy nhánh làm việc. |
 | Còn thiếu | [Tệp của bốn ảnh đã xem](../input/anh-mau/README.md), [hai ảnh AI và tệp máy cũ](HANDOFF.md), chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
 | Điểm dừng | Đã chốt [câu 10](../tai-lieu/NHAT-KY-CAU-HOI.md). Câu 11 đang chờ về thời điểm chuyển sang bài chung. Có thể tiếp tục phân tích trong lúc thiếu ảnh gốc. |
 

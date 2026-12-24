@@ -1,5 +1,7 @@
 # Phong Vân
 
+**Claude và AI tiếp quản** · Đọc [CLAUDE.md](CLAUDE.md) và [bàn giao](quan-ly/HANDOFF.md) trên nhánh `codex/phoi-hop-game` trước khi làm tiếp.
+
 **Game nhập vai ninja 2D màn hình ngang.** Người chơi chọn làng và gia tộc, vào học viện rồi trưởng thành cùng đồng đội.
 
 > Đang ở giai đoạn 01 (phân tích). Phần online chưa làm. Bản web hiện có chỉ chơi đơn.

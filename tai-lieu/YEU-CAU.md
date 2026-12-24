@@ -89,6 +89,10 @@ Hai tình huống trên minh họa luật chơi. Tên và nội dung nhiệm v�
 - **07 · Quy mô.** Mục tiêu hơn 1.000 người chơi thật cùng lúc trong toàn thế giới, cộng tất cả các làng. Đếm mỗi người đang chơi một lần, loại trừ AI, người còn xếp hàng ngoài thế giới và phiên cũ khi kết nối lại. Học viên đã vào sân và tự luyện trong khi chờ bạn vẫn là một người đang chơi. Đây là mục tiêu thiết kế. Chưa đo tải, chưa chốt mức tối đa hoặc số người hiện cùng màn hình.
 - **08 · Người tham gia.** Mở tự do cho tất cả mọi người, không giới hạn theo danh sách mời. Cách đăng nhập, xử lý khi đông và thời điểm mở thử sẽ duyệt riêng. Quyết định này không cấp phép phát hành ngay hoặc đổi kho riêng tư sang công khai.
 
+**08-khu · Chia khu khi đông.** Khoảng 30–50 người/khu làng, cho bạn bè chuyển sang cùng khu. Chưa ấn định giới hạn cứng hay số nhân vật hiển thị đồng thời.
+
+**09-nhiệm-vụ · Rút 09A.** Không dùng đề xuất hộ tống người đưa thư. [Lý do](../CLAUDE.md) và [hai phản hồi cùng số](NHAT-KY-CAU-HOI.md). Giữ quyết định phối hợp ở học viện riêng dưới đây. Bốn lựa chọn về thao tác và thi trong [thiết kế](../game/THIET-KE.md) đã được ghi, phần tạm tính còn chờ.
+
 ### 09 · Phối hợp ở học viện · Đã chốt hướng theo phim
 
 Chủ dự án yêu cầu “Làm giống phim”. Học viên có thể phối hợp trước tốt nghiệp. Trong [Naruto 158](https://naruto-official.com/anime/naruto1/list/01_382), giáo viên chuẩn bị bài thực địa, một người đã tốt nghiệp dẫn nhóm học viên. Người giao bài và người dẫn nhóm có thể khác nhau. Có bài rèn kỹ năng cá nhân và bài chung của lớp. Nhóm tập chưa phải tổ chính thức. Có duy trì nhóm giữa các bài hay không còn mở. Sau khi được công nhận tốt nghiệp, ba Hạ nhẫn được xếp thành tổ với một thầy Thượng nhẫn theo 5B.
@@ -145,7 +149,7 @@ Một người mới vào đúng làng khi chưa có bạn cùng trình độ. M
 Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Không yêu cầu chủ dự án tự viết đặc tả kỹ thuật.
 
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
-2. **Mật độ trong một khu.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](LUONG-CHOI.md).
+2. **Số hiển thị trên màn hình trong khu khoảng 30–50 người.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](LUONG-CHOI.md).
 3. **Nhiệm vụ đầu tiên.** Nhiệm vụ nội bộ và liên làng nào sẽ có mặt trong bản chơi thử?
 4. **Bài tập chung tại học viện.** Học viên được tự luyện khi chờ. Khi bạn tới thì chuyển sang bài chung thế nào? Chưa chọn cách ghép bạn, cách tính hoàn thành hoặc bài thi cho bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.

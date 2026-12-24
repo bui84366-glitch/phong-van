@@ -73,7 +73,18 @@ Việc một người không đủ điều kiện nhận nhiệm vụ không là
 
 ## Đợt thử mở · Quyết định 07 và 08
 
-Mọi người đều có thể tham gia đợt thử đầu tiên. Mục tiêu hơn 1.000 người chơi đồng thời tính trên toàn thế giới. Một tổ vẫn có ba Hạ nhẫn và một thầy. Chưa chốt số người hiển thị trong một khu.
+Mọi người đều có thể tham gia đợt thử đầu tiên. Mục tiêu hơn 1.000 người chơi đồng thời tính trên toàn thế giới. Một tổ vẫn có ba Hạ nhẫn và một thầy. Theo 08-khu, khi làng đông có nhiều khu khoảng 30–50 người. Bạn bè được chuyển sang cùng khu. Số nhân vật cần vẽ đồng thời trên màn hình và giới hạn cứng của khu còn mở.
+
+**Tình huống kiểm tra dự kiến, chưa có máy chủ để chạy**
+
+| Tình huống | Kết quả cần quan sát |
+|---|---|
+| Hai bạn ở hai khu cùng làng, khu đích còn chỗ | Sau chuyển khu hai người thấy nhau. Một nhân vật chỉ có một phiên có quyền thao tác. Giữ cấp, vật phẩm và tiến độ. |
+| Khu đích chỉ còn một chỗ, hai yêu cầu đến cùng lúc | Không vượt mức tối đa sau khi đã chốt giới hạn. Nếu từ chối thì giữ nhân vật ở khu cũ. Tìm khu khác đủ chỗ cho cả nhóm là đề xuất. |
+| Ngắt mạng trong lúc chuyển, kết nối rồi thử lại | Máy chủ xác định khu duy nhất. Không tạo bản sao nhân vật hoặc trả thưởng hai lần. |
+| Hai bạn khác làng cùng khu | Gặp nhau và quyền nhận nhiệm vụ xét riêng theo 06. Không tự ghép thành tổ sau tốt nghiệp. |
+
+Nếu giả định 1.200 người cùng dồn về một làng, mỗi khu trung bình 40 người thì cần 30 khu. Đây là phép tính quy hoạch. Máy chủ có thể phục vụ nhiều khu, cần đo độc lập.
 
 **Đề xuất kiểm chứng sau khi duyệt kế hoạch.** Chưa có máy chủ để đo. Trước tiên dùng hai thiết bị thật để kiểm tra việc gặp nhau và khôi phục tiến độ. Sau đó mới tăng dần tải trên môi trường thử riêng. Ghi tách biệt người thật và phiên mô phỏng.
 

@@ -1,6 +1,6 @@
 # Quy tắc làm việc của Phong Vân
 
-Áp dụng cho toàn kho. Bắt đầu từ [HANDOFF.md](quan-ly/HANDOFF.md). Làm việc bằng tiếng Việt dễ hiểu trên nhánh `main` (chủ dự án yêu cầu gộp ngày 24/12/2026). Trạng thái hiện tại nằm trong bàn giao, không suy ra từ các báo cáo cũ.
+Áp dụng cho toàn kho. Bắt đầu từ [HANDOFF.md](quan-ly/HANDOFF.md). Làm việc bằng tiếng Việt dễ hiểu trên nhánh `codex/phoi-hop-game` theo yêu cầu lưu từng phần. Đọc [hướng dẫn Claude](CLAUDE.md). Lần gộp trước đã có trong lịch sử. Trạng thái hiện tại nằm trong bàn giao, không suy ra từ các báo cáo cũ.
 
 ## Trước khi thay đổi
 
@@ -28,5 +28,5 @@
 | [TEST_REPORT](quan-ly/TEST_REPORT.md) | Môi trường, cách kiểm, kỳ vọng, thực tế, lỗi, lần thử lại và phần chưa thử. |
 
 1. Theo [quy trình kiểm tra](kiem-thu/README.md), rà tệp chưa theo dõi, tệp bị bỏ qua và bí mật. Kiểm phạm vi đã chọn, lập lại danh mục, chạy `git diff --cached --check` và thử trên bản sao sạch. Ghi đúng kết quả, kể cả khi chưa đạt.
-2. Chủ dự án yêu cầu lưu từng mốc ngay, kể cả tài liệu. Xác nhận đúng kho riêng và quyền ghi, commit rồi đẩy lên `main`. Không ép ghi hoặc xóa lịch sử. Khi lịch sử lệch, giữ hai bản và tìm nguyên nhân. Nếu mất quyền thì giữ commit tại máy và báo rõ.
+2. Chủ dự án yêu cầu lưu từng mốc ngay, kể cả tài liệu. Xác nhận đúng kho riêng và quyền ghi, commit rồi đẩy lên `codex/phoi-hop-game`. Không tự đẩy hay gộp vào `main`. Kho đang công khai, không đưa hội thoại riêng, đường dẫn chia sẻ hoặc tài sản chưa được phép lên kho. Không ép ghi hoặc xóa lịch sử. Khi lịch sử lệch, giữ hai bản và tìm nguyên nhân. Nếu mất quyền thì giữ commit tại máy và báo rõ.
 3. So mã từ xa với HEAD trước khi tiếp tục phần game. Tải lại, lập ZIP từ commit đã xác minh gồm cả .agents, loại .git, giải nén và kiểm lại. Báo mã thực tế cùng đường dẫn, tệp thiếu và việc còn chờ. Không tạo thêm commit chỉ để ghi mã của chính nó.

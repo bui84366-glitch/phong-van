@@ -49,7 +49,7 @@
 
 **Trả lời** — Đã chọn hành trình học viện. Xem chi tiết các kỹ năng trong [yêu cầu](YEU-CAU.md).
 
-**Trạng thái** — Đã duyệt hành trình. Nội dung đề thi và cách chấm chưa chốt. Không coi kỳ thi Trung nhẫn là tốt nghiệp học viện.
+**Trạng thái** — Đã duyệt hành trình. Đã ghi thứ tự ném, đấu tập và phân thân trong [thiết kế học viện](../game/THIET-KE.md). Cách chấm chi tiết còn mở. Không coi kỳ thi Trung nhẫn là tốt nghiệp học viện.
 
 **Căn cứ** — `c4ab71f`, `28ca08b`. Naruto 1–5 và Shippuden 452–453.
 
@@ -83,6 +83,8 @@
 
 **Căn cứ** — Chủ dự án và `31e3407`. Đây là yêu cầu vận hành.
 
+**Phiên bổ sung 24/12** — “Câu 07. Trong đợt thử online đầu tiên, bạn muốn khoảng bao nhiêu người cùng chơi trên toàn thế giới game? Con số này dùng để tính tải và chi phí máy chủ. Mỗi tổ vẫn có ba Hạ nhẫn và một thầy.” Phản hồi “D. Trên 1.000 người”. Cùng mục tiêu với 07 ở Git.
+
 ## 08 · Đối tượng thử mở
 
 **Câu hỏi** — Nguyên văn “Câu 08. Bạn muốn mời ai vào đợt thử online đầu tiên? Nhóm đăng ký trước giúp kiểm soát lượng người vào cùng lúc. Mở tự do giúp nhiều người tham gia hơn nhưng khó dự đoán tải.” Các lựa chọn là người đăng ký trước được mời theo đợt, thành viên cộng đồng hoặc nhóm quen biết và mở tự do cho tất cả mọi người.
@@ -92,6 +94,14 @@
 **Trạng thái** — Đã chốt đối tượng. Chưa cấp phép mở máy chủ, phát hành hay công khai kho.
 
 **Căn cứ** — Chủ dự án và `31e3407`. Mở tự do chưa xác định cách đăng nhập hoặc cách xử lý quá tải.
+
+### 08-khu · Chia khu trong làng khi đông
+
+> Câu 08. Khi đông người cùng về một làng, bạn muốn họ gặp nhau thế nào? Lựa chọn này ảnh hưởng đến độ mượt trên điện thoại và cách tìm đồng đội.
+
+> A. Chia làng thành nhiều khu, khoảng 30–50 người mỗi khu. Bạn bè có thể chuyển sang cùng khu.
+
+Đã chốt mục tiêu theo phản hồi trực tiếp. Không thay câu 08 về đối tượng. Xem [tình huống kiểm tra](LUONG-CHOI.md). Không xem 50 là giới hạn cứng đã duyệt. Chưa có số liệu tải.
 
 ## 09 · Thời điểm phối hợp
 
@@ -104,6 +114,16 @@
 **Trạng thái** — Xác nhận hướng. Có bài cá nhân và có thể phối hợp theo bài tập ở học viện. Tổ Hạ nhẫn chính thức chỉ hình thành sau tốt nghiệp. Không suy ra tự động ghép người, bắt buộc chờ, quyền tự tập lúc chờ hay bài cướp cờ từ riêng câu 09. Quyền tự tập khi chờ được chốt riêng ở câu 10.
 
 **Căn cứ** — `31e3407` và `43fa56a` lưu diễn tiến. Mốc 0.15 thay nguồn cũ bằng Naruto 26, 158 và Shippuden 452–453. [Đối chiếu cụ thể](LUONG-CHOI.md).
+
+### 09-nhiệm-vụ · Hoạt động chung đầu tiên
+
+> Câu 09. Bạn muốn ưu tiên trải nghiệm nào cho lần đầu thử chơi chung? Các hoạt động còn lại vẫn được giữ để xét ở bước sau.
+
+> A. Sau tốt nghiệp, ba Hạ nhẫn cùng thầy hộ tống một người đưa thư, bảo vệ nhau khi bị phục kích.
+
+> Caau 9 Bỏ a đi làm giống phim a làm neu giong phim
+
+**Đã rút A.** [Nguồn tập 3–6, 11](../CLAUDE.md) xác nhận khách trong mạch này xây cầu. Việc phối hợp và làm việc nhỏ đi trước. Thứ tự gợi ý chưa thành nội dung được duyệt. Không tiếp tục câu phụ thuộc nhân vật đưa thư. Câu 10 về tự luyện đã chốt và thuộc chủ đề khác. Không tự thêm phương án ngoài phần hội thoại có thể đọc.
 
 ## 10 · Khi chưa có bạn cùng tập
 

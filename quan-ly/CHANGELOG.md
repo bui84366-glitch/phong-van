@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.25 · 24/12/2026
+
+Thêm CLAUDE.md tại gốc, sửa hướng dẫn nhánh trong AGENTS, Copilot, README và sáu báo cáo. Ghi quyết định 08-khu, 09-nhiệm-vụ vào yêu cầu, luồng và nhật ký. Không đổi mã sản phẩm.
+
 ## 0.24 · 24/12/2026 · Đợt hình đầu
 
 - Thêm [tài nguyên](../tai-nguyen/README.md): 16 tư thế học viên đã cắt, 8 bảng gốc, 6 cảnh, kèm nguồn và SHA-256.
