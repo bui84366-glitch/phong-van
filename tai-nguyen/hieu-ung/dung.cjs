@@ -295,6 +295,40 @@ element('hoa','Hỏa',['Đầu tròn nặng, đuôi lửa cuốn lên.','Dòng l
   }
 });
 
+function leaf(c,x,y,a,s=1){
+  around(c,x,y,a,()=>{
+    c.scale(s,s);
+    poly(c,'#52be69',[[-8,0],[-2,-4],[4,-3],[9,0],[0,4],[-6,3]],ink,2);
+    line(c,lime,1.5,[[-6,1],[4,-1]]);
+  });
+}
+const air=[sea,'#7cc6a4',pale,white];
+element('phong','Phong',['Vành gió rỗng, lá cuốn quanh mép.','Cánh gió cắt theo hướng nhìn.','Lốc cuốn lá từ đất lên cao.'],
+(c,t,i)=>{
+  let a=phase(i);glow(c,82,64,44,teal);
+  for(let j=0;j<3;j++){
+    let r=a+j*tau/3;
+    sweep(c,82,64,36,36,r,r+2.4,15,air);
+    sweep(c,82,64,19,19,r-.72,r+1.4,6,[teal,white]);
+    leaf(c,82+39*cos(r),64+39*sin(r),r+1.6,.62);
+  }
+  for(let j=0;j<3;j++)blade(c,53,49+j*16,.05,31+9*sin(a+j*4),2,[teal,white]);
+},(c,t)=>{
+  for(let j=-1;j<=1;j++){
+    let x=50+20*t+3*sin(7*t+j*5);
+    sweep(c,x,64+j*21,48,25,2.65,-.32,9,air);
+    sweep(c,x,64+j*21,43,18,2.6,.2,4,[pale]);
+    leaf(c,14+t*97,61+j*24+9*sin(j+9*t),t*9+j,.86);
+  }
+},(c,t)=>{
+  for(let j=0;j<6;j++){
+    const r=15+6*j, a=t*8+j*2, x=64+7*sin(t*7+j*.72),y=98-j*14;
+    sweep(c,x,y,r,9+j,a,a+4.2,6+j*.84,air);
+    leaf(c,x+cos(a)*r,y+sin(a)*(9+j),a*1.5,.88);
+  }
+});
+
+
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

@@ -461,6 +461,45 @@ window.PVFX = {
       ],
       "at": "Tâm mặt nền",
       "note": "Lửa bám đất rồi lan hai bên."
+    },
+    "phong-cau": {
+      "label": "Phong · Khối bay",
+      "group": "Phong Độn",
+      "src": "sheets/phong-cau.png",
+      "durationMs": 480,
+      "loop": true,
+      "anchor": [
+        82,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Vành gió rỗng, lá cuốn quanh mép."
+    },
+    "phong-duong": {
+      "label": "Phong · Đường phóng",
+      "group": "Phong Độn",
+      "src": "sheets/phong-duong.png",
+      "durationMs": 360,
+      "loop": false,
+      "anchor": [
+        10,
+        64
+      ],
+      "at": "Gốc luồng",
+      "note": "Cánh gió cắt theo hướng nhìn."
+    },
+    "phong-vung": {
+      "label": "Phong · Vùng tác động",
+      "group": "Phong Độn",
+      "src": "sheets/phong-vung.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        99
+      ],
+      "at": "Tâm mặt nền",
+      "note": "Lốc cuốn lá từ đất lên cao."
     }
   }
 };

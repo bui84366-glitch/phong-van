@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.2
+# Việc tiếp theo · 0.37.3
+
+## 0.37.3 · 25/12/2026
+
+Làm rõ các nhánh điện và kiểm Lôi trên nền sáng.
 
 ## 0.37.2 · 25/12/2026
 

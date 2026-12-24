@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.2
+# Kiểm tra bàn giao · 0.37.3
+
+## 0.37.3 · 25/12/2026
+
+Linux, Node. Đối chiếu 38 bảng với 456 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Đã thu bán kính cánh gió để không chạm biên ở khung đầu. Chưa thử với tài khoản online.
 
 ## 0.37.2 · 25/12/2026
 

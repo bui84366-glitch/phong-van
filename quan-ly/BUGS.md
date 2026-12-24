@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.2
+# Lỗi và trở ngại · 0.37.3
+
+## 0.37.3 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Phong Độn · Vành gió, cánh cắt và lốc cuốn. Chưa đối chiếu trong trận thật.
 
 ## 0.37.2 · 25/12/2026
 

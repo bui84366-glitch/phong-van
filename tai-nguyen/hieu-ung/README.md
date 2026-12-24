@@ -43,3 +43,7 @@ Trong kho chỉ giữ bảng và danh mục dùng được khi mở ngoại tuy�
 ### Hỏa Độn · Cầu lửa, luồng lửa và lửa lan · 0.37.2
 
 Cầu Lửa có tâm sáng, đầu nặng và đuôi tàn ngược hướng bay. Luồng uốn theo hướng tay. Vùng lửa lan từ chân ngọn giữa ra hai mép. Dùng nhiều khối nhỏ khi cần Hoa Lửa. Rồng Lửa còn cần chi tiết đầu và thân riêng.
+
+### Phong Độn · Vành gió, cánh cắt và lốc cuốn · 0.37.3
+
+Giữ khoảng rỗng ở giữa. Đường phóng có ba vệt mảnh, không đồng nghĩa ba lần gây sát thương. Lá cuốn từ dưới lên chỉ hướng gió khi không phân biệt được màu.

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.2
+# Tiếp quản Phong Vân · 0.37.3
+
+## 0.37.3 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Phong Độn · Vành gió, cánh cắt và lốc cuốn. Mốc trước 0.37.2. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.2 · 25/12/2026
 
