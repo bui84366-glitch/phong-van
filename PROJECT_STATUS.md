@@ -1,20 +1,20 @@
-# Tiến độ 0.17 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.18 · Giai đoạn 01 · 24/12/2026
 
-**Chỉ kiểm tra và bàn giao.** Theo [đính chính mới nhất](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tạm dừng phỏng vấn, thiết kế và phát triển game. Đẩy xong cũng chưa tự chuyển sang câu 10.
+**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
 
 | Phần việc | Kết quả |
 |---|---|
-| Mục tiêu mốc này | Giữ đủ nguồn có thể truy xuất, dọn phần trùng và giúp AI khác nhận đúng kho, đúng chỉ đạo. |
+| Mục tiêu mốc này | Nhận diện mẫu, xác định khó khăn của học viên khi thiếu bạn và tách căn cứ phim khỏi quyết định online. |
 | Đã chốt | Android, iPhone, Windows, web. Làng trước gia tộc, thiên hướng kín, bài chung ở học viện, lập tổ sau tốt nghiệp, hợp tác tùy nhiệm vụ. Thử mở tự do với mục tiêu hơn 1.000 người thật đồng thời trên toàn thế giới. [Yêu cầu](YEU-CAU.md). |
 | Đã kiểm | [Hai ZIP](tai-lieu/nguon-0.16/README.md), 41 URL, [720 ghi chú từ tóm tắt](tai-lieu/nguon-0.16/DOI-CHIEU-720.csv), [101 tên](tai-lieu/nguon-0.16/NHAN-VAT-101.csv), 38 phần, 10 phim và 9 mục bổ trợ ở mức danh mục, [NRO](tai-lieu/NRO.md), [32 hướng dẫn đã rà theo từng vai trò](tai-lieu/BO-KY-NANG.md) và [bản chơi đơn](TEST_REPORT.md). Chưa xem trọn phim hay chơi trực tiếp NRO. |
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
-| GitHub | Kho riêng [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) đã xác nhận đủ 23 commit đến 1393e25 trước khi lưu yêu cầu mới. [Lịch sử từng mốc](https://github.com/bui84366-glitch/phong-van/commits/codex/phoi-hop-game). |
+| GitHub | Kho riêng [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) đã xác nhận fe26dff chứa hồ sơ nhận diện, chưa có tệp ảnh gửi mới. [Lịch sử từng mốc](https://github.com/bui84366-glitch/phong-van/commits/codex/phoi-hop-game). |
 | Còn thiếu | [Tệp của bốn ảnh đã xem](tai-lieu/anh-mau/README.md), [hai ảnh AI và tệp máy cũ](HANDOFF.md), chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
-| Điểm dừng | Xác minh gói và GitHub. [Câu 10](tai-lieu/NHAT-KY-CAU-HOI.md) giữ nguyên, không hỏi lúc này. |
+| Điểm dừng | Chờ ZIP ảnh để lưu nguyên bản và [câu 10](tai-lieu/NHAT-KY-CAU-HOI.md) về quyền tự luyện trong lúc thiếu bạn. Hai việc độc lập. |
 
 ## Đối chiếu toàn bộ yêu cầu của phiên
 
-Số nguyên tắc và giai đoạn theo [tin gốc và các đính chính](tai-lieu/nguon-0.16/TRO-CHUYEN.md). Đây là kiểm tra mức đáp ứng trong phạm vi bàn giao. Các bước phát triển sau vẫn chưa được thực hiện cho game mới.
+Số nguyên tắc và giai đoạn theo [tin gốc và các đính chính](tai-lieu/nguon-0.16/TRO-CHUYEN.md). Đây là kiểm tra mức đáp ứng trong đợt bàn giao 0.17. Các bước phát triển sau vẫn chưa được thực hiện cho game mới.
 
 | Yêu cầu | Bằng chứng và giới hạn |
 |---|---|

@@ -340,3 +340,12 @@ Trợ lý đã xác nhận đủ 24 commit trên nhánh, gồm mốc lưu chỉ 
 > Đây là 4 ảnh lưu lên github và làm yêu cầu đầu tiên
 
 [Thứ tự và nội dung bốn ảnh](../anh-mau/README.md). Hiểu “yêu cầu đầu tiên” theo đề bài ban đầu là rà yêu cầu và phân tích giai đoạn 01, chưa viết mã khi chưa rõ phạm vi và kế hoạch.
+
+**Trợ lý trong lượt tiếp nhận ảnh**
+
+- Mình sẽ tìm bốn tệp ảnh bạn vừa gửi, lưu riêng trên GitHub và kiểm tra bản tải lại. Sau đó mình sẽ tiếp tục giai đoạn 01 theo yêu cầu đầu tiên, chưa viết mã game.
+- Mình thấy đủ 4 ảnh trong tin nhắn, nhưng thư mục tệp đính kèm chỉ có 2 ZIP cũ. **Bạn vui lòng nén 4 ảnh thành một tệp ZIP rồi gửi bằng mục Tệp** để mình lưu đúng từng ảnh lên GitHub. Trong lúc chờ, mình sẽ đối chiếu hình với hồ sơ cũ và tiếp tục phần phân tích giai đoạn 01.
+- Mình đã so bốn ảnh trong chat với các bản dựng trên GitHub. Có khác biệt rõ ở mũi kiếm, bố cục cổng đền và kích thước ảnh làng. Mình sẽ ghi rõ các điểm này để AI sau nhận đúng mẫu và không ghi đè ảnh đang dùng.
+- Mốc `fe26dff` đã lên GitHub với bảng nhận diện bốn mẫu. Mình sẽ tiếp tục giai đoạn 01 ở câu 10 còn mở. Phim có cả tự luyện và tập nhóm, nhưng cách xử lý khi người chơi chưa có bạn cùng tập là quyết định riêng của game online.
+
+Chỉ ghi nhận đối chiếu bằng mắt với ảnh hiển thị. Chưa xác định sai khác từng điểm ảnh. [Câu hỏi và trạng thái](../NHAT-KY-CAU-HOI.md).

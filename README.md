@@ -1,6 +1,6 @@
 # Phong Vân · Game nhập vai ninja 2D
 
-**[Bắt đầu tại HANDOFF.md](HANDOFF.md)** trên nhánh riêng tư `codex/phoi-hop-game`. Giai đoạn 01 tạm dừng ở việc kiểm tra và lưu hồ sơ. Không bắt đầu phần game. Xem [tiến độ](PROJECT_STATUS.md) và [việc tiếp theo](TODO.md).
+**[Bắt đầu tại HANDOFF.md](HANDOFF.md)** trên nhánh riêng tư `codex/phoi-hop-game`. Đang phân tích giai đoạn 01. Xem [bốn mẫu đã nhận diện](tai-lieu/anh-mau/README.md). Chưa bắt đầu lập trình. Xem [tiến độ](PROJECT_STATUS.md) và [việc tiếp theo](TODO.md).
 
 Người chơi chọn làng, gia tộc, nhập học và trưởng thành trong thế giới chung. Tên phát hành chưa chốt. Mục tiêu đợt thử mở là hơn 1.000 người cùng lúc. [Bản web hiện có](ban-thu/) chỉ chơi đơn và lưu trên trình duyệt.
 

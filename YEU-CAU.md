@@ -1,8 +1,8 @@
 # Game nhập vai ninja online nhiều người
 
-**Chỉ kiểm tra và bàn giao.** Theo [đính chính mới nhất](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tạm dừng phỏng vấn, thiết kế và phát triển game. Đẩy xong cũng chưa tự chuyển sang câu 10.
+**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
 
-**Hồ sơ yêu cầu 0.17 · Giai đoạn 01 · Đang làm rõ phạm vi**
+**Hồ sơ yêu cầu 0.18 · Giai đoạn 01 · Đang làm rõ phạm vi**
 
 Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
 
@@ -113,6 +113,23 @@ Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khả
 **Làm sao để người chơi thấy mình đang sống trong một thế giới ninja có những người khác cùng tham gia?** Ví dụ để thảo luận là hai người tự vào cùng làng, nhìn thấy nhau di chuyển, rủ nhau nhận nhiệm vụ và cùng đánh một kẻ địch. Khi một người mất mạng rồi trở lại, cả hai vẫn thấy cùng kết quả trận đấu và phần thưởng được ghi nhận đúng.
 
 Tình huống trên giúp phân biệt bản chơi đơn, bản mô phỏng nhiều nhân vật và game online thực sự. Đây là ví dụ kiểm chứng ý tưởng, chưa phải danh sách chức năng được duyệt.
+
+### Phân tích giai đoạn 01 · Người đầu tiên đến sân tập
+
+Một người mới vào đúng làng khi chưa có bạn cùng trình độ. Mục tiêu hơn 1.000 người tính trên cả thế giới, trong khi một bài học chỉ có thể tập hợp những người đủ điều kiện tại cùng thời điểm. Vì vậy, ngay cả khi thế giới đông người, vẫn có thể có một học viên đứng chờ. Đây là rủi ro cần kiểm chứng, chưa có số đo về thời gian đợi hay tỉ lệ bỏ cuộc.
+
+[Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) mô tả bài tập sinh tồn có người hướng dẫn. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) cho thấy một người tự luyện trong rừng. [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) phân biệt tốt nghiệp và gia nhập tổ. Ba tình huống này không quy định cách xếp hàng online. [NRO](tai-lieu/NRO.md) cho thấy giá trị của việc người chơi tự điều khiển nhân vật và nhận biết mục tiêu, chưa xác nhận luật chờ bạn tương tự.
+
+| Lựa chọn đang cân nhắc | Lợi ích | Điều cần kiểm |
+|---|---|---|
+| Cho tự luyện trong lúc chờ | Người đến sớm tiếp tục tập thao tác đã học. | Người chơi có nhận ra lúc bạn đến và hiểu bài chung vẫn chưa hoàn thành không? |
+| Chờ đủ bạn mới tập tiếp | Cả nhóm có thể nghe hướng dẫn và bắt đầu cùng lúc. | Người đến đầu có bị kẹt ở giờ ít người hoặc bỏ buổi học không? |
+
+**Đề xuất để duyệt** cho tự luyện trong khi chờ. Chỉ xét quyền luyện, chưa quyết định số người, cách mời, tính điểm hay phần thưởng. Quy tắc 5B về đồng đội AI sau tốt nghiệp không tự áp dụng cho học viện.
+
+**Cách kiểm sau khi được duyệt** dùng ba tình huống với dữ liệu mẫu. Một người đến trước, bạn đến trong lúc đang luyện, rồi một người mất kết nối. Quan sát người chơi có biết việc nào làm được ngay, khi nào có thể phối hợp và phần nào đã được ghi nhận. Ghi thời gian chờ thực tế và dấu hiệu nhầm bài. Chưa chạy thử hay chốt ngưỡng đạt.
+
+[Bảng hình](tai-lieu/anh-mau/README.md) cho thấy tư thế kết ấn và mộc nhân phù hợp để minh họa việc tự luyện. Chưa có căn cứ từ ảnh để gán cho mộc nhân khả năng thay thế đồng đội hay dùng cổng đỏ làm lối ghép nhóm.
 
 ### Những nhóm tính năng cần khảo sát cho thế giới ninja online
 

@@ -1,6 +1,8 @@
-# Lỗi và trở ngại · 0.17
+# Lỗi và trở ngại · 0.18
 
 ## Đang mở
+
+Mốc 0.18 chưa sửa mã game. Nguy cơ chờ lâu ở học viện là giả thuyết sản phẩm, chưa được ghi thành lỗi chạy.
 
 Rà đồng bộ sau 1393e25 không phát hiện mốc Git nào bị thiếu. Các tệp máy cũ chưa từng ghi vào kho vẫn thuộc ASSET-01.
 

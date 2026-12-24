@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.18 · Tiếp tục giai đoạn 01
+
+- Sau fe26dff, cập nhật chỉ dẫn, sáu báo cáo, README, hồ sơ yêu cầu và nhật ký. Phân tích tình huống người đến trước ở sân tập. Chưa duyệt câu 10, chưa thay đổi sản phẩm.
+
 ## 24/12 · Rà ảnh gửi lại
 
 - Lưu [bảng nhận diện](tai-lieu/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.

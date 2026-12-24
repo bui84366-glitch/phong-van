@@ -1,4 +1,8 @@
-# Kiểm thử thực tế · Hồ sơ 0.17
+# Kiểm thử thực tế · Hồ sơ 0.18
+
+## 0.18 · Rà giai đoạn 01
+
+Đối chiếu ba tóm tắt chính thức đã tải ở mã 158, 673 và 700 với ghi chú tiếng Việt. Xác nhận được bài tập nhóm, tổ sau tốt nghiệp và tự luyện. Chưa có bằng chứng cho luật hàng đợi. Không chạy kiểm thử sản phẩm cho đề xuất. Bản sao sạch và ZIP của fe26dff đều đạt 357 liên kết và 90 mã kiểm. Mã từ xa khớp.
 
 ## Nhận diện bốn ảnh sau ca7a29b
 

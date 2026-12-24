@@ -1,6 +1,6 @@
-# Phong Vân · Bàn giao 0.17 · Giai đoạn 01
+# Phong Vân · Bàn giao 0.18 · Giai đoạn 01
 
-**Chỉ kiểm tra và bàn giao.** Theo [đính chính mới nhất](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tạm dừng phỏng vấn, thiết kế và phát triển game. Đẩy xong cũng chưa tự chuyển sang câu 10. Trước hết kiểm tra phiên bản, tài nguyên và phần thiếu bên dưới.
+**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–09. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành. Nếu nhận được ZIP ảnh, lưu và kiểm tra trước. Xem [phân tích](YEU-CAU.md) và [câu 10](tai-lieu/NHAT-KY-CAU-HOI.md) trước khi hỏi tiếp. Việc gửi tệp không phải câu trả lời về luật chơi.
 
 ## Nhận đúng bản
 
@@ -19,7 +19,7 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 
 ## Tài nguyên có thể khôi phục và phần còn thiếu
 
-| Nhóm | Tình trạng tại 0.17 |
+| Nhóm | Tình trạng tại 0.18 |
 |---|---|
 | Mẫu gốc của chủ dự án | Đã nhìn thấy [bốn mẫu gửi lại](tai-lieu/anh-mau/README.md) trong chat. Chưa có bốn tệp để lưu và kiểm mã. [Mô tả cũ](YEU-CAU.md) và [bốn ảnh dựng lại](tai-lieu/anh-dung-lai/README.md) chỉ giúp đối chiếu. |
 | Hai ảnh thử AI cũ | Thiếu cảnh làng hoa anh đào 1672×941 và bảng nhân vật 1254×1254 của máy ban đầu. Không xác nhận trùng bản dựng bằng kích thước. Không thay bảng nhân vật trong suốt bằng ảnh nền trắng. |

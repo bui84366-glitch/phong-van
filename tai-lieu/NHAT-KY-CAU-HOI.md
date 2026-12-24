@@ -1,6 +1,6 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.17 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.18 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Mức độ đầy đủ.** Các mục trước 07 được phục dựng từ lịch sử Git, có mã để truy lại nội dung. Chưa có bản trò chuyện nguyên văn của các mốc ấy. Từ 07 có lời chủ dự án trong phiên này. Chỉ phần ghi “nguyên văn” là trích trực tiếp. Bản nháp, ví dụ, lựa chọn gợi ý và câu hỏi chưa trả lời không có giá trị phê duyệt.
 
@@ -109,11 +109,11 @@
 
 **Trả lời** — Chưa có. Yêu cầu rà nguồn, lưu trữ và kiểm tra công cụ là chỉ đạo quy trình, không phải duyệt câu 10.
 
-**Trạng thái** — Tạm dừng theo chỉ đạo 24/12/2026. Không hỏi tiếp trong đợt chuẩn bị. Nếu trình lại, chỉ hỏi về điều kiện tự luyện trong lúc chờ. Điều kiện bắt đầu bài và ghi nhận kết quả tách riêng nếu cần. Không tự động dùng AI.
+**Trạng thái** — Đã tạm dừng ở đợt chuẩn bị. Ngày 24/12/2026, sau tin gửi bốn ảnh và yêu cầu làm đề bài đầu tiên, tiếp tục phân tích. Chưa có quyết định. Câu trình lại là “Khi chưa có bạn cùng tập ở học viện, bạn có muốn cho học viên tự luyện trong lúc chờ không?” Có thể cho phép tự luyện hoặc yêu cầu chờ. Đề xuất cho phép tự luyện. Điều kiện bắt đầu bài và ghi nhận kết quả tách riêng nếu cần. Không tự động dùng AI.
 
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
 
-## Chỉ đạo ngày 24/12/2026
+## Chỉ đạo trước khi nhận bốn ảnh · 24/12/2026
 
 Lượt sau 0b726cf, chủ dự án yêu cầu “Đọc lain tất cả yêu cầu trong đoạn chat này xem phần nào thiếu làm tiếp”. Đã lưu ở cuối [trao đổi](nguon-0.16/TRO-CHUYEN.md). Giữ nguyên phạm vi chỉ bổ sung hồ sơ và kiểm tra, không mở câu hỏi sản phẩm.
 
