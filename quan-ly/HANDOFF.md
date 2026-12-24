@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.5
+# Tiếp quản Phong Vân · 0.40.6
+
+## 0.40.6 · 25/12/2026
+
+Xem [ca thử trình duyệt](../kiem-thu/README.md) và [lệnh kiểm bộ luật](../game/README.md). Đừng dùng số lượt qua bản cũ để suy ra tiến độ trận đấu mới.
 
 ## 0.40.5 · 25/12/2026
 

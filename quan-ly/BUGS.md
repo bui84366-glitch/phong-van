@@ -1,4 +1,10 @@
-# Lỗi và trở ngại · 0.40.5
+# Lỗi và trở ngại · 0.40.6
+
+## 0.40.6 · 25/12/2026
+
+- **KT01 đã sửa.** Trên Node 24.22.3, truyền thư mục game/kiem-thu/ trực tiếp báo MODULE_NOT_FOUND. Truyền mẫu tệp với chế độ không tách tiến trình để thấy từng ca và số bỏ qua.
+- **CŨ01 còn mở.** Gặp thầy, nhận băng, giữ A để dừng ở 0/5, bấm M rồi chọn Rừng Trúc vẫn vào được. Cổng chặn nhưng bản đồ chỉ xét hạng mở khu. Khi làm bản mới, dùng cùng điều kiện cho cổng, bản đồ và nạp lại.
+- **ÂM01 còn mở.** Lọc không ra thuật, bật một tiếng riêng rồi bấm Dừng tất cả. Phòng nghe gọi nút Dừng đã bị vô hiệu hóa nên vẫn còn một tiếng hoạt động. Cần gọi hàm dừng trực tiếp.
 
 ## 0.40.5 · 25/12/2026
 

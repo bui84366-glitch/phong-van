@@ -166,3 +166,13 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 ### Chỉ dẫn tiếp sau câu 11 · 24/12/2026
 
 Đã chuyển sang [thiết kế toàn hành trình](../game/THIET-KE-TONG-THE.md) theo [đề nghị mới](../input/CHAT-2026-12-23.md). Chưa có câu 12. Không hỏi lại việc đã quyết. Chủ dự án yêu cầu lưu từng mốc vào kho. Chỉ dẫn này cho phép lưu tài liệu dự án, không tự duyệt các cơ chế đang đề xuất.
+
+## Phạm vi đợt rà soát · 25/12/2026
+
+**Câu hỏi về phạm vi** — Quy tắc trong AGENTS.md yêu cầu chốt phạm vi trước khi viết mã game mới. Bạn muốn mình dừng ở mốc nào trong đợt này?
+
+**Phương án** — Sửa lỗi luật hiện có, làm trận đấu và sân thử mới · Chỉ sửa lỗi hiện có và lập lộ trình · Chỉ đánh giá, kiểm thử và đề xuất.
+
+**Phản hồi** — “bạn thấy hợp lý thì làm bann tự hỏi bản thân đi”.
+
+**Tác động** — Chủ dự án giao tự quyết. Chọn kiểm chứng bản cũ, sửa lỗi đã xác minh, làm luật trận và sân thử web riêng. Chưa mở mạng hoặc phát hành. [Kế hoạch](../game/KE-HOACH.md) đặt trận đấu trước sân thử.

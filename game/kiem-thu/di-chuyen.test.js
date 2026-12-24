@@ -1,4 +1,4 @@
-// Người, quái và boss di chuyển thế nào. Chạy: node --test game/kiem-thu/
+// Người, quái và boss di chuyển thế nào. Chạy: node --test --test-isolation=none "game/kiem-thu/*.test.js"
 const test = require('node:test'), a = require('node:assert/strict');
 const D = require('../luat/di-chuyen.js'), Q = require('../luat/quai.js');
 

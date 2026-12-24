@@ -31,8 +31,8 @@
 ## Kiểm
 
 ```sh
-node --test game/kiem-thu/
+node --test --test-isolation=none "game/kiem-thu/*.test.js"
 node game/kiem-thu/bang.js
 ```
 
-Lệnh đầu chạy mọi bài kiểm. Lệnh sau ghi lại các bảng trong tài liệu theo luật, chạy khi đổi luật.
+Dùng Node.js 24 từ gốc kho. Lệnh đầu liệt kê từng ca. Đọc cả dòng skipped, vì các ca chiến đấu sẽ bị bỏ qua nếu chưa có `game/luat/tran.js`. Lệnh sau ghi lại các bảng trong tài liệu theo luật, chạy khi đổi luật.

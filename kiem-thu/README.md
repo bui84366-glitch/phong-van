@@ -53,6 +53,12 @@ Hai bài đồ họa mặc định chỉ in kết quả. Để lưu ảnh xem tr
 
 Bài biểu tượng cũ đo 27 mục. Dùng thêm [bài tổng hợp](test-assets.py) để kiểm đủ 32. Hai công cụ cũ [run.py](luu-tru/run.py) và [enemy-preview.js](luu-tru/enemy-preview.js) lưu nguyên bản để tra cách chụp. Chúng giả định cấu trúc thư mục, cổng máy và tên tệp đầu ra cũ, có thể ghi đè ảnh. Không dùng hai tệp lưu trữ này trong bộ kiểm mặc định.
 
+## Kiểm tra tự động buổi đầu của bản cũ
+
+Chạy `python3 kiem-thu/test-buoi-dau.py` với Python 3, Playwright và Chromium như trên. Mỗi kích thước dùng hồ sơ mới. Ca thử mở túi và hồ sơ, kiểm tràn ngang, đi theo nhiệm vụ, chọn Thủy, chờ đánh đủ 5/5, tải lại trước khi nhận thưởng và hai lần sau đó. Cần đủ ba dòng PASS. Hai khung nhỏ giả lập chạm, chưa đo thao tác trên máy thật. Các con số và cách nhận băng trán chỉ áp dụng cho bản cũ.
+
+Để kiểm riêng bộ luật **mới**, xem [lệnh Node 24](../game/README.md).
+
 ## Kiểm tra trình duyệt bằng tay
 
 Dùng hồ sơ trình duyệt thử riêng, tránh thay đổi tiến độ đang chơi. Từ thư mục gốc, mở máy chủ nội bộ với `python3 -m http.server 4173 --bind 127.0.0.1 --directory ban-thu`, vào `http://127.0.0.1:4173/`. Dừng máy chủ bằng Ctrl+C sau khi thử. Có thể dùng cổng trống khác.

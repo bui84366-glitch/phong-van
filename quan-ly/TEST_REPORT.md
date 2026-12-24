@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.40.5
+# Kiểm tra bàn giao · 0.40.6
+
+## 0.40.6 · 25/12/2026
+
+Linux, Node 24.22.3, Python 3.12.14, Playwright 1.62.0, Chromium 156.0.8078.79. Danh mục gốc đạt 877 mã. Sau khi sửa lệnh theo [README](../game/README.md), 136 đạt, 32 bỏ qua vì thiếu tran.js, 0 lỗi. Bản cũ giữ nguyên so với 45ad900, test-battle.js đạt 25 lượt và test-battle-edges.js đạt.
+
+[Buổi đầu](../kiem-thu/test-buoi-dau.py) đạt ở 1366×768 bằng chuột, 844×390 và 390×844 bằng giả lập cảm ứng. Tải lại ở 5/5 vẫn thấy bảng thưởng. Sau nhận và hai lần tải lại, hệ Thủy, 1.370 vàng, 22 ngọc và 55 kinh nghiệm. Lần rà riêng tái hiện CŨ01 và ÂM01. Kịch bản nháp từng dùng lệnh chạm trên trang chỉ có chuột, đã sửa và chạy lại. Chưa thử điện thoại thật, độ vui, mạng hay tải máy chủ.
 
 ## 0.40.5 · 25/12/2026
 

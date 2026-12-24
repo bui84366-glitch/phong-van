@@ -1,4 +1,8 @@
-# Tiến độ 0.40.5 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40.6 · Giai đoạn 01 · 25/12/2026
+
+## 0.40.6 · 25/12/2026
+
+Giai đoạn 01. Đối chiếu main công khai tại 2611658. Git đọc được kho, lần kiểm quyền ghi đầu tiên thiếu xác thực. Đã thử riêng trình duyệt cũ và bộ luật mới. Chưa có bản chơi kết hợp hai phần.
 
 ## 0.40.5 · 25/12/2026
 

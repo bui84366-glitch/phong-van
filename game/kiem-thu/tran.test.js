@@ -1,4 +1,4 @@
-// Trận đấu: ra đòn, kết ấn, thuật, quái và boss đánh trả. Chạy: node --test game/kiem-thu/
+// Trận đấu: ra đòn, kết ấn, thuật, quái và boss đánh trả. Chạy: node --test --test-isolation=none "game/kiem-thu/*.test.js"
 // Viết bài kiểm trước, mã sau. Khi chưa có luat/tran.js thì cả tệp này được bỏ qua, có rồi thì tự chạy.
 const nt = require('node:test'), a = require('node:assert/strict'), coTran = require('node:fs').existsSync(require('node:path').join(__dirname, '../luat/tran.js'));
 const test = (ten, lam) => nt(ten, { skip: coTran ? false : 'chờ luat/tran.js' }, lam);

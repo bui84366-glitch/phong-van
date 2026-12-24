@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40.6 · 25/12/2026
+
+Sửa hướng dẫn kiểm bộ luật trên Node 24 và thêm [ca kiểm buổi đầu](../kiem-thu/test-buoi-dau.py). Không đổi mã bản thử hoặc luật chơi.
+
 ## 0.40.5 · 25/12/2026
 
 Thêm 38-CHANG.md, kiểm mã ghép trong danh-muc.cjs, thêm hanh-trinh.cjs và sáu bảng PNG, cập nhật manifest.js, dung.cjs và hướng dẫn. Giữ 76 bảng trước và dùng lại năm bảng giấy từ bộ cũ.

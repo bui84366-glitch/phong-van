@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.5
+# Việc tiếp theo · 0.40.6
+
+## 0.40.6 · 25/12/2026
+
+Kiểm thử duy trì [buổi đầu](../kiem-thu/test-buoi-dau.py) cho bản cũ. Thiết kế đối chiếu luật với quyết định mới nhất, ghi ca chặn trước khi triển khai màn học viện.
 
 ## 0.40.5 · 25/12/2026
 
