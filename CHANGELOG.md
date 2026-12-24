@@ -1,5 +1,14 @@
 # Lịch sử thay đổi
 
+## 0.21 · Dọn kho và chọn tài nguyên
+
+- Chuyển hai ZIP, hai phần hội thoại và bảng nhận diện bốn mẫu vào [input](input/README.md). Đưa bảng tập, nhân vật và nguồn web vào [tài liệu](tai-lieu/). Giữ nguyên nội dung hai ZIP và hai CSV đã đối chiếu.
+- Gỡ bản trích 34 văn bản trùng nguồn và ZIP 0.15 lồng trong dự án. Cả hai vẫn truy xuất được tại [mốc trước khi dọn](https://github.com/bui84366-glitch/phong-van/tree/1316507128a32040512e288bddac346d0ca6c3f1). Không xóa lịch sử Git.
+- Dùng [HANDOFF](HANDOFF.md) làm điểm bắt đầu. Rút gọn AGENTS, yêu cầu, nhật ký, sáu báo cáo và đường dẫn tra cứu. [README](README.md) hiển thị trực tiếp bốn ảnh tham khảo từ [bộ dựng](tai-lieu/anh-dung-lai/README.md). Giữ tám PNG, hai phông chữ, giấy phép, bản chơi đơn, bộ kiểm thử và 32 hướng dẫn. Không đổi tính năng.
+
+<details>
+<summary>Tra lịch sử trước khi dọn · 0.20 trở về trước</summary>
+
 ## 0.20 · Sửa hành trình theo phim sau quyết định 10
 
 - Sửa [yêu cầu](YEU-CAU.md), [đối chiếu](tai-lieu/DOI-CHIEU.md), [luồng và ca kiểm tra](tai-lieu/LUONG-CHOI.md), nhật ký, làng và gia tộc, nghiên cứu TV. Xác định mốc nhận băng, bài kiểm tra phối hợp, nhiệm vụ, thử giấy và phân công cứu viện. Ghi câu 11 chờ phản hồi.
@@ -11,7 +20,7 @@
 
 ## 0.18.1 · Bổ sung lịch sử và kiểm chứng nguồn
 
-- Thêm [chat](ban-giao/CHAT-2026-12-23.md) và [ZIP 0.15](ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.
+- Thêm [chat](input/CHAT-2026-12-23.md) và [ZIP 0.15](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip), nối README, AGENTS, chỉ dẫn Copilot, nhật ký, sáu báo cáo và danh mục. Giữ hai ZIP đã khớp trong thư mục nguồn.
 - Bổ sung vào [NRO](tai-lieu/NRO.md) dẫn chứng Gomobi về thiết bị, nơi đổi quà, giới hạn về đệ tử và thời gian chơi. Không sửa bản thử.
 
 ## 0.18 · Tiếp tục giai đoạn 01
@@ -20,7 +29,7 @@
 
 ## 24/12 · Rà ảnh gửi lại
 
-- Lưu [bảng nhận diện](tai-lieu/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.
+- Lưu [bảng nhận diện](input/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.
 
 ## 0.17 · Lưu từng mốc trên GitHub
 
@@ -80,3 +89,5 @@
 
 - `e195efa` · Hồ sơ 0.11 ghi hướng hợp tác giữa các làng theo loại nhiệm vụ.
 - `45ad900` · Thẻ cục bộ `prototype-0.1` đánh dấu bản thử chơi đơn cũ.
+
+</details>

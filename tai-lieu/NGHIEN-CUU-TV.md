@@ -1,6 +1,6 @@
 # Học viện, tổ đội và nhiệm vụ trong hai loạt phim
 
-**Cập nhật 24/12/2026.** Mốc 0.17 đã bổ sung ghi chú từ tóm tắt cho [720 trang tập](nguon-0.16/DOI-CHIEU-720.csv) với mục lục. Đã kiểm sáu cặp trùng và một số lỗi tiếng Anh theo [ghi nhận nguồn](nguon-0.16/NGUON-WEB.md). [Cách đọc bằng chứng](nguon-0.16/README.md). Giới hạn 48 trang bên dưới là lịch sử của ngày trước.
+**Cập nhật 24/12/2026.** Mốc 0.17 đã bổ sung ghi chú từ tóm tắt cho [720 trang tập](DOI-CHIEU-720.csv) với mục lục. Đã kiểm sáu cặp trùng và một số lỗi tiếng Anh theo [ghi nhận nguồn](NGUON-WEB.md). [Cách đọc bằng chứng](../input/README.md). Giới hạn 48 trang bên dưới là lịch sử của ngày trước.
 
 **Đối chiếu ngày 23/12/2026.** Phạm vi gồm [Naruto](https://naruto-official.com/en/anime/naruto1) và [Naruto Shippuden](https://naruto-official.com/en/anime/naruto2). [Mục lục phần truyện](arcs.json) dùng cách chia của trang chính thức. [Tra từng tập](tap-phim.json) bằng số trong từng loạt. Ví dụ, tập 55 Shippuden là tập 275 theo cách tính tiếp sau 220 tập Naruto.
 

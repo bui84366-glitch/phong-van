@@ -1,6 +1,6 @@
 # Bốn mẫu chủ dự án gửi ngày 24/12/2026
 
-**Trạng thái nhận ảnh** — Xem được 4/4 ảnh trong tin nhắn. Chưa nhận được tệp để sao chép và đối chiếu SHA-256. Kích thước dưới đây là của ảnh hiển thị. Chưa biết định dạng, dung lượng hay kích thước gốc trên thiết bị. [Bốn bản dựng cũ](../anh-dung-lai/README.md) giữ riêng.
+**Trạng thái nhận ảnh** — Xem được 4/4 ảnh trong tin nhắn. Chưa nhận được tệp để sao chép và đối chiếu SHA-256. Kích thước dưới đây là của ảnh hiển thị. Chưa biết định dạng, dung lượng hay kích thước gốc trên thiết bị. [Bốn bản dựng cũ](../../tai-lieu/anh-dung-lai/README.md) giữ riêng.
 
 | Thứ tự trong tin nhắn | Mẫu | Dấu hiệu để đối chiếu đúng tệp |
 |---|---|---|
@@ -13,5 +13,5 @@
 
 - Thứ tự ảnh mới là biểu tượng, nhân vật, làng, rừng và đêm. Bản dựng đánh số theo lần gửi cũ. Đối chiếu theo nội dung để tránh đảo tệp.
 - Mũi kiếm ở hàng hai của mẫu 02 lấn sang vùng kế bên. Chiều rộng 1254 không chia hết cho 4. Cắt đều từng ô có thể mất chi tiết. Mẫu 03 có kích thước khác bản dựng 1672 × 941. Ở nửa dưới mẫu 04, vị trí cổng và trăng so với nhau cũng khác bản dựng.
-- Chân dung ở mẫu 01 và các tư thế ở mẫu 02 cùng có khăn đỏ và hình thoi vàng. Đây là dấu hiệu ngoại hình. [Quyết định 04](../NHAT-KY-CAU-HOI.md) vẫn quy định nhận băng trán Hạ nhẫn sau khi đỗ. Hình minh họa không xác nhận cấp bậc, vật phẩm, cơ chế hay khu vực đã được duyệt.
+- Chân dung ở mẫu 01 và các tư thế ở mẫu 02 cùng có khăn đỏ và hình thoi vàng. Đây là dấu hiệu ngoại hình. [Quyết định 04](../../tai-lieu/NHAT-KY-CAU-HOI.md) vẫn quy định nhận băng trán Hạ nhẫn sau khi đỗ. Hình minh họa không xác nhận cấp bậc, vật phẩm, cơ chế hay khu vực đã được duyệt.
 - Thư mục này dành cho bản nhận từ chủ dự án. Khi có tệp, giữ nguyên dữ liệu, ghi tên, nguồn và mã kiểm từng ảnh, đối chiếu bản tải lại từ GitHub rồi mới đánh dấu đã lưu. Không dùng bản dựng hoặc bản thử thay ảnh gửi. Không tự tích hợp hoặc phát hành.

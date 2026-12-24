@@ -1,9 +1,22 @@
-# Kiểm thử thực tế · Hồ sơ 0.20
+# Kiểm tra bàn giao · 0.21
+
+**Mốc đối chiếu** · Nhánh `codex/phoi-hop-game` tại `1316507` và bản ZIP 0.20. Kiểm trên Linux với Git và Python. [Cách kiểm lại](kiem-thu/README.md).
+
+| Phép kiểm | Kết quả trước khi đóng gói |
+|---|---|
+| Tìm tệp giống nhau bằng SHA-256 | 94 tệp ban đầu có mã khác nhau. Bên trong ZIP 0.15 có 64/82 tệp trùng từng byte với bản 0.20. Các phiên bản khác vẫn có trong [ZIP lịch sử](https://github.com/bui84366-glitch/phong-van/blob/1316507128a32040512e288bddac346d0ca6c3f1/ban-giao/Phong-Van-0.15.zip). |
+| So nội dung bản trích với hai ZIP | Đủ 34 văn bản. Sau khi bỏ tiêu đề đường dẫn, khoảng trắng và nội dung đã có trong ZIP, không còn đoạn riêng. Giữ đủ 37 mục trong hai ZIP, kể cả ba bảng gốc. |
+| Kiểm tra hình ảnh | Đã xem tám PNG. Bốn ảnh minh họa và bốn tệp của bản web có bố cục hoặc nền khác nhau. Chưa đủ sáu tệp gốc để đối chiếu. |
+| Kiểm sau khi dọn | 92 tệp riêng biệt. 424 liên kết nội bộ, 91 mã SHA-256 và 24 giai đoạn. So với 1316507, giữ nguyên từng byte hai ZIP, hai CSV, tám PNG, mã bản thử, 32 hướng dẫn và bộ kiểm thử. Đối chiếu đủ 11 mục hỏi đáp, các đoạn trích lời chủ dự án và đề bài gốc. |
+| Phạm vi | Không thay mã sản phẩm, chưa thử game online. Câu 11 còn chờ. Các bài thử dưới đây thuộc phiên bản ghi ở từng mục. |
+
+<details>
+<summary>Kết quả chi tiết của các mốc 0.12–0.20</summary>
 
 ## 0.20 · Đối chiếu theo yêu cầu sau câu 10
 
 - Tải lại 57848d0, khớp 94 tệp với ZIP 0.19. 401 liên kết, 93 mã kiểm, 25 lượt mô phỏng và tình huống biên đều đạt. Chạy `python3 kiem-thu/test-assets.py` trên bản tải lại, Chromium 156.0.8078.79 xác nhận 32 biểu tượng PNG riêng biệt, 280 lượt vẽ đối thủ và tín hiệu âm thanh khi ẩn, hiện, tải lại. Chưa nghe thử, chưa thử thiết bị thật.
-- Kiểm lại [41 URL](tai-lieu/nguon-0.16/NGUON-WEB.md), hai ZIP và dữ liệu bằng Python. 34 văn bản khớp bản trích, 2 bảng tập khớp số và loạt với 720 dòng, 101 tên và nhóm khớp bảng nhân vật. Đủ 720 URL khác nhau, 720 ghi chú khác nhau, mọi dòng vẫn ghi chưa xem trọn. Tách ba cặp trùng tựa và kiểm lại bản Nhật 317–318.
+- Kiểm lại [41 URL](tai-lieu/NGUON-WEB.md), hai ZIP và dữ liệu bằng Python. 34 văn bản khớp bản trích, 2 bảng tập khớp số và loạt với 720 dòng, 101 tên và nhóm khớp bảng nhân vật. Đủ 720 URL khác nhau, 720 ghi chú khác nhau, mọi dòng vẫn ghi chưa xem trọn. Tách ba cặp trùng tựa và kiểm lại bản Nhật 317–318.
 - So mã tập, tiêu đề và URL với JSON. Rà 10 dòng [đối chiếu](tai-lieu/DOI-CHIEU.md) và 10 tình huống trong [luồng chơi](tai-lieu/LUONG-CHOI.md). Đây là kiểm tra tài liệu. Chưa có game online để xác minh 10 hành vi, không có kết quả tải hay chất lượng chơi nhiều người.
 
 ## 0.19 · Xác minh bàn giao và phạm vi câu 10
@@ -32,14 +45,14 @@ Tải lại c2607c8 từ nhánh riêng. 94 tệp trong Git, bản tải và ZIP 
 - Dùng [danh sách chính thức](https://www.tv-tokyo.co.jp/anime/naruto/episodes/back.js) sửa đường dẫn 01–09. 41 trang TV Tokyo có đủ số 221–720. Kiểm theo số, không coi toàn bộ văn bản tiếng Nhật đã được phân tích. Đã sửa dẫn chứng Onoki sang mã 543 sau kiểm tra độc lập. So danh sách 101 tên với CSV trong ZIP, có 85 dòng dùng tóm tắt chính thức, 7 dòng theo TV Tokyo và 9 dòng cần nguồn chính thức mạnh hơn.
 - Tải lại thông tin GitHub bằng Git và API. Hai nhánh giữ mã cũ. Không thấy bản phát hành, tệp kết quả Actions, issue hay PR. API cấu hình quyền Actions vẫn trả 403. Thư mục đính kèm chỉ có hai ZIP. Không có cách xác minh dữ liệu còn trên máy cũ trong phiên này.
 - Chạy lại kiểm tra bàn giao trước khi sửa, đạt 322 liên kết và 88 mã SHA-256. Đối chiếu 720 mã và nội dung tóm tắt. CSV mới có 720 ghi chú, 18 dòng có thêm liên kết đối chiếu. Số ghi chú không đo số tập đã xem hoặc độ chính xác từng cảnh.
-- Thử lại năm URL bị chặn, bốn lỗi truy cập và một chuyển hướng HTTP vẫn còn. Tra riêng trang con TV Tokyo, OpenAlex, Gomobi, Google Play và trang Kenney trên itch.io. Kho luận án chưa tải được. Một đường dẫn thử Shippuden và các mục TV Tokyo dùng số 1–9 không thêm số 0 trả 404. Xem [mức bằng chứng](tai-lieu/nguon-0.16/NGUON-WEB.md).
+- Thử lại năm URL bị chặn, bốn lỗi truy cập và một chuyển hướng HTTP vẫn còn. Tra riêng trang con TV Tokyo, OpenAlex, Gomobi, Google Play và trang Kenney trên itch.io. Kho luận án chưa tải được. Một đường dẫn thử Shippuden và các mục TV Tokyo dùng số 1–9 không thêm số 0 trả 404. Xem [mức bằng chứng](tai-lieu/NGUON-WEB.md).
 - Mốc này chỉ kiểm tra hồ sơ. Không chạy lại sản phẩm hoặc dùng kết quả trước làm bằng chứng đã có MMORPG.
 
 ## 24/12/2026 · Đối chiếu nguồn và bản chơi đơn
 
 - Đã đối chiếu mã 0229fbd từ GitHub. Bản sao sạch và ZIP giải nén đều đạt 316 liên kết nội bộ, 88 mã SHA-256, 32 kỹ năng, 10 mục hỏi. Đính chính sau mốc này chỉ đổi tài liệu và danh mục.
 - Nhận nhánh 2594351. Kiểm tra bàn giao đạt 81 mã SHA-256. Git có hai nhánh, không thấy thẻ. Xét đối tượng tệp trong lịch sử hai nhánh, có bốn PNG đang dùng và bốn bản dựng, chưa thấy sáu ảnh nguyên gốc cần tìm.
-- Hai ZIP khớp từng byte với tệp nhận, kiểm CRC đạt 37 tệp. Hai CSV đủ 220 + 500 theo thứ tự, bảng còn lại 101 tên khác nhau. [Nguồn và giới hạn](tai-lieu/nguon-0.16/NGUON-WEB.md). Kiểm số tập, tiêu đề, mã trang, mã phần và tóm tắt không trống trên 720 trang. Không suy ra đã xem phim.
+- Hai ZIP khớp từng byte với tệp nhận, kiểm CRC đạt 37 tệp. Hai CSV đủ 220 + 500 theo thứ tự, bảng còn lại 101 tên khác nhau. [Nguồn và giới hạn](tai-lieu/NGUON-WEB.md). Kiểm số tập, tiêu đề, mã trang, mã phần và tóm tắt không trống trên 720 trang. Không suy ra đã xem phim.
 - Node.js 24.22.3 chạy hai bài trong [hướng dẫn](kiem-thu/README.md). 25/25 lượt tới thưởng, đạt kiểm tra tình huống biên gồm tải lại và 11 ô kỹ năng. Git không có khác biệt ban-thu so với 45ad900.
 - Lần đầu chạy test-assets.py bị chặn mở cổng cục bộ. Chạy lại có quyền, Chromium 156.0.8078.79 đạt 32 biểu tượng riêng, 280 lượt vẽ đối thủ với tối thiểu 565 điểm ảnh và kiểm tra tín hiệu âm thanh. Chưa đánh giá nghe nhìn trực tiếp, màn hình điện thoại, UX-01, máy chủ hay tải.
 - Git và web ban đầu gặp lỗi mạng giới hạn. Thử lại với quyền kết nối, xác nhận 7a78c10 ở cả hai đầu. Bản sao Git sạch mốc này đạt 88 mã SHA-256 và 345 liên kết nội bộ. Đã bỏ một dòng trống thừa cuối bản trích xuất sau kiểm tra khác biệt. Chưa có kiểm thử độc lập cho sản phẩm online.
@@ -67,6 +80,7 @@ Chưa thử tải, thiết bị di động thật, độ tương phản trên c�
 
 Nền kiểm tra là `31e3407` cộng các tệp của mốc này. Bản chơi đơn vẫn khớp `45ad900`. [Hướng dẫn chạy](kiem-thu/README.md).
 
+| Kiểm sau khi dọn | 92 tệp riêng biệt. 424 liên kết nội bộ, 91 mã SHA-256 và 24 giai đoạn. So với 1316507, giữ nguyên từng byte hai ZIP, hai CSV, tám PNG, mã bản thử, 32 hướng dẫn và bộ kiểm thử. Đối chiếu đủ 11 mục hỏi đáp, các đoạn trích lời chủ dự án và đề bài gốc. |
 | Phạm vi | Cách thử và kết quả |
 |---|---|
 | Ảnh đối chiếu | Giải mã đủ 4 PNG. Cảnh làng 1672 × 941, ba ảnh vuông 1254 × 1254. Đã xem bố cục và đối chiếu với bốn mẫu trong cuộc trò chuyện. Không có tệp gốc để so từng điểm ảnh. |
@@ -82,6 +96,7 @@ Chưa đánh giá cảm nhận hình và tiếng trên thiết bị thật. Bài
 
 **Đầu vào** — Kho riêng tư, nhánh `codex/phoi-hop-game` tại `31f296d`. Cây `ban-thu` khớp `45ad900` theo `git diff --exit-code 45ad900 -- ban-thu`. Dùng dữ liệu thử cục bộ.
 
+| Kiểm sau khi dọn | 92 tệp riêng biệt. 424 liên kết nội bộ, 91 mã SHA-256 và 24 giai đoạn. So với 1316507, giữ nguyên từng byte hai ZIP, hai CSV, tám PNG, mã bản thử, 32 hướng dẫn và bộ kiểm thử. Đối chiếu đủ 11 mục hỏi đáp, các đoạn trích lời chủ dự án và đề bài gốc. |
 | Phạm vi | Cách kiểm tra và kết quả |
 |---|---|
 | Git và hồ sơ | `git fsck --full` đạt. Đủ 68 tệp có nội dung, 32 số và tên hướng dẫn khớp bảng, 209 lượt liên kết Markdown nội bộ dạng liên kết trực tiếp có đích tại thời điểm nhận. Tám mã ca khác nhau, các bản ghi đạt JSON Schema. Không kiểm lại toàn bộ nguồn ngoài. |
@@ -162,3 +177,5 @@ Một lượt nhập màu trắng viết hoa bị dịch vụ từ chối địn
 - **NET-01** chưa chạy. Chưa có máy chủ, nhiều phiên, phân khu, tải đồng thời hoặc lưu xuyên thiết bị.
 - **HW-01** chưa chạy trên Android, iPhone hay Windows thật.
 - **Q01–Q06** mới là [tiêu chí kiểm thử của phiên bản dự kiến](tai-lieu/LUONG-CHOI.md). Chưa nghiệm thu chức năng mới.
+
+</details>

@@ -1,12 +1,6 @@
-# Game nhập vai ninja online nhiều người
+# Phong Vân · Yêu cầu sản phẩm
 
-**Giai đoạn 01 · Phân tích và hỏi từng quyết định.** Theo [tin gửi cùng bốn ảnh](tai-lieu/nguon-0.16/TRO-CHUYEN.md), tiếp tục đề bài ban đầu ở phạm vi phân tích. Giữ quyết định 01–10. Chưa viết mã, thay tài nguyên đang dùng hoặc phát hành.
-
-**Hồ sơ yêu cầu 0.20 · Giai đoạn 01 · Đang làm rõ phạm vi**
-
-Tài liệu này là điểm bắt đầu cho dự án làm lại. Các quyết định dưới đây dựa trên yêu cầu trong cuộc trao đổi hiện tại, có tính đến những lần chủ dự án đính chính. Tên thương mại chưa được chọn.
-
-**Sửa theo yêu cầu sau câu 10.** [Đối chiếu 01–10 và nguồn từng tập](tai-lieu/DOI-CHIEU.md) giải thích thay đổi. [Nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) giữ lời đã trả lời. Khi có nhiều trường hợp trong phim, dùng bối cảnh của học viên và tổ mới tốt nghiệp làm chuẩn cho bước đầu. Chưa tự thêm kỳ thi, tính năng hay cách thưởng.
+**Giai đoạn 01 · Đang làm rõ phạm vi.** Tên phát hành chưa chốt. [Nhật ký](tai-lieu/NHAT-KY-CAU-HOI.md) giữ lời đáp và đính chính. [Bảng đối chiếu](tai-lieu/DOI-CHIEU.md) giải thích căn cứ. Ưu tiên bối cảnh học viên và tổ mới tốt nghiệp cho hành trình đầu tiên.
 
 ## 1. Ý tưởng của chủ dự án
 
@@ -107,14 +101,7 @@ Học viên chưa có bạn cùng tập được phép tự luyện trong lúc c
 
 ## 3. Bốn ảnh mẫu cần giữ làm chuẩn
 
-| Ảnh | Chi tiết cần đối chiếu khi thiết kế |
-|---|---|
-| Làng ban ngày | Hoa anh đào bên trái, quán gỗ có đèn lồng, làng và thác nước xa dần theo từng lớp, cổng đỏ bên phải, đường ngang sáng và rõ. |
-| Rừng và cảnh đêm | Rừng trúc xanh, cầu đỏ, tượng cáo, thác nước. Cảnh đêm có trăng đỏ, núi xanh tím, cổng lớn và lá phong đỏ. |
-| Nhân vật | Nhẫn giả tóc xanh đậm buộc cao, khăn đỏ, dáng chibi. Có tư thế đứng, chạy, nhảy, vung kiếm, kết ấn, bị thương. Thầy, người bán hàng, thú, mộc nhân và quái có hình dáng riêng. |
-| Biểu tượng | Chân dung, túi da, bản đồ, cuộn nhiệm vụ, chiêu thức có vệt sáng, đồ hồi phục, vũ khí, tiền và giáp. Cần nhận ra được từng món ở kích thước nút bấm. |
-
-Đã rà [bốn mẫu hiển thị trong tin nhắn ngày 24/12](tai-lieu/anh-mau/README.md). Không thay bằng bản dựng ngày 23/12. Xem [bốn ảnh dựng lại và giới hạn sử dụng](tai-lieu/anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
+Dùng [bảng nhận diện](input/anh-mau/README.md) để đối chiếu mẫu chủ dự án. Khi cần minh họa, dùng [bốn ảnh dựng và giới hạn sử dụng](tai-lieu/anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
 
 ## 4. Vấn đề cần giải quyết trước khi lập trình
 
@@ -128,16 +115,11 @@ Một người mới vào đúng làng khi chưa có bạn cùng trình độ. M
 
 [Naruto 158](https://naruto-official.com/en/anime/naruto1/list/01_382) mô tả bài tập sinh tồn có người hướng dẫn. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) cho thấy một người tự luyện trong rừng. [Shippuden 453](https://naruto-official.com/en/anime/naruto2/list/01_897) phân biệt tốt nghiệp và gia nhập tổ. Ba tình huống này không quy định cách xếp hàng online. [NRO](tai-lieu/NRO.md) cho thấy giá trị của việc người chơi tự điều khiển nhân vật và nhận biết mục tiêu, chưa xác nhận luật chờ bạn tương tự.
 
-| Hai hướng đã so sánh | Lợi ích | Điều cần kiểm |
-|---|---|---|
-| **Đã chọn** · Cho tự luyện trong lúc chờ | Người đến sớm tiếp tục tập thao tác đã học. | Người chơi có nhận ra lúc bạn đến và hiểu bài chung vẫn chưa hoàn thành không? |
-| Đã bỏ · Chờ đủ bạn mới tập tiếp | Cả nhóm có thể nghe hướng dẫn và bắt đầu cùng lúc. | Người đến đầu có bị kẹt ở giờ ít người hoặc bỏ buổi học không? |
-
-**Quyết định 10** cho tự luyện trong khi chờ. Chỉ xét quyền luyện, chưa quyết định số người, cách mời, tính điểm hay phần thưởng. Quy tắc 5B về đồng đội AI sau tốt nghiệp không tự áp dụng cho học viện.
+[Quyết định 10](tai-lieu/NHAT-KY-CAU-HOI.md) giải quyết tình huống người tới sớm. [Ca Q10](tai-lieu/LUONG-CHOI.md) phân biệt việc tự luyện, chuyển bài và rớt mạng. Chưa có số đo về phản ứng khi bị ngắt lượt.
 
 **Cách kiểm khi được phép làm bản mẫu** dùng ba tình huống với dữ liệu mẫu. Một người đến trước, bạn đến trong lúc đang luyện, rồi một người mất kết nối. Quan sát người chơi có biết việc nào làm được ngay, khi nào có thể phối hợp và phần nào đã được ghi nhận. Ghi thời gian chờ thực tế và dấu hiệu nhầm bài. Chưa chạy thử hay chốt ngưỡng đạt.
 
-[Bảng hình](tai-lieu/anh-mau/README.md) cho thấy tư thế kết ấn và mộc nhân phù hợp để minh họa việc tự luyện. Chưa có căn cứ từ ảnh để gán cho mộc nhân khả năng thay thế đồng đội hay dùng cổng đỏ làm lối ghép nhóm.
+[Bảng hình](input/anh-mau/README.md) cho thấy tư thế kết ấn và mộc nhân phù hợp để minh họa việc tự luyện. Chưa có căn cứ từ ảnh để gán cho mộc nhân khả năng thay thế đồng đội hay dùng cổng đỏ làm lối ghép nhóm.
 
 ### Những nhóm tính năng cần khảo sát cho thế giới ninja online
 
@@ -170,31 +152,8 @@ Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Kh
 
 Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối đa hoặc ngày phát hành.
 
-## 6. Quy trình 24 giai đoạn
-
-| Giai đoạn | Công việc theo thứ tự |
-|---|---|
-| 01–04 | 01 Phân tích ý tưởng và vấn đề thực tế. 02 Nghiên cứu sản phẩm tham khảo và nhu cầu. 03 Phỏng vấn làm rõ. 04 Chốt bản đầu tối thiểu có thể chơi được và chức năng. |
-| 05–08 | 05 Lập kế hoạch và phản biện. 06 Chọn công nghệ và kiến trúc. 07 Lập tài liệu và quy tắc. 08 Thiết kế hành trình người chơi và sơ đồ màn hình. |
-| 09–12 | 09 Chốt phong cách và bộ quy tắc giao diện. 10 Làm bản mẫu tương tác. 11 Kiểm tra và chỉnh trải nghiệm. 12 Dựng giao diện với dữ liệu mẫu. |
-| 13–16 | 13 Quản lý Git và đồng bộ nhánh làm việc trên GitHub theo mục 7. 14 Thiết kế dữ liệu và lưu trữ. 15 Xây máy chủ và luật chơi. 16 Kết nối dữ liệu thật. |
-| 17–20 | 17 Đăng nhập và phân quyền nếu cần. 18 Tích hợp dịch vụ hoặc AI nếu cần. 19 Kiểm thử chức năng và giao diện. 20 Kiểm thử tự động và độc lập. |
-| 21–24 | 21 Sửa lỗi và kiểm tra lại các phần liên quan. 22 Tối ưu hiệu năng và bảo mật. 23 Đóng gói, chuẩn bị phát hành. 24 Triển khai khi được phép, bàn giao và bảo trì. |
-
-## 7. Quy tắc làm việc và bàn giao
-
-[Lời chủ dự án và yêu cầu bổ sung](tai-lieu/nguon-0.16/TRO-CHUYEN.md) lưu đủ 24 giai đoạn, 30 nguyên tắc và mẫu báo cáo. Bảng ở mục 6 tóm tắt các giai đoạn. Git và việc ghi chép áp dụng ngay từ bước đầu.
-
-- AI hỗ trợ quản lý sản phẩm, phân tích yêu cầu, kiến trúc, trải nghiệm và giao diện, phát triển, kiểm thử, tối ưu, quản lý tài liệu. Giải thích rõ phần chủ dự án cần tự thao tác.
-- Giữ nguyên mục tiêu. Ghi rõ đề xuất, lý do, chi phí và rủi ro trước khi thêm, bỏ hoặc thay đổi chức năng. Ưu tiên cách làm đơn giản và bền vững.
-- Làm từng bước nhỏ, kiểm tra sau mỗi bước. Dùng dữ liệu mẫu trước khi kết nối thật. Phân biệt thiết kế, mô phỏng, bản chạy thật và bản phát hành. Không dùng tính năng giả để nghiệm thu bản hoàn thiện.
-- Lưu từng câu hỏi, lựa chọn, câu trả lời, đính chính và tư liệu theo [quy trình](AGENTS.md), kể cả khi câu còn chờ. Lưu phiên bản trước thay đổi lớn. Giữ dữ liệu và bí mật an toàn. Không tự phát hành, mua dịch vụ hay thực hiện giao dịch trả phí.
-- Chủ dự án đã cho phép và yêu cầu cập nhật sáu tệp, commit và đẩy nhánh làm việc vào đúng kho GitHub riêng tư sau mỗi mốc nhỏ đã kiểm tra. Không tự gộp vào main. Nếu chưa có kho đích hoặc thiếu quyền, lưu commit tại máy và báo rõ. Xem [quy trình](AGENTS.md).
-- Cập nhật tiến độ, lỗi, cách xử lý, bằng chứng kiểm thử và quyết định quan trọng vào tệp để người khác tiếp tục được. Không báo hoàn thành khi chưa kiểm chứng. Tận dụng phần đã đạt yêu cầu sau khi đối chiếu với phạm vi mới.
-- Báo cáo sau mỗi giai đoạn cần ghi mục tiêu, công việc, kết quả, tệp thay đổi, chức năng, kiểm thử, lỗi đã phát hiện và đã sửa, lỗi còn lại, phần chưa kiểm tra, phiên bản, Git, GitHub, việc tiếp theo và quyết định cần xác nhận.
-
-## 8. Báo cáo hiện tại
-
-Đọc [tiến độ](PROJECT_STATUS.md), [việc còn lại](TODO.md), [lỗi](BUGS.md), [thay đổi](CHANGELOG.md), [kiểm thử](TEST_REPORT.md) và [bàn giao](HANDOFF.md) trên cùng một nhánh. Dùng [bảng 32 kỹ năng](tai-lieu/BO-KY-NANG.md) để chọn người phụ trách.
+## 6. Giới hạn sử dụng bản thử
 
 Bản thử cũ chỉ dùng đối chiếu và kiểm thử hồi quy. Loại nhiệm vụ chính 11–12 và ngoại truyện 11 khỏi cơ sở thiết kế theo yêu cầu mới. Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](tai-lieu/LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.
+
+Quy trình và báo cáo được quản lý tại [AGENTS](AGENTS.md), [24 giai đoạn](PROJECT_STATUS.md) và [đề bài gốc](input/TRO-CHUYEN.md).

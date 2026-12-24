@@ -6,7 +6,7 @@ Game Director là vai trò 01 trong nhóm A. Mỗi nhóm có tám hướng dẫn
 
 ## Sáu chặng sản xuất
 
-Giữ 24 bước trong [YEU-CAU](../YEU-CAU.md) làm quy trình kiểm soát. Bảng dưới quy định sử dụng kỹ năng theo sản phẩm cần tạo. Bước 13 về Git được áp dụng xuyên suốt ngay từ bây giờ. Kiểm thử diễn ra sau mỗi thay đổi. Cột vai trò là danh sách để chọn theo việc, tránh mở toàn bộ một lượt.
+Giữ 24 bước trong [tiến độ](../PROJECT_STATUS.md) làm quy trình kiểm soát. Bảng dưới quy định sử dụng kỹ năng theo sản phẩm cần tạo. Bước 13 về Git được áp dụng xuyên suốt ngay từ bây giờ. Kiểm thử diễn ra sau mỗi thay đổi. Cột vai trò là danh sách để chọn theo việc, tránh mở toàn bộ một lượt.
 
 | Chặng | Bước liên quan | Vai trò có thể dùng ngoài 01, 30, 32 | Kết quả cần có để đánh giá |
 |---|---|---|---|
@@ -82,6 +82,6 @@ Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thi�
 | 01–03, 05–06 | [Sửa hành trình 01–10](DOI-CHIEU.md), tách lớp học, tổ mới, phân công và kỹ năng rèn luyện. |
 | 04, 07–08, 11, 13–15 | [Luồng chơi](LUONG-CHOI.md) giữ thiên hướng qua lần thử, kiểm quyền trước khi bù người và tách thầy khỏi ba vị trí. Chưa định điểm, hệ số khắc chế, vật phẩm hay phần thưởng khi chờ. |
 | 09–10, 12, 16 | Kiểm lại mô phỏng di chuyển, chiến đấu, chuyển khu và hiển thị đối thủ của bản cũ. Chưa có kết quả nhiều người. |
-| 17–24 | Dùng [nhận diện mẫu](anh-mau/README.md) để tránh nhận nhầm phụ kiện với băng tốt nghiệp. Đã kiểm biểu tượng và tín hiệu cũ. Còn thiếu ảnh gốc, đo hoạt ảnh, hiệu ứng, tương phản và nghe thử trên thiết bị. |
+| 17–24 | Dùng [nhận diện mẫu](../input/anh-mau/README.md) để tránh nhận nhầm phụ kiện với băng tốt nghiệp. Đã kiểm biểu tượng và tín hiệu cũ. Còn thiếu ảnh gốc, đo hoạt ảnh, hiệu ứng, tương phản và nghe thử trên thiết bị. |
 | 25–29, 31 | [Q06–Q10](LUONG-CHOI.md) phân biệt quyền nhận việc, người đang chơi và hàng đợi ngoài game. Chờ máy chủ để kiểm lưu, khôi phục, chống ghi lặp và đo tải. |
 | 30, 32 | Rà chéo nguồn, ghi giới hạn, so bản tải GitHub với ZIP và kiểm danh mục trước khi bàn giao. |

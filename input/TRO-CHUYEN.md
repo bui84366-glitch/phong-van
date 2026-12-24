@@ -1,5 +1,7 @@
 # Trao đổi ngày 24/12/2026 · Giai đoạn 01
 
+> Lịch sử nhận đề bài. Đọc [chỉ dẫn hiện hành](../HANDOFF.md) trước khi áp dụng. Các lệnh tạm dừng trong lịch sử có thể đã được thay thế.
+
 ## Chủ dự án
 
 Tệp kèm theo [RY AI Game Studio V1–V11](RY_AI_Game_Studio_V1-V11.zip) và [Naruto NRO 01–20](Naruto_NRO_Nghien_cuu_01-20.zip). Giữ nội dung tin nhắn dưới đây, kể cả cách gõ. Bỏ đường dẫn máy tạm và chuẩn hóa khoảng trắng cuối dòng.
@@ -198,7 +200,7 @@ Kiểm tra lại yêu cầu này có gì không hợp lý không cần bổ sung
 
 ## Phản hồi và quyết định
 
-[Đối chiếu hồ sơ giai đoạn 01](README.md) và [báo cáo kiểm thử](../../TEST_REPORT.md) lưu kết quả. [Nhật ký](../NHAT-KY-CAU-HOI.md) lưu câu hỏi. Các dòng trên là lời chủ dự án trong phiên này. Lịch sử trước đó chỉ có phần đã lưu trong Git và các bản tổng hợp. Không tự điền các đoạn thiếu. Khi nhận trả lời, nối thêm vào nhật ký cùng ngày và phạm vi được duyệt.
+[Đối chiếu hồ sơ giai đoạn 01](README.md) và [báo cáo kiểm thử](../TEST_REPORT.md) lưu kết quả. [Nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) lưu câu hỏi. Các dòng trên là lời chủ dự án trong phiên này. Lịch sử trước đó chỉ có phần đã lưu trong Git và các bản tổng hợp. Không tự điền các đoạn thiếu. Khi nhận trả lời, nối thêm vào nhật ký cùng ngày và phạm vi được duyệt.
 
 ## Chủ dự án bổ sung trong cùng phiên
 
@@ -267,7 +269,7 @@ Các cập nhật trước khi chốt phạm vi dưới đây là lịch sử. K
 - **Trạng thái Git:** Sạch.
 - **Kho:** Riêng tư.
 
-[Toàn bộ dự án GitHub](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) · [Bàn giao AI](https://github.com/bui84366-glitch/phong-van/blob/codex/phoi-hop-game/HANDOFF.md) · [Hai ZIP và hồ sơ nghiên cứu](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game/tai-lieu/nguon-0.16)
+[Toàn bộ dự án GitHub](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) · [Bàn giao AI](https://github.com/bui84366-glitch/phong-van/blob/codex/phoi-hop-game/HANDOFF.md) · [Hai ZIP và hồ sơ nghiên cứu](https://github.com/bui84366-glitch/phong-van/tree/1316507128a32040512e288bddac346d0ca6c3f1/tai-lieu/nguon-0.16)
 
 **Đã ghi rõ cho AI tiếp quản:** Không nghiên cứu Boruto, không tự thay đổi chức năng, lưu GitHub sau từng mốc và tạm dừng phát triển game theo yêu cầu mới nhất của bạn.
 
@@ -275,7 +277,7 @@ Các cập nhật trước khi chốt phạm vi dưới đây là lịch sử. K
 
 > Đọc lain tất cả yêu cầu trong đoạn chat này xem phần nào thiếu làm tiếp
 
-Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè kết quả lịch sử ở trên. Xem [báo cáo mới](../../PROJECT_STATUS.md).
+Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè kết quả lịch sử ở trên. Xem [báo cáo mới](../PROJECT_STATUS.md).
 
 ### Phản hồi tiến độ trong lượt rà soát
 
@@ -339,7 +341,7 @@ Trợ lý đã xác nhận đủ 24 commit trên nhánh, gồm mốc lưu chỉ 
 
 > Đây là 4 ảnh lưu lên github và làm yêu cầu đầu tiên
 
-[Thứ tự và nội dung bốn ảnh](../anh-mau/README.md). Hiểu “yêu cầu đầu tiên” theo đề bài ban đầu là rà yêu cầu và phân tích giai đoạn 01, chưa viết mã khi chưa rõ phạm vi và kế hoạch.
+[Thứ tự và nội dung bốn ảnh](anh-mau/README.md). Hiểu “yêu cầu đầu tiên” theo đề bài ban đầu là rà yêu cầu và phân tích giai đoạn 01, chưa viết mã khi chưa rõ phạm vi và kế hoạch.
 
 **Trợ lý trong lượt tiếp nhận ảnh**
 
@@ -348,4 +350,4 @@ Trợ lý đã xác nhận đủ 24 commit trên nhánh, gồm mốc lưu chỉ 
 - Mình đã so bốn ảnh trong chat với các bản dựng trên GitHub. Có khác biệt rõ ở mũi kiếm, bố cục cổng đền và kích thước ảnh làng. Mình sẽ ghi rõ các điểm này để AI sau nhận đúng mẫu và không ghi đè ảnh đang dùng.
 - Mốc `fe26dff` đã lên GitHub với bảng nhận diện bốn mẫu. Mình sẽ tiếp tục giai đoạn 01 ở câu 10 còn mở. Phim có cả tự luyện và tập nhóm, nhưng cách xử lý khi người chơi chưa có bạn cùng tập là quyết định riêng của game online.
 
-Chỉ ghi nhận đối chiếu bằng mắt với ảnh hiển thị. Chưa xác định sai khác từng điểm ảnh. [Câu hỏi và trạng thái](../NHAT-KY-CAU-HOI.md).
+Chỉ ghi nhận đối chiếu bằng mắt với ảnh hiển thị. Chưa xác định sai khác từng điểm ảnh. [Câu hỏi và trạng thái](../tai-lieu/NHAT-KY-CAU-HOI.md).

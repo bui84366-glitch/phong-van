@@ -1,6 +1,8 @@
 # Nhật ký câu hỏi của Phong Vân
 
-**Cập nhật 0.20 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+**Cập nhật 0.21 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](../YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
+
+**Phạm vi** · Câu 01–10 đã chốt theo mức ghi dưới từng mục. Câu 11 đang chờ. Hai yêu cầu dọn thư mục ở [mục 8 của cuộc trao đổi](../input/CHAT-2026-12-23.md) không quyết định cách chuyển bài. Xem [hướng dẫn cập nhật](../AGENTS.md) và [các chỉ đạo trước đây](../input/TRO-CHUYEN.md).
 
 **Mức độ đầy đủ.** Các mục trước 07 được phục dựng từ lịch sử Git, có mã để truy lại nội dung. Chưa có bản trò chuyện nguyên văn của các mốc ấy. Từ 07 có lời chủ dự án trong phiên này. Chỉ phần ghi “nguyên văn” là trích trực tiếp. Bản nháp, ví dụ, lựa chọn gợi ý và câu hỏi chưa trả lời không có giá trị phê duyệt.
 
@@ -117,28 +119,6 @@
 **Trạng thái** — Đã duyệt ngày 24/12/2026. Chỉ duyệt quyền tự luyện khi chờ. Chưa chọn cách ghép, chuyển bài, tính điểm, tính hoàn thành hoặc phần thưởng. Không áp dụng 5B cho học viện. Cập nhật [hồ sơ](../YEU-CAU.md), [luồng chơi](LUONG-CHOI.md) và [đối chiếu](DOI-CHIEU.md).
 
 **Căn cứ** — `43fa56a`. Naruto 158 minh họa một nhóm đã có người. [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) có cảnh tự luyện. Chưa có căn cứ phim cho hàng đợi online.
-
-## Chỉ đạo trước khi nhận bốn ảnh · 24/12/2026
-
-Lượt sau 0b726cf, chủ dự án yêu cầu “Đọc lain tất cả yêu cầu trong đoạn chat này xem phần nào thiếu làm tiếp”. Đã lưu ở cuối [trao đổi](nguon-0.16/TRO-CHUYEN.md). Giữ nguyên phạm vi chỉ bổ sung hồ sơ và kiểm tra, không mở câu hỏi sản phẩm.
-
-[Các tin của chủ dự án](nguon-0.16/TRO-CHUYEN.md) yêu cầu rà lại GitHub, giữ nguồn, dọn tài liệu và lưu đến đâu đẩy đến đó. Đính chính mới nhất giới hạn đợt này ở hồ sơ và GitHub. Chưa làm game hoặc phỏng vấn.
-
-## Chỉ đạo áp dụng từ mốc 0.15
-
-**Nguyên văn yêu cầu ngày 23/12/2026**
-
-> Kiểm tra tất cả phần trước đã giống phim chưa và sau này lưu đầy đủ tránh bị thiếu tất cả các câu hỏi và phần sau đều làm giống phim nghiên cứu tất cả phần phim và game nro ghi cái này bàn giao al khác bà bạn đã kết nối 32 công cụ chưa và k nghiên cuuws phim boruto
-
-**Kết quả kiểm tra** — [32/32 tệp kỹ năng](BO-KY-NANG.md) khớp số và tên. [Trạng thái dịch vụ](KET-NOI.md) là mục khác, cần kiểm lại theo phiên.
-
-**Cách áp dụng** — Chủ dự án yêu cầu rà lại mọi phần đã làm, lưu đầy đủ cho AI sau, bám phim cả khi đặt câu hỏi, nghiên cứu NRO và loại Boruto. Áp dụng cho cả phim truyền hình, phim điện ảnh, ngoại truyện, nhân vật, hình ảnh và âm thanh. Không dùng nguồn đã loại để điền chỗ thiếu. Chỉ giữ mốc cũ trong lịch sử để truy nguyên. Xem [quy trình bàn giao](../AGENTS.md).
-
-**Khi thêm câu** — Nối mục số kế tiếp. Lưu ngày, nguyên văn câu hỏi và mọi lựa chọn, phản hồi nguyên văn nếu có, trạng thái, căn cứ kèm URL hoặc mã phiên bản, phần suy luận cho game, giới hạn và tệp bị tác động. Với đính chính, ghi thêm diễn tiến dưới mã cũ và cập nhật kết luận hiện hành. Khi chưa có phản hồi, ghi “Chưa có” và “Chờ”. Không ghi thông tin xác thực hoặc dữ liệu cá nhân không cần cho quyết định.
-
-## Tiếp nhận sau 0.18 · 24/12/2026
-
-“Kiểmtra gihub đọc lại và áp dụng tiếp tục làm”. Xem [lịch sử còn truy cập được](../ban-giao/CHAT-2026-12-23.md) và [đề bài](nguon-0.16/TRO-CHUYEN.md). Tiếp tục phân tích sau khi đã đồng bộ. Chỉ đạo này không trả lời câu 10.
 
 **Sau câu 10** — “Từ cầu 1 đến giờ phần nào chưa làm giống phim naruto thì sửa để làm giống”. Đã [rà lại và điều chỉnh 01–10](DOI-CHIEU.md) ở 0.20. Phân biệt tốt nghiệp với bài kiểm tra phối hợp, phân công cứu viện với quyền vào làng, tự luyện với bài nhóm. Không sửa lời đáp gốc. Xem [hành trình hiện hành](LUONG-CHOI.md).
 

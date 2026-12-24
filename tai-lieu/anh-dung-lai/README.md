@@ -1,5 +1,14 @@
 # Phong Vân · Bốn bản đối chiếu hình ảnh
 
+**Bộ tham khảo ưu tiên cho phong cách.** Chọn bốn ảnh này vì chúng cùng dùng nét viền đậm, điểm nhấn đỏ và thể hiện đủ nhân vật, địa điểm, vật phẩm theo [mẫu chủ dự án](../../input/anh-mau/README.md). Khi đối chiếu, dùng tên nhóm thay cho thứ tự ảnh trong chat.
+
+| Cần xem | Bản dựng | Tệp chỉ dùng để kiểm lại bản chơi đơn |
+|---|---|---|
+| Hình dáng và động tác | [Nhân vật](nhan-vat.png) · khăn đỏ, tóc buộc cao, tám tư thế | [hero.png](../../ban-thu/assets/hero.png) có nền trong suốt, bố cục ba hàng |
+| Màu sắc và đường đi | [Làng](lang.png) · hoa anh đào, quán bên trái, cổng bên phải | [village.png](../../ban-thu/assets/village.png) có tán cây xanh |
+| Phân lớp cảnh | [Rừng và đền đêm](rung-dem.png) · cầu đỏ, tượng cáo, trăng và cổng | [land.png](../../ban-thu/assets/land.png) và [moon.png](../../ban-thu/assets/moon.png) chia cảnh theo cách khác |
+| Hình vật phẩm và kỹ năng | [16 biểu tượng](bieu-tuong.png) | [32 biểu tượng của bản cũ](../../ban-thu/icons.js) tạo bằng mã |
+
 Ngày 23/12/2026, chủ dự án gửi lại bốn mẫu qua trò chuyện. Các ảnh PNG dưới đây do AI dựng lại theo mẫu, xếp theo thứ tự gửi. Hai ảnh **nhân vật** và **làng** cũng đảm nhiệm vai trò của hai bản thử cũ bị thiếu. Tổng cộng có bốn tệp mới. Chưa xác minh chúng giống từng điểm ảnh với bất kỳ tệp nào trên máy cũ.
 
 Giữ mẫu người dùng làm chuẩn nếu có khác biệt. Chưa tích hợp ảnh vào [bản chơi đơn](../../ban-thu/) hay xác nhận quyền phát hành. Các hình minh họa không tự bổ sung tính năng vào [hồ sơ yêu cầu](../../YEU-CAU.md).

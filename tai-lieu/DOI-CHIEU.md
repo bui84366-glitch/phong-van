@@ -1,6 +1,6 @@
 # Phong Vân · Kiểm tra những gì đã chốt và những gì thực sự chạy
 
-**Rà lại 0.20 · 24/12/2026.** [Kết quả kiểm tra nguồn](nguon-0.16/README.md). Hồ sơ đúng hướng học viện, trưởng thành và hợp tác. Bản web cũ cho chọn hệ, nhận băng trán ngay và tăng hạng theo tiến độ truyện. Ba hành vi này chưa thể dùng để nghiệm thu bản online.
+**Rà lại 0.20 · 24/12/2026.** [Kết quả kiểm tra nguồn](../input/README.md). Hồ sơ đúng hướng học viện, trưởng thành và hợp tác. Bản web cũ cho chọn hệ, nhận băng trán ngay và tăng hạng theo tiến độ truyện. Ba hành vi này chưa thể dùng để nghiệm thu bản online.
 
 ## Phạm vi nguồn
 
@@ -26,7 +26,7 @@
 | 07 · Quy mô | [Chủ dự án](NHAT-KY-CAU-HOI.md), `31e3407`. Phim không quy định sức chứa máy chủ. | Giữ hơn 1.000 người thật trong toàn thế giới. Học viên đang tự luyện vẫn đang chơi. Người ngoài cổng đăng nhập, AI và phiên cũ không được cộng. Chưa thử tải. |
 | 08 · Thử mở | [Chủ dự án](NHAT-KY-CAU-HOI.md), `31e3407`. Đây là cách tổ chức thử. | Giữ mở tự do. Không tự cấp bậc, quyền tham gia nhiệm vụ hoặc quyền phát hành. |
 | 09 · Học nhóm | [Naruto 26](https://naruto-official.com/en/anime/naruto1/list/01_250) có nhóm làm báo. [158 bản Nhật](https://naruto-official.com/anime/naruto1/list/01_382) ghi người tốt nghiệp dẫn nhóm học viên qua bài tập do giáo viên chuẩn bị. | Cho phối hợp trước khi tốt nghiệp. Tách người giao bài và người dẫn nhóm. Hoàn thành bài chung vẫn là học viên. Không suy ra đây là tổ Hạ nhẫn cố định. |
-| 10 · Chờ bạn | [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) mô tả tự luyện một mình trong rừng. [Lời đáp của chủ dự án](../ban-giao/CHAT-2026-12-23.md) xác nhận cách vận dụng. | Cho phép tự luyện trong khi chờ bạn. Phim không mô tả hàng đợi trực tuyến. Chưa chốt lời mời, thời điểm chuyển bài, cách ghi điểm hoặc phần thưởng. Không dùng 5B cho lớp. |
+| 10 · Chờ bạn | [Shippuden 480](https://naruto-official.com/en/anime/naruto2/list/01_924) mô tả tự luyện một mình trong rừng. [Lời đáp của chủ dự án](../input/CHAT-2026-12-23.md) xác nhận cách vận dụng. | Cho phép tự luyện trong khi chờ bạn. Phim không mô tả hàng đợi trực tuyến. Chưa chốt lời mời, thời điểm chuyển bài, cách ghi điểm hoặc phần thưởng. Không dùng 5B cho lớp. |
 
 **Những điều vẫn cần duyệt.** Chưa ấn định đề thi, cách thầy kiểm tra tổ, nhiệm vụ đầu tiên hoặc cách xử lý khi bạn đến giữa bài. Các ví dụ trong phim dùng để kiểm trình tự và vai trò. Không chuyển nguyên cảnh, nhân vật hay tài sản của phim hoặc NRO vào game.
 
