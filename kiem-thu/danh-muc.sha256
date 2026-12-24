@@ -1,4 +1,4 @@
-# Phong Van · 179 files
+# Phong Van · 182 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -57,11 +57,14 @@ b6236a5c00d037e19295f5ccdeed740d7e3eb461272d4d30dcbc8c3653d0a7aa  ban-thu/world.
 00a30bfdcca2e5bc88ba3ae8bbbcdc79d23d898ae876bbe4ec65a9a99cc8de2f  game/COT-TRUYEN.md
 70a87fe719f4d0ea8073cf997be32b6cc4210d2d05dc532808d2747fed219e71  game/HANH-TRINH.md
 81b646828bff9b058fee9f6f8197ebcf2e6e00740eae35ace5982bf3f7f41057  game/NGOAI-TRUYEN.md
-5ee28cd140915b2c70a98e207be3fede9d03cc6718e0c72158b45a5684fa5c30  game/NHAT-KY.md
+6cb776c9bbbcaaca48b6e1d1e27f23626926b27710a27b7a8a836c4c928d4a8a  game/NHAT-KY.md
 5391c83f78653a8e8cd5a1b3b4af40d0d2dc555136aa68cd2d025032f2144b8a  game/THIET-KE-TONG-THE.md
 9e0e908bcfdb4dba2ace487049a934a19a6e6dfc0a18b84a6d78163f5260a500  game/THIET-KE.md
 c170ed44506b08a8193f7543ce7d4bd1c952ebd14f6a565b7356bcc0d1fb6241  game/anh-mau/man-hinh-1.png
 35875189d3451f00bbd0b25f9c0d5c05a54d184290c864429cac60d20660dd14  game/anh-mau/man-hinh-2.png
+5f21ef7f454091a4f3ef08b609360d3df2c7961fe76a482e1007373933e4e527  game/kiem-thu/luat.test.js
+ddc1305b7a286685b968e93f6e64a48ba8b7af70bce836c6b0cb5c09ec24bd41  game/luat/luat.js
+4563ff774f1f62c88785dd5d5240445c0286a2ea0c6bcc29dcd0050d32e5f69b  game/luat/tran.js
 e0da5c7efced3d8180a6d9da3477dfba2f07a818675e0184c60fcfb81ad18c19  input/CHAT-2026-12-23.md
 52c36595ab201772e28c8372452504c0d2d364cd33719d8a8d3fb9f031848cf2  input/Naruto_NRO_Nghien_cuu_01-20.zip
 afde98f79cd57ba379abb8566329fac5a08ae814328c5e7536f02d6c89f1b06e  input/Phong-Van-xem-nhanh.png
