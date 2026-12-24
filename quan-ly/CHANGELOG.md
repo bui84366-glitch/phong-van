@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.40 · 25/12/2026
+
+Thêm vat-lieu.cjs và sáu bảng PNG. Cập nhật bộ xuất, danh mục, ánh xạ, căn cứ và yêu cầu. Giữ 64 bảng trước nguyên vẹn.
+
 ## 0.39.5 · 25/12/2026
 
 Thêm bảng ghép 128 mã, nguồn NRO bổ sung, ghi yêu cầu mới nhất và chỉnh trạng thái trong kế hoạch.

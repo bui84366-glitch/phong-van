@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.39.5
+# Tiếp quản Phong Vân · 0.40
+
+## 0.40 · 25/12/2026
+
+Lọc Vật liệu trong [trình xem](../tai-nguyen/hieu-ung/index.html), so bảng tiếng ở aa3a4c4. Dùng main.
 
 ## 0.39.5 · 25/12/2026
 

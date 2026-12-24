@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.39.5
+# Kiểm tra bàn giao · 0.40
+
+## 0.40 · 25/12/2026
+
+Đã so 64 ảnh cũ với bản dựng đầu. Rà khung trên nền sáng và tối, kiểm lại sau sửa. Node kiểm 70 bảng, 840 khung mới, 128 mã và 11 trạng thái. Chưa đo trên điện thoại thật.
 
 ## 0.39.5 · 25/12/2026
 

@@ -709,6 +709,7 @@ clip('khien','Khiên phía trước','Địa hình',920,true,'Trước người'
   spark(c,70+9*cos(a),59+29*sin(a),6+1.3*cos(a),white);
 });
 
+require('./vat-lieu.cjs')({clip,oval,poly,arc,line,glow,around,spark,sweep,phase,ink,gold,white,sea,teal,pale,ice,navy,mud,sand,lilac,violet});
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

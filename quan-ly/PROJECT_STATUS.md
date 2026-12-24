@@ -1,4 +1,8 @@
-# Tiến độ 0.39.5 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.40 · Giai đoạn 01 · 25/12/2026
+
+## 0.40 · 25/12/2026
+
+Thêm sáu hình chuyên biệt, hiện 70 bảng mới và 22 cũ, tổng 1.104 khung. Đây là thư viện, chưa có trận chạy.
 
 ## 0.39.5 · 25/12/2026
 

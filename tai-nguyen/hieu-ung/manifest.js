@@ -838,6 +838,84 @@ window.PVFX = {
       ],
       "at": "Trước người",
       "note": "Chỉ mặt có khiên. Lật theo hướng đang đỡ."
+    },
+    "khien-cat": {
+      "label": "Khiên cát",
+      "group": "Vật liệu",
+      "src": "sheets/khien-cat.png",
+      "durationMs": 1080,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trước người",
+      "note": "Mặt cong và hạt rơi. Lật về phía cần đỡ."
+    },
+    "vo-da": {
+      "label": "Vỏ đá",
+      "group": "Vật liệu",
+      "src": "sheets/vo-da.png",
+      "durationMs": 1200,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Thân người",
+      "note": "Hai lớp vảy đá ôm vai và tay. Khoảng giữa dành cho nhân vật."
+    },
+    "guong-bang": {
+      "label": "Gương băng",
+      "group": "Vật liệu",
+      "src": "sheets/guong-bang.png",
+      "durationMs": 1440,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Bốn tinh thể cạnh vát, tâm trống. Phản quang lần lượt, không chớp toàn màn."
+    },
+    "nguc-nuoc": {
+      "label": "Ngục nước",
+      "group": "Vật liệu",
+      "src": "sheets/nguc-nuoc.png",
+      "durationMs": 1100,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Khối tròn bao ngoài, bọt nổi trong màng. Dừng ngay khi thoát."
+    },
+    "cau-bo": {
+      "label": "Cầu bọ",
+      "group": "Vật liệu",
+      "src": "sheets/cau-bo.png",
+      "durationMs": 1320,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Bọ có cánh bay ngược chiều trên hai vòng, chừa khoảng giữa để nhận ra đích."
+    },
+    "xich-phong": {
+      "label": "Xích phong ấn",
+      "group": "Vật liệu",
+      "src": "sheets/xich-phong.png",
+      "durationMs": 570,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Mắt xích thu dần từ hai phía, móc vàng chốt lại ở tâm."
     }
   }
 };

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.39.5
+# Lỗi và trở ngại · 0.40
+
+## 0.40 · 25/12/2026
+
+FX-01 · Ba thuật bảo vệ dùng chung một khiên. Đã tách mặt cong, hai tay đá và bốn gương. Lần vẽ đầu các phiến đá che nhau, đã đảo thứ tự và rà lại.
 
 ## 0.39.5 · 25/12/2026
 

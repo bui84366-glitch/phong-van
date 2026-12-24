@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.39.5
+# Việc tiếp theo · 0.40
+
+## 0.40 · 25/12/2026
+
+Rà tiếp cụm thuật dùng chung hình tụ tay. Thử dấu tắt tiếng, hướng trái và cảnh nhỏ. Sửa thông tin điều kiện P02–03 chưa rõ ở đường cứu hộ.
 
 ## 0.39.5 · 25/12/2026
 

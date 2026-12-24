@@ -1,6 +1,6 @@
 # Phong Vân · Hiệu ứng hình
 
-**64 hiệu ứng mới và 22 hiệu ứng cũ · 1.032 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
+**70 hiệu ứng mới và 22 hiệu ứng cũ · 1.104 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
 
 **[Mở trình xem](index.html)** sau khi tải và giải nén. Giữ nguyên cấu trúc của cả tai-nguyen và bo-tai-nguyen để so đủ hai bộ. Chọn nhóm Đối chiếu hoặc Giấy thử để xem bản cũ. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
 
@@ -85,3 +85,7 @@ Trong [sân cũ](../../bo-tai-nguyen/index.html), hai phi tiêu lệch nhau 130 
 ### Trình xem chung và bảng đối chiếu 128 thuật · 0.38
 
 Mở nguyên bộ sẽ thấy 86 hiệu ứng. Chọn nhóm hoặc gõ tên không dấu. Các nhóm cũ dùng đường dẫn tới ảnh sẵn có. Xem [nguồn và giới hạn](NGUON.md) trước khi chỉnh màu, thời lượng và điểm đặt.
+
+### Sáu vật liệu · 0.40
+
+Mở trình xem và lọc **Vật liệu**. [Nguồn vẽ](vat-lieu.cjs) dùng chung bộ xuất. Khiên cát đỡ một phía, vỏ đá bám hai tay, gương băng nằm bốn góc. Ngục nước có màng và bọt. Cầu bọ có hai vòng cánh xoay. Xích khép móc ở giữa, không tùy tiện tạo sát thương. Hình lặp theo thời gian hiệu lực. [Bảng âm thanh](../am-thanh/thuat.json) chỉ gọi tiếng ở thời điểm bắt đầu hoặc xác nhận đúng sự kiện, không phát theo từng vòng hình. Khi chép nguồn dựng, cần mang theo cả vat-lieu.cjs, trang-thai.cjs và dung.cjs.
