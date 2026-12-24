@@ -40,3 +40,40 @@ test('cú cuối lấy hết đồ, ai góp đủ sức cũng được tính nhi
   const k = Q.chiaThuong([{ ten: 'A', dau: 900 }, { ten: 'B', dau: 90 }, { ten: 'C', dau: 10 }], 'B');
   a.equal(k.doVe, 'B'); a.deepEqual(k.tinhViec, ['A', 'B']);
 });
+
+// Phần thêm sau lần soát lại ngày 25/12/2026.
+const L = require('../luat/lang.js');
+test('trận không hạ được thì không giữ báu vật, vì sẽ chẳng ai lấy nổi', () => {
+  for (const [id, b] of Object.entries(Q.BOSS)) if (b.manh === 'cam-cu') a.ok(!b.nhan && !b.kiem && !b.tim, id);
+});
+test('năm mươi người đánh đều tay thì ai cũng được tính nhiệm vụ', () => {
+  const ds = Array.from({ length: 50 }, (_, i) => ({ ten: 'n' + i, dau: 20 })); a.equal(Q.chiaThuong(ds, 'n0').tinhViec.length, 50);
+  a.equal(Q.chiaThuong([...ds, { ten: 'dung-xem', dau: 1 }], 'n0').tinhViec.includes('dung-xem'), false);
+});
+test('càng đông người thì boss càng dai, ai cũng phải đánh ít nhất một trăm đòn', () => {
+  for (const id of ['kiem-suong', 'manh-nhat']) { const sd = M.chuan(Q.BOSS[id].sm).sd; for (const n of [8, 20, 40]) a.ok(Q.sucBoss(id, n).hp / sd / n >= 100, id + ' ' + n); a.equal(Q.sucBoss(id, 1).hp, Q.sucBoss(id, 4).hp); }
+});
+test('mỗi ngày chơi một giờ thì đợi boss trong truyện trung bình không quá ba ngày', () => {
+  for (const [id, b] of Object.entries(Q.BOSS)) if (!b.dem) {
+    let gap = 0; const N = 400;
+    for (let d = 0; d < N; d++) { let co = false; for (let k = 0; k < Q.KHU && !co; k++) for (let p = 0; p <= 60 && !co; p += 10) co = !!Q.dangRa(id, k, d * 24 + 20 + p / 60); if (co) gap++; }
+    a.ok(N / gap <= 3, id + ' ' + (N / gap).toFixed(1) + ' ngày');
+  }
+});
+test('boss đêm chỉ ra từ 18 giờ tới 6 giờ và không nằm trong bước truyện bắt buộc', () => {
+  const d = Object.entries(Q.BOSS).filter(([, b]) => b.dem); a.ok(d.length >= 5);
+  for (const [id, b] of d) { const x = Q.lichBoss(id, 1, 0, 24); a.ok(x.length >= 1, id); for (const l of x) a.ok(l.gio >= 18 || l.gio < 6, id + ' ' + l.gio); a.ok(!Q.bossCua(b.chang).some(y => y.id === id), id); }
+});
+test('người mạnh hơn boss quá năm lần thì đánh nhẹ đi và không lấy đồ, để boss cho người đúng chặng', () => {
+  const sm = Q.BOSS['kiem-suong'].sm; a.equal(Q.quaManh(sm * 4, 'kiem-suong'), false); a.equal(Q.quaManh(sm * 6, 'kiem-suong'), true);
+});
+test('người anh mắt đỏ đủ sức đấu trước hạn cửa bốn của đường Sharingan', () => { a.ok(Q.BOSS['nguoi-anh'].sm <= 3.9e6); });
+test('giờ boss trên máy chủ có chìa bí mật nên không ai tính trước được', () => {
+  a.notDeepEqual(Q.lichBoss('bat-tu', 1, 0, 48, 'chia-a'), Q.lichBoss('bat-tu', 1, 0, 48, 'chia-b'));
+});
+test('chuyến đi đầu tiên của làng nào cũng có boss, vì ba chương đầu đi riêng', () => {
+  for (const l in L.LANG) { const b = Q.bossCua('P01', l); a.ok(b.length >= 1 && b.every(x => x.lang.includes(l)), l); }
+});
+test('quái phim không có thì ghi rõ là thêm vào', () => {
+  a.equal(Q.QUAI['lon-rung'].them, true); a.equal(Q.QUAI['anh-em-vuot'].them, false); const t = Object.values(Q.QUAI); a.ok(t.filter(q => q.them).length / t.length < .35);
+});

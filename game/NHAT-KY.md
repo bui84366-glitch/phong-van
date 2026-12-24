@@ -30,3 +30,28 @@ Việc tiếp theo: `game/index.html` và phần vẽ, điều khiển phím và
 - `luat/luat.js` viết theo chín bài cũ, có đêm cuộn thuật cấm. `COT-TRUYEN.md` bản 0.30 đã đổi bài 7 và bỏ đêm đó. Hai bên còn lệch, sửa sau khi chủ dự án chọn.
 - Thêm [danh sách hình cần vẽ](CAN-HINH.md). Chia việc theo lời chủ dự án: phiên này làm `game/`, phiên kia làm `tai-nguyen/`.
 - Bổ sung bốn chỗ dễ kẹt hoặc lặp vào bản rà 38 chặng.
+
+## Mốc 4 · Luật chơi và lần soát lại, 24–25/12/2026
+
+Đã có bảy tệp luật trong `luat/`, chạy được cả trên trình duyệt và trong bài kiểm: `suc-manh` (nhịp 22 chặng), `lang` (5 làng, 18 gia tộc), `thuat` (128 thuật), `quai` (132 quái, 43 boss), `thu` (8 loài thú, 9 vĩ thú), `nguoi` (nhân vật và tên riêng), `hang` (hạng, kỳ thi, bỏ làng, Sharingan, hệ thứ hai, cứu người). `luat.js` và `tran.js` là bản cũ, sẽ thay khi dựng màn Học viện.
+
+Cách kiểm: `node --test game/kiem-thu/`. Lần cuối 104 bài, đạt 104.
+
+**Soát lại theo lời chủ dự án, những chỗ chưa hợp lý và cách sửa**
+
+| Chỗ sai | Sửa thành |
+|---|---|
+| Hơn 40 số tập phim ghi theo trí nhớ bị lệch | Đối chiếu lại với bảng tóm tắt 720 tập, sửa hết. Thêm bài kiểm số tập phải có thật. |
+| Quái chó nhiều đầu có hai lần ở P15 và P17 | P17 đổi thành Gấu trúc triệu hồi. |
+| Vài boss không hạ được mà lại giữ báu vật | Chuyển báu vật sang boss hạ được. |
+| Boss vài giờ mới ra một lần, người chơi một giờ mỗi ngày có thể đợi cả tuần | Năm khu, boss đứng đợi 45 phút. Tính thử 400 ngày: trung bình không quá ba ngày là gặp. |
+| Người rất mạnh vào hạ boss của người yếu | Mạnh hơn năm lần thì đánh nhẹ đi và không lấy đồ. |
+| Đông người thì ai cũng đánh dưới 3% nên không được tính nhiệm vụ | Đông thì mức góp hạ xuống. 50 người đánh đều vẫn được tính. |
+| Làng Cát, Làng Mây, Làng Đá không có boss ở chuyến đi đầu | Mỗi làng một boss riêng. |
+| Chưa có boss đêm | Thêm sáu boss chỉ ra từ 18 giờ tới 6 giờ, không nằm trong bước truyện bắt buộc. |
+| Người anh mắt đỏ mạnh hơn hạn của cửa Sharingan thứ tư | Đưa về đúng chặng để đấu kịp hạn. |
+| Tắt game tự luyện có thể đẩy sức mạnh quá hạn khi đang ngủ | Có mức dừng `hanKe`, tự luyện phải dừng trước hạn. |
+| Hai người rủ nhau hạ đi hạ lại để lấy tiền thưởng | Trao thưởng xong thì tiền thưởng về không. |
+| Quái phim không có | Đánh dấu `them: true`, 32 con, chưa tới ba phần mười. |
+
+**Chưa chắc.** Bảng tóm tắt chỉ cho biết ý chính của tập, chưa xem hết phim. Mọi con số chưa chơi thử với người thật.
