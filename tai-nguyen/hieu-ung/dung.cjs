@@ -636,6 +636,79 @@ clip('giai','Giải trạng thái','Y thuật',480,false,'Tâm người được
   spark(c,64,79-46*t,8+12*sin(PI*t),lime);
 });
 
+
+// Dấu ấn được vẽ bằng đường hình học, không dùng chữ hoặc huy hiệu của phim.
+function glyph(c,a,r,col){
+  seal(c,a,col,r,6);
+  arc(c,64,64,r-6,r-6,0,tau,1.5,col,ink);
+  for(let j=0;j<6;j++)around(c,64,64,a+j*PI/3,()=>{
+    line(c,ink,6,[[r-10,-9],[r-20,-5],[r-20,5],[r-10,9]]);
+    line(c,col,2,[[r-10,-9],[r-20,-5],[r-20,5],[r-10,9]]);
+    line(c,col,2,[[r-16,0],[r-7,0]]);
+  });
+}
+const PA='Phong ấn';
+clip('tran','Trận ấn',PA,1440,true,foot,'Vẽ dưới lớp người. Giữ tâm theo vị trí trận đã xác nhận.',(c,t,i)=>{
+  const a=phase(i);glow(c,64,73,49,red);
+  around(c,64,82,0,()=>{
+    c.scale(1,.53);c.translate(-64,-64);glyph(c,a,49,gold);
+    for(let j=0;j<3;j++)sweep(c,64,64,24,24,-a+2.1*j,-a+2.1*j+1.97,11,[red,orange,white]);
+  });
+  for(let j=0;j<6;j++){
+    const b=a+j*PI/3,x=64+43*cos(b),y=82+21*sin(b)-8;
+    blade(c,x,y-16-7*sin(a+j),-PI/2,20,4,[red,gold]);
+  }
+},[64,82]);
+clip('troi','Dây trói',PA,520,false,'Giữa mục tiêu','Dây thắt dần, sau đó giữ dấu Trói trên đầu nếu trúng.',(c,t)=>{
+  const u=1-(1-t)**3;glow(c,64,64,46,violet);
+  for(const h of [-1,1])around(c,64,64,h*(.68+.5*(1-u)),()=>{
+    let r=50-21*u;
+    for(let j=0;j<8;j++){
+      const x=r*(j-3.5)/4.1, y=8*cos(x*.09)+h*3;
+      oval(c,x,y,r*.19,5,j%2?gold:'#e88534',ink,2.75);oval(c,x,y,r*.09,2,mud,null);
+    }
+  });
+  around(c,64,64,t*PI/2,()=>{
+    poly(c,red,[[0,-15],[15,0],[0,15],[-15,0]],gold,4);spark(c,0,0,9,white);
+  });
+});
+clip('khoa','Khóa chakra',PA,560,false,'Tâm mục tiêu','Cánh khóa khép kín, không tự đặt trạng thái mới.',(c,t)=>{
+  const u=sqrt(t);glow(c,64,64,48,violet);glyph(c,u*1.3,49-11*u,lilac);
+  for(const h of [-1,1])around(c,64+h*17*(1-u),64,0,()=>{
+    c.scale(h,1);
+    line(c,ink,10,[[0,-21],[10,-18],[11,1]]);line(c,gold,5,[[0,-21],[10,-18],[11,1]]);
+    poly(c,'#653b9e',[[0,-5],[17,-5],[17,19],[0,21]],gold,3);
+  });
+  oval(c,64,67,4,4,gold,null);line(c,gold,4,[[64,68],[64,77]]);
+});
+clip('trieu-hoi','Gọi thú','Triệu hồi',790,false,'Dưới chân thú','Tách dấu gọi khỏi hình thú. Chỉ hiện khi đã được phép triệu hồi.',(c,t)=>{
+  around(c,64,90,0,()=>{c.scale(1,.48);c.translate(-64,-64);glyph(c,t*2,31+18*sin(PI*t),orange)});
+  if(t>.19)cloud(c,(t-.19)/.81,'khoi');
+  for(let j=0;j<5;j++){
+    const a=t*5+j*tau/5;
+    spark(c,64+43*cos(a),82-44*t+19*sin(a),4+3*sin(t*PI),gold);
+  }
+},[64,90]);
+clip('doc','Vũng độc','Địa hình',1080,true,foot,'Viền sáng bán kính 52 px. Dùng tỉ lệ 78/52 theo vung-doc.',(c,t,i)=>{
+  oval(c,64,64,52,52,'#3d1458ac',ink,5);
+  arc(c,64,64,52,52,0,tau,3,lilac,null);
+  for(let j=0;j<6;j++){
+    const a=phase(i)+j*tau/6;
+    sweep(c,64,64,44,44,a,a+.86,7,[violet,lilac]);
+    const u=((i+j*2)%12)/12,x=64+30*cos(j*5),y=77-30*u+19*sin(j*5);
+    oval(c,x,y,4+4*u,4+4*u,'#7d32c9',lilac,2);
+    oval(c,x-2,y-2,1.8,1.8,white,null);
+  }
+});
+clip('khien','Khiên phía trước','Địa hình',920,true,'Trước người','Chỉ mặt có khiên. Lật theo hướng đang đỡ.',(c,t,i)=>{
+  const a=phase(i);
+  poly(c,navy,[[49,13],[76,23],[91,43],[90,79],[70,103],[49,115],[38,65]],ink,6);
+  poly(c,'#386e9c',[[51,19],[72,27],[85,46],[85,76],[67,98],[52,106],[44,65]],gold,3);
+  for(let j=-1;j<=1;j++)poly(c,j===0?white:ice,[[57,42+j*18],[72,57+j*18],[57,72+j*18],[64,57+j*18]]);
+  sweep(c,50,64,54,51,-1.2,1.18,6,[sea,teal,pale]);
+  spark(c,70+9*cos(a),59+29*sin(a),6+1.3*cos(a),white);
+});
+
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

@@ -71,3 +71,7 @@ Thay các vòng hạt đều nhau bằng khối khói có chung đường bao, b
 ### Ảo thuật, y thuật và lật đúng điểm neo · 0.37.9
 
 Ba lớp ảo giác gồm gợn lệch pha, bóng đôi và dấu mê. Tách hồi phục khỏi giải trạng thái. Khi lật ngang trong trình xem, hiệu ứng có neo lệch tâm tự thu vừa vùng xem. Số tọa độ đổi theo hướng, điểm đặt trên màn hình đứng yên.
+
+### Trận ấn, trói, khóa, gọi thú, vũng độc và khiên · 0.37.10
+
+Phần này hoàn thành 36 hình nền tảng theo đề xuất. Phong ấn có ba cách đọc. Trận nằm dưới chân, dây siết vào người, khóa khép ở tâm. Dấu gọi thú dùng sau khi học được thuật, không đặt vào học viện. Giữ rõ viền độc bán kính 78 và hướng đỡ của khiên.

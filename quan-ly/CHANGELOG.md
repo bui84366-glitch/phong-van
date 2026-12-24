@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.10 · 25/12/2026
+
+Bổ sung Trận ấn, trói, khóa, gọi thú, vũng độc và khiên trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.9 · 25/12/2026
 
 Bổ sung Ảo thuật, y thuật và lật đúng điểm neo trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.

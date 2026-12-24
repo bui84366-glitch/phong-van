@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.9
+# Kiểm tra bàn giao · 0.37.10
+
+## 0.37.10 · 25/12/2026
+
+Linux, Node. Đối chiếu 64 bảng với 768 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Khiên chỉ có tám hình khác nhau trong lần dựng đầu. Đã cho ánh sáng đi theo cung khép kín và kiểm lại đủ 12. Chưa thử với tài khoản online.
 
 ## 0.37.9 · 25/12/2026
 

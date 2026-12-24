@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.9
+# Tiếp quản Phong Vân · 0.37.10
+
+## 0.37.10 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Trận ấn, trói, khóa, gọi thú, vũng độc và khiên. Mốc trước 0.37.9. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.9 · 25/12/2026
 

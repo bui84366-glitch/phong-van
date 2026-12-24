@@ -760,6 +760,84 @@ window.PVFX = {
       ],
       "at": "Tâm người được giải",
       "note": "Hai nửa khóa tách ra, ánh xanh quét lên."
+    },
+    "tran": {
+      "label": "Trận ấn",
+      "group": "Phong ấn",
+      "src": "sheets/tran.png",
+      "durationMs": 1440,
+      "loop": true,
+      "anchor": [
+        64,
+        82
+      ],
+      "at": "Dưới chân",
+      "note": "Vẽ dưới lớp người. Giữ tâm theo vị trí trận đã xác nhận."
+    },
+    "troi": {
+      "label": "Dây trói",
+      "group": "Phong ấn",
+      "src": "sheets/troi.png",
+      "durationMs": 520,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Giữa mục tiêu",
+      "note": "Dây thắt dần, sau đó giữ dấu Trói trên đầu nếu trúng."
+    },
+    "khoa": {
+      "label": "Khóa chakra",
+      "group": "Phong ấn",
+      "src": "sheets/khoa.png",
+      "durationMs": 560,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Cánh khóa khép kín, không tự đặt trạng thái mới."
+    },
+    "trieu-hoi": {
+      "label": "Gọi thú",
+      "group": "Triệu hồi",
+      "src": "sheets/trieu-hoi.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        90
+      ],
+      "at": "Dưới chân thú",
+      "note": "Tách dấu gọi khỏi hình thú. Chỉ hiện khi đã được phép triệu hồi."
+    },
+    "doc": {
+      "label": "Vũng độc",
+      "group": "Địa hình",
+      "src": "sheets/doc.png",
+      "durationMs": 1080,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân",
+      "note": "Viền sáng bán kính 52 px. Dùng tỉ lệ 78/52 theo vung-doc."
+    },
+    "khien": {
+      "label": "Khiên phía trước",
+      "group": "Địa hình",
+      "src": "sheets/khien.png",
+      "durationMs": 920,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trước người",
+      "note": "Chỉ mặt có khiên. Lật theo hướng đang đỡ."
     }
   }
 };

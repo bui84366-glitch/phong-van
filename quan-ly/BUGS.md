@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.9
+# Lỗi và trở ngại · 0.37.10
+
+## 0.37.10 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Trận ấn, trói, khóa, gọi thú, vũng độc và khiên. Chưa đối chiếu trong trận thật.
 
 ## 0.37.9 · 25/12/2026
 

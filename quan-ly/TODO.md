@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.9
+# Việc tiếp theo · 0.37.10
+
+## 0.37.10 · 25/12/2026
+
+Đưa 22 hình cũ vào cùng trình xem để so trực tiếp. Rà chỗ còn thiếu của 128 thuật.
 
 ## 0.37.9 · 25/12/2026
 
