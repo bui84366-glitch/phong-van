@@ -10,8 +10,8 @@
 |---|---|---|---|
 | 1 | Đọc phim và NRO: 720 tập, mọi nhân vật, sự kiện, nhóm, thuật | Có bảng nhân vật và bảng sự kiện kèm nguồn | Đọc xong tóm tắt 720 tập và 945 nhân vật, đang ghi thành bảng |
 | 2 | Cách chuyển thể: cốt lõi phim, sự kiện, cơ chế, độ khó, hình, tiếng | Mỗi mục có đủ: phim có gì, NRO làm gì, game làm gì | Đang làm |
-| 3 | Mười hai hệ thống ở bảng dưới | Mỗi hệ thống có luật, số liệu và bài kiểm chạy được | Đang làm |
-| 4 | Hỏi chủ dự án những chỗ chưa rõ | Có câu trả lời, ghi lại | Chưa |
+| 3 | Mười bốn hệ thống ở bảng dưới | Mỗi hệ thống có luật, số liệu và bài kiểm chạy được | Đang làm |
+| 4 | Hỏi chủ dự án những chỗ chưa rõ | Có câu trả lời, ghi lại | [Mười hai câu đã trả lời](QUYET-DINH.md), còn hỏi tiếp khi gặp chỗ khó |
 | 5 | Sửa các tài liệu cũ cho khớp | Không còn chỗ nói ngược nhau | Hành trình đã viết lại |
 | 6 | Danh sách hình, hiệu ứng, âm thanh cần có, lấy ra từ bước 3 | Biết rõ có gì, thiếu gì | Chưa |
 | 7 | Tạo nốt hình bằng ChatGPT của chủ dự án | Đã xem từng hình, đúng mẫu 2, có trong kho | Tài khoản đã sẵn sàng, chờ bước 6 |
@@ -20,7 +20,7 @@
 | 10 | Làm tiếp các chặng sau | Chơi nối tiếp sau tốt nghiệp | Chưa |
 | 11 | Chơi mạng nhiều người | Hai máy gặp nhau trong cùng sân | Chưa, cần máy chủ |
 
-## Mười hai hệ thống
+## Mười bốn hệ thống
 
 | Hệ thống | Lấy từ phim | Tình trạng |
 |---|---|---|
@@ -32,6 +32,8 @@
 | Nhân vật và quan hệ | Thầy, bạn, đối thủ, ba bậc thầy huyền thoại | Thiếu bảng đầy đủ |
 | Kẻ địch và trùm | Orochimaru, Akatsuki, các thuộc hạ | Có trong hành trình, thiếu số liệu |
 | Vĩ thú | Chín con, người mang vĩ thú | Có hai con, thiếu bảy |
+| Thú triệu hồi | Giao ước bằng máu, bài thử của con đầu đàn. Dùng như đệ tử NRO | Đang làm |
+| Ninja bỏ làng | Bị treo thưởng, sống ngoài làng, được tha mới về | Đang làm |
 | Nhiệm vụ và sự kiện | Nhiệm vụ hạng D tới S, kỳ thi, chiến tranh | Có 38 chặng, thiếu nhiệm vụ hằng ngày |
 | Vật phẩm và tiền | Nhẫn cụ, bùa nổ, thuốc, quán mì, áo giáp | Thiếu |
 | Độ khó | Khó như NRO và như phim | Thiếu |

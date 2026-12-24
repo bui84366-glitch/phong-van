@@ -2,6 +2,15 @@
 
 Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lại. Các câu 01–11 nằm ở [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md).
 
+## 24/12/2026 · Thú triệu hồi, thua trận, đánh nhau, bỏ làng
+
+| Câu hỏi | Chủ dự án chọn | Nghĩa là |
+|---|---|---|
+| Thú triệu hồi làm thế nào? | **Dùng như đệ tử NRO, cách lấy giống phim, công bằng với mọi người** | Thú có sức mạnh riêng, đi theo và đánh cùng. Muốn có phải ký tên bằng máu và qua bài thử của con đầu đàn. Ai cũng được thử ở cùng một chặng, không giành nhau cú đánh cuối, không bán. Các loài mạnh ngang nhau, chỉ khác cách đánh. |
+| Gục trong trận thì mất gì? | **Lấy cả hai cách đầu** | Bạn cùng tổ cứu được trong 15 giây. Không kịp thì tỉnh ở nhà thương, mất đồ đã dùng, luyện chậm hơn 5 phút và mất thêm một ít tiềm năng. |
+| Người chơi đánh nhau ngoài làng theo luật nào? | **Cả ba cách** | Đeo cờ thì luyện nhanh hơn nhưng bị đánh. Vài vùng xa ai vào cũng có thể bị đánh. Chỗ khác chỉ đấu khi cả hai đồng ý. Học viên không bao giờ bị đánh. |
+| Người chơi có được bỏ làng không? | **Có, làm ngay từ đầu** (lúc đầu chọn không, sau đó chọn lại) | Thành ninja lang thang, bị treo thưởng, có chỗ ở và nhiệm vụ riêng. Muốn về phải được trưởng làng tha. |
+
 ## 24/12/2026 · Bốn câu về hệ thống
 
 | Câu hỏi | Chủ dự án chọn | Nghĩa là |
@@ -25,4 +34,4 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 - Chuyển phim Naruto và Naruto Shippuden thành game. Phim đứng trước, cơ chế NRO chỉ dùng khi hợp lý.
 - Phải hay, khó như NRO và khó như phim.
 - Làm xong các hệ thống rồi mới tạo tài nguyên.
-- Làm đến đâu lưu lên GitHub đến đó. Chỗ nào không rõ hoặc không hợp lý thì hỏi.
+- Làm đến đâu lưu lên GitHub đến đó. Tra mạng liên tục. Chỗ nào không rõ hoặc không hợp lý thì hỏi.
