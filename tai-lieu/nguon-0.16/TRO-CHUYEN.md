@@ -284,3 +284,49 @@ Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè k
 3. Mình đã bổ sung ghi chú cho 656 tập còn thiếu. Khi đối chiếu, mình phát hiện sáu cặp tập có cùng tóm tắt tiếng Anh. Bản tiếng Nhật giúp phân biệt từng tập và sửa hai chỗ dễ nhầm tên nhân vật. Mình đã gắn đường dẫn đối chiếu vào từng dòng liên quan. Đây là nghiên cứu qua tóm tắt, chưa phải kết quả xem trọn phim.
 4. Mốc `6d4d5cf` đã lên GitHub. Mình cũng tìm được đủ 500 số tập Shippuden trong mục lục TV Tokyo. Khi rà tên nhân vật, mình phát hiện tên Yagura ở Naruto tập 196 chỉ một người giả danh. Mình sẽ tách trường hợp này khỏi hồ sơ Thủy ảnh và đánh dấu rõ những tên mới có nguồn cộng đồng.
 5. Mình đã gắn nguồn cho 101 tên nhân vật. Có 92 dòng dựa trên nguồn chính thức và 9 dòng vẫn cần kiểm chứng thêm. Lượt kiểm tra độc lập cũng phát hiện nguồn cũ cho Onoki chỉ xác nhận tên. Mình đã tìm được tập xác nhận cả chức danh và sẽ thay đường dẫn trước khi đóng gói.
+6. Mã `1393e25` trên máy đã khớp với GitHub. Mình đang tải lại nhánh riêng tư để so từng tệp với ZIP 0.17. Thư mục game vẫn giữ nguyên.
+
+### Phản hồi tổng kết tại 1393e25
+
+Đã đọc lại toàn bộ yêu cầu trong cuộc trò chuyện, bổ sung những phần còn thiếu và **đồng bộ GitHub phiên bản 0.17**. Chưa làm game.
+
+#### 1. Những phần vừa bổ sung
+
+| Hạng mục | Kết quả |
+|---|---|
+| Ghi chú nghiên cứu 720 tập | 720/720 |
+| Đối chiếu Shippuden với TV Tokyo | 500/500 |
+| Hồ sơ đối chiếu nhân vật | 101/101 |
+| Rà soát hướng dẫn kỹ năng | 32/32 |
+| Đối chiếu quy trình và nguyên tắc | 24 giai đoạn, 30 nguyên tắc |
+| Xử lý tóm tắt trùng | 6 cặp |
+| Kiểm tra liên kết nội bộ | 349 đạt |
+| Kiểm tra gói bàn giao | 90 tệp đạt |
+
+Đã cập nhật lịch sử trò chuyện, tài liệu bàn giao, nguồn nghiên cứu và những điểm dễ khiến AI tiếp quản hiểu sai.
+
+#### 2. Những phần vẫn còn thiếu
+
+- 4 ảnh mẫu gốc và 2 ảnh AI thử nghiệm cũ.
+- Một số tệp kiểm thử, nghiên cứu và lịch sử trò chuyện trên máy cũ.
+- 9 hồ sơ nhân vật còn dựa vào nguồn cộng đồng.
+- 5 địa chỉ Internet chưa truy cập trực tiếp được.
+- Chưa xem trọn 720 tập phim hoặc trực tiếp chơi và đo đạc NRO.
+- 32 kỹ năng đã được rà soát, chưa có 32 dịch vụ bên ngoài được kết nối.
+
+#### 3. GitHub đã lưu thành công
+
+- **Phiên bản:** 0.17
+- **Commit:** `1393e25`
+- **Git:** Sạch.
+- **GitHub:** Đã tải lại toàn bộ dự án và xác nhận khớp từng tệp với ZIP.
+
+[Tải toàn bộ dự án](https://github.com/bui84366-glitch/phong-van/archive/1393e25733e74c6a09ef305303539300b15c6d49.zip) · [Bàn giao AI](https://github.com/bui84366-glitch/phong-van/blob/codex/phoi-hop-game/HANDOFF.md) · [Báo cáo tiến độ](https://github.com/bui84366-glitch/phong-van/blob/codex/phoi-hop-game/PROJECT_STATUS.md)
+
+**Đã giữ nguyên chỉ đạo của bạn:** chưa lập trình game, chưa phỏng vấn tiếp, không nghiên cứu Boruto, không tự phát hành và lưu GitHub sau từng mốc.
+
+## Chủ dự án xác nhận lại cách lưu · 24/12/2026
+
+> Lưu gihub tất cả các mốc làm đến đâu lưu đến đấy
+
+Áp dụng cho cả các mốc nhỏ về tài liệu, nghiên cứu, tài nguyên và kiểm thử. Giữ lịch sử riêng của từng mốc. Chưa chuyển sang làm game.

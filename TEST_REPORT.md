@@ -1,5 +1,9 @@
 # Kiểm thử thực tế · Hồ sơ 0.17
 
+## Xác minh trước khi lưu chỉ đạo mới
+
+- Git fetch xác nhận nhánh từ xa và HEAD cùng ở 1393e25. So sánh lịch sử trả 0 commit chỉ có ở máy và 0 commit chỉ có ở GitHub. Cả 23 commit trên nhánh đã lưu. Kiểm tra bàn giao đạt 349 liên kết và 89 mã SHA-256 trước chỉnh sửa.
+
 ## 0.17 · Rà yêu cầu và nghiên cứu sau 0b726cf
 
 - 6d4d5cf đã khớp mã từ xa, bản Git sạch và ZIP đạt 330 liên kết và 88 mã. Rà độc lập số thứ tự và lấy mẫu ghi chú theo ba dải. Sửa mã 257 thành sách tranh, bỏ địa điểm không đủ căn cứ ở mã 312 và giữ giới hạn của cả hai nguồn tại mã 689.

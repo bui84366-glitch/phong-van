@@ -8,7 +8,7 @@
 | Đã chốt | Android, iPhone, Windows, web. Làng trước gia tộc, thiên hướng kín, bài chung ở học viện, lập tổ sau tốt nghiệp, hợp tác tùy nhiệm vụ. Thử mở tự do với mục tiêu hơn 1.000 người thật đồng thời trên toàn thế giới. [Yêu cầu](YEU-CAU.md). |
 | Đã kiểm | [Hai ZIP](tai-lieu/nguon-0.16/README.md), 41 URL, [720 ghi chú từ tóm tắt](tai-lieu/nguon-0.16/DOI-CHIEU-720.csv), [101 tên](tai-lieu/nguon-0.16/NHAN-VAT-101.csv), 38 phần, 10 phim và 9 mục bổ trợ ở mức danh mục, [NRO](tai-lieu/NRO.md), [32 hướng dẫn đã rà theo từng vai trò](tai-lieu/BO-KY-NANG.md) và [bản chơi đơn](TEST_REPORT.md). Chưa xem trọn phim hay chơi trực tiếp NRO. |
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
-| GitHub | Kho riêng [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) đã xác nhận 0b726cf và mốc bổ sung 6d4d5cf. Báo cáo 0.17 ghi trạng thái trước khi đẩy. Mã cuối kiểm tra trên nhánh. |
+| GitHub | Kho riêng [codex/phoi-hop-game](https://github.com/bui84366-glitch/phong-van/tree/codex/phoi-hop-game) đã xác nhận đủ 23 commit đến 1393e25 trước khi lưu yêu cầu mới. [Lịch sử từng mốc](https://github.com/bui84366-glitch/phong-van/commits/codex/phoi-hop-game). |
 | Còn thiếu | [Sáu ảnh và tệp máy cũ](HANDOFF.md), chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
 | Điểm dừng | Xác minh gói và GitHub. [Câu 10](tai-lieu/NHAT-KY-CAU-HOI.md) giữ nguyên, không hỏi lúc này. |
 

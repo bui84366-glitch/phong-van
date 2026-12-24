@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.17 · Lưu từng mốc trên GitHub
+
+- Bổ sung nguyên văn chỉ đạo sau 1393e25, làm rõ quy tắc đẩy từng mốc trong AGENTS, HANDOFF và TODO. Cập nhật báo cáo và danh mục. Giữ nguyên mã game.
+
 ## 0.17 · Rà soát sau bàn giao ngày 24/12/2026
 
 - Sau 6d4d5cf, thêm NHAN-VAT-101.csv, bổ sung đường dẫn TV Tokyo cho 500 tập, chỉnh ghi chú mã 257, 312, 689 sau rà độc lập. Cập nhật BO-KY-NANG, KET-NOI, hồ sơ nguồn, sáu báo cáo và danh mục.

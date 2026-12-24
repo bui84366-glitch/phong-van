@@ -2,6 +2,8 @@
 
 ## Đang mở
 
+Rà đồng bộ sau 1393e25 không phát hiện mốc Git nào bị thiếu. Các tệp máy cũ chưa từng ghi vào kho vẫn thuộc ASSET-01.
+
 | Mã | Cách gặp và ảnh hưởng | Cách xử lý và điều kiện đóng |
 |---|---|---|
 | GH-02 | GitHub Actions trả về 0 quy trình. API đọc cấu hình quyền trả HTTP 403. | Quyền đọc và ghi mã nguồn vẫn hoạt động. Chưa xác minh quyền quản trị Actions và chưa chạy tự động. |

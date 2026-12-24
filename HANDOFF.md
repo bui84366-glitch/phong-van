@@ -30,4 +30,4 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 
 **Khi có thêm tệp** lưu riêng bản gốc được phép, nguồn, ngày nhận, quyền sử dụng và phiên bản liên quan. Không ghi đè. Đối chiếu SHA-256 trước và sau khi tải lại. Khi còn thiếu, giữ dòng tương ứng ở bảng trên. Nếu chỉ có ảnh hiển thị trong chat, cần xin đúng tệp khi đối chiếu. Không coi danh mục khớp là bằng chứng đã lấy được tệp thất lạc.
 
-**Sau từng mốc nhỏ** cập nhật nhật ký và sáu báo cáo, chạy [kiểm tra](kiem-thu/README.md) trên bản sao sạch, commit rồi đẩy đúng nhánh. So mã từ xa với HEAD. Khi lệch, giữ cả hai bản và tìm nguyên nhân. Không ép ghi, không gộp main. AI tiếp theo cần được cấp quyền kho riêng, không có tiến trình tự đọc hay tự đồng bộ khi phiên làm việc kết thúc.
+**Sau từng mốc nhỏ** cập nhật nhật ký và sáu báo cáo, chạy [kiểm tra](kiem-thu/README.md) trên bản sao sạch, commit riêng rồi đẩy ngay lên nhánh `codex/phoi-hop-game`. So mã từ xa với HEAD. Khi lệch, giữ cả hai bản và tìm nguyên nhân. Không ép ghi, không gộp main. AI tiếp theo cần được cấp quyền kho riêng, không có tiến trình tự đọc hay tự đồng bộ khi phiên làm việc kết thúc.
