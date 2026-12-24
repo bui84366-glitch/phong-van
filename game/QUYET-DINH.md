@@ -1,6 +1,6 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
-Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lại. Các câu 01–11 nằm ở [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md). Khi hai chỗ nói khác nhau, lấy câu trả lời mới hơn.
+Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lại. [Nguyên văn 106 câu đã hỏi và lời đáp](../input/CHAT-2026-12-24-LAM-GAME.md). Các câu 01–11 nằm ở [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md). Khi hai chỗ nói khác nhau, lấy câu trả lời mới hơn.
 
 ## Hướng chung, mới nhất
 
@@ -131,6 +131,7 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Chức năng NRO đưa thêm vào, sửa cho hợp phim | **Sổ Truy Nã, đấu xếp hạng với bản sao, Nhẫn Đạo, khảm đá, dịch chuyển nhanh, lư hương nhóm, nhiều hang bang hội, cược vàng khi thách đấu** | Lần lượt thay sổ sưu tầm, siêu hạng, nội tại, sao pha lê, capsule, vệ tinh, các bản đồ bang. |
 | Chức năng lấy từ phim | **Ám Bộ, đại chiến ninja, gọi hồn boss cũ, Sharingan sao chép thuật, chim đưa thư, suối nước nóng và quán mì, bia tưởng nhớ** | Ai cũng săn được kẻ phản làng, Ám Bộ săn được thì thưởng nhiều hơn. |
 | Quan hệ giữa người chơi | **Thầy trò, chỉ là danh nghĩa** | Hiện tên thầy cạnh tên trò, không thưởng sức mạnh. |
+| Trò chơi nhóm | **Theo phim, theo cốt truyện** | Làm nhiệm vụ theo tổ, kỳ thi Trung nhẫn, cả làng giữ làng, liên quân năm làng. |
 | Chế độ NRO muốn có sớm | **Cả bốn, sửa cho giống phim** | Doanh trại bang hội, tranh báu mỗi tối, đại hội võ thuật, luyện với thầy từng bậc. |
 | Việc trong làng ngoài đánh nhau | **Giống NRO** | Nhà riêng có chỗ nuôi đồ hồi sức, rương đồ, nâng đồ, chợ ký gửi, việc hằng ngày, sự kiện theo mùa. |
 | Mặc đồ có thấy trên người không | **Món nào mặc vào cũng thấy như NRO** | Nhân vật ghép từ đầu, áo, tay, quần, giày. Mỗi món chỉ vẽ một bộ mảnh, không vẽ lại cả người. |

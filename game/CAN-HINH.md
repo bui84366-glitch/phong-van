@@ -1,5 +1,7 @@
 # Hình cần cho màn học viện
 
+**Danh sách cũ, chỉ đủ cho học viện.** Sẽ viết lại từ luật: 132 quái, 43 trùm, 128 thuật, 8 loài thú, đồ mặc ghép từng mảnh. Trước lúc đó, tên quái và trùm từng chặng xem ở [hành trình](HANH-TRINH.md), kiểu đánh xem ở [đánh nhau và di chuyển](he-thong/DANH-NHAU.md). Mỗi con quái cần bốn hình: đứng, đi, đánh, trúng đòn. Mỗi trùm cần tám hình: đứng, hai bước đi, giơ tay, chém, lao, nhảy, trúng đòn.
+
 Ngày 24/12/2026. Danh sách gửi phiên phụ trách hình. Chuẩn phong cách đã chốt là [mẫu 2](anh-mau/man-hinh-2.png): pixel art, nhân vật nhỏ gọn, viền đậm, cảnh nhiều lớp, đất có bậc khi phù hợp. Trong lúc chờ hình mới, game dùng hình có sẵn làm hình tạm.
 
 ## Quy cách chung

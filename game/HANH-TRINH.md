@@ -1,22 +1,22 @@
 # Phong Vân · 38 chặng từ học viện đến ngày làm hòa
 
-**Bản viết lại ngày 24/12/2026.** Chủ dự án đã đồng ý sửa 21 chặng chính theo [bản rà](KIEM-TRA-38-CHANG.md), dặn tra kỹ, chuyển phim Naruto thành game và học cách làm của NRO. Hướng đi đã duyệt. Tên, số lượng, mẹo của từng trùm vẫn là đề xuất, chưa chơi thử. Bản cũ nằm trong lịch sử Git.
+**Viết lại 24/12/2026, soát lại 25/12/2026** cho khớp [điều chủ dự án đã chọn](QUYET-DINH.md) và luật trong `luat/`. Hướng đi đã duyệt. Tên, số lượng, mẹo của từng trùm vẫn là đề xuất, chưa chơi thử.
 
 ## Câu chuyện trong năm dòng
 
-Bạn là một học viên bình thường của làng mình chọn, cùng lớp với Lãnh Phong, người giỏi nhất lớp. Hai bạn vừa ganh đua vừa quý nhau. Lãnh Phong bỏ làng đi tìm sức mạnh và bạn không giữ được. Bạn lớn lên qua từng người thầy, từng trận thua và từng người ngã xuống. Cuối cùng bạn gặp lại cậu ở đúng thác nước năm xưa, đấu trận cuối rồi chìa tay làm hòa.
+Bạn là một học viên bình thường của làng mình chọn. Lãnh Phong là người giỏi nhất khóa: ở Làng Lá thì cùng lớp từ nhỏ, làng khác thì gặp cậu ở kỳ thi Trung nhẫn. Hai bạn vừa ganh đua vừa quý nhau. Lãnh Phong bỏ làng đi tìm sức mạnh và bạn không giữ được. Bạn lớn lên qua từng người thầy, từng trận thua và từng người ngã xuống. Cuối cùng bạn gặp lại cậu ở đúng thác nước năm xưa, đấu trận cuối rồi chìa tay làm hòa.
 
-Lãnh Phong là người trong truyện, **không chiếm chỗ** của người chơi thật trong tổ. Mọi tên đều là tên tạm.
+Lãnh Phong là người trong truyện, **không chiếm chỗ** của người chơi thật trong tổ. Làng, gia tộc và danh hiệu mang tên như phim, từng người mang tên riêng của Phong Vân.
 
 ## Mỗi chặng chính chơi thế nào
 
-Học từ NRO: nhận việc, đánh quái để mạnh lên, hạ thuộc hạ, gặp trùm, về báo rồi mở nơi mới. Lấy từ phim: sự kiện, bài học và cảm xúc.
+Truyện chỉ là một phần của game, phần còn lại chạy như NRO. Học từ NRO: nhận việc, đánh quái để mạnh lên, hạ thuộc hạ, gặp trùm, về báo rồi mở nơi mới. Lấy từ phim: sự kiện, bài học và cảm xúc.
 
 1. Gặp người giao việc trong làng. Một câu mục tiêu, có mũi tên chỉ đường.
 2. Đi qua bản đồ có hai loại quái thường và một con đầu đàn. Luyện lấy tiềm năng.
 3. Làm việc chính của truyện, như cứu người, tìm thuốc hoặc gỡ bùa.
 4. Hạ thuộc hạ. Chúng dùng một phần mẹo của trùm để người chơi làm quen.
-5. Đấu trùm. Mẹo gắn với bài vừa học. Thua thì đánh lại từ cửa phòng trùm.
+5. Đấu trùm cùng mọi người ở bản đồ chung. Mẹo gắn với bài vừa học. Gục thì bạn cứu trong 15 giây, không kịp thì tỉnh ở nhà thương rồi quay lại.
 6. Về báo. Nhận thuật mới, bạn mới hoặc nơi mới.
 
 **Luật chung**
@@ -24,30 +24,51 @@ Học từ NRO: nhận việc, đánh quái để mạnh lên, hạ thuộc hạ
 - Hạ trùm không tự lên hạng. Hạng xét riêng theo kỳ thi và người có thẩm quyền.
 - Mức sức mạnh chỉ là gợi ý. Thiếu sức thì trận khó hơn, không khóa cửa.
 - Không bắt giết hàng trăm con. Mỗi việc đánh quái trong truyện tối đa khoảng mười con.
-- Trùm truyện luôn có mặt cho từng tổ. Không phải chờ trùm xuất hiện theo giờ.
-- Tới P11 chưa mở thuật Hỏa, Phong, Lôi, Thổ, Thủy cho người chơi, vì P12 mới thử giấy. Kẻ địch vẫn dùng được.
-- Hạ nhẫn thiếu người được bù AI trong nhiệm vụ truyện theo 5B. Không bù AI khi thi.
+- Trùm chỉ có ở bản đồ chung, ra bất ngờ vài giờ một lần như NRO, khi ra thì báo cả game. Người đánh cú cuối lấy đồ, ai góp sức cũng được tính nhiệm vụ. Trong lúc chờ vẫn đánh quái và làm việc khác được.
+- Ba chương đầu (học viện, bài thử của thầy, chuyến đi đầu tiên) khác nhau theo làng. Từ P02 năm làng đi chung truyện phim.
+- Thử giấy chakra ngay sau khi tốt nghiệp, tự chọn một hệ. Đặt sớm ở P01 để người chơi có thuật hệ đầu tiên từ chuyến đi đầu. Đây là chỗ mình tạm chọn, phim để muộn hơn, ở P12.
+- Tổ thiếu người thì thầy xếp bạn máy, có người thật thì thay chỗ bạn máy.
 
-## Bậc quái và thuật theo chặng
+## Quái, trùm và thuật theo chặng
 
-| Chặng | Bậc quái | Thuật người chơi có thêm |
-|---|---|---|
-| P01 | Mộc nhân, thú rừng, cướp đường | Thể thuật, phi tiêu, phân thân, biến thân, thế thân, chạy trên cây và nước |
-| P02–P05 | Thú rừng lớn, Hạ nhẫn làng khác, thuộc hạ có thuật riêng | Bùa nổ, Cầu Xoáy, một thuật gia tộc không lộ hệ |
-| P10–P13 | Rối gỗ, rắn trắng, mặt nạ bốn hệ | Giải độc, thuật hệ đầu tiên, ghép hệ với Cầu Xoáy |
-| P15–P19 | Thú triệu hồi, bản sao trắng, kiếm sĩ | Tĩnh Khí |
-| P21–P25 | Ninja được gọi về từ cõi chết | Nội Lực, phong ấn, Cảm nhận |
-| P27–P34 | Quái thú khổng lồ và mảnh của nó | Chakra chung, đòn đôi, Mở Cổng Cơ Thể |
+Bảng này lấy thẳng từ `luat/`, khi luật đổi thì bảng đổi theo. Tên trong bảng là tên dùng. Dòng Quái và Trùm ở từng chặng bên dưới kể vai của chúng trong truyện. Con ghi “đêm” chỉ ra từ 18 giờ tới 6 giờ. Mánh của từng trùm và chỗ trùm ra nằm trong `luat/quai.js`.
 
-Cùng một loài có con thường và con đầu đàn, khác cỡ và màu, theo cách chia bậc của NRO. Thế thân phải bấm đúng lúc, giống phim.
+<!-- BANG:chang -->
+| Chặng | Sức mạnh | Quái, con đầu đàn in đậm | Trùm | Thuật mở thêm |
+|---|---|---|---|---|
+| **HV** Học viện ninja | 20.000 | Mộc nhân tập đấm, Lợn rừng, Cáo rừng, Mộc nhân xoay tay, **Lợn nanh dài**, Dơi đêm (đêm) | Thầy Hắc Vân | Phân Thân, Biến Thân, Thế Thân, Dồn Chakra, Ném Phi Tiêu, Ném Kunai |
+| **P01** Hạ nhẫn đầu tiên | 32.000 | Cướp đường, Lính đánh thuê, Kẻ mang vuốt xích, Cầm đầu toán cướp, **Bản sao nước**, Bóng trong sương (đêm) | Kiếm khách sương mù, Trùm cướp ảo ảnh, Kẻ trộm cuộn phong ấn, Học trò đất sét bỏ làng | Giải, Chạy Trên Cây, Gió Lốc Lá, Bùa Nổ, mỗi hệ một thuật, mỗi gia tộc một thuật |
+| **P02** Rừng tử thần | 48.000 | Rết khổng lồ, Đỉa rừng già, Thí sinh bịt mặt, Hổ rừng tử thần, **Trăn nuốt người**, Gấu lửng đêm (đêm) | Xà Nhân | Chạy Trên Nước, Thuấn Thân, Đá Bay Nhập Trận, Sư Tử Liên Đòn, Ba Lưỡi Cối Xay Gió, Ảo Cảnh Địa Ngục, Sương Mù |
+| **P03** Ngày làng bốc cháy | 72.000 | Ninja xâm nhập, Rắn phá tường, Lính cát, Chỉ huy giả dạng, **Rắn ba đầu**, Kẻ dò thám đêm (đêm) | Cậu bé cát và quái thú, Cậu bé cát dưới trăng (đêm) | Triệu Hồi, Bẫy Dây Thép, Cảnh Giả |
+| **P04** Thầy lang bỏ làng | 110.000 | Tay chân sòng bạc, Kẻ đòi nợ, Sên độc đường mòn, Vệ sĩ to xác, **Chủ sòng bạc gian**, Rắn thí nghiệm (đêm) | Y sư phản làng | Hoa Sen Trước, Bàn Tay Lành, Phong Vào Cuộn, Cầu Xoáy, mỗi hệ một thuật |
+| **P05** Đuổi theo người bạn cũ | 170.000 | Lính canh làng Âm Thanh, Nhện nhả tơ, Quỷ đất triệu hồi, Kẻ thổi sáo mê, **Ba quỷ khổng lồ**, Lính canh vô hồn (đêm) | Lãnh Phong mang ấn, Bốn thuộc hạ Âm Thanh | Gió Lốc Mạnh, Song Long Thăng Thiên, Cây Trói, Dao Chakra, Phân Thân Bóng |
+| **P10** Cứu thủ lĩnh Làng Cát | 280.000 | Bọ cạp cát, Rối gỗ hỏng, Chim đất sét lạc, Bản sao gương mặt mình, **Rối bọ cạp giáp sắt**, Bóng ma sa mạc (đêm) | Người múa rối cát đỏ, Thợ đất sét | Rút Độc, Cầu Xoáy Lớn, mỗi gia tộc một thuật |
+| **P11** Người bạn trên cầu | 460.000 | Rắn trắng, Tượng canh hang, Lính mang ấn, Vật thí nghiệm sổng chuồng, **Rắn trăm vảy**, Bóng cáo đỏ (đêm) | Xà Nhân lột xác | Khóa Năm Ngón, mỗi hệ một thuật |
+| **P12** Vệt trên giấy | 760.000 | Xác bị dựng dậy, Kẻ trộm mộ, Mộc nhân năm hệ, Vệ binh sống lại, **Đống xác biết đi**, Cáo lửa chập chờn (đêm) | Cựu vệ binh gọi xác, Kẻ tắt đèn cả làng (đêm) | Phi Tiêu Phân Bóng |
+| **P13** Hai kẻ không chết | 1,3 triệu | Kẻ săn tiền thưởng, Mặt nạ Gió, Mặt nạ Sét, Mặt nạ Lửa, **Mặt nạ Nước**, Tín đồ áo đen (đêm) | Kẻ bất tử, Kẻ nhiều tim | Hoa Sen Ngược, Lông Vũ Ru Ngủ, Truyền Chakra, Cầu Xoáy Mang Hệ |
+| **P15** Làng Mưa | 2,2 triệu | Lính canh Làng Mưa, Cá sấu ống ngầm, Cua phun bọt, Chó đẻ thêm đầu, **Tê giác húc**, Bướm giấy canh đêm (đêm) | Cô gái giấy, Ba thân mắt vòng | Bốn Ngọn Lửa Tím |
+| **P17** Sáu thân một ý chí | 3,9 triệu | Rết gai phá nhà, Bò tót triệu hồi, Chim mỏ khoan, Tắc kè tàng hình, **Gấu trúc triệu hồi**, Bóng cầm que sắt (đêm) | Sáu thân một ý chí, Người anh mắt đỏ, Bầy quạ mắt đỏ (đêm) | Điệu Vũ Trăng Khuyết, Màn Đêm, Kỳ Lân Sấm, mỗi hệ một thuật |
+| **P19** Hội nghị năm làng | 6,8 triệu | Sói tuyết, Người trắng mọc từ đất, Kiếm sĩ giáp sắt, Cận vệ đeo mặt nạ, **Tướng giáp tuyết**, Bóng trong bão tuyết (đêm) | Người cá mập, Lão già một tay đầy mắt | Vòng Tay Đá |
+| **P21** Bóng của chính mình | 12 triệu | Mực khổng lồ, Vượn đảo sấm, Người trắng giả đồng đội, Sóc khổng lồ, **Vua vượn đảo**, Bóng dưới thác (đêm) | Bóng của chính mình | Không có |
+| **P22** Bảy thanh kiếm | 20 triệu | Lính bị gọi hồn, Cung thủ hồi hồn, Xác mang bùa nổ, Đội trưởng hồi hồn, **Tướng quân tham vàng**, Kiếm khách trong sương (đêm) | Kiếm khách kim khâu, Cô gái nanh sét, Kiếm khách bùa nổ, Kiếm khách búa rìu, Kiếm khách kiếm đôi, Kẻ mượn mặt trong trại (đêm) | Công Buổi Sớm |
+| **P24** Kẻ mang mặt bạn mình | 36 triệu | Ngao nhả ảo ảnh, Người bong bóng dầu, Kẻ giả y sĩ, Lính khối bụi, **Sóng cát vàng**, Bóng mê cung (đêm) | Thủ lĩnh sương cũ, Kiếm khách dưới trăng khuyết (đêm) | mỗi hệ một thuật, mỗi gia tộc một thuật |
+| **P25** Người gọi hồn | 62 triệu | Rắn đá canh hang, Bản sao ghép mảnh, Rắn tiên hóa trắng, Bóng ca nương, **Bộ xương múa kiếm**, Quan tài biết mở (đêm) | Người gọi hồn | Không có |
+| **P27** Cả liên quân một đòn | 110 triệu | Mảnh quái thú to, Mảnh quái thú nhỏ, Gai gỗ bay, Mảnh ghép ba thân, **Đuôi quái thú**, Tro tàn mắt đỏ (đêm) | Quái thú khổng lồ | Dấu Trăm Ngày, Xích Phong Ấn |
+| **P28** Sau lớp mặt nạ | 190 triệu | Người mặt xoắn, Rễ cây hút chakra, Bóng lọt khe, Người gỗ khổng lồ, **Que đen vây quanh**, Mặt nạ vỡ (đêm) | Kẻ đeo mặt nạ, Người hai màu | Hổ Ban Trưa, Đòn Đôi |
+| **P30** Trăng đỏ | 330 triệu | Cầu đen lơ lửng, Bóng vô hình, Kén người treo, Rồng sét đen, **Hóa thân cây thần**, Mắt trăng đỏ (đêm) | Kẻ mạnh nhất thời loạn, Đoàn người mộng du (đêm) | Không có |
+| **P33** Bà tổ của chakra | 580 triệu | Thỏ tuyết khổng lồ, Đá sống cõi hoang, Vũng axit biết bò, Bóng đen thì thầm, **Rồng dung nham**, Kẻ gọi bão tuyết (đêm) | Bà tổ chakra | Bước Qua Cõi, Rồng Đêm Đỏ |
+| **P34** Dấu tay làm hòa | 1 tỷ | Cánh tay chakra, Cầu đen truy đuổi, Ký ức hận thù, Mình của ngày xưa, **Hai pho tượng thung lũng**, Ngàn chim đen (đêm) | Bà tổ hóa thỏ mười đuôi, Lãnh Phong trận cuối | Không có |
+<!-- /BANG:chang -->
+
+Thế thân phải bấm đúng lúc, giống phim. Ngoài thuật, mỗi chặng còn mở vài thứ ghi ở dòng **Mở ra**. Ba thứ mới có ở tài liệu, chưa có trong luật: Nội Lực, Cảm nhận, Chakra chung.
 
 ## Naruto · Lớn lên ở làng
 
 ### P01 · Hạ nhẫn đầu tiên · Naruto 1–26
 
-Ba màn, trả bài riêng, lưu riêng.
+Ba màn, trả bài riêng, lưu riêng. Năm làng có ba màn khác nhau, phần dưới kể đường của Làng Lá.
 
-**P01A · Học viện.** Chín bài trong [chương mở đầu](COT-TRUYEN.md).
+**P01A · Học viện.** Chín bài và một đêm trong [chương mở đầu](COT-TRUYEN.md).
 
 - **Phim:** trượt phân thân, bị xúi lấy cuộn thuật cấm rồi được thầy bảo vệ [tập 1](https://naruto-official.com/en/anime/naruto1/list/01_225).
 - **Quái:** mộc nhân, lợn rừng, cáo rừng.
@@ -67,13 +88,14 @@ Ba màn, trả bài riêng, lưu riêng.
 - **Phim:** nhận hộ tống người xây cầu [tập 6](https://naruto-official.com/en/anime/naruto1/list/01_230). Sát thủ chặn đường [tập 7](https://naruto-official.com/en/anime/naruto1/list/01_231). Tập giữ chakra bằng cách leo cây [tập 10](https://naruto-official.com/en/anime/naruto1/list/01_234). Cậu bé dùng gương băng [tập 13](https://naruto-official.com/en/anime/naruto1/list/01_237). Kẻ địch cũng biết khóc [tập 19](https://naruto-official.com/en/anime/naruto1/list/01_243).
 - **Bạn làm:** đưa ông thợ cầu qua sông, tập chạy lên thân cây, rồi giữ cầu cho thợ làm.
 - **Quái:** cướp đường, lính thuê, tên cầm đầu lính thuê.
-- **Trùm:** **Sát thủ sương mù** ẩn trong sương, tiếng nước báo hướng chém. Lần đầu chỉ cần cứu thầy khỏi quả cầu nước. Lần sau gặp thêm **cậu bé gương băng**, thân thật là tấm gương có hơi thở mờ.
+- **Trùm:** **Kiếm khách sương mù** ẩn trong sương, tiếng nước báo hướng chém. Lần đầu chỉ cần cứu thầy khỏi quả cầu nước. Lần sau gặp thêm **cậu bé gương băng**, thân thật là tấm gương có hơi thở mờ.
 - **Xong khi:** ông thợ an toàn và cầu nối xong. Cuối màn, người chơi chôn hai kẻ địch cạnh nhau.
-- **Mở ra:** chạy trên cây và trên nước. Kỳ thi Trung nhẫn, vòng viết [tập 24](https://naruto-official.com/en/anime/naruto1/list/01_248), câu hỏi cuối [tập 25](https://naruto-official.com/en/anime/naruto1/list/01_249).
+- **Làng khác gặp ai:** Làng Sương Mù gặp cùng kiếm khách này. Làng Cát gặp Trùm cướp ảo ảnh, Làng Mây gặp Kẻ trộm cuộn phong ấn, Làng Đá gặp Học trò đất sét bỏ làng.
+- **Mở ra:** chạy trên cây. Kỳ thi Trung nhẫn, vòng viết [tập 24](https://naruto-official.com/en/anime/naruto1/list/01_248), câu hỏi cuối [tập 25](https://naruto-official.com/en/anime/naruto1/list/01_249).
 
-### Kỳ thi Trung nhẫn và người chưa đủ tổ
+### Kỳ thi Trung nhẫn
 
-Thi ở P02 và P03 cần đủ tổ người thật. Người chưa đủ tổ đi **đường tuần tra**: vào cùng khu rừng tìm thí sinh bị lạc, gặp cùng trùm, rồi giữ lối thoát khi làng bị đánh. Đường này được bù AI và mở P04 như đường thi. Muốn xét lên Trung nhẫn thì vẫn phải thi, lúc nào đủ tổ cũng thi được.
+Mở lúc 12 giờ và 20 giờ mỗi ngày, chia hạng theo sức mạnh như đại hội của NRO. Thiếu người thì thí sinh máy vào thay và rất mạnh. Chưa thi hoặc thi trượt vẫn đi tiếp truyện: vào cùng khu rừng tìm thí sinh bị lạc, gặp cùng trùm, rồi giữ lối thoát khi làng bị đánh. Muốn lên Trung nhẫn thì phải qua kỳ thi, trượt thì thi lại ở lượt sau.
 
 ### P02 · Rừng tử thần · Naruto 27–52
 
@@ -82,7 +104,7 @@ Thi ở P02 và P03 cần đủ tổ người thật. Người chưa đủ tổ 
 - **Quái:** Rết và hổ rừng, hổ đầu đàn, ba tổ làng khác.
 - **Trùm:** **Xà Nhân.** Ba lần quật đuôi có báo trước. Không thể hạ ở chặng này. Mục tiêu là sống sót và kéo bạn bị thương ra khỏi vùng độc.
 - **Xong khi:** Tới tháp với đủ hai cuộn còn nguyên niêm phong.
-- **Mở ra:** Bùa nổ, học ở thầy. Vòng đấu loại.
+- **Mở ra:** Chạy trên nước, học ở thầy. Vòng đấu loại.
 
 ### P03 · Ngày làng bốc cháy · Naruto 53–80
 
@@ -134,11 +156,11 @@ Thi ở P02 và P03 cần đủ tổ người thật. Người chưa đủ tổ 
 ### P12 · Vệt trên giấy · Shippuden 54–71
 
 - **Phim:** Bắt đầu luyện biến đổi tính chất chakra [SP 55](https://naruto-official.com/en/anime/naruto2/list/01_499), thử giấy rồi luyện với nhiều phân thân [SP 56](https://naruto-official.com/en/anime/naruto2/list/01_500).
-- **Bạn làm:** Truyền chakra vào giấy. Giấy cháy, đứt, nhăn, vụn hay ướt sẽ cho biết thiên hướng. Sau đó luyện ba bài: gọi được hệ, giữ được hệ, đưa hệ vào đòn đánh.
+- **Bạn làm:** Lấy lại tờ giấy đã thử ngày mới tốt nghiệp, nhìn vệt cháy, đứt, nhăn, vụn hay ướt của hệ mình đã chọn. Sau đó luyện ba bài: gọi được hệ, giữ được hệ, đưa hệ vào đòn đánh.
 - **Quái:** Mộc nhân năm hệ ở bãi tập, con đầu đàn đổi hệ liên tục.
-- **Trùm:** **Bài kiểm tra của thầy.** Không có kẻ ác. Thầy dùng một hệ, người chơi tìm cách qua dù thuận hay nghịch hệ.
-- **Xong khi:** Thầy xác nhận ba bài. Hệ nào cũng qua được. Thử giấy lại vẫn cùng kết quả.
-- **Mở ra:** Thuật hệ đầu tiên. Sau này học thêm hệ khác, chậm hơn.
+- **Thử thách:** **Bài kiểm tra của thầy.** Thầy dùng một hệ, người chơi tìm cách qua dù thuận hay nghịch hệ. Ngoài bản đồ chung có **Cựu vệ binh gọi xác** quanh bốn lăng mộ [SP 60](https://naruto-official.com/en/anime/naruto2/list/01_504).
+- **Xong khi:** Thầy xác nhận ba bài. Hệ nào cũng qua được.
+- **Mở ra:** Phi Tiêu Phân Bóng, ném một thành nhiều.
 
 ### P13 · Hai kẻ không chết · Shippuden 72–88
 
@@ -147,7 +169,7 @@ Thi ở P02 và P03 cần đủ tổ người thật. Người chưa đủ tổ 
 - **Quái:** Kẻ săn tiền thưởng, bóng mặt nạ bốn hệ.
 - **Trùm:** **Kẻ nguyền rủa:** bị hắn lấy máu thì đánh hắn cũng đau mình, phải kéo ra khỏi vòng vẽ rồi dụ xuống hố. **Kẻ nhiều tim:** hạ từng mặt nạ bằng hệ khắc, sau đó mới hạ được hắn.
 - **Xong khi:** Một kẻ bị nhốt, một kẻ bị hạ. Báo tin cho gia đình người thầy.
-- **Mở ra:** Ghép hệ với Cầu Xoáy. Thuật có giá, dùng nhiều sẽ đau tay.
+- **Mở ra:** Ghép hệ với Cầu Xoáy. Thuật có giá, dùng nhiều sẽ đau tay. Đường học hệ thứ hai, khó bằng cả năm cửa Sharingan cộng lại.
 
 ### P15 · Làng Mưa · Shippuden 113–143
 
@@ -165,14 +187,15 @@ Thi ở P02 và P03 cần đủ tổ người thật. Người chưa đủ tổ 
 - **Quái:** Rết khổng lồ, chó nhiều đầu, tê giác triệu hồi.
 - **Trùm:** **Sáu thân.** Thân hút thuật chỉ đánh bằng tay. Thân gọi thú phải hạ trước. Thân máy có điểm hở sau lưng. Thân hồi sinh đứng xa, còn nó thì thân khác sống lại. Thân đọc hồn phải ngắt đòn. Thân đẩy có quãng nghỉ ngắn giữa hai lần đẩy.
 - **Xong khi:** Hạ đủ sáu thân, đi gặp người điều khiển và nghe hết chuyện của hắn. Trận kết bằng lời nói, không phải đòn cuối.
-- **Mở ra:** Trạng thái Tĩnh Khí, đứng yên để nạp. Làng dựng lại dần theo truyện của mỗi người.
+- **Mở ra:** Dạng Hiền Nhân, đứng yên để nạp. Làng dựng lại dần theo truyện của mỗi người.
 
 ### P19 · Hội nghị năm làng · Shippuden 197–221
 
 - **Phim:** Làng đổi người đứng đầu [SP 197](https://naruto-official.com/en/anime/naruto2/list/01_641). Năm thủ lĩnh họp [SP 199](https://naruto-official.com/en/anime/naruto2/list/01_643). Bạn cũ xông vào [SP 202](https://naruto-official.com/en/anime/naruto2/list/01_646), [SP 204](https://naruto-official.com/en/anime/naruto2/list/01_648). Kẻ đeo mặt nạ tuyên chiến [SP 205](https://naruto-official.com/en/anime/naruto2/list/01_649). Trận với thủ lĩnh ngầm [SP 209](https://naruto-official.com/en/anime/naruto2/list/01_653). Hai người bạn nhìn rõ số phận của nhau [SP 215](https://naruto-official.com/en/anime/naruto2/list/01_659).
 - **Bạn làm:** Hộ tống đoàn của làng qua xứ tuyết. Giữ cửa phòng họp, đưa từng thủ lĩnh ra chỗ an toàn, rồi theo dấu tới cây cầu.
 - **Quái:** Sói tuyết, bản sao trắng, kiếm sĩ bị điều khiển.
-- **Trùm:** **Lãnh Phong trong giận dữ.** Có bộ giáp linh hồn lớn dần qua ba mức. Càng đánh mạnh cậu càng giận. Giữ khoảng cách, bảo vệ thủ lĩnh tới khi hết giờ.
+- **Cảnh lớn:** **Lãnh Phong trong giận dữ.** Có bộ giáp linh hồn lớn dần qua ba mức. Càng đánh mạnh cậu càng giận. Giữ khoảng cách, bảo vệ thủ lĩnh tới khi hết giờ.
+- **Trùm ở bản đồ chung:** **Lão già một tay đầy mắt**, gục mười lần mới gục hẳn, và **Người cá mập** dâng cả hồ nước.
 - **Xong khi:** Năm thủ lĩnh còn sống và liên minh ra đời. Hẹn Lãnh Phong một trận cuối.
 - **Mở ra:** Băng Liên Minh. Được nhận nhiệm vụ ở cả năm làng.
 
@@ -194,7 +217,7 @@ Các trạm trong chiến tranh thuộc thế giới chung. Mỗi tổ xong vi�
 - **Phim:** Tượng khổng lồ phá trận [SP 276](https://naruto-official.com/en/anime/naruto2/list/01_720). Bảy kiếm khách trở lại, đội phong ấn cần người thay [SP 284](https://naruto-official.com/en/anime/naruto2/list/01_728). Hai kiếm khách đi đôi [SP 288](https://naruto-official.com/en/anime/naruto2/list/01_732). Kiếm sét [SP 289](https://naruto-official.com/en/anime/naruto2/list/01_733).
 - **Bạn làm:** Thay đội phong ấn đã kiệt sức. Đánh gục từng kiếm khách rồi giữ yên cho đồng đội phong ấn, vì đánh gục chưa đủ.
 - **Quái:** Bản sao trắng, lính cõi chết, đội trưởng toán đánh úp.
-- **Trùm:** **Bảy kiếm khách**, mỗi thanh một mẹo. Ba trận bắt buộc: kiếm búa chẻ khiên thì né, không đỡ. Kiếm kim kéo chỉ thì cắt chỉ trước. Kiếm sét thì rời chỗ nước. Bốn thanh còn lại là trận thêm.
+- **Trùm:** **Năm trong bảy kiếm khách**, mỗi thanh một mẹo. Ba trận bắt buộc: búa rìu phá mọi tường chắn thì áp sát lúc hắn vừa ném. Kim khâu kéo dây thép thì chém đứt dây trước. Nanh sét thì rời chỗ nước. Bùa nổ và kiếm đôi là trận thêm. Hai thanh còn lại nằm ở Kiếm khách sương mù (P01) và Người cá mập (P19).
 - **Xong khi:** Phong ấn ba kiếm khách và giữ tuyến rút quân.
 - **Mở ra:** Bùa phong ấn. Chọn một kiểu kiếm để học lâu dài.
 
@@ -239,9 +262,9 @@ Các trạm trong chiến tranh thuộc thế giới chung. Mỗi tổ xong vi�
 - **Phim:** Người thầy thể thuật mở hết tám cổng [SP 418](https://naruto-official.com/en/anime/naruto2/list/01_862), [SP 420](https://naruto-official.com/en/anime/naruto2/list/01_864). Vị tổ của ninja trao sức mạnh [SP 421](https://naruto-official.com/en/anime/naruto2/list/01_865). Tổ nhớ lại bài học đầu tiên [SP 425](https://naruto-official.com/en/anime/naruto2/list/01_869). Cả thế giới vào mộng [SP 426](https://naruto-official.com/en/anime/naruto2/list/01_870).
 - **Bạn làm:** Giữ chân kẻ mạnh nhất cho thầy thể thuật mở cổng. Khi trăng đỏ lên, dùng lại bài phối hợp đầu tiên của tổ để che cho nhau.
 - **Quái:** Cầu đen bay quanh trùm, rễ cây quấn người.
-- **Trùm:** **Kẻ mạnh nhất.** Chỉ thể thuật và Tĩnh Khí làm hắn đau. Cầu đen xóa mọi thuật nó chạm vào. Cuối trận hắn không thua, mục tiêu là sống qua ánh trăng.
+- **Trùm:** **Kẻ mạnh nhất.** Chỉ thể thuật và dạng Hiền Nhân làm hắn đau. Cầu đen xóa mọi thuật nó chạm vào. Cuối trận hắn không thua, mục tiêu là sống qua ánh trăng.
 - **Xong khi:** Cả tổ ở trong vòng che khi trăng sáng nhất.
-- **Mở ra:** Mở Cổng Cơ Thể, mạnh lên trong chốc lát rồi mệt. Nhánh mộng ở Thư viện làng.
+- **Mở ra:** Nhánh mộng ở Thư viện làng. Mở Cổng Cơ Thể thì ai luyện đủ bảy cấp thể thuật đều mở được, không chờ tới chặng này.
 
 ### P33 · Bà tổ của chakra · Shippuden 459–469
 
@@ -274,14 +297,14 @@ Có thể bỏ qua, không giữ chìa khóa của truyện chính. Mở sau ch�
 | P20 | Shippuden 222–242 | Tàu kẹt ở bến [SP 223](https://naruto-official.com/en/anime/naruto2/list/01_667) | Lặn gỡ lưới, cho tàu ra khơi trước P21 | Cua khổng lồ, đánh càng trước |
 | P23 | Shippuden 290–295 | Đánh gần nơi dân trốn [SP 291](https://naruto-official.com/en/anime/naruto2/list/01_735) | Dụ địch ra xa hầm rồi đưa dân đi | Võ sĩ hút sức, không đứng gần lâu |
 
-## Trùm thế giới
+## Vĩ thú ngoài bản đồ chung
 
-Theo cách nhiều người cùng săn trùm trong NRO. Có báo giờ và nơi. Phần thưởng là trang trí và tiềm năng, không cần cho truyện. Ai góp sức đều có phần, tính cả người cứu thương.
+Cả khu cùng săn, ra bất ngờ như mọi trùm khác. Người đánh cú cuối được mang con vĩ thú đó ba ngày, trong lúc đó bị Akatsuki săn. Hai con dưới đây có chặng truyện riêng. Đủ chín con và cách hạ nằm trong `luat/thu.js`.
 
-| Mã | Dải tập | Phim | Trùm và mẹo |
+| Mã | Dải tập | Phim | Con và mẹo |
 |---|---|---|---|
-| P14 | Shippuden 89–112 | Quái thú ba đuôi trong hồ [SP 99](https://naruto-official.com/en/anime/naruto2/list/01_543) | **Rùa hồ sương.** Lăn tròn thì né lên bậc cao. Sương gọi nỗi sợ, đứng gần bạn để tan sương |
-| P16 | Shippuden 144–151 | Người mang quái thú sáu đuôi [SP 147](https://naruto-official.com/en/anime/naruto2/list/01_591) | **Sên bong bóng.** Bong bóng nhốt người, bạn bên ngoài phải chọc vỡ. Đánh để cứu người bên trong |
+| P14 | Shippuden 89–112 | Quái thú ba đuôi trong hồ [SP 99](https://naruto-official.com/en/anime/naruto2/list/01_543) | **Tam Vĩ, rùa ba đuôi.** Lăn tròn thì né lên bậc cao, đánh lúc nó ngửa bụng. Sương gọi nỗi sợ, đứng gần bạn để tan sương |
+| P16 | Shippuden 144–151 | Người mang quái thú sáu đuôi [SP 147](https://naruto-official.com/en/anime/naruto2/list/01_591) | **Lục Vĩ, sên bong bóng.** Bong bóng nhốt người, bạn bên ngoài phải chọc vỡ. Đánh để cứu người bên trong |
 
 ## Thư viện làng
 
@@ -310,9 +333,10 @@ Mở sau P34, chơi thứ tự nào cũng được.
 
 P01 → P02 → P03 → P04 → P05 → P10 → P11 → P12 → P13 → P15 → P17 → P19 → P21 → P22 → P24 → P25 → P27 → P28 → P30 → P33 → P34.
 
-- **Thiếu tổ:** đi đường tuần tra, tới được P04.
+- **Chưa qua kỳ thi:** đi đường tìm thí sinh lạc, tới được P04.
+- **Trùm chưa ra:** làm bước khác của chặng trước, không đứng chờ không.
 - **P10 chia nhánh:** xong cứu viện hoặc giữ làng đều mở P11. Chơi lại nhánh kia không nhận thưởng truyện lần hai.
-- **P27 vắng người:** có bản truyện cho một tổ.
+- **P27 vắng người:** sức trùm tính theo số người đánh, ít nhất như bốn người.
 - **Mất mạng ở P28:** vào lại đúng bước đang làm, thưởng chỉ nhận một lần.
 - **Rời sách ở P31:** về đúng chỗ, đúng hạng, đúng đồ.
 - **Trận phải thua ở P02, P11, P15, P30:** báo rõ mục tiêu là sống sót hoặc rút lui, tránh để người chơi tưởng mình chơi dở.
@@ -320,6 +344,6 @@ P01 → P02 → P03 → P04 → P05 → P10 → P11 → P12 → P13 → P15 → 
 ## Nguồn và giới hạn
 
 - Phim: số tập dẫn thẳng tới trang chính thức. Ngày 24/12/2026 đã đọc tóm tắt của 215 tập liên quan, chưa xem tập phim. “SP” là Shippuden. Một số chi tiết trận đấu là hiểu biết chung về phim, chưa có trong tóm tắt.
-- NRO: [danh sách nhiệm vụ](https://www.thegioididong.com/game-app/tong-hop-danh-sach-nhiem-vu-ngoc-rong-online-tu-a-z-moi-nhat-1354624), [bảng 26 nhiệm vụ](https://nickdaoquan.com/tin-tuc/tong-hop-26-nhiem-vu-ngoc-rong-online-nro-tu-a-z-02-11-2026) và [dữ liệu quái](https://github.com/duykhongphai/DataNro). Đều không phải nguồn chính thức. Chưa chơi thử.
+- NRO: [danh sách nhiệm vụ](https://www.thegioididong.com/game-app/tong-hop-danh-sach-nhiem-vu-ngoc-rong-online-tu-a-z-moi-nhat-1354624), [bảng 26 nhiệm vụ](https://nickdaoquan.com/tin-tuc/tong-hop-26-nhiem-vu-ngoc-rong-online-nro-tu-a-z-02-11-2026) và [dữ liệu quái](https://github.com/duykhongphai/DataNro). Đều không phải nguồn chính thức, hai danh sách nhiệm vụ gần giống nhau. Chưa chơi thử. Đường đi qua trùm của NRO, dùng làm mẫu cho nhịp các chặng: Tàu Pảy Pảy → Bulon, Ukulele, Quỷ mập (đi cùng bang) → Akkuman, Tambourine, Drum → doanh trại Độc Nhãn → Kuku, Mập Đầu Đinh, Rambo, Tiểu đội sát thủ, Fide ba dạng → Android, King Kong → Xên ba dạng, Mabư. Trước trùm lớn luôn có thuộc hạ, và có trùm đổi nhiều dạng.
 - Game Naruto khác cũng biến trận trong phim thành trùm nhiều đoạn. Theo [hướng dẫn Storm 3](https://www.trueachievements.com/game/Naruto-Shippuden-Ultimate-Ninja-Storm-3/walkthrough/3), sát thủ sương mù nhanh và mạnh hơn khi gần hết máu. Chỉ đọc qua kết quả tìm kiếm.
 - Diễn biến bám sát phim. Tên, hình, lời thoại là của riêng Phong Vân. **Vẫn có rủi ro bản quyền** nếu phát hành. Cần người có chuyên môn xem trước.

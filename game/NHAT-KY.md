@@ -26,7 +26,7 @@ Việc tiếp theo: `game/index.html` và phần vẽ, điều khiển phím và
 
 ## Mốc 3 · Rà 38 chặng, 24/12/2026
 
-- Thêm [bản rà 38 chặng, trùm, quái, chiêu và nhiệm vụ NRO](KIEM-TRA-38-CHANG.md). Chưa sửa `HANH-TRINH.md`, chờ chủ dự án duyệt.
+- Thêm bản rà 38 chặng, trùm, quái, chiêu và nhiệm vụ NRO (đã gộp vào `HANH-TRINH.md`, gỡ ở mốc 5). Chưa sửa `HANH-TRINH.md`, chờ chủ dự án duyệt.
 - `luat/luat.js` viết theo chín bài cũ, có đêm cuộn thuật cấm. `COT-TRUYEN.md` bản 0.30 đã đổi bài 7 và bỏ đêm đó. Hai bên còn lệch, sửa sau khi chủ dự án chọn.
 - Thêm [danh sách hình cần vẽ](CAN-HINH.md). Chia việc theo lời chủ dự án: phiên này làm `game/`, phiên kia làm `tai-nguyen/`.
 - Bổ sung bốn chỗ dễ kẹt hoặc lặp vào bản rà 38 chặng.
@@ -55,3 +55,27 @@ Cách kiểm: `node --test game/kiem-thu/`. Lần cuối 104 bài, đạt 104.
 | Quái phim không có | Đánh dấu `them: true`, 32 con, chưa tới ba phần mười. |
 
 **Chưa chắc.** Bảng tóm tắt chỉ cho biết ý chính của tập, chưa xem hết phim. Mọi con số chưa chơi thử với người thật.
+
+## Mốc 5 · Di chuyển và dọn thư mục, 25/12/2026
+
+**Thêm**
+
+- `luat/di-chuyen.js`: người, 14 kiểu quái và trùm đi lại, báo trước rồi mới ra đòn. 31 bài kiểm đạt.
+- `kiem-thu/tran.test.js`: 32 bài kiểm viết sẵn cho phần trận đấu. Chưa có `luat/tran.js` nên đang được bỏ qua, có tệp đó thì tự chạy.
+- [Đánh nhau và di chuyển](he-thong/DANH-NHAU.md): số liệu NRO đọc được, chi tiết trong phim, luật của Phong Vân.
+- `kiem-thu/bang.js`: ghi bảng quái, trùm, thuật trong tài liệu thẳng từ luật. Có bài kiểm báo khi bảng cũ.
+- [README.md](README.md): chỉ chỗ cho từng tài liệu.
+
+**Gỡ vì trùng hoặc không dùng**
+
+| Tệp | Lý do |
+|---|---|
+| `luat/luat.js`, `luat/tran.js`, `kiem-thu/luat.test.js` | Bản cũ ba làng tên tạm. Luật mới đã thay hết. |
+| `anh-mau/man-hinh-1.png` | Mẫu chủ dự án không chọn. |
+| `KIEM-TRA-38-CHANG.md` | Bản rà cũ, phần còn dùng đã nằm trong `HANH-TRINH.md`. |
+
+Lấy lại được từ lịch sử, ví dụ `git show 6aaef4f:game/KIEM-TRA-38-CHANG.md`.
+
+**Sửa chỗ nói ngược nhau.** Trùm luôn có mặt nay là ra bất ngờ ở bản đồ chung. Hệ chakra bốc kín nay là tự chọn. Giấy thử từ P12 đưa về P01. Thi Trung nhẫn thiếu người nay có thí sinh máy. Học viện 30 phút nay là khoảng 7 giờ. Đêm cuộn thuật cấm có lại trong chín bài. Tên làng tạm bỏ hết. P22 ghi năm kiếm khách, hai thanh còn lại ở P01 và P19.
+
+Cách kiểm: `node --test game/kiem-thu/`. Lần cuối 168 bài: đạt 136, chờ 32, sai 0. Chưa có màn hình nên chưa thử trên trình duyệt.

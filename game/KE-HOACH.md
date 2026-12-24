@@ -1,43 +1,71 @@
 # Kế hoạch làm game Phong Vân
 
-**Ngày 24/12/2026.** Gom mọi yêu cầu của chủ dự án và của kho này, ghi rõ cái nào thiếu, rồi làm lần lượt từ trên xuống. Xong mục nào lưu lên GitHub mục đó.
-
-**Thứ tự chủ dự án đã dặn:** xong các hệ thống trước, rồi mới biết cần vẽ hình gì. Chỗ nào không hợp lý hoặc chưa rõ thì hỏi.
+**Cập nhật 25/12/2026.** Làm lần lượt từ trên xuống, xong mục nào lưu lên GitHub mục đó. Thứ tự chủ dự án đã dặn: xong các hệ thống trước, rồi mới biết cần vẽ hình gì. Truyện chỉ là một phần, phần còn lại chạy như NRO.
 
 ## Làm lần lượt
 
-| Bước | Việc | Xong khi | Tình trạng |
-|---|---|---|---|
-| 1 | Đọc phim và NRO: 720 tập, mọi nhân vật, sự kiện, nhóm, thuật | Có bảng nhân vật và bảng sự kiện kèm nguồn | Đọc xong tóm tắt 720 tập và 945 nhân vật, đang ghi thành bảng |
-| 2 | Cách chuyển thể: cốt lõi phim, sự kiện, cơ chế, độ khó, hình, tiếng | Mỗi mục có đủ: phim có gì, NRO làm gì, game làm gì | Đang làm |
-| 3 | Mười bốn hệ thống ở bảng dưới | Mỗi hệ thống có luật, số liệu và bài kiểm chạy được | Đang làm |
-| 4 | Hỏi chủ dự án những chỗ chưa rõ | Có câu trả lời, ghi lại | [Mười hai câu đã trả lời](QUYET-DINH.md), còn hỏi tiếp khi gặp chỗ khó |
-| 5 | Sửa các tài liệu cũ cho khớp | Không còn chỗ nói ngược nhau | Hành trình đã viết lại |
-| 6 | Danh sách hình, hiệu ứng, âm thanh cần có, lấy ra từ bước 3 | Biết rõ có gì, thiếu gì | Chưa |
-| 7 | Tạo nốt hình bằng ChatGPT của chủ dự án | Đã xem từng hình, đúng mẫu 2, có trong kho | Tài khoản đã sẵn sàng, chờ bước 6 |
-| 8 | Dựng màn Học viện chơi được | Chơi từ tạo nhân vật tới nhận băng trán | Có luật bản đầu, chưa có màn hình |
-| 9 | Thử trên máy tính và điện thoại nằm ngang | Có ảnh chụp, tải lại không mất tiến độ | Chưa |
-| 10 | Làm tiếp các chặng sau | Chơi nối tiếp sau tốt nghiệp | Chưa |
-| 11 | Chơi mạng nhiều người | Hai máy gặp nhau trong cùng sân | Chưa, cần máy chủ |
+| Bước | Việc | Tình trạng |
+|---|---|---|
+| 1 | Đọc phim và NRO | **Xong phần tóm tắt**: 720 tập, 945 nhân vật. Ghi chép thô không đưa lên kho công khai vì bản quyền, chỉ đưa kết luận. |
+| 2 | Cách chuyển thể: phim có gì, NRO làm gì, game làm gì | [Đánh nhau và di chuyển](he-thong/DANH-NHAU.md) đã ghi. Các hệ thống khác nằm trong ghi chú của từng tệp luật, chưa thành bài riêng. |
+| 3 | Mười bốn hệ thống ở bảng dưới | Tám tệp luật xong. Còn năm: trận đấu, đồ và tiền, chế độ chơi, bản đồ, nhiệm vụ. |
+| 4 | Hỏi chủ dự án những chỗ chưa rõ | **Xong**: [106 câu](../input/CHAT-2026-12-24-LAM-GAME.md), gom lại ở [bảng quyết định](QUYET-DINH.md). |
+| 5 | Sửa các tài liệu cũ cho khớp | **Xong** ngày 25/12. Bảng quái, trùm, thuật nay lấy thẳng từ mã. |
+| 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | Chưa. [Danh sách cũ](CAN-HINH.md) chỉ đủ cho học viện. |
+| 7 | Tạo nốt hình bằng ChatGPT của chủ dự án | Chờ bước 6. Làm cùng đoạn chat vẽ hình. |
+| 8 | **Sân thử** để nhìn thấy quái, trùm, nhân vật đi lại và đánh nhau. Sau đó dựng màn Học viện | Chưa có màn hình nào. |
+| 9 | Thử trên máy tính và điện thoại nằm ngang | Chưa |
+| 10 | Làm tiếp các chặng sau | Chưa |
+| 11 | Chơi mạng nhiều người | Chưa, cần máy chủ |
+
+**Việc kế tiếp khi chủ dự án bảo làm tiếp:** viết `luat/tran.js` cho đạt 32 bài kiểm viết sẵn, rồi dựng sân thử.
 
 ## Mười bốn hệ thống
 
-| Hệ thống | Lấy từ phim | Tình trạng |
+| Hệ thống | Tệp | Tình trạng |
 |---|---|---|
-| Sức mạnh | Chakra, tám chỉ số, năm hệ khắc nhau, cái giá của sức mạnh | Đang làm |
-| Chiến đấu | Thể thuật, kết ấn, thế thân, ảo thuật, đòn phối hợp | Có bản đầu cho học viện |
-| Thuật | Hạng E tới S, học thầy, luyện cho thạo | Thiếu |
-| Làng và gia tộc | Năm làng lớn, huyết kế, bí thuật | Có tên tạm, thiếu năng lực |
-| Hạng ninja | Học viên, Hạ, Trung, Thượng nhẫn, trưởng làng như Hokage | Có hai hạng đầu |
-| Nhân vật và quan hệ | Thầy, bạn, đối thủ, ba bậc thầy huyền thoại | Thiếu bảng đầy đủ |
-| Kẻ địch và trùm | Orochimaru, Akatsuki, các thuộc hạ | Có trong hành trình, thiếu số liệu |
-| Vĩ thú | Chín con, người mang vĩ thú | Có hai con, thiếu bảy |
-| Thú triệu hồi | Giao ước bằng máu, bài thử của con đầu đàn. Dùng như đệ tử NRO | Đang làm |
-| Ninja bỏ làng | Bị treo thưởng, sống ngoài làng, được tha mới về | Đang làm |
-| Nhiệm vụ và sự kiện | Nhiệm vụ hạng D tới S, kỳ thi, chiến tranh | Có 38 chặng, thiếu nhiệm vụ hằng ngày |
-| Vật phẩm và tiền | Nhẫn cụ, bùa nổ, thuốc, quán mì, áo giáp | Thiếu |
-| Độ khó | Khó như NRO và như phim | Thiếu |
-| Hội nhóm và chơi chung | Tổ ba người, liên quân, thi đấu | Có luật tổ, thiếu hội và thi đấu |
+| Sức mạnh, độ khó, nhịp 22 chặng | `suc-manh.js` | Xong |
+| Làng và gia tộc | `lang.js` | Xong: 5 làng, 18 gia tộc |
+| Nhân vật và tên riêng | `nguoi.js` | Có 83 người. Còn thiếu bạn học của bốn làng ngoài Làng Lá |
+| Thuật | `thuat.js` | Xong: 128 thuật, mỗi thuật bảy cấp |
+| Quái và trùm | `quai.js` | Xong: 132 quái, 43 trùm, giờ ra bất ngờ |
+| Thú triệu hồi, vĩ thú | `thu.js` | Xong: 8 loài thú, 9 vĩ thú |
+| Hạng, kỳ thi, phản làng, Sharingan, biến hình, hệ thứ hai, cứu người | `hang.js` | Xong |
+| Di chuyển | `di-chuyen.js` | Xong |
+| Trận đấu | `tran.js` | Có 32 bài kiểm, chưa có mã |
+| Đồ, nâng đồ, tiền, báu vật | `do.js` | Có thiết kế ở dưới |
+| Chế độ chơi theo giờ | `che-do.js` | Có thiết kế ở dưới |
+| Bản đồ | `ban-do.js` | Có thiết kế ở dưới |
+| Nhiệm vụ | `viec.js` | Có thiết kế ở dưới |
+| Hội nhóm, chơi mạng | | Sau cùng, cần máy chủ |
+
+## Thiết kế năm phần luật còn lại
+
+Đề xuất để làm theo, dựa trên các quyết định đã có. Con số có thể đổi khi chơi thử.
+
+**Trận đấu.** Ghi ở [đánh nhau và di chuyển](he-thong/DANH-NHAU.md).
+
+**Đồ, nâng đồ, tiền**
+
+- Bảy chỗ mặc: băng trán, áo, quần, găng, giày, túi nhẫn cụ, bùa hộ thân. Khoảng mười bậc đồ. Món nào mặc cũng thấy trên người.
+- Nâng từ +1 tới +10. Tỉ lệ thành công 100, 90, 80, 70, 55, 45, 35, 25, 15, 10 phần trăm. Từ cấp 5 hỏng là vỡ món đồ, dưới cấp 5 chỉ mất đá. Báo phần trăm trước khi bấm.
+- Khảm đá không quá ba lỗ. Nhẫn Đạo là lời thề chọn một lần, cho một điểm mạnh nhỏ. Cơm nắm nấu ở nhà, mì ở quán.
+- Hai loại tiền: Ryō kiếm từ quái, ngọc mua bằng tiền thật như NRO. Không nạp vẫn được khoảng năm tới tám ngọc mỗi ngày. Không bán thú, thuật, Sharingan, vĩ thú.
+
+**Bốn bộ báu vật**, gom đủ thì chọn một trong bốn phần thưởng
+
+| Bộ | Bốn phần thưởng |
+|---|---|
+| Chín mảnh chakra, mở Hộp Cực Lạc | Một phần mười sức mạnh thành tiềm năng · giàu to · đổi gia tộc · hồi mắt đã mờ |
+| Chín mảnh chakra, gọi Lục Đạo Tiên Nhân | Năm thuật đang mang lên một cấp · thú mở thêm một kỹ năng · bảy ngày chakra hồi nhanh gấp ba · lời tiên tri nới một hạn đã lỡ |
+| Bảy thanh kiếm Làng Sương Mù | Chọn một trong bốn sức của kiếm |
+| Mười chiếc nhẫn Akatsuki | Áo choàng mây đỏ · kho bạc · đòn cặp đôi · bản đồ giờ trùm |
+
+**Chế độ chơi theo giờ.** Kỳ thi Trung nhẫn 12 giờ và 20 giờ. Tranh báu mỗi tối. Doanh trại và hang của bang hội. Luyện với thầy từng bậc. Đấu xếp hạng với bản sao. Tranh đất và gọi hồn trùm cũ mỗi tuần. Đại chiến ninja mỗi tháng. Đêm trăng đỏ tối thứ Bảy. Tắt game quá 30 phút thì tự luyện, dừng lại trước hạn của cửa Sharingan để không lỡ khi đang ngủ.
+
+**Bản đồ.** Khoảng 40 tới 44 bản đồ. Mỗi bản đồ ghi nơi nối tới, chặng, địa hình, có bị đánh lén không, ban đêm đổi gì. Mọi chỗ trùm ra trong `quai.js` phải có thật. Mỗi bản đồ mở ít nhất năm khu.
+
+**Nhiệm vụ.** 22 chặng, mỗi chặng tám bước: đánh quái và nhặt đồ như NRO rồi tới một cảnh phim. Thêm việc hằng ngày và hằng tuần. Ba thứ ghi trong hành trình mà luật chưa có: Nội Lực, Cảm nhận, Chakra chung.
 
 ## Yêu cầu đã duyệt trong kho
 
@@ -45,17 +73,17 @@
 |---|---|---|
 | Thế giới chung, hơn 1.000 người, mỗi khu 30–50 người | Luật tách khỏi phần vẽ | Máy chủ, phần mạng |
 | Android, iPhone, Windows, web | Chọn làm bản web trước | Đóng gói cho điện thoại |
-| 01. Thiên hướng chakra rút kín một lần | Có trong luật | Bài thử giấy ở chặng P12 |
+| Hệ chakra đầu tiên tự chọn khi thử giấy, thay câu 01 | Có trong bảng quyết định | Màn thử giấy |
 | 02. Chọn làng rồi chọn gia tộc | Có trong luật | Màn hình chọn |
-| 03. Năng lực gia tộc theo phim | Tên tạm | Từng năng lực, cái giá, điều kiện mở |
-| 04. Bắt đầu ở học viện, thi đỗ mới có băng trán | Có trong luật | Màn chơi |
-| 05. Tổ ba Hạ nhẫn và một thầy, thiếu thì bù AI trong truyện | Ghi trong hành trình | Luật và màn chơi |
+| 03. Năng lực gia tộc theo phim | Có trong luật, kèm cái giá | Hình và hiệu ứng riêng |
+| 04. Bắt đầu ở học viện, thi đỗ mới có băng trán | Có trong hành trình | Màn chơi |
+| 05. Tổ ba Hạ nhẫn và một thầy, thiếu thì bù bạn máy | Ghi trong hành trình | Luật và màn chơi |
 | 06. Nhiệm vụ nội bộ và liên làng | Nguyên tắc | Luật nhận việc |
 | 09–11. Tự luyện khi chờ, thầy gọi thì vào bài ngay | Nguyên tắc | Cần phần mạng |
-| Hình theo [mẫu 2](anh-mau/man-hinh-2.png) | Có một phần hình | Theo bước 6 và 7 |
-| Mỗi thuật có dấu hiệu hình và tiếng riêng | 22 hiệu ứng, 6 âm thanh | Bảng thuật, âm thanh còn lại |
+| Hình theo [mẫu 2](anh-mau/man-hinh-2.png) | Có hình tạm, chủ dự án chưa ưng | Theo bước 6 và 7 |
+| Mỗi thuật có dấu hiệu hình và tiếng riêng | 22 hiệu ứng, 6 âm thanh | Hiệu ứng, âm thanh còn lại |
 | Không dùng Boruto, không chép hình, nhạc, lời của phim và NRO | Đang giữ | Rà quyền trước khi phát hành |
 
 ## Giới hạn
 
-Chưa phát hành, không mua gì, không ghi thông tin riêng lên kho. Không đụng vào `tai-nguyen/`, `bo-tai-nguyen/`, `tai-lieu/`, `quan-ly/` vì đoạn chat vẽ hình đang giữ. Hình mới để trong `game/hinh/`.
+Chưa phát hành, không mua gì, không ghi thông tin riêng lên kho. Đoạn chat làm game chỉ sửa trong `game/`. Đoạn chat vẽ hình giữ `tai-nguyen/`, `bo-tai-nguyen/`, `tai-lieu/`, `input/`, `quan-ly/`.
