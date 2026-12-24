@@ -59,3 +59,7 @@ Vết rạn sáng chạy trên phiến tối. Các mũi mọc lệch nhịp theo
 ### Thủy Độn · Khối nước, sóng, giọt văng và gợn chân · 0.37.6
 
 Sóng có mào bọt trắng, thân nhiều lớp và giọt rơi theo quỹ đạo. Tách gợn khi bước trên nước với bọt khi rơi xuống nước. Khối bay là mẫu dự phòng. [Đối chiếu 10 tập, NRO và bốn bài kỹ thuật](NGUON.md).
+
+### Sửa cụm khói, tàn lửa và nhánh điện · 0.37.7
+
+Thay các vòng hạt đều nhau bằng khối khói có chung đường bao, bung nhanh và tan dần. Tàn bay chậm lại, nhỏ dần. Lôi tách nhánh nhỏ khỏi đường chính và giữ dáng tia chính qua hai khung để dễ nhìn.

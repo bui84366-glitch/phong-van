@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.37.6
+# Kiểm tra bàn giao · 0.37.7
+
+## 0.37.7 · 25/12/2026
+
+Linux, Node. Đối chiếu 49 bảng với 588 khung rời, độ trong, biên, nhịp né và bốn báo đòn trùm. Đạt. Khung cuối khói ban đầu quá mờ. Đã chỉnh mức cuối và thử lại cả 588 khung. Chưa thử với tài khoản online.
 
 ## 0.37.6 · 25/12/2026
 

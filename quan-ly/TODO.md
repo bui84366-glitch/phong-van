@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.37.6
+# Việc tiếp theo · 0.37.7
+
+## 0.37.7 · 25/12/2026
+
+Dựng nhịp tụ, giữ và xả chakra.
 
 ## 0.37.6 · 25/12/2026
 

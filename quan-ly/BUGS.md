@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.37.6
+# Lỗi và trở ngại · 0.37.7
+
+## 0.37.7 · 25/12/2026
+
+Đã kiểm biên và khung lặp của phần Sửa cụm khói, tàn lửa và nhánh điện. Chưa đối chiếu trong trận thật.
 
 ## 0.37.6 · 25/12/2026
 

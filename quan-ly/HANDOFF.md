@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.37.6
+# Tiếp quản Phong Vân · 0.37.7
+
+## 0.37.7 · 25/12/2026
+
+[Thư viện hình](../tai-nguyen/hieu-ung/README.md) · Sửa cụm khói, tàn lửa và nhánh điện. Mốc trước 0.37.6. Giữ mã nguồn và tệp xuất cùng phiên bản.
 
 ## 0.37.6 · 25/12/2026
 

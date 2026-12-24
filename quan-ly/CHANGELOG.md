@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.37.7 · 25/12/2026
+
+Bổ sung Sửa cụm khói, tàn lửa và nhánh điện trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
+
 ## 0.37.6 · 25/12/2026
 
 Bổ sung Thủy Độn · Khối nước, sóng, giọt văng và gợn chân trong tai-nguyen/hieu-ung và cập nhật danh mục cùng sáu báo cáo.
