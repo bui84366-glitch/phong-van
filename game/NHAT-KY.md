@@ -23,3 +23,8 @@
 - Tên làng, gia tộc và nhân vật đều là tên tạm.
 
 Việc tiếp theo: `game/index.html` và phần vẽ, điều khiển phím và chạm, tự lưu, nút chơi lại; `CAN-HINH.md`; `README.md` cách mở; thử ở 1366×768 và điện thoại nằm ngang. Hình học viên không băng trán chưa có trên `main`; hình trong ZIP có băng trán nên không dùng cho học viên trước khi thi đỗ.
+
+## Mốc 3 · Rà 38 chặng, 24/12/2026
+
+- Thêm [bản rà 38 chặng, trùm, quái, chiêu và nhiệm vụ NRO](KIEM-TRA-38-CHANG.md). Chưa sửa `HANH-TRINH.md`, chờ chủ dự án duyệt.
+- `luat/luat.js` viết theo chín bài cũ, có đêm cuộn thuật cấm. `COT-TRUYEN.md` bản 0.30 đã đổi bài 7 và bỏ đêm đó. Hai bên còn lệch, sửa sau khi chủ dự án chọn.
