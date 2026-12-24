@@ -10,6 +10,8 @@
 
 **Đã chọn phong cách của mẫu 2.** Đây là ảnh minh họa. [Xem ghi chú thiết kế](game/THIET-KE.md) · [So với các bản thử](tai-nguyen/ban-sua/README.md) · [Xem bản web đang chạy được](tai-nguyen/anh-chup/game.png) · [Bốn hình dựng theo mẫu](tai-lieu/anh-dung-lai/README.md)
 
+**[Đọc thiết kế toàn game](game/THIET-KE-TONG-THE.md)** · [Chín bài mở đầu](game/COT-TRUYEN.md) · [38 chặng](game/HANH-TRINH.md) · [Điện ảnh và ngoại truyện](game/NGOAI-TRUYEN.md)
+
 ## Bạn cần gì?
 
 | Muốn | Vào |

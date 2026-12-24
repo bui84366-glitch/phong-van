@@ -1,5 +1,9 @@
 # Nhật ký làm game
 
+## 24/12/2026 · 0.30 · Hành trình của người giữ đèn
+
+Đề xuất [chín bài học](COT-TRUYEN.md) dẫn vào [38 chặng](HANH-TRINH.md) và [các nhánh tự chọn](NGOAI-TRUYEN.md). Ghi nguồn bên cạnh từng gợi ý. Chưa duyệt sản xuất hay thay đổi bản chơi đơn.
+
 ## 24/12/2026 · 0.29 · Chủ dự án chọn mẫu 2
 
 Đã chốt [phong cách sân học viện](THIET-KE.md). Câu hỏi chọn nét vẽ đã được trả lời. Đã chốt [câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) vào bài chung ngay khi thầy gọi. Các mục tạm tính trong thiết kế vẫn cần xem xét riêng. Giữ lại ghi nhận tại thời điểm trước đây bên dưới.

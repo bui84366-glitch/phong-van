@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.29
+# Kiểm tra bàn giao · 0.30
+
+## 0.30 · 24/12/2026
+
+Đối chiếu 38 dải với arcs.json và 61 số tập với bảng 720 bằng Python trên Linux. Khớp thứ tự và số tập. Đã kiểm văn bản 61 trang theo số tập. Đọc lại các mô tả P08, P11, P12, P18, P37 để giới hạn đúng nội dung nguồn. Có D01–D10 và B01–B09. Chưa xem trọn loạt phim, chưa thử chơi các chặng. Dùng quy trình [kiểm bản sạch](../kiem-thu/README.md) trước khi lưu.
 
 ## 0.29 · 24/12/2026
 

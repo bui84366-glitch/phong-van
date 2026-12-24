@@ -1,4 +1,8 @@
-# Tiến độ 0.29 · Giai đoạn 01 · 24/12/2026
+# Tiến độ 0.30 · Giai đoạn 01 · 24/12/2026
+
+## 0.30 · 24/12/2026
+
+Giai đoạn 01. Đã nối 38 dải tập với mục tiêu chơi và điều kiện hoàn thành. Có 21 chặng chính và 17 chặng tùy chọn. Chỉ thay tài liệu, chưa làm game online. Mốc nền GitHub 17e5cd2, nhánh codex/phoi-hop-game. Kiểm tra mã mới từ xa sau khi đẩy.
 
 ## 0.29 · 24/12/2026
 

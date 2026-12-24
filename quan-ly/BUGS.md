@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.29
+# Lỗi và trở ngại · 0.30
+
+## 0.30 · 24/12/2026
+
+DOC-08 · Yêu cầu cũ còn hỏi thời điểm chuyển bài. Đã sửa theo 11. Đề cương từng gộp Shippuden vào một dòng và mặc định mỗi phần có trùm. Đã tách việc cần làm, cách qua và phần có thể bỏ qua.
 
 ## 0.29 · 24/12/2026
 

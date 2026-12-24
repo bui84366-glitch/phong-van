@@ -157,7 +157,7 @@ Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Kh
 1. **Thứ tự triển khai.** Đã chọn đủ bốn nền tảng. Cần xác định thứ tự kiểm thử và phát hành khi lập kế hoạch.
 2. **Số hiển thị trên màn hình trong khu khoảng 30–50 người.** Khi đông người cùng vào học viện, mỗi người cần nhìn thấy và tương tác với bao nhiêu người ở gần? Xem [các tình huống thử](LUONG-CHOI.md).
 3. **Nhiệm vụ đầu tiên.** Nhiệm vụ nội bộ và liên làng nào sẽ có mặt trong bản chơi thử?
-4. **Bài tập chung tại học viện.** Học viên được tự luyện khi chờ. Khi bạn tới thì chuyển sang bài chung thế nào? Chưa chọn cách ghép bạn, cách tính hoàn thành hoặc bài thi cho bản đầu.
+4. **Bài tập chung tại học viện.** Học viên được tự luyện khi chờ. Chỉ chuyển ngay khi thầy gọi theo câu 11. Còn mở cách ghép, tính lượt dở, chấm đạt và phạm vi bài thi cho bản đầu.
 5. **Nguồn lực.** Ngân sách, giới hạn chi phí vận hành mỗi tháng, thời gian mong muốn và tư liệu có sẵn.
 
 Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối đa hoặc ngày phát hành.

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.29
+# Việc tiếp theo · 0.30
+
+## 0.30 · 24/12/2026
+
+Thiết kế đối chiếu cơ chế NRO, kiểm lại dẫn chứng và thử trên giấy luồng hai bạn cùng lớp. Đồ họa kiểm 16 tư thế với mẫu 2. Chưa chốt phạm vi bản thử, cách ghép, điểm dở hay ngân sách.
 
 ## 0.29 · 24/12/2026
 

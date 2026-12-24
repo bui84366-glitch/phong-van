@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.29
+# Tiếp quản Phong Vân · 0.30
+
+## 0.30 · 24/12/2026
+
+Đọc [thiết kế tổng thể](../game/THIET-KE-TONG-THE.md), chín bài, hành trình và nhánh phụ. Giữ 01–11, mẫu 2 và giới hạn nội dung. Tên chặng và điều kiện qua bài là đề xuất. Các mục dưới mốc này ghi lại lịch sử. Sau mỗi mốc kiểm xong, lưu ngay lên codex/phoi-hop-game và xác minh lại.
 
 ## 0.29 · 24/12/2026
 

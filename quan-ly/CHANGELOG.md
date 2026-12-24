@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.30 · 24/12/2026
+
+Thêm THIET-KE-TONG-THE, HANH-TRINH, NGOAI-TRUYEN trong game. Sửa COT-TRUYEN và THIET-KE, chỉ dẫn README và CLAUDE, nhật ký game, lời nhắn trong input, yêu cầu, sổ câu hỏi, báo cáo và danh mục.
+
 ## 0.29 · 24/12/2026
 
 Đặt mẫu 2 lên README và CLAUDE. Ghi lời đáp ở input, yêu cầu, thiết kế học viện, nhật ký, luồng và đối chiếu. Cập nhật nguồn game Naruto, hướng dẫn dùng hình, sáu báo cáo và danh mục. Chỉ đổi tài liệu và mã kiểm tệp, không thay mã chơi đơn hoặc ảnh.

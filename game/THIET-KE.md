@@ -1,5 +1,7 @@
 # Thiết kế màn Học viện ninja
 
+[Toàn game](THIET-KE-TONG-THE.md) · [Chín bài dự kiến](COT-TRUYEN.md)
+
 **Ngày 24/12/2026 · Đã chốt phong cách ảnh 2.** Các giả định về cách chơi bên dưới vẫn chờ duyệt. Chưa lập trình màn học viện mới. [Bản chơi đơn cũ](../ban-thu/) vẫn giữ nguyên. Nguyên tắc chủ dự án nêu: “tất cả đều phải giống phim naruto dựa trên game nro”. Nội dung bám Naruto và Naruto Shippuden, cách chơi và giao diện bám Ngọc Rồng Online (NRO). Loại Boruto.
 
 [Sân học viện 0.28](../tai-nguyen/ban-sua/README.md) cho thấy học viên chưa có băng trán và bài thể thuật dùng nắm đấm. Chỉ dùng để duyệt hình. Các con số, tên và ô kỹ năng trong ảnh chưa phải luật chơi.
@@ -46,7 +48,7 @@ Chủ dự án trả lời các câu hỏi cốt truyện: “làm giống phim 
    - Phóng kunai và shuriken vào bia.
 3. Thi: ném, đấu tập, cuối cùng là phân thân. Mỗi phần Đạt hoặc Chưa đạt. Chưa đạt thì thầy chỉ chỗ sai, vẫn là học viên, tập rồi thi lại.
 4. Đỗ mới nhận băng trán và thành Hạ nhẫn. Học xong bài không tự lên hạng.
-5. Tự lưu, có nút chơi lại từ đầu. Dùng được bàn phím và cảm ứng.
+5. Đề xuất tự lưu và cho luyện lại từng bài, giữ nguyên nhân vật. Dùng được bàn phím và cảm ứng.
 
 **Tên tạm, chưa duyệt:** làng Đào Sơn, Trúc Khê, Nguyệt Đăng. Thầy Bạch Mộc. Nhân vật Hạ Phong trong ảnh mẫu.
 

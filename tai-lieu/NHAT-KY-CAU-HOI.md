@@ -162,3 +162,7 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Lần hỏi lại ngày 24/12/2026** · “Câu 11. Em đang tập đánh mộc nhân thì bạn cùng tập đến. Em muốn vào bài chung lúc nào? Mình đề xuất tập xong lượt để khỏi bị ngắt giữa chừng, dù bạn kia phải chờ một chút.” Hai lựa chọn là “Tập xong lượt rồi vào bài chung” và “Vào bài chung ngay khi thầy gọi”.
 
 Đã ghi [hướng tham khảo game Naruto và câu trả lời trực tiếp](../input/CHAT-2026-12-23.md). [Nguồn tham khảo](NGUON-WEB.md) không quy định thời điểm chuyển. Lời đáp trực tiếp thay cho đề xuất chờ hết lượt.
+
+### Chỉ dẫn tiếp sau câu 11 · 24/12/2026
+
+Đã chuyển sang [thiết kế toàn hành trình](../game/THIET-KE-TONG-THE.md) theo [đề nghị mới](../input/CHAT-2026-12-23.md). Chưa có câu 12. Không hỏi lại việc đã quyết. Chủ dự án yêu cầu lưu từng mốc vào kho. Chỉ dẫn này cho phép lưu tài liệu dự án, không tự duyệt các cơ chế đang đề xuất.

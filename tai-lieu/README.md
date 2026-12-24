@@ -1,5 +1,7 @@
 # Tài liệu game
 
+[Đọc thiết kế toàn game](../game/THIET-KE-TONG-THE.md) · [Lời đáp 01–11](NHAT-KY-CAU-HOI.md)
+
 [Tập 3–6, 11 và quyết định 09](KIEM-CHUNG-PHIM.md) · [Tra 38 phần](MUC-LUC-PHIM.md) · [Khu làng và NRO](NGOC-RONG-ONLINE.md) · [Chuyển thể và sách](NGUON-CHUYEN-THE.md) · [Công nghệ](NGUON-CONG-NGHE.md) · [Đồ họa và âm thanh](NGUON-DO-HOA.md)
 
 [Về trang chính](../README.md)
