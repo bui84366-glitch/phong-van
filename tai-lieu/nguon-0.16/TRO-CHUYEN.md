@@ -330,3 +330,13 @@ Tiếp tục bổ sung hồ sơ theo giới hạn đã chốt. Không ghi đè k
 > Lưu gihub tất cả các mốc làm đến đâu lưu đến đấy
 
 Áp dụng cho cả các mốc nhỏ về tài liệu, nghiên cứu, tài nguyên và kiểm thử. Giữ lịch sử riêng của từng mốc. Chưa chuyển sang làm game.
+
+## Sau mốc ca7a29b
+
+Trợ lý đã xác nhận đủ 24 commit trên nhánh, gồm mốc lưu chỉ đạo ca7a29b. Mỗi mốc tiếp theo vẫn phải lưu và đối chiếu ngay với GitHub.
+
+**Chủ dự án**
+
+> Đây là 4 ảnh lưu lên github và làm yêu cầu đầu tiên
+
+[Thứ tự và nội dung bốn ảnh](../anh-mau/README.md). Hiểu “yêu cầu đầu tiên” theo đề bài ban đầu là rà yêu cầu và phân tích giai đoạn 01, chưa viết mã khi chưa rõ phạm vi và kế hoạch.

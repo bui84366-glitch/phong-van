@@ -1,5 +1,9 @@
 # Kiểm thử thực tế · Hồ sơ 0.17
 
+## Nhận diện bốn ảnh sau ca7a29b
+
+Đã kiểm tra danh mục mặc định, Git và danh sách tệp đính kèm. Hai phía cùng ở ca7a29b. Chỉ có hai ZIP cũ, không có tệp ảnh mới. Đã nhìn từng ảnh trong chat và so với bản dựng cùng hình làng, nhân vật của bản chơi đơn. Chưa thể xác nhận tệp gốc. Không sửa ảnh hoặc mã game.
+
 ## Xác minh trước khi lưu chỉ đạo mới
 
 - Git fetch xác nhận nhánh từ xa và HEAD cùng ở 1393e25. So sánh lịch sử trả 0 commit chỉ có ở máy và 0 commit chỉ có ở GitHub. Cả 23 commit trên nhánh đã lưu. Kiểm tra bàn giao đạt 349 liên kết và 89 mã SHA-256 trước chỉnh sửa.

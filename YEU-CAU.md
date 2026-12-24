@@ -106,7 +106,7 @@ Xem [căn cứ và tình huống kiểm tra](tai-lieu/LUONG-CHOI.md). Tham khả
 | Nhân vật | Nhẫn giả tóc xanh đậm buộc cao, khăn đỏ, dáng chibi. Có tư thế đứng, chạy, nhảy, vung kiếm, kết ấn, bị thương. Thầy, người bán hàng, thú, mộc nhân và quái có hình dáng riêng. |
 | Biểu tượng | Chân dung, túi da, bản đồ, cuộn nhiệm vụ, chiêu thức có vệt sáng, đồ hồi phục, vũ khí, tiền và giáp. Cần nhận ra được từng món ở kích thước nút bấm. |
 
-Đã đối chiếu trực tiếp bốn mẫu được gửi lại ngày 23/12/2026. Xem [bốn ảnh dựng lại và giới hạn sử dụng](tai-lieu/anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
+Đã rà [bốn mẫu hiển thị trong tin nhắn ngày 24/12](tai-lieu/anh-mau/README.md). Không thay bằng bản dựng ngày 23/12. Xem [bốn ảnh dựng lại và giới hạn sử dụng](tai-lieu/anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
 
 ## 4. Vấn đề cần giải quyết trước khi lập trình
 

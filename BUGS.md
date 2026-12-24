@@ -8,7 +8,7 @@ Rà đồng bộ sau 1393e25 không phát hiện mốc Git nào bị thiếu. C�
 |---|---|---|
 | GH-02 | GitHub Actions trả về 0 quy trình. API đọc cấu hình quyền trả HTTP 403. | Quyền đọc và ghi mã nguồn vẫn hoạt động. Chưa xác minh quyền quản trị Actions và chưa chạy tự động. |
 | UX-01 | Kiểm chữ trắng ở hai màu thành phần của thanh máu và chakra cho kết quả thấp hơn 4,5 trên 1. Có nguy cơ khó đọc chữ nhỏ. | Chưa xác định lỗi hiển thị của toàn thanh vì có viền và nền nhiều màu. Kiểm trên cảnh sáng, tối, thanh gần cạn và đầy. Nếu cần, đề xuất nền chữ ổn định rồi đo lại sau khi duyệt. |
-| ASSET-01 | [Tệp máy cũ](HANDOFF.md) vắng trong lịch sử hai nhánh và hai ZIP. | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
+| ASSET-01 | Xem được [4 mẫu gửi lại](tai-lieu/anh-mau/README.md) nhưng chưa có tệp để kiểm mã. Hai ảnh AI thử cũ và các tệp máy cũ vẫn thiếu. | Chờ đúng bản gốc để đối chiếu. Không đổi tên ảnh dựng thành ảnh gốc. |
 | DOC-05 | Thiếu nguyên văn các trao đổi 01–06. | Đã ghi rõ phần phục dựng và lưu các tin mới. Chỉ bổ sung khi có bản gốc. |
 | SRC-02 | 9/101 dòng có chi tiết mới dựa vào nguồn cộng đồng. Cách ghi C và Cee còn cần kiểm. | Giữ nhãn nguồn, không đồng nhất người chỉ vì trùng tên. Xem [bảng 101 tên](tai-lieu/nguon-0.16/NHAN-VAT-101.csv). |
 

@@ -21,7 +21,7 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 
 | Nhóm | Tình trạng tại 0.17 |
 |---|---|
-| Mẫu gốc của chủ dự án | Thiếu bốn tệp làng, rừng và đêm, nhân vật, biểu tượng. [Mô tả cũ](YEU-CAU.md) và [bốn ảnh dựng lại](tai-lieu/anh-dung-lai/README.md) chỉ giúp đối chiếu. |
+| Mẫu gốc của chủ dự án | Đã nhìn thấy [bốn mẫu gửi lại](tai-lieu/anh-mau/README.md) trong chat. Chưa có bốn tệp để lưu và kiểm mã. [Mô tả cũ](YEU-CAU.md) và [bốn ảnh dựng lại](tai-lieu/anh-dung-lai/README.md) chỉ giúp đối chiếu. |
 | Hai ảnh thử AI cũ | Thiếu cảnh làng hoa anh đào 1672×941 và bảng nhân vật 1254×1254 của máy ban đầu. Không xác nhận trùng bản dựng bằng kích thước. Không thay bảng nhân vật trong suốt bằng ảnh nền trắng. |
 | Nghiên cứu | [Hai ZIP gốc và bảng kiểm](tai-lieu/nguon-0.16/README.md) đã lưu. Dùng [38 phần](tai-lieu/arcs.json) và [720 tập](tai-lieu/tap-phim.json). Mốc 0.17 đã thêm [101 dòng nhân vật](tai-lieu/nguon-0.16/NHAN-VAT-101.csv) và 720 ghi chú từ tóm tắt, kể cả [các trường hợp trùng và sai tên](tai-lieu/nguon-0.16/NGUON-WEB.md). Chưa có tệp nghiên cứu gốc của máy cũ. Không khôi phục phạm vi đã loại. |
 | Kiểm thử | Thiếu bản gốc test_audio.py, icons.py, check-enemies.js, ảnh chụp và tệp tạm cũ. [test-assets.py](kiem-thu/test-assets.py) kiểm lại ba nhóm tương ứng. Hai bài Node và [hướng dẫn](kiem-thu/README.md) có trong kho. |

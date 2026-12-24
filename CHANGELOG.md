@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 24/12 · Rà ảnh gửi lại
+
+- Lưu [bảng nhận diện](tai-lieu/anh-mau/README.md), lời chủ dự án và cập nhật trạng thái tài nguyên. Chưa lưu tệp ảnh mới.
+
 ## 0.17 · Lưu từng mốc trên GitHub
 
 - Bổ sung nguyên văn chỉ đạo sau 1393e25, làm rõ quy tắc đẩy từng mốc trong AGENTS, HANDOFF và TODO. Cập nhật báo cáo và danh mục. Giữ nguyên mã game.
