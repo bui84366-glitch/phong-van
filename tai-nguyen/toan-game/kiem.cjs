@@ -20,4 +20,7 @@ function check(path,w,h,ids){
 for(let [p,o] of Object.entries(require('./doi-thu/muc.json')))check('doi-thu/'+p,112,112,o.ids)
 check('nguoi-choi/nu',384,320)
 check('nguoi-choi/phu-kien',32,32)
+for(let [k,v] of Object.entries(require("./dan/muc.json").dan))check("dan/"+k,96,96,v.ids)
+check("dan/huy-hieu",64,64)
+check("dan/dau-toc",64,64)
 console.log({total,errors});process.exitCode=errors?1:0

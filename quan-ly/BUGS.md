@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.42.2
+# Lỗi và trở ngại · 0.42.3
+
+## 0.42.3 · 25/12/2026
+
+Chưa kiểm trong cảnh chơi. Cần kiểm độ rõ và điểm gắn của 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc ở tỉ lệ thật.
 
 ## 0.42.2 · 25/12/2026
 

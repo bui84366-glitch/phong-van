@@ -1,0 +1,176 @@
+{
+ "dan": {
+  "thay": {
+   "ids": [
+    "lam-chi",
+    "hoang-sa",
+    "moc-huong",
+    "hai-van",
+    "tuyet-ngan",
+    "loi-hac",
+    "kim-vu",
+    "thach-son",
+    "hong-ngoc"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  },
+  "ban": {
+   "ids": [
+    "nhat-minh",
+    "lanh-phong",
+    "dao-chi",
+    "tieu-ho",
+    "bach-duc",
+    "nguyet-ha",
+    "anh-loc",
+    "dai-phuc",
+    "lan-huong",
+    "da-lang",
+    "tinh-lam",
+    "mac-hoa",
+    "tieu-diep"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  },
+  "truong-lang": {
+   "ids": [
+    "co-tung",
+    "sa-lam",
+    "dung-hoa",
+    "loi-dinh",
+    "thach-lao"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  },
+  "giup-do": {
+   "ids": [
+    "hoang-quang",
+    "thiet-dien",
+    "xa-vu",
+    "loc-son",
+    "ba-xuyen",
+    "thiet-tam"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  },
+  "thay-cao": {
+   "ids": [
+    "ngoc-lien",
+    "ngan-hac",
+    "van-du",
+    "lam-yen",
+    "thanh-ho",
+    "moc-van",
+    "phong-cam",
+    "moc-khoi",
+    "song-ngu",
+    "bat-am",
+    "cu-thach"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  },
+  "dich": {
+   "ids": [
+    "vu-dao",
+    "bang-nhi",
+    "xa-nhan-goc",
+    "kinh-nguyet",
+    "lanh-nguyet",
+    "chi-dien",
+    "truong-vu",
+    "anh-khong"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  },
+  "nghe": {
+   "ids": [
+    "ban-viec-la",
+    "mi-la",
+    "ren-la",
+    "y-si-la",
+    "cho-la",
+    "chim-la",
+    "ban-viec-cat",
+    "mi-cat",
+    "ren-cat",
+    "y-si-cat",
+    "cho-cat",
+    "chim-cat",
+    "ban-viec-suong",
+    "mi-suong",
+    "ren-suong",
+    "y-si-suong",
+    "cho-suong",
+    "chim-suong",
+    "ban-viec-may",
+    "mi-may",
+    "ren-may",
+    "y-si-may",
+    "cho-may",
+    "chim-may",
+    "ban-viec-da",
+    "mi-da",
+    "ren-da",
+    "y-si-da",
+    "cho-da",
+    "chim-da"
+   ],
+   "poses": [
+    "dung",
+    "di-a",
+    "di-b",
+    "chao"
+   ]
+  }
+ },
+ "huyHieu": [
+  "hyuga",
+  "nara",
+  "akimichi",
+  "inuzuka",
+  "yamanaka",
+  "aburame",
+  "kazekage",
+  "roi",
+  "quat",
+  "hozuki",
+  "yuki",
+  "kaguya",
+  "yotsuki",
+  "chinoike",
+  "kiem",
+  "kamizuru",
+  "no",
+  "tsuchikage"
+ ]
+}

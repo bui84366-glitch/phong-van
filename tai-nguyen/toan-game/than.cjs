@@ -16,7 +16,7 @@ function person(id,pose,npc=false,boss=false){
  const hit=pose==='trung-don',strike=pose==='danh',dash=pose==='lao',jump=pose==='nhay',prep=pose==='bao-don',step=pose==='di-a'?1:pose==='di-b'?-1:0,lean=hit?-7:dash?8:step?3:prep?-2:0
  let y=jump?-7:prep?4:dash?6:step?2:0,x=lean
  const scarf=[R,G,'#50c5bc','#ca5280','#74a7ea'][n%5]
- const girl=/chi$|mai|tuyet|ngan|hoa|yen|lien|ngoc|co-giay|chan-set|huong|ha$/.test(id)
+ const girl=(npc&&/^(Cô|Bà|Chị)/.test(require('../../game/luat/nguoi.js').NGUOI[id].ten))||/chi$|mai|tuyet|ngan|hoa|yen|lien|ngoc|co-giay|chan-set|huong|ha$/.test(id)
  if(boss){P(b,[x,-41+y,x-16,-39+y,-21,-21,-29,-8,-17,-12,-17,-5,6,-12,11,-31]);L(a,2,-23,-12,-16,-18,-12,-31)}
  for(let k of [-1,1]){
  let fx=k*(step?14:dash?16:9),fy=jump?(k>0?-15:-6):step*k<0?-7:-3,tx=k*8+step*4
@@ -31,6 +31,7 @@ function person(id,pose,npc=false,boss=false){
  if(npc){L(G,1,-11,-10,0,-18,12,-10);gem(-6,-17,2)}
  for(let k of [1,-1]){
  let u=k===1?(strike?25:prep?6:hit?16:dash?19:step?10-step*7:13):(hit?-17:dash?-22:step?-10+step*7:-10),v=k===1?(strike?-35:prep?-47:hit?-31:dash?-29:npc?-23:-32):npc?-21:prep?-30:-26
+ if(npc&&pose==='chao'&&k>0){u=19;v=-48}
  let ex=(k*7+u)/2,ey=(v-36)/2+(strike?0:4)
  limb(k*7,-36,ex,ey,f,8);limb(ex,ey,u,v,D,6)
  E(k*9,-35,5,4,boss?G:a);L(G,1,k*9-3,-34,k*9+3,-34)
@@ -48,12 +49,22 @@ function person(id,pose,npc=false,boss=false){
  }
  L('#803c3e',1,3,8,6,8)
  if(hit)L(I,2,0,2,-5,5)
- if(n%3===0&&!girl)P(h,[-12,3,-9,10,3,16,2,13,10,14,12,7,6,10,-3,9])
+ if(n%3===0&&!girl&&(!npc||require('../../game/luat/nguoi.js').NGUOI[id].nhom!=='ban'))P(h,[-12,3,-9,10,3,16,2,13,10,14,12,7,6,10,-3,9])
  P(h,[-13,5,-19,-4,-16,-11,-20,-10,-10,-18,-2,-17,n%2?6:-5,-21,10,-16,16,-9,17,-2,9,-6,7,-2,2,-6,-7,1,-5,-5,-11,2])
  L(tint(h,45),3,-13,-10,-6,-14,2,-13);L(tint(h,68),1,-8,-15,-3,-15)
  if(!boss&&n%4===1||/may|y-si|cho-|linh-cat/.test(id)){P(f,[-20,-8,-5,-21,7,-20,20,-9,7,-7,-12,-6]);L(G,1,-16,-8,14,-9);gem(1,-11,3)}
  if(boss&&n%7===0){P(G,[-15,-9,-17,-21,-9,-15,-4,-22,2,-15,11,-20,9,-12]);gem(-4,-14,4,scarf)}
  if(mask)gem(3,-5,3,R)
+ if(npc){
+ const {NGUOI}=require('../../game/luat/nguoi.js')
+ const a=NGUOI[id],job=id.split('-')[0]
+ if(a.nhom==='truong-lang'){P(f,[-19,-10,-7,-24,7,-24,20,-10,13,-7,-16,-7]);L(G,2,-17,-9,17,-9);gem(0,-16,5)}
+ if(a.nhom==='thay'||a.nhom==='thay-cao'){L(G,2,-13,-8,-4,-13);gem(-11,-9,3,scarf)}
+ if(job==='y'){L(W,6,-14,-10,13,-11);L(R,2,-3,-10,3,-10);L(R,2,0,-13,0,-7)}
+ if(job==='mi'){for(let k=-1;k<2;k++)E(k*7,-19,7,6,W);P(W,[-12,-20,12,-20,11,-12,-11,-12]);L(R,1,-10,-14,10,-14)}
+ if(job==='ren'){L(I,3,-15,-8,15,-8);for(let k of [-5,8])E(k,-8,5,4,B)}
+ if(a.nhom==='dich'){P(b,[-10,6,12,5,8,13,1,15,-8,10]);gem(-6,7,2,R)}
+ }
  if(boss){
  let z=Object.keys(require('../../game/luat/quai.js').BOSS).indexOf(id)
  let kind=z%9

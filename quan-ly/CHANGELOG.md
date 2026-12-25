@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.3 · 25/12/2026
+
+Thêm 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc theo mẫu 2, giữ nguyên hình cũ.
+
 ## 0.42.2 · 25/12/2026
 
 Thêm 126 quái, 42 trùm và sửa nền trong bảng nữ theo mẫu 2, giữ nguyên hình cũ.

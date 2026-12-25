@@ -17,3 +17,9 @@ Codex, 25/12/2026. Dùng nội bộ, chưa duyệt phát hành. Mã SHA-256 tron
 126 quái × 4 tư thế, 42 trùm × 8 tư thế. HV dùng lại [sáu bộ cũ](../san-tap/hoc-vien/) và 05-001 đến 008 của [Hắc Vân](../anh-phong-van-25-12/). Hình dựng theo nhóm cơ thể để thử đủ mã, chưa thể hiện hết đặc điểm của từng đòn hay các thân phụ của trùm. Nguồn doi-thu/tao.cjs. Kiểm bằng node kiem.cjs với pngjs.
 
 Bảng nữ mốc 0.42.1 đã được đóng gói lại ở 0.42.2 để loại nền trắng khi ghép ô. Dùng bản hiện tại.
+
+## 03 · Nhân vật và gia tộc
+
+[Danh mục theo mã](dan/muc.json). 82 nhân vật × 4 dáng, mỗi hàng một người, các cột đứng, hai bước, chào. Ô 96 × 96 neo (48,88). Bạch Mộc dùng 04-017 đến 024 cũ. Các tên mô tả như ban-la trong bộ 04 chưa có đối chiếu chắc chắn với tên riêng. [Nhóm nghề](dan/nghe.png) · [Thầy cô](dan/thay.png).
+
+[18 huy hiệu](dan/huy-hieu.png) và [18 mảnh nhận diện](dan/dau-toc.png) cùng thứ tự huyHieu, 6 cột × 3 hàng, ô 64 × 64. [Vị trí gợi ý](dan/neo.json) cần chỉnh theo gương mặt và trang bị. Mảnh lưng vẽ trước thân. Mỗi gia tộc mới có dấu chính, chưa đủ mọi đặc điểm phụ. Nguồn dan/tao.cjs.

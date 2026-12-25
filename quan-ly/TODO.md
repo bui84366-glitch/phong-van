@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.2
+# Việc tiếp theo · 0.42.3
+
+## 0.42.3 · 25/12/2026
+
+Thử 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc trên nền sáng, tối và trong Godot. Đối chiếu với từng sự kiện luật trước khi dùng.
 
 ## 0.42.2 · 25/12/2026
 

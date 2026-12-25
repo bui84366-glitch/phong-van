@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.2
+# Kiểm tra bàn giao · 0.42.3
+
+## 0.42.3 · 25/12/2026
+
+Kiểm PNG và danh mục trên Linux cho 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc. Chưa thử Windows.
 
 ## 0.42.2 · 25/12/2026
 
