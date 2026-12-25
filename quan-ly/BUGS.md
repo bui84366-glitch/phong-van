@@ -1,4 +1,10 @@
-# Lỗi và trở ngại · 0.40.8
+# Lỗi và trở ngại · 0.41.0
+
+## 0.41.0 · 25/12/2026
+
+- **Thứ tự sai.** Chuyển luật nền trước khi có cảnh chơi nên chủ dự án chờ lâu mà chưa thấy gì. Đưa sân thử lên đầu.
+- **Người góp ít sát thương có thể mất tiến độ nhiệm vụ.** `game/luat/quai.js` dòng 137 trái [quyết định](../game/QUYET-DINH.md). ChatGPT phát hiện, chưa sửa.
+- **Bộ gọi AI xoá câu trả lời cũ trước khi có câu mới.** Đã sửa, bản cũ được giữ lại.
 
 ## 0.40.8 · 25/12/2026
 

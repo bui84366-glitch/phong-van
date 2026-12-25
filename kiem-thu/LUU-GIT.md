@@ -1,6 +1,6 @@
 # Lưu từng mốc mà vẫn khôi phục được
 
-**Trước khi sửa** xem `git status -sb`, `git remote -v`, `git log -1 --oneline`. Dùng kho công khai bui84366-glitch/phong-van, nhánh main. Khi kết nối được, chạy `git fetch origin` và so hai đầu bằng `git log --oneline --left-right origin/main...HEAD`. Nếu bên trái có mốc riêng, giữ cả hai, đối chiếu trước khi ghép. Không ghi đè nhánh.
+**Trước khi sửa** xem `git status -sb`, `git remote -v`, `git log -1 --oneline`. Dùng kho riêng tư bui84366-glitch/phong-van, nhánh main. Khi kết nối được, chạy `git fetch origin` và so hai đầu bằng `git log --oneline --left-right origin/main...HEAD`. Nếu bên trái có mốc riêng, giữ cả hai, đối chiếu trước khi ghép. Không ghi đè nhánh.
 
 | Nên lưu trong kho | Để ngoài kho |
 |---|---|

@@ -1,4 +1,8 @@
-# Tiến độ 0.40.8 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.41.0 · Giai đoạn 01 · 25/12/2026
+
+## 0.41.0 · 25/12/2026
+
+Bắt đầu bản Godot 4.7.2 trong [godot](../godot/PHAN-THAN.md). Luật chạy nhảy, đánh nhau, quái và thuật đã chuyển sang, cho kết quả trùng bộ luật JS ở 28 băng ghi. Chưa có cảnh chơi, phân thân mới có khung hàm. ChatGPT làm tổng chỉ huy. Kho đã chuyển riêng tư.
 
 ## 0.40.8 · 25/12/2026
 
@@ -149,7 +153,7 @@ Giai đoạn 01. Đã nối 38 dải tập với mục tiêu chơi và điều k
 | Đã chốt | Android, iPhone, Windows, web. Làng trước gia tộc, thiên hướng kín, tự luyện khi chờ bạn và bài chung ở học viện, lập tổ sau tốt nghiệp, hợp tác tùy nhiệm vụ. Thử mở tự do với mục tiêu hơn 1.000 người thật đồng thời trên toàn thế giới. [Yêu cầu](../tai-lieu/YEU-CAU.md). |
 | Đã kiểm | [Hai ZIP](../input/README.md), 41 URL, [720 ghi chú từ tóm tắt](../tai-lieu/DOI-CHIEU-720.csv), [101 tên](../tai-lieu/NHAN-VAT-101.csv), 38 phần, 10 phim và 9 mục bổ trợ ở mức danh mục, [NRO](../tai-lieu/NRO.md), [32 hướng dẫn đã rà theo từng vai trò](../tai-lieu/BO-KY-NANG.md) và [bản chơi đơn](TEST_REPORT.md). Chưa xem trọn phim hay chơi trực tiếp NRO. |
 | Chạy được | Web chơi đơn 45ad900. Giữ nguyên mã. Chưa có máy chủ, tài khoản, đồng bộ nhiều người, đo tải hoặc bản cài điện thoại và Windows. Chưa phát hành. |
-| GitHub | Kho công khai khi kiểm tra. Một nhánh duy nhất là [main](https://github.com/bui84366-glitch/phong-van). |
+| GitHub | Kho riêng tư từ 25/12/2026. Một nhánh duy nhất là [main](https://github.com/bui84366-glitch/phong-van). |
 | Còn thiếu | [Tệp của bốn ảnh đã xem](../input/anh-mau/README.md), bản xuất hội thoại đầy đủ, chi phí, lịch, phạm vi tối thiểu, kế hoạch và công nghệ. [Lỗi mở](BUGS.md). |
 | Điểm dừng | Đã chốt [câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md). Đối chiếu bộ học viên với phong cách đã chọn. Còn mở cách ghi nhận lượt dở. |
 

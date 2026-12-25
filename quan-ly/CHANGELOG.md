@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.41.0 · 25/12/2026
+
+Thêm dự án [godot](../godot/PHAN-THAN.md) gồm luật nền và bài kiểm, thêm [bộ điều phối ba AI](../dieu-phoi/README.md), ghi [quyết định ngày 25/12](../game/QUYET-DINH.md). Không đổi bản thử cũ và bộ luật JS.
+
 ## 0.40.8 · 25/12/2026
 
 Thêm tran.js, bỏ điều kiện bỏ qua khi thiếu tệp, bổ sung kiểm ngắt nạp và hai đòn kết liễu. Đồng bộ tài liệu trong game.

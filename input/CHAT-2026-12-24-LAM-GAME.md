@@ -564,3 +564,33 @@ Ghi nguyên lời, kể cả lỗi gõ, theo giờ Việt Nam. Tên tài khoản
 - 04:10 · “Cho mình xem ảnh nhé”
 - 04:15 · “Quá và boss có di chuyển như nro k nhân vẫn nữa”
 - 04:18 · “Cách dùng skill đánh đánh thì sao giống k dựa trên phim k”
+- 04:33 · “Còn những gì chưa lưu lên gihub k mấy phần câu hỏi bann hỏi mình lưu hết lên github ch”
+- 04:34 · “Ok tất cả phần bạn đã làm đẩy lên github nhé kiểm tra lại r ms đẩy sau đó dừng lại đợi mình”
+- 04:36 · “Cần thì sắp xếp lại giúp mình nhiều cái bị trùng vs cái nào k dùng thì xoá đi”
+- 09:19 · “Đọc toàn bộ quy tắc và tiến độ NinjaStudio. Tôi muốn xây dựng kỹ năng phân thân cho nhân vật. Hãy nghiên cứu, phân tích và hỏi tôi những điểm chưa rõ để hiểu đúng trải nghiệm tôi mong muốn. Sau đó tự lập kế hoạch, phân công ba AI, triển khai từng phần, kiểm thử chéo, sửa lỗi và giao bản Godot để tôi trực tiếp chơi thử. Tuân thủ toàn bộ nguyên tắc đã thống nhất. Đọc bộ nhớ và tiến độ dự án NinjaStudio. Kiểm tra công việc đã hoàn thành, những vấn đề còn tồn tại và những yêu cầu tôi đã xác nhận. Tự đánh giá lại kế hoạch, cập nhật nếu cần và tiếp tục công việc đang dang dở. Không làm lại những phần đã hoàn thành tốt. Hỏi tôi nếu có điều gì chưa rõ.”, kèm [bộ quy tắc ba AI](QUY-TAC-BA-AI-25-12.md)
+- 09:20 · “Dự án phongvan”
+- 09:24 · “Nình ghi nhầm nịnastudio là phong van đang làm”
+- 09:28 · “bổ sung al phải luôn tự đặt câu hỏi cho bản thân phần nỲ LÀM TỐT CHƯA,chưa thì nên làm gì,không biết thì hỏi mình không giới hạn hỏi r k hiểu hỏi lại”
+- 09:30 · “cái nào chưa đủ thì bạn dùng computer use giúp mình”
+- 09:31 · “Bạn hỏi lain đi và kiểm tra đủ công cụ mình yêu cầu chưa đủ mới làm”
+- 09:37 · “Bạn dùng computer use sử dụng tất cả các công cụ và những yêu cầu của mình trực tiếp trên máy để mình xem”
+- 09:38 · “Mình đó k ai làm gì đâu tí nữa tất cả chiếu lên màn hình cho mình xem nhé mình chưa thấy gotdot đâu”
+- 09:49 · “Chat gpt dùng atrast 6.3 cao geminj dùng neon nhé”
+- 09:52 · “Tài liệu và tài nguyên trong github chọn lọc ra dùng nhé k còn ok thì k cần lọc”
+- 09:54 · “Đocj ki nhưng gì ghi trong gihub bảo 2 al kia nữa nhé và thảo luận với nhau”
+- 09:55 · “Thảo luận tất cả đống trong đấy bạn đưa chat gpt chỉ huy bạn làm quá kém”
+- 09:59 · “Bảo gemini với chat gpt kết nối gihub xem là xong”
+- 09:59 · “Yêu cầu kia bạn k đọc hả”
+- 09:59 · “Gửi chat gpt cái này bảo chat kết nối gihub dự án phong van”, kèm [bộ quy tắc ba AI](QUY-TAC-BA-AI-25-12.md)
+
+**Hỏi đáp lúc 09:30**
+
+- Phân Thân Bóng đánh như thế nào?
+  - Trả lời: **Tự đánh + gọi đòn chung**
+- Gọi được mấy bản sao?
+  - Trả lời: **Tăng theo cấp: 2 lên 8**
+- Thêm mánh nào giống phim?
+  - Lựa chọn: Đổi chỗ với bản sao · Ném lên cao · Giả làm đồ vật · Tan hồi chakra
+  - Trả lời: **Đổi chỗ với bản sao**
+- Chuyển kho GitHub sang riêng tư?
+  - Trả lời: **Có, Claude bấm giúp mình**

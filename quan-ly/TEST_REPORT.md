@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.40.8
+# Kiểm tra bàn giao · 0.41.0
+
+## 0.41.0 · 25/12/2026
+
+Windows 11, Godot 4.7.2, Node 26.13.1. Godot đạt 3/3 bài, gồm 28 băng ghi, 1.509 sự kiện và 672 ảnh chụp trạng thái trùng bộ luật JS. Bộ luật JS đạt 175/175. Băng ghi chưa so toạ độ dọc của quái, mã thuật trong sự kiện và thời gian trạng thái, cũng chưa có phân thân. Chưa đo trên điện thoại.
 
 ## 0.40.8 · 25/12/2026
 

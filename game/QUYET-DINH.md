@@ -149,3 +149,22 @@ Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lạ
 | Máy nào trước | Trình duyệt, chơi được cả máy tính và điện thoại, sau đó đóng gói app |
 | Đăng nhập khi có mạng | Vào chơi ngay, sau đó tạo tên tài khoản và mật khẩu |
 | Máy chủ | Dùng máy chủ miễn phí trước, đông người mới thuê. Chủ dự án tự đăng ký tài khoản |
+
+## Kỹ năng phân thân · 25/12/2026
+
+| Câu hỏi | Chủ dự án chọn | Nghĩa là |
+|---|---|---|
+| Phân Thân Bóng đánh thế nào | **Tự đánh, rồi gọi đòn chung** | Bản sao tự lao vào mục tiêu đang chọn. Bấm nút lần nữa thì cả bọn cùng ra một đòn lớn rồi tan khói. |
+| Có mấy bản sao | **Tăng theo cấp, 2 lên 8** | Cấp 1 hai bản, mỗi cấp thêm một bản. |
+| Mánh thêm | **Đổi chỗ với bản sao** | Sắp trúng đòn thì bấm né, bản sao chịu thay. Không làm ném lên cao, giả làm đồ vật, tan để hồi chakra. |
+
+Bản sao trúng đòn là tan khói, quái không phân biệt được ai thật ai giả. Luật chi tiết và phần còn là đề xuất nằm ở [phân thân](../godot/PHAN-THAN.md).
+
+## Cách làm việc · 25/12/2026
+
+- **NinjaStudio là ghi nhầm, dự án là Phong Vân.** [Nguyên văn bộ quy tắc ba AI](../input/QUY-TAC-BA-AI-25-12.md).
+- **ChatGPT chỉ huy**, Claude Code làm, Google AI nghiên cứu và phản biện. ChatGPT dùng Astra 6.3 mức cao, Gemini dùng Neon. Cả hai đọc kỹ kho rồi bàn với nhau.
+- **Bản thử làm bằng Godot**, chạy ngay trên màn hình máy chủ dự án. Godot xuất được bản trình duyệt nên vẫn giữ lựa chọn chơi trên máy tính và điện thoại.
+- Luôn tự hỏi phần này đã tốt chưa, chưa thì nên làm gì. Không biết thì hỏi, không giới hạn số câu, chưa hiểu lời đáp thì hỏi lại.
+- Chọn tài liệu, tài nguyên còn dùng được trong kho để làm. Thứ không còn hợp thì bỏ qua, không cần lọc.
+- Kho GitHub để riêng tư.

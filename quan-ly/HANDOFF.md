@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.40.8
+# Tiếp quản Phong Vân · 0.41.0
+
+## 0.41.0 · 25/12/2026
+
+Đọc [quyết định](../game/QUYET-DINH.md), [phân thân](../godot/PHAN-THAN.md) và [điều phối ba AI](../dieu-phoi/README.md). Bản mới làm trong `godot`, luật JS trong `game/luat` giữ làm bản đối chiếu. Kiểm bằng `godot --headless --path godot -s res://thu/chay.gd` sau khi `--import`.
 
 ## 0.40.8 · 25/12/2026
 

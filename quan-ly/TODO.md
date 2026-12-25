@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.40.8
+# Việc tiếp theo · 0.41.0
+
+## 0.41.0 · 25/12/2026
+
+Theo thứ tự tổng chỉ huy giao. Dựng sân thử Godot nhìn thấy ngay trên màn hình, nối phím và chuột, làm hai loại phân thân, đòn chung, đổi chỗ, rồi thêm cáo, trùm, hiệu ứng, tiếng. Google AI ra đề kiểm riêng, ChatGPT duyệt mã, cuối cùng giao bản bấm một lần là chơi.
 
 ## 0.40.8 · 25/12/2026
 
