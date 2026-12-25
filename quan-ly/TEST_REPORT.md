@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.6
+# Kiểm tra bàn giao · 0.43.7
+
+## 0.43.7 · 25/12/2026
+
+Đối chiếu lựa chọn D với ba trường hợp trong tài liệu làm thầy. Chưa kiểm trong game vì đây là cập nhật thiết kế.
 
 ## 0.43.6 · 25/12/2026
 

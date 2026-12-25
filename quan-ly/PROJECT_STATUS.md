@@ -1,4 +1,8 @@
-# Tiến độ 0.43.6 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.7 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.7 · 25/12/2026
+
+Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Đã chốt thiết kế, chưa triển khai.
 
 ## 0.43.6 · 25/12/2026
 

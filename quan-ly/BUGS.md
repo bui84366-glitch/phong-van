@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.6
+# Lỗi và trở ngại · 0.43.7
+
+## 0.43.7 · 25/12/2026
+
+Đã sửa những chỗ còn ghi chưa chốt thời điểm mở nhánh. Giữ nguyên lịch sử TH-01.
 
 ## 0.43.6 · 25/12/2026
 

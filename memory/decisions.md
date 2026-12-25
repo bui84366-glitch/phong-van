@@ -1,5 +1,7 @@
 # Quyết định
 
+TH-02 · D · Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. [Chi tiết](../game/LAM-THAY.md).
+
 TH-01 · [Nhánh làm thầy](../game/LAM-THAY.md) là hướng mới. Giữ quan hệ danh nghĩa. Không mặc định chọn cả phương án B hoặc áp dụng năm trận.
 
 [HA-01](../tai-lieu/NHAT-KY-CAU-HOI.md) · Văn Anh muốn xem mẫu trong Phong Vân và thích tranh nhóm năm người đi nhiệm vụ. Chưa duyệt thay nhân vật hay khôi phục 09A.

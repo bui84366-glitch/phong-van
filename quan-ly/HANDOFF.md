@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.6
+# Tiếp quản Phong Vân · 0.43.7
+
+## 0.43.7 · 25/12/2026
+
+TH-02 thay phần chờ chọn thời điểm ở TH-01. Đọc [điều kiện làm thầy](../game/LAM-THAY.md).
 
 ## 0.43.6 · 25/12/2026
 

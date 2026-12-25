@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.7 · 25/12/2026
+
+Lưu lựa chọn D tại TH-02 và đồng bộ thiết kế, yêu cầu, bộ nhớ.
+
 ## 0.43.6 · 25/12/2026
 
 Thêm [nhánh làm thầy](../game/LAM-THAY.md), lưu TH-01 và liên kết từ yêu cầu, thiết kế, bộ nhớ và trang chính.

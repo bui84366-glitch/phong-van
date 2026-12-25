@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.6
+# Việc tiếp theo · 0.43.7
+
+## 0.43.7 · 25/12/2026
+
+Đề xuất nội dung và tiêu chí đạt kỳ sát hạch. Không hỏi lại điều kiện mở nhánh.
 
 ## 0.43.6 · 25/12/2026
 

@@ -236,3 +236,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Ghi nhận hướng mở nhánh riêng. Chưa chọn trọn phương án B. Giữ quyết định thầy trò chỉ là danh nghĩa. Thời điểm mở và việc dùng lại thử thách năm trận còn để ngỏ.
 
 **Căn cứ** — [Lời mới](../input/CHAT-2026-12-23.md), [lời đáp về quyền lợi của thầy](../input/CHAT-2026-12-24-LAM-GAME.md#L519-L521) và [thiết kế nhánh](../game/LAM-THAY.md).
+
+## 16 · TH-02 · Điều kiện làm thầy · 25/12/2026
+
+**Câu hỏi** — Theo bạn, khi nào người chơi được phép trở thành thầy?
+
+- A. Khi đạt Trung nhẫn.
+- B. Khi đạt Thượng nhẫn.
+- C. Sau khi hoàn thành cốt truyện chính.
+- D. Phải đạt Thượng nhẫn và vượt qua một kỳ sát hạch làm thầy.
+
+**Trả lời** — “D”
+
+**Trạng thái** — Đã chốt. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Nội dung thi còn mở.
+
+**Căn cứ** — [Lựa chọn của chủ dự án](../input/CHAT-2026-12-23.md). Cập nhật phần còn mở ở TH-01 trong [nhánh làm thầy](../game/LAM-THAY.md).
