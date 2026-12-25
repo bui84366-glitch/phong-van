@@ -1,4 +1,8 @@
-# Tiến độ 0.42.8 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.9 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.9 · 25/12/2026
+
+Đủ tám mã THU trong game/luat/thu.js. Giữ [dáng chờ đã có](../tai-nguyen/san-tap/thu/thu.png). Dùng hai hàng trên khi di chuyển, hai hàng dưới khi đánh.
 
 ## 0.42.8 · 25/12/2026
 

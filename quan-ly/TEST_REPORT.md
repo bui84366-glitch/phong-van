@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.8
+# Kiểm tra bàn giao · 0.42.9
+
+## 0.42.9 · 25/12/2026
+
+So trực tiếp 16 ô trên nền xanh. Chỉnh đường chia rùa và mèo trước khi đóng bảng. Tổng 22 ô đạt.
 
 ## 0.42.8 · 25/12/2026
 

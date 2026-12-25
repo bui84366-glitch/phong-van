@@ -25,3 +25,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.8 · Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc
 
 [Bảng PNG](bach-moc/bang.png) · [Tọa độ và thứ tự](bach-moc/muc.json). Gậy xoắn cùng phía trong cả sáu dáng. Dùng bảng này thay các tư thế tương ứng trong nhóm 04 khi thử mẫu 2. Trao cuộn giấy khác với trao băng tốt nghiệp.
+
+## 0.42.9 · Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi
+
+[Bảng PNG](trieu-hoi/bang.png) · [Tọa độ và thứ tự](trieu-hoi/muc.json). Đủ tám mã THU trong game/luat/thu.js. Giữ [dáng chờ đã có](../san-tap/thu/thu.png). Dùng hai hàng trên khi di chuyển, hai hàng dưới khi đánh. Cần thêm dáng bị thương và bảo vệ.
