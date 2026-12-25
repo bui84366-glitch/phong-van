@@ -1,4 +1,4 @@
-# Phong Van · 1177 files
+# Phong Van · 1187 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -627,15 +627,15 @@ bf9ecaaf7d315fae794f4ae4da96098ddd1f82a30427aaf2e3affc405d725c44  kiem-thu/test_
 f064a8e06deda7ef24b572ca007842cbd43501a5e973dbdd0f7ebd3963f74b8e  memory/decisions.md
 1fe63b845e7f2654ef65b920d5fd14d51a2f5e3b44979d664724a20dabc406eb  memory/handoff.md
 5a235bffaae0473c1b952da156dafeef48813f205eaa35875de1931f8e456e8f  memory/lessons-learned.md
-6deb7ccd6e8bbb512e3edc0a48f0314c1715a298544e607935530747e519736f  memory/progress.md
+b35fdefc03f37d9b038a4486c68388cb19daf985a1b47cd2a976427be592ead4  memory/progress.md
 f58160164f9de4eab24c8f8e91ffe1d8221d6e5ff783ff11c52fb8ddf4831417  memory/requirements.md
-c76be6b8a281cdfb4383120305936f841b631ac73613935af5f81f454eda3501  quan-ly/BUGS.md
-0efd2c81051976da2933ffbcfc4b70de8afbc2927b6e89309b51343e35205b3c  quan-ly/CHANGELOG.md
-08184ba470e1f4fa942f243502432d98611b0b5e0ba3ff314b3a2d8f6e5700ab  quan-ly/HANDOFF.md
-3e6d0388a2df0ab6765bda6ad1805cbd356d3256d6b184609513efb78b7512ae  quan-ly/PROJECT_STATUS.md
+c00ea420e5ec395ed82bdf5d03a6406d31ea8142248f1afaeaf3c70c26ef29a3  quan-ly/BUGS.md
+39173473feb4a2cae2980835e4f86aa7d84855771625020bf255c54a4991d38d  quan-ly/CHANGELOG.md
+cd2d5c489d1c9bb01975dccef199f42964d16a124db377add45efc3b8ea0cbca  quan-ly/HANDOFF.md
+9c550dcd03ab490d24eaa3dd07cfe5b3c20f1e97ea1806997f0c74f9bff96299  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-4982bd26a7c31a32001a436fe8312fa63447cd8931b2b348ab691a0c7bb30207  quan-ly/TEST_REPORT.md
-ef112d38fc15f724bcc5830542bdc47a7ae4d30083c2d3b12c2465dff1920e2a  quan-ly/TODO.md
+43cac7fc5baf28d74e4d8cdbe01cf56151d89240aa30b2ced6445f2c6d2b51b2  quan-ly/TEST_REPORT.md
+dbb07df858e788c4d523f012aee3ece005cf112b3f4e08ddad552bf0cb86df05  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -1089,7 +1089,7 @@ a5505bf968b8351aa08b7b9cc1aa4f9c04dccb0597d39f17218418b6f402ccb4  tai-nguyen/nha
 7ad49acace0c6e66254f60455cec8a899dbd5741ced47eed9a6f90e71e544ea2  tai-nguyen/nhan-vat/hoc-vien/phi-tieu.png
 ad7eaa6a1b1b21b3f66f9eb198cd0f8e629bf579944d03e81335d09013d8ff64  tai-nguyen/nhan-vat/hoc-vien/trung-don.png
 818e62e95fac7145048a0e8ee43952f4380de1cc7e1790ad14f386e59ba01b7e  tai-nguyen/nhan-vat/hoc-vien/viet-bai.png
-4ea626ad93a3abac07172ac1b2df883ec8f3cd4ba90513de089e13a855a6854c  tai-nguyen/san-tap/README.md
+56ea72eb9290adb4fe57f2b398e8fc75d6dce154e0a90f204b52a8dad4374a5b  tai-nguyen/san-tap/README.md
 bc9c0f7e1a8d2bc653863819779d576f8395c639741e8a1a465e51b133e18317  tai-nguyen/san-tap/giao-dien.json
 ee27261f5cf6f82b7969fbefcfd54e43176006cdaa932107df4bd7729c2758bb  tai-nguyen/san-tap/giao-dien.png
 840e8fac4df5c600064672c70d2bf729e6864a0b3a9e71cab35c139303929f07  tai-nguyen/san-tap/hoc-vien/README.md
@@ -1166,6 +1166,16 @@ d3c72a8015dc0b80bc88ee3abdc31fed6fdefc75a9efa9472594b1fa4a789f6f  tai-nguyen/san
 d4e22b4a91fdbd0a4b0c3e15eaf007a0850e36f430a623247ed6e6f87201b7a9  tai-nguyen/san-tap/png/tui-cho.png
 2074a6acb968df805d2c8c5b3c18556742ed1473a4b17f3775a0af316cce4055  tai-nguyen/san-tap/png/tui-nhan.png
 d0cf6583ce051928d9d991088cb8b4f614759be59d83079a7edba4572b5f5923  tai-nguyen/san-tap/png/tui-thuong.png
+31860aa4de49e69c2f72409c5ea8a59988726c6eb6b523d2f0eef26280f24da5  tai-nguyen/san-tap/thu/README.md
+35d70ccb80cafd54af8abed66f65b6b798fc1de5f7787df1fac3356148b35805  tai-nguyen/san-tap/thu/cho.tres
+7b111475fc5546080fbcf4906508e9fcb01ebd00327a240e653936c2b62750d1  tai-nguyen/san-tap/thu/coc.tres
+7c5796ff34b301dabe33b82bda3a5ac23a156e91477101b22a185f815c00fc6b  tai-nguyen/san-tap/thu/dieu.tres
+b70f133f54f41c4e1d8963d649529806b6cb801094b78ad2f302fe65aae0af99  tai-nguyen/san-tap/thu/khi.tres
+c16cf533dbd9b145eb7d535fc4c68daecd677038c0bb5fa55abb866e657f63a6  tai-nguyen/san-tap/thu/meo.tres
+17839fabe27bb1edf33b2a91b381dab8fd5cb9efbe9e698fec3a4993a17f43d7  tai-nguyen/san-tap/thu/ran.tres
+ac7d99465811c6b3f73dadcdb560c17d432d2a3561034ccf47cd0ff2f8dc2655  tai-nguyen/san-tap/thu/rua.tres
+26fc5e1af88730e740013791fb901516fec0f7fb172354ee6e578facb5927806  tai-nguyen/san-tap/thu/sen.tres
+aa9bc042712ef1e8e68782d8ff46607b29058a981f9f5745892bc332c4f3a7fe  tai-nguyen/san-tap/thu/thu.png
 1946dc8c5725a93358fb5560aa8b7deb21175edb9522e3b09490ba44ff2cc342  tai-nguyen/san-tap/ve.py
 30a70425ecad9e55969e68860852300a9b3bde4facf57f28be4b37563f6d89f9  tai-nguyen/thu-nghiem/ho-tong-rung-truc.png
 b1d12fbfd4775bdde914b79ac93e7d7fe108da5651fc26e79ec7db00537ad732  tai-nguyen/thu-nghiem/lang-hoa-anh-dao.png

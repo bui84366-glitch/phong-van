@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.5
+# Lỗi và trở ngại · 0.41.6
+
+## 0.41.6 · 25/12/2026
+
+Chưa xác minh vùng va chạm của tám thú triệu hồi ở tư thế chờ trong cảnh. Không suy ra vùng đánh từ viền ảnh.
 
 ## Sân tập · 0.41.5 · 25/12/2026
 

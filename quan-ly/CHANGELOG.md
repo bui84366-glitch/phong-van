@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.41.6 · 25/12/2026
+
+Thêm tám thú triệu hồi ở tư thế chờ, một PNG dùng chung cho tám AtlasTexture.
+
 ## Sân tập · 0.41.5 · 25/12/2026
 
 Thêm bảy WAV theo tên hoạt ảnh, nền Ogg Vorbis và bảng nghe thử. Giữ bộ 60 tiếng trước.

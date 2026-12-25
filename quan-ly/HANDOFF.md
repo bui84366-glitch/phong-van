@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.5
+# Tiếp quản Phong Vân · 0.41.6
+
+## 0.41.6 · 25/12/2026
+
+Xem [thú triệu hồi](../tai-nguyen/san-tap/thu/README.md). Giữ PNG cạnh tres.
 
 ## Sân tập · 0.41.5 · 25/12/2026
 

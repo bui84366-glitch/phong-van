@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.5
+# Kiểm tra bàn giao · 0.41.6
+
+## 0.41.6 · 25/12/2026
+
+Godot 4.7.2 Linux nhập tám thú triệu hồi ở tư thế chờ trong dự án trống và đọc đúng tám vùng 128 px trên một bảng. Chưa thử Windows.
 
 ## Sân tập · 0.41.5 · 25/12/2026
 

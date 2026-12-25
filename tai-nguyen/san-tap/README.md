@@ -1,5 +1,7 @@
 # Phong Vân · Bộ sân tập
 
+[Tám thú triệu hồi](thu/README.md)
+
 [Địch học viện và cách nhập Godot](hoc-vien/README.md)
 
 ![Nút và thanh trạng thái](giao-dien.png)

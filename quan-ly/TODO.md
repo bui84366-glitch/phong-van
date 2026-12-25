@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.5
+# Việc tiếp theo · 0.41.6
+
+## 0.41.6 · 25/12/2026
+
+Người giữ cảnh thử tám thú triệu hồi ở tư thế chờ trên sân ở cỡ thật, đồng bộ chuyển động với luật.
 
 ## Sân tập · 0.41.5 · 25/12/2026
 
