@@ -1,5 +1,7 @@
 # Phong Vân · Sổ nhân vật và kế hoạch vẽ
 
+**[Nhóm 31–40 · Xem hai bảng và từng nhân vật](../mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
+
 **[Xem mẫu 21–30 và ảnh riêng từng người](../mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.
 
 **[Xem 10 nhân vật 11–20 đã chốt](../chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](../chot-05/README.md) · [Mẫu 06–10](../chot-06-10/README.md)

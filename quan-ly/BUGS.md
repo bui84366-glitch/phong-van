@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.46
+# Lỗi và trở ngại · 0.43.47
+
+## 0.43.47 · 25/12/2026
+
+[Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Ảnh mới còn nền kem, cần tách nền trước khi dùng trong game.
 
 ## 0.43.46 · 25/12/2026
 

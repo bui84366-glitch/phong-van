@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.47 · 25/12/2026
+
+[Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Thêm hai bảng và mười hồ sơ. Thầy Ngân Hạc đã có ở số 18.
+
 ## 0.43.46 · 25/12/2026
 
 [Phong Vân độc bản](../game/PHONG-CACH-D.md) · Ghi lựa chọn D và liên kết từ trang chính, quyết định và hồ sơ nhân vật.

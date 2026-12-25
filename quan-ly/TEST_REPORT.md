@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.46
+# Kiểm tra bàn giao · 0.43.47
+
+## 0.43.47 · 25/12/2026
+
+[Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Đã xem mười ảnh thu nhỏ và kiểm tên theo sổ. Chưa thử chuyển động.
 
 ## 0.43.46 · 25/12/2026
 

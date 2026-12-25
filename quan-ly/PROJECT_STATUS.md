@@ -1,4 +1,8 @@
-# Tiến độ 0.43.46 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.47 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.47 · 25/12/2026
+
+[Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Có 40 hồ sơ. Nhóm mới từ bà Ngọc Liên đến Nara Ảnh Lộc.
 
 ## 0.43.46 · 25/12/2026
 

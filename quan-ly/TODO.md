@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.46
+# Việc tiếp theo · 0.43.47
+
+## 0.43.47 · 25/12/2026
+
+[Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Khi làm động tác, kiểm tra cành lá, quân cờ và rắn quấn tay khi đổi hướng.
 
 ## 0.43.46 · 25/12/2026
 

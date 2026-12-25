@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.46
+# Tiếp quản Phong Vân · 0.43.47
+
+## 0.43.47 · 25/12/2026
+
+[Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Giữ nhóm 01–05 làm chuẩn. Dùng tên đầy đủ trong hồ sơ khi tra nhân vật.
 
 ## 0.43.46 · 25/12/2026
 

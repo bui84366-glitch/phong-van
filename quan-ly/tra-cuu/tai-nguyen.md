@@ -1022,6 +1022,94 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-21-30/README.md) | Nhân vật 21–30 |
 
+## tai-nguyen/nhan-vat/mau-31-40
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [31-35.png](../../tai-nguyen/nhan-vat/mau-31-40/31-35.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-31-40/31-ngoc-lien
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [31-ngoc-lien.png](../../tai-nguyen/nhan-vat/mau-31-40/31-ngoc-lien/31-ngoc-lien.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/31-ngoc-lien/README.md) | 31 · Bà Ngọc Liên |
+
+## tai-nguyen/nhan-vat/mau-31-40/32-van-du
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [32-van-du.png](../../tai-nguyen/nhan-vat/mau-31-40/32-van-du/32-van-du.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/32-van-du/README.md) | 32 · Thầy Vân Du |
+
+## tai-nguyen/nhan-vat/mau-31-40/33-lam-yen
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [33-lam-yen.png](../../tai-nguyen/nhan-vat/mau-31-40/33-lam-yen/33-lam-yen.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/33-lam-yen/README.md) | 33 · Thầy Lam Yên |
+
+## tai-nguyen/nhan-vat/mau-31-40/34-thanh-ho
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [34-thanh-ho.png](../../tai-nguyen/nhan-vat/mau-31-40/34-thanh-ho/34-thanh-ho.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/34-thanh-ho/README.md) | 34 · Thầy Thanh Hổ |
+
+## tai-nguyen/nhan-vat/mau-31-40/35-thiet-dien
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [35-thiet-dien.png](../../tai-nguyen/nhan-vat/mau-31-40/35-thiet-dien/35-thiet-dien.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/35-thiet-dien/README.md) | 35 · Thầy Thiết Diện |
+
+## tai-nguyen/nhan-vat/mau-31-40
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [36-40.png](../../tai-nguyen/nhan-vat/mau-31-40/36-40.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-31-40/36-xa-vu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [36-xa-vu.png](../../tai-nguyen/nhan-vat/mau-31-40/36-xa-vu/36-xa-vu.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/36-xa-vu/README.md) | 36 · Cô Xà Vũ |
+
+## tai-nguyen/nhan-vat/mau-31-40/37-tieu-ho
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [37-tieu-ho.png](../../tai-nguyen/nhan-vat/mau-31-40/37-tieu-ho/37-tieu-ho.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/37-tieu-ho/README.md) | 37 · Tiểu Hổ |
+
+## tai-nguyen/nhan-vat/mau-31-40/38-bach-duc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [38-bach-duc.png](../../tai-nguyen/nhan-vat/mau-31-40/38-bach-duc/38-bach-duc.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/38-bach-duc/README.md) | 38 · Hyūga Bạch Dực |
+
+## tai-nguyen/nhan-vat/mau-31-40/39-nguyet-ha
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [39-nguyet-ha.png](../../tai-nguyen/nhan-vat/mau-31-40/39-nguyet-ha/39-nguyet-ha.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/39-nguyet-ha/README.md) | 39 · Hyūga Nguyệt Hà |
+
+## tai-nguyen/nhan-vat/mau-31-40/40-anh-loc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [40-anh-loc.png](../../tai-nguyen/nhan-vat/mau-31-40/40-anh-loc/40-anh-loc.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/40-anh-loc/README.md) | 40 · Nara Ảnh Lộc |
+
+## tai-nguyen/nhan-vat/mau-31-40
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/README.md) | Nhân vật 31–40 |
+
 ## tai-nguyen/nhan-vat/ra-soat
 
 | Mở tệp | Nội dung hoặc loại |

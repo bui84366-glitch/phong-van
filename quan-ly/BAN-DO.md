@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+**[Nhóm 31–40 · Xem hai bảng và từng nhân vật](../tai-nguyen/nhan-vat/mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
+
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](../game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
 
 **[Xem mẫu 21–30 và ảnh riêng từng người](../tai-nguyen/nhan-vat/mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.

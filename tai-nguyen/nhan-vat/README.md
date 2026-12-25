@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+**[Nhóm 31–40 · Xem hai bảng và từng nhân vật](mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
+
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](../../game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
 
 **[Xem mẫu 21–30 và ảnh riêng từng người](mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.
@@ -50,6 +52,17 @@
 - [28 · Cô Hồng Ngọc](mau-21-30/28-hong-ngoc/README.md)
 - [29 · Ông Cổ Tùng](mau-21-30/29-co-tung/README.md)
 - [30 · Hoàng Quang](mau-21-30/30-hoang-quang/README.md)
+
+- [31 · Bà Ngọc Liên](mau-31-40/31-ngoc-lien/README.md)
+- [32 · Thầy Vân Du](mau-31-40/32-van-du/README.md)
+- [33 · Thầy Lam Yên](mau-31-40/33-lam-yen/README.md)
+- [34 · Thầy Thanh Hổ](mau-31-40/34-thanh-ho/README.md)
+- [35 · Thầy Thiết Diện](mau-31-40/35-thiet-dien/README.md)
+- [36 · Cô Xà Vũ](mau-31-40/36-xa-vu/README.md)
+- [37 · Tiểu Hổ](mau-31-40/37-tieu-ho/README.md)
+- [38 · Hyūga Bạch Dực](mau-31-40/38-bach-duc/README.md)
+- [39 · Hyūga Nguyệt Hà](mau-31-40/39-nguyet-ha/README.md)
+- [40 · Nara Ảnh Lộc](mau-31-40/40-anh-loc/README.md)
 
 ## Tài liệu kỹ thuật trước khi chốt
 

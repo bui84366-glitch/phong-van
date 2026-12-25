@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Nhóm 31–40 · Xem hai bảng và từng nhân vật](tai-nguyen/nhan-vat/mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
+
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
 
 **[Xem mẫu 21–30 và ảnh riêng từng người](tai-nguyen/nhan-vat/mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.
@@ -38,7 +40,7 @@ Ví dụ, nếu đóng game rồi mất bài đang học, mở **Tìm theo việ
 
 | Bạn muốn | Cách xem |
 |---|---|
-| Xem trên GitHub | [Mở danh sách 30 nhân vật](tai-nguyen/nhan-vat/README.md) rồi chọn tên để xem ảnh riêng. |
+| Xem trên GitHub | [Mở danh sách 40 nhân vật](tai-nguyen/nhan-vat/README.md) rồi chọn tên để xem ảnh riêng. |
 | Chơi buổi học đầu | Trên Windows có Godot, chọn **Code → Download ZIP**, giải nén, mở thư mục **godot** rồi nhấp đúp **Buoi-hoc.cmd**. |
 | Thử chiến đấu | Mở **Choi.cmd**. Đây cũng là sân hiện ra khi nhấn F5 trong Godot. |
 | Xem nhóm trong sân | Mở **Xem-lop.cmd**, nhấn 1 để nhìn cả sân, 2 để xem gần, 3 để so với tranh. |
