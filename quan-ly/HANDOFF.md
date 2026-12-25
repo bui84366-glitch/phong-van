@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.25
+# Tiếp quản Phong Vân · 0.43.26
+
+## 0.43.26 · 25/12/2026
+
+[B4](../game/SO-SANH-SAN.md) theo hướng NRO. Giữ năm nhân vật B2.
 
 ## 0.43.25 · 25/12/2026
 

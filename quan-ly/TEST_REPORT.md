@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.25
+# Kiểm tra bàn giao · 0.43.26
+
+## 0.43.26 · 25/12/2026
+
+ImageMagick so B3 và B4 với B2 tại vùng chứa năm nhân vật rộng 820 × 166 từ (334, 494). Cả hai có 0 điểm ảnh khác nhau trong vùng này.
 
 ## 0.43.25 · 25/12/2026
 

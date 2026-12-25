@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.26 · 25/12/2026
+
+Thêm sân B3 viền vàng và B4 theo phong cách NRO. Giữ toàn bộ ảnh trước.
+
 ## 0.43.25 · 25/12/2026
 
 Thêm ảnh B2 và liên kết so sánh. Giữ bản B và mẫu 2.

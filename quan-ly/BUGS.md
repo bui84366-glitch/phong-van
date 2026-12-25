@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.25
+# Lỗi và trở ngại · 0.43.26
+
+## 0.43.26 · 25/12/2026
+
+B4 là ảnh tĩnh. Chưa kiểm tra được thao tác chạm trong game.
 
 ## 0.43.25 · 25/12/2026
 

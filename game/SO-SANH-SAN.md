@@ -1,5 +1,20 @@
 # So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
 
+## B4 · Giao diện gọn theo phong cách NRO
+
+Giữ nguyên năm nhân vật B2. Khung tên xanh sáng, thanh máu đỏ, năng lượng xanh và năm ô kỹ năng đánh số giúp dễ nhìn trên điện thoại. Cảnh vẫn có tháp chuông, thác nước và hoa anh đào.
+
+[![Sân học viện B4](anh-mau/san-nam-nguoi-b4.png)](anh-mau/san-nam-nguoi-b4.png)
+
+25/12/2026 · ChatGPT dùng ImageGen và ImageMagick, giữ vùng nhân vật B2. PNG 1672 × 941, chỉ duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `9de7b8394aa1556c42a4794be693100899ca66332886ea3f3e32ab501a256f98`.
+
+## B3 · Phương án viền vàng để đối chiếu
+
+[![Sân học viện B3](anh-mau/san-nam-nguoi-b3.png)](anh-mau/san-nam-nguoi-b3.png)
+
+25/12/2026 · ChatGPT dùng ImageGen và ImageMagick, giữ vùng nhân vật B2. PNG 1672 × 941, chỉ duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `18799e88fffbd329e87b2bf8e279cda19e81ea8e02d441bded0b81be26ce9510`.
+
+
 ## B2 · Sân học viện với tháp chuông
 
 [![Bản B2 với năm nhân vật](anh-mau/san-nam-nguoi-b2.png)](anh-mau/san-nam-nguoi-b2.png)

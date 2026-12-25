@@ -28,6 +28,8 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [man-hinh-2.png](../../game/anh-mau/man-hinh-2.png) | Ảnh |
 | [san-nam-nguoi-b2.png](../../game/anh-mau/san-nam-nguoi-b2.png) | Ảnh |
+| [san-nam-nguoi-b3.png](../../game/anh-mau/san-nam-nguoi-b3.png) | Ảnh |
+| [san-nam-nguoi-b4.png](../../game/anh-mau/san-nam-nguoi-b4.png) | Ảnh |
 | [san-nam-nguoi.png](../../game/anh-mau/san-nam-nguoi.png) | Ảnh |
 
 ## game/he-thong

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.25
+# Việc tiếp theo · 0.43.26
+
+## 0.43.26 · 25/12/2026
+
+Xem B4 trên điện thoại để đánh giá chữ nhiệm vụ và độ rõ của năm nút kỹ năng.
 
 ## 0.43.25 · 25/12/2026
 
