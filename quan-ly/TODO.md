@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.15
+# Việc tiếp theo · 0.42.16
+
+## 0.42.16 · 25/12/2026
+
+Chỉ ghép đầu với thân đã tách. Tránh đè lên đầu vẽ liền của bảng nữ.
 
 ## 0.42.15 · 25/12/2026
 

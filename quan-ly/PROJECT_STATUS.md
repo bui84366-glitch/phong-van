@@ -1,4 +1,8 @@
-# Tiến độ 0.42.15 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.16 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.16 · 25/12/2026
+
+Tra kieu-toc theo hàng nam rồi nữ. Tra hoc-vien-nu cho 16 dáng gốc, neo chân (192,304). Bảng đầu gồm cả mặt để chọn nhân vật, giữ trán trần.
 
 ## 0.42.15 · 25/12/2026
 

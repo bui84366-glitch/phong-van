@@ -63,4 +63,10 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 | quai, trum | 872 | 132 quái và 43 trùm. Mộc nhân đứng theo mẫu, ba dáng khác vẫn là bản cũ. |
 | dao-cu, canh | 24 | 16 đạo cụ và 8 cảnh tham khảo từ bộ gốc 05, 01 và 02 |
 
-Tra hiệu ứng và âm thanh cùng mã trong [bảng hình](../hieu-ung/thuat.json) và [bảng tiếng](../am-thanh/thuat.json). Chưa đưa các kiểu tóc, mảnh giáp chưa khớp và bộ nữ cũ vào danh mục này. Không dùng biểu tượng chặng thay phông chơi. Cần duyệt lại nét vẽ của nhóm nháp, chuyển động giữa khung, điểm chân và tỉ lệ khi ghép từng cảnh.
+Tra hiệu ứng và âm thanh cùng mã trong [bảng hình](../hieu-ung/thuat.json) và [bảng tiếng](../am-thanh/thuat.json). Các cập nhật sau mốc này được liệt kê bên dưới. Không dùng biểu tượng chặng thay phông chơi. Cần duyệt lại nét vẽ của nhóm nháp, chuyển động giữa khung, điểm chân và tỉ lệ khi ghép từng cảnh.
+
+## 0.42.16 · Ba kiểu tóc mỗi giới và 16 tư thế học viên nữ
+
+[Đầu và tóc](toc/bang.png) · [Neo cổ](toc/muc.json) · [Bảng nữ đã có](../toan-game/nguoi-choi/nu.png). Tra kieu-toc theo hàng nam rồi nữ. Tra hoc-vien-nu cho 16 dáng gốc, neo chân (192,304). Bảng đầu gồm cả mặt để chọn nhân vật, giữ trán trần.
+
+Chỉ ghép đầu với thân đã tách. Tránh đè lên đầu vẽ liền của bảng nữ.

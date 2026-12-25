@@ -39,3 +39,5 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.42.14 · Bổ sung sáu dáng còn thiếu của Hạ Phong.
 
 0.42.15 · Bàn giao danh mục tra ảnh toàn game cho Claude.
+
+0.42.16 · Ba kiểu tóc mỗi giới và 16 tư thế học viên nữ.

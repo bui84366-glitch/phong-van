@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.15
+# Tiếp quản Phong Vân · 0.42.16
+
+## 0.42.16 · 25/12/2026
+
+Bàn giao [tài nguyên mẫu 2](../tai-nguyen/mau-2/README.md). Chỉ thêm tài nguyên, chưa tích hợp.
 
 ## 0.42.15 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.15
+# Kiểm tra bàn giao · 0.42.16
+
+## 0.42.16 · 25/12/2026
+
+Kiểm 1.353 ô cũ, 106 ô mẫu 2 và 1.511 vùng tra cứu. Đã căn lại đuôi tóc đầu tiên.
 
 ## 0.42.15 · 25/12/2026
 
