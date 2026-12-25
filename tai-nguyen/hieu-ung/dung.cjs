@@ -712,6 +712,7 @@ clip('khien','Khiên phía trước','Địa hình',920,true,'Trước người'
 require('./vat-lieu.cjs')({clip,oval,poly,arc,line,glow,around,spark,sweep,phase,ink,gold,white,sea,teal,pale,ice,navy,mud,sand,lilac,violet});
 require('./tu-thuat.cjs')({clip,oval,arc,line,glow,around,blade,spark,sweep,phase,ink,white,gold,teal,pale,sea,ice,navy,lilac,violet});
 require('./hanh-trinh.cjs')({clip,oval,poly,arc,line,glow,around,spark,sweep,phase,ink,gold,white,sea,teal,pale,ice,navy,mud,sand,orange,red});
+require('./rieng.cjs')({clip,oval,poly,line,spark,around});
 fs.writeFileSync(path.join(out,'manifest.js'),'window.PVFX = '+JSON.stringify(book,null,2)+';\n');
 if(loose)fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(book,null,2)+'\n');
 console.log(Object.keys(book.clips).length+' bảng.');

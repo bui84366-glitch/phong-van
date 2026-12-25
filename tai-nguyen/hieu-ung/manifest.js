@@ -1111,6 +1111,292 @@ window.PVFX = {
       ],
       "at": "Tay cầm",
       "note": "Chỉ phát khi xác nhận tắt, sau đó chuyển sang den-tat."
+    },
+    "r-don-chakra": {
+      "label": "Dồn Chakra",
+      "group": "Thuật riêng",
+      "src": "sheets/r-don-chakra.png",
+      "durationMs": 450,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm bàn tay",
+      "note": "Vệt sáng men từ cổ tay tới lòng bàn tay rồi thu lại thành một đốm nhỏ."
+    },
+    "r-giai": {
+      "label": "Giải",
+      "group": "Thuật riêng",
+      "src": "sheets/r-giai.png",
+      "durationMs": 480,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Trán",
+      "note": "Vòng sáng xòe từ trán ra ngoài, đường xoắn mờ đứt thành những đoạn ngắn."
+    },
+    "r-trieu-hoi-cho": {
+      "label": "Triệu Hồi · Chó",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-cho.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-meo": {
+      "label": "Triệu Hồi · Mèo",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-meo.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-ran": {
+      "label": "Triệu Hồi · Rắn",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-ran.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-sen": {
+      "label": "Triệu Hồi · Sên",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-sen.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-rua": {
+      "label": "Triệu Hồi · Rùa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-rua.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-dieu": {
+      "label": "Triệu Hồi · Diều",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-dieu.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-coc": {
+      "label": "Triệu Hồi · Cóc",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-coc.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-trieu-hoi-khi": {
+      "label": "Triệu Hồi · Khỉ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trieu-hoi-khi.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Dưới chân thú",
+      "note": "Dấu chân từng loài in giữa vòng khói, chừa khoảng trống cho thú xuất hiện."
+    },
+    "r-chay-cay": {
+      "label": "Chạy Trên Cây",
+      "group": "Thuật riêng",
+      "src": "sheets/r-chay-cay.png",
+      "durationMs": 420,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Đế giày",
+      "note": "Vệt ngắn bám đế giày, rơi vụn vỏ cây theo chiều trọng lực khi rời điểm tựa."
+    },
+    "r-thuan-than": {
+      "label": "Thuấn Thân",
+      "group": "Thuật riêng",
+      "src": "sheets/r-thuan-than.png",
+      "durationMs": 260,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Bóng xiên đứt quãng nối hai vị trí, cuối đường còn vài vệt thẳng ngắn."
+    },
+    "r-buoc-coi": {
+      "label": "Bước Qua Cõi",
+      "group": "Thuật riêng",
+      "src": "sheets/r-buoc-coi.png",
+      "durationMs": 460,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Hai đầu dịch chuyển",
+      "note": "Hai khe dọc thu hẹp ở nơi đi và mở ra ở nơi đến, không có đường nối."
+    },
+    "r-loc-la": {
+      "label": "Gió Lốc Lá",
+      "group": "Thuật riêng",
+      "src": "sheets/r-loc-la.png",
+      "durationMs": 430,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Mắt cá",
+      "note": "Cung quét thấp sát mắt cá kéo theo lá xoáy, cuối cung hất lên."
+    },
+    "r-nhap-tran": {
+      "label": "Đá Bay Nhập Trận",
+      "group": "Thuật riêng",
+      "src": "sheets/r-nhap-tran.png",
+      "durationMs": 330,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Vệt gót chân xiên từ trên xuống, đầu vệt hẹp như mũi tên."
+    },
+    "r-su-tu": {
+      "label": "Sư Tử Liên Đòn",
+      "group": "Thuật riêng",
+      "src": "sheets/r-su-tu.png",
+      "durationMs": 560,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Vệt đấm ngắn xen vệt đá dài thành đường gấp khúc từ dưới lên."
+    },
+    "r-sen-dau": {
+      "label": "Hoa Sen Trước",
+      "group": "Thuật riêng",
+      "src": "sheets/r-sen-dau.png",
+      "durationMs": 660,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Dải băng trắng quấn thành nụ sen rồi bung cánh quanh điểm tiếp đất."
+    },
+    "r-loc-manh": {
+      "label": "Gió Lốc Mạnh",
+      "group": "Thuật riêng",
+      "src": "sheets/r-loc-manh.png",
+      "durationMs": 440,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Chân",
+      "note": "Vòng quét tròn sát mặt đất, hai rìa bụi tách thành cánh quạt."
+    },
+    "r-sen-nguoc": {
+      "label": "Hoa Sen Ngược",
+      "group": "Thuật riêng",
+      "src": "sheets/r-sen-nguoc.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Dải xoắn nhọn chúc xuống, vệt dọc bật ngược lên sau va đập."
+    },
+    "r-cong-sang": {
+      "label": "Công Buổi Sớm",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cong-sang.png",
+      "durationMs": 540,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Những tia ngắn xếp hình đuôi công, ngọn sáng vỡ thành tàn lửa."
+    },
+    "r-ho-trua": {
+      "label": "Hổ Ban Trưa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-ho-trua.png",
+      "durationMs": 490,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Luồng áp lực trắng rỗng giữa, hai cạnh khép như hàm hổ khi tới đích."
+    },
+    "r-rong-dem": {
+      "label": "Rồng Đêm Đỏ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-rong-dem.png",
+      "durationMs": 540,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Vệt đỏ thẫm bện như sống rồng dọc cú lao, đầu mũi tách thành hai sừng."
     }
   }
 };
