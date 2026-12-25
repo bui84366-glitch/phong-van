@@ -8,7 +8,8 @@
   const tenCanh = q => q.boss ? 'moon' : q.kieu === 'dung' ? 'academy' : 'forest';
   const nen = q => bo + 'scenes/' + tenCanh(q) + '.png';
   const thu = q => bo + 'sprites/' + (q.boss ? 'rogue' : q.kieu === 'dung' ? 'dummy' : 'fox') + '.png';
-  const nguoi = id => goc + 'nhan-vat/hoc-vien/' + id + '.png';
+  const nguoi = id => goc + (id==='phi-tieu'?'nhan-vat/hoc-vien/':'mau-2/') +
+    ({ne:'chay-a','kiet-suc':'trung-don'}[id]||id) + '.png';
   const bang = id => goc + 'hieu-ung/' + PVFX.clips[id].src;
   const anh = new Map();
   const giam = matchMedia('(prefers-reduced-motion: reduce)');
@@ -57,7 +58,7 @@
 
   // Chỉ tải cảnh hiện tại. Khi mở trực tiếp bằng file://, dùng bộ trong
   // suốt thay cho đọc điểm ảnh của bảng khác nguồn trong trình duyệt.
-  const thayGiao = goc+'anh-phong-van-25-12/04-017-Hoc-vien-bach-moc-dung.png';
+  const thayGiao = nguoi('thay');
   function sanSang(w) {
     const q = w.q[0];
     const khung = 'dung chay-a chay-qua chay-b nhay dam da ne nem ket-an trung-don kiet-suc phi-tieu';
@@ -65,7 +66,7 @@
     const can = [nen(q), thu(q), bo + 'sprites/cat.png',
       ...khung.split(' ').map(nguoi), ...fx.split(' ').map(bang)];
     if (q.boss) can.push(...['bao-nhay', 'bao-nem', 'bao-chem', 'bao-lao'].map(bang));
-    if (q.kieu === 'dung') can.push(thayGiao, bang('bao-xoay'), bang('go-vo'));
+    if (q.kieu === 'dung') can.push(thayGiao,nguoi("moc"), bang('bao-xoay'), bang('go-vo'));
     const doiThu = q.kieu !== 'dung' && location.protocol !== 'file:'
       ? tai(boDong).then(docTuThe).catch(() => {}) : null;
     return Promise.all([doiThu, ...can.map(tai)]);
@@ -162,8 +163,7 @@
       if (dau > 0) c.rotate(.15 * dau * Math.cos(dau * 7));
       // Thân trụ luôn thấy rõ giữa lượt xoay.
       if (tanCong && !giam.matches) c.scale(.62 + .38 * Math.abs(Math.cos(q.td / .45 * Math.PI * 2)), 1);
-      const img = lay(thu(q));
-      if (img) c.drawImage(img, -75, -128, 162, 134);
+      c.drawImage(lay(nguoi('moc')), -80, -136, 160, 144);
     } else {
       const pose = dau > .2 || q.tt === 'choang' ? 3 : tanCong ? 2 : chay || bao ? 1 : 0;
       const k = (q.boss ? .68 : .47) * (dong ? 1 : .88);
@@ -203,7 +203,8 @@
     if (p.ne) hieuUng(c, 'vet-lao', 0, -36, 1 - p.ne / .26, 1.9);
     if (p.bat && !giam.matches) c.globalAlpha = .8 + .2 * Math.sin(t * 32);
     const nhipTho = pose === 'dung' ? nhip * 2 : 0;
-    c.drawImage(img, -192 * k, -304 * k - nhipTho, 384 * k, 320 * k + nhipTho);
+    if (!p.an) c.drawImage(img,-80,-136-nhipTho,160,144+nhipTho);
+    else c.drawImage(img, -192 * k, -304 * k - nhipTho, 384 * k, 320 * k + nhipTho);
     if (p.ket) hieuUng(c, 'ket-an', 18, -58, 1 - p.ket.t / p.ket.T, .93);
     if (p.nap) hieuUng(c, 'tu-tay', 18, -58, t % .72 / .72, .83);
     c.restore();
@@ -321,10 +322,10 @@
     c.save();
     c.imageSmoothingEnabled = true;
     canh(c, q, t);
-    if (q.kieu === 'dung' && Math.abs(p.x-188)>132) {
-      bong(c,188,NEN,54);
-      c.drawImage(lay(thayGiao),92,NEN-152,192,160);
-      chu(c,'Thầy Bạch Mộc',188,NEN-150,20,'#ffe07d');
+    if (q.kieu === 'dung' && Math.abs(p.x-215)>132) {
+      bong(c,215,NEN,54);
+      c.drawImage(lay(thayGiao),135,NEN-136,160,144);
+      chu(c,'Thầy Bạch Mộc',215,NEN-133,20,'#ffe07d');
     }
     if (q.hp) bong(c, q.x, q.y, 63);
     bong(c, p.x, p.y, 54);

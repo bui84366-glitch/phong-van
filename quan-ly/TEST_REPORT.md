@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.6
+# Kiểm tra bàn giao · 0.42.7
+
+## 0.42.7 · 25/12/2026
+
+So bảng thu nhỏ 1.022 ảnh. Kiểm Chromium 1366×768 và 844×390 không lỗi trang hoặc tải hình.
 
 ## 0.42.6 · 25/12/2026
 

@@ -21,3 +21,5 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.42.5 · Trả sân thử về bố cục mẫu 2 và thu gọn nút điều khiển.
 
 0.42.6 · Bổ sung bảng biểu tượng cho 128 thuật theo mã luật.
+
+0.42.7 · Khôi phục Hạ Phong, Bạch Mộc và mộc nhân từ mẫu 2.

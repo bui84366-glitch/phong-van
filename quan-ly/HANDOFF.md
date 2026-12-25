@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.6
+# Tiếp quản Phong Vân · 0.42.7
+
+## 0.42.7 · 25/12/2026
+
+Xem [bộ chọn](../tai-nguyen/mau-2/README.md).
 
 ## 0.42.6 · 25/12/2026
 

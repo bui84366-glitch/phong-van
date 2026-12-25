@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.7 · 25/12/2026
+
+Ba hình từ mẫu, chín dáng vẽ thêm.
+
 ## 0.42.6 · 25/12/2026
 
 Trích khung hiệu ứng và dùng sáu biểu tượng sẵn có.

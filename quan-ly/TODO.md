@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.6
+# Việc tiếp theo · 0.42.7
+
+## 0.42.7 · 25/12/2026
+
+Duyệt các dáng còn thiếu và ghép đồ.
 
 ## 0.42.6 · 25/12/2026
 

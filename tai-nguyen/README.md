@@ -1,5 +1,7 @@
 # Tài nguyên hình · đợt 1
 
+[Hạ Phong và Bạch Mộc theo ảnh chủ dự án](mau-2/README.md)
+
 [Ảnh toàn game theo mẫu 2](toan-game/README.md)
 
 **[Bộ sân tập](san-tap/README.md)** · [Xem nhanh giao diện](san-tap/giao-dien.png)
