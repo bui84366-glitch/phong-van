@@ -27,7 +27,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
-| [man-hinh-2.png](../../game/anh-mau/man-hinh-2.png) | Ảnh |
 | [san-nam-nguoi-b18.png](../../game/anh-mau/san-nam-nguoi-b18.png) | Ảnh |
 
 ## game/he-thong
@@ -76,4 +75,3 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [san.css](../../game/san-thu/san.css) | Kiểu hiển thị |
 | [san.js](../../game/san-thu/san.js) | Mã JavaScript |
 | [ve.js](../../game/san-thu/ve.js) | Mã JavaScript |
-| [xem.png](../../game/san-thu/xem.png) | Ảnh |

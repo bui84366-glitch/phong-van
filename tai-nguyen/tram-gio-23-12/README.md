@@ -4,7 +4,7 @@ Trạm Gió là tên cũ của ý tưởng làm game giống NRO dựa trên phi
 
 [![Nhân vật ráp từ mảnh rời](ghep-thu-nam.png)](ghep-thu-nam.png)
 
-**Dùng để làm gì.** Đây là mẫu chia mảnh và thứ tự lớp cho nhân vật thay đồ được, đúng cách chủ dự án đã chọn: ghép từ đầu, áo, tay, quần, giày. Vẽ lại các mảnh này theo [mẫu 2](../../game/anh-mau/man-hinh-2.png) rồi ráp bằng cùng cách.
+**Dùng để làm gì.** Đây là mẫu chia mảnh và thứ tự lớp cho nhân vật thay đồ được, đúng cách chủ dự án đã chọn: ghép từ đầu, áo, tay, quần, giày. Vẽ lại các mảnh này theo [B18](../../game/anh-mau/san-nam-nguoi-b18.png) rồi ráp bằng cùng cách.
 
 **Chưa dùng thẳng vào game.** Nét trơn, không phải pixel như mẫu 2. Cả hai người đeo băng trán khắc chuông của Trạm Gió, học viên Phong Vân chưa được đeo. Đầu, tóc và băng trán còn dính liền, muốn đổi kiểu tóc phải vẽ tách ra. Chủ dự án chưa duyệt hình nào ở đây. Quyền phát hành chưa rà.
 

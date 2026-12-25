@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.36 · 25/12/2026
+
+Gỡ mẫu 2, sân 0.28 và ảnh xem sân web cũ. Chỉ dùng B18 ở mục chọn giao diện.
+
 ## 0.43.35 · 25/12/2026
 
 Ghép khung và nút B18 trên ảnh sân B8 thay cho nền B17.

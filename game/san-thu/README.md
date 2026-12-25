@@ -4,4 +4,4 @@ Từ gốc kho chạy `python3 -m http.server 4173 --bind 127.0.0.1`, mở [sân
 
 Ba cảnh sử dụng hình có sẵn trong bo-tai-nguyen, tai-nguyen và phông của ban-thu theo mẫu sân học viện. Thử sức mạnh 20.000, năm thuật mẫu gồm cả thuật sau học viện. Hai bài đầu hạ đối thủ, bài ba tập gây 10% sát thương lên Hắc Vân. Không cấp đồ hay tính qua truyện. Phân Thân là ảo ảnh. Xem riêng [Phân Thân Bóng trên Godot](../../godot/PHAN-THAN.md).
 
-![Sân học viện](xem.png)
+[Mẫu B18 đã duyệt](../anh-mau/san-nam-nguoi-b18.png) · Sân web thử nghiệm chưa áp dụng bố cục này.

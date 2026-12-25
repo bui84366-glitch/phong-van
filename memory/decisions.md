@@ -1,5 +1,7 @@
 # Quyết định
 
+25/12/2026 · ĐK-18 · Chỉ dùng [sân B18](../game/anh-mau/san-nam-nguoi-b18.png) tại cebaf96. Gỡ các mẫu sân khác. Tài liệu cũ chỉ lưu lịch sử.
+
 25/12/2026 · Đính chính ĐK-18 · Giữ nhân vật theo sân B8 và tranh hộ tống trong kho. Chỉ thay bố cục giao diện theo [B18](../game/SO-SANH-SAN.md).
 
 25/12/2026 · ĐK-18 · Ghép nút B18 trên nền B17, giữ nguyên nhân vật. Bản vẽ mới để xem riêng chưa thay mẫu trong kho.

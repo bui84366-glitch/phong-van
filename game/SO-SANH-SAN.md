@@ -10,4 +10,4 @@
 - Khung và nút B18 từ commit `d90b7b5`, tệp `game/anh-mau/san-nam-nguoi-b18.png`. Cắt hàng cuối để khớp chiều cao B8.
 - PNG 1670 × 941, SHA-256 `10c87868ac1ed8a2a40ea9e3b2c4284ca307bed502689166df96e5d1254f249b`.
 
-Các ảnh sân cũ có thể khôi phục từ commit `2acf941`. Tệp man-hinh-2.png chỉ còn phục vụ công cụ dựng tài nguyên cũ.
+Chỉ dùng ảnh B18 ở trên. Các mã commit ghi nguồn ghép ảnh để đối chiếu lịch sử.

@@ -1,6 +1,6 @@
 # Ảnh Gemini · 24/12/2026
 
-Lưu nguyên tệp chủ dự án tải về, chỉ đổi tên. Chưa cắt, chưa thử trong game. Chưa rà quyền phát hành. So với [mẫu 2](../../game/anh-mau/man-hinh-2.png) trước khi dùng.
+Lưu nguyên tệp chủ dự án tải về, chỉ đổi tên. Chưa cắt, chưa thử trong game. Chưa rà quyền phát hành. So với [B18](../../game/anh-mau/san-nam-nguoi-b18.png) trước khi dùng.
 
 | Tệp | Nội dung | Kích thước | SHA-256 |
 |---|---|---|---|

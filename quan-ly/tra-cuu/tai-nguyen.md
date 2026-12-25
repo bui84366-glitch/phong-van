@@ -320,10 +320,9 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
-| [README.md](../../tai-nguyen/ban-sua/README.md) | Học viện · Ba ảnh thử để đối chiếu · 24/12/2026 |
+| [README.md](../../tai-nguyen/ban-sua/README.md) | Hình lớp học và biểu tượng |
 | [giay-thuy-va-nhom-tap.png](../../tai-nguyen/ban-sua/giay-thuy-va-nhom-tap.png) | Ảnh |
 | [phong-hoc.png](../../tai-nguyen/ban-sua/phong-hoc.png) | Ảnh |
-| [san-hoc-vien.png](../../tai-nguyen/ban-sua/san-hoc-vien.png) | Ảnh |
 
 ## tai-nguyen/bang-goc
 

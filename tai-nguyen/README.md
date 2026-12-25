@@ -4,7 +4,7 @@
 
 [Hạ Phong và Bạch Mộc theo ảnh chủ dự án](mau-2/README.md)
 
-[Ảnh toàn game theo mẫu 2](toan-game/README.md)
+[Ảnh toàn game theo B18](toan-game/README.md)
 
 **[Bộ sân tập](san-tap/README.md)** · [Xem nhanh giao diện](san-tap/giao-dien.png)
 
@@ -16,19 +16,19 @@
 
 [10 ảnh ChatGPT lấy thêm ngày 25/12](chatgpt-24-12/README.md) chưa được duyệt.
 
-[Mảnh rời của nhân vật nam và nữ](tram-gio-23-12/README.md) từ đoạn chat cũ ngày 23/12. Dùng làm mẫu chia mảnh cho nhân vật thay đồ được, còn phải vẽ lại theo mẫu 2.
+[Mảnh rời của nhân vật nam và nữ](tram-gio-23-12/README.md) từ đoạn chat cũ ngày 23/12. Dùng làm mẫu chia mảnh cho nhân vật thay đồ được, còn phải vẽ lại theo B18.
 
 **Cần vẽ những gì** · [Đề xuất của ChatGPT](DE-XUAT-CHATGPT.md) sau khi đọc tài liệu trong kho, kèm phần đã cũ và phần tạm chọn.
 
-**Chưa đạt.** Ngày 24/12 chủ dự án xem các hình ở trang này và nói chưa hình nào đạt. Chỉ dùng làm hình tạm. Hình mới phải theo mẫu 2 và theo [quyết định của game](../game/QUYET-DINH.md): nhân vật ghép từ từng bộ phận, đồ mặc nhìn thấy trên người.
+**Chưa đạt.** Ngày 24/12 chủ dự án xem các hình ở trang này và nói chưa hình nào đạt. Chỉ dùng làm hình tạm. Hình mới phải theo B18 và theo [quyết định của game](../game/QUYET-DINH.md): nhân vật ghép từ từng bộ phận, đồ mặc nhìn thấy trên người.
 
 **Công cụ** · [Cắt bảng, ghép tờ duyệt, tìm tệp trùng, tách nền xanh, ráp nhân vật](cong-cu/README.md).
 
-**Sửa mẫu 0.26–0.28** · [So sân học viện, lớp học và hai biểu tượng trước và sau](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
+**Sửa mẫu 0.26–0.28** · [Lớp học và hai biểu tượng](ban-sua/README.md). Dùng các bản sửa để duyệt. Chưa thay tệp nguồn ở bảng dưới.
 
 Ngày 24/12/2026. Vẽ bằng AI theo bốn ảnh mẫu và tài liệu của dự án. Nhân vật, cảnh và ký hiệu là thiết kế riêng của Phong Vân, không lấy hình từ Naruto hay NRO. Giấy phép phát hành chưa rà.
 
-**Chuẩn phong cách đã chốt** · [Mẫu 2](../game/anh-mau/man-hinh-2.png) là căn cứ chính về nét vẽ và bố cục. So bộ 16 tư thế ở kích thước trong cảnh, đối chiếu [các dấu hiệu](../game/THIET-KE.md) trước khi dùng cả bảng. Giữ các bản vẽ thử để kiểm chi tiết.
+**Chuẩn giao diện duy nhất** · [Sân học viện B18](../game/anh-mau/san-nam-nguoi-b18.png).
 
 ## Học viên đã cắt, chờ kiểm trong game
 
@@ -55,7 +55,7 @@ Mặt đường nằm ở khoảng 74% chiều cao. Ảnh Gemini còn dấu ngô
 
 | Tệp | Nguồn | Nội dung | Kích thước | SHA-256 |
 |---|---|---|---|---|
-| [san-hoc-vien.png](canh/san-hoc-vien.png) | Claude dựng cùng công cụ tạo ảnh | Nền sân riêng. [Ảnh sửa cùng tên](ban-sua/san-hoc-vien.png) gồm cả giao diện | 1680×944 | `8f0e1c1d11f36c82b2975ae473046acf37bf05ac40829b56426f153f892bcbc0` |
+| [san-hoc-vien.png](canh/san-hoc-vien.png) | Claude dựng cùng công cụ tạo ảnh | Nền sân riêng. [B18](../game/anh-mau/san-nam-nguoi-b18.png) là mẫu giao diện | 1680×944 | `8f0e1c1d11f36c82b2975ae473046acf37bf05ac40829b56426f153f892bcbc0` |
 | [phong-hoc.png](canh/phong-hoc.png) | ChatGPT | Phòng học cũ. Có [bản sàn gỗ](ban-sua/phong-hoc.png) | 1671×941 | `3e08dfd671f3a2b9baf705713ac8b3d0c2c359c7357f1b39e61c60306d8ce188` |
 | [san-le.png](canh/san-le.png) | Gemini | Sân lễ tốt nghiệp | 2688×1512 | `02c42d1bc8be93a1da2cccd2b0dfd5b555004aaa787ee1cbcaa3915056d8b358` |
 | [san-tap-song.png](canh/san-tap-song.png) | Gemini | Sân tập ven sông | 2720×1530 | `15d855dd880a321329ef59765effaa2783f464488007f3b3751de63669d24c63` |

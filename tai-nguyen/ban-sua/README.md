@@ -1,21 +1,6 @@
-# Học viện · Ba ảnh thử để đối chiếu · 24/12/2026
+# Hình lớp học và biểu tượng
 
-**Cập nhật 0.29** · Chủ dự án chọn [mẫu 2](../../game/anh-mau/man-hinh-2.png) làm chuẩn phong cách. Ảnh thử bên dưới giúp đối chiếu đai trán, bài đánh tay, sàn và hai biểu tượng. Ưu tiên khung tên xanh, nền chữ mờ và nút tròn trong mẫu 2.
-
-**Bản thiết kế 0.28.** Đây là hình tĩnh do ChatGPT tạo từ hình của dự án. Chưa đưa vào game, chưa xác minh quyền phát hành. Giữ các tệp cũ để đối chiếu. Xem [chỉ dẫn cho Claude](../../CLAUDE.md).
-
-## Sân học viện · Bài thể thuật
-
-[![Sân học viện mới, học viên đang đứng nhìn mộc nhân](san-hoc-vien.png)](san-hoc-vien.png)
-
-| [Mẫu 2 đã chọn](../../game/anh-mau/man-hinh-2.png) | [Mẫu 0.28](san-hoc-vien.png) |
-|---|---|
-| ![Hình cũ với băng trán, số sát thương và nút kiếm](../../game/anh-mau/man-hinh-2.png) | ![Học viên trán trần với nút đấm](san-hoc-vien.png) |
-
-- Giữ lớp học bên trái, tháp chuông ở xa, hàng cờ bên phải và lối đi ngang. Mẫu mới thêm thác, làm rõ bậc gỗ, đặt nút trên dải đá dưới đường đi. Mép nút nhảy còn sát đường.
-- Đối chiếu [tư thế đứng của học viên](../nhan-vat/hoc-vien/dung.png). Giữ tóc chàm buộc cao, khăn đỏ, áo sẫm. Bỏ đai trán trước tốt nghiệp. Đây là hình vẽ theo mẫu, chưa kiểm các tư thế chuyển động.
-- Bài thể thuật dùng nắm đấm. Tam giác chỉ vào mộc nhân đầu tiên. Chỉ hiện sát thương khi có đòn trúng, lúc đứng yên không hiện. Tên, số và năm ô kỹ năng đều là minh họa. Không coi nút có trong ảnh là chức năng đã duyệt.
-- Khi làm giao diện thật, dùng lớp riêng cho cảnh, nhân vật, chữ và nút. Không dùng cả ảnh làm nền chơi. Ở 640 × 360, tên và mục tiêu còn đọc được khi quan sát, chữ nhỏ và ô thứ hai chưa gợi rõ động tác. Cần thử trên điện thoại thật.
+Dùng [sân B18](../../game/anh-mau/san-nam-nguoi-b18.png) làm mẫu giao diện duy nhất.
 
 ## Bốn chuẩn hình ảnh
 
@@ -46,10 +31,9 @@ Bỏ đá và rêu trong lớp. Giữ cửa nhìn ra thác, tán anh đào, nét
 | Hàng 2 cột 2 | Giấy Thủy vẫn có màu giấy, vết ngấm nâu sẫm và giọt nước xanh. | Ở 32 điểm ảnh còn nhận ra giấy ướt, không đọc thành băng. |
 | Hàng 4 cột 2 | Ba học viên không có băng trán, tóc buộc cao, khăn đỏ ở cổ. | Nhìn rõ ba gương mặt. Đây là nhóm tập chứ chưa lập tổ Hạ nhẫn. |
 
-Ảnh PNG trong suốt 1774 × 887. Hai ô vuông 887 × 887, góc trái trên lần lượt tại (0,0) và (887,0). Khe giữa 16 cột có alpha tối đa 1/255. Dùng vùng ảnh độc lập, giữ 14 ô còn lại của bảng cũ. Đã xem trên nền xanh đen và vàng nhạt. Ở 24 điểm ảnh, nhóm tập khó phân biệt. Ở 32, thấy giọt nước và cụm người. Cỡ 48 và 64 thấy rõ ba gương mặt hơn. Đề xuất thử cỡ 48 trước, so hai biểu tượng với mẫu 2 và kiểm trên máy thật.
+Ảnh PNG trong suốt 1774 × 887. Hai ô vuông 887 × 887, góc trái trên lần lượt tại (0,0) và (887,0). Khe giữa 16 cột có alpha tối đa 1/255. Dùng vùng ảnh độc lập, giữ 14 ô còn lại của bảng cũ. Đã xem trên nền xanh đen và vàng nhạt. Ở 24 điểm ảnh, nhóm tập khó phân biệt. Ở 32, thấy giọt nước và cụm người. Cỡ 48 và 64 thấy rõ ba gương mặt hơn. Đề xuất thử cỡ 48 trước, so hai biểu tượng với B18 và kiểm trên máy thật.
 
 ## Nhận diện tệp
 
 - `phong-hoc.png` · SHA-256 `96537b989af9ec60edfabd9ecd72445f3f8c435af90dde289ef12f71b39d0fee`
 - `giay-thuy-va-nhom-tap.png` · SHA-256 `a322641acd53ed08b74c2e2e7646aad02f17feeb8d3b325a731e50e1c42ef1b8`
-- `san-hoc-vien.png` · 1672 × 940 RGB · SHA-256 `983d982c1f585fb3cadd386dda797219cde80e4e8bee0dd77ed61f2b7d9db8d9`

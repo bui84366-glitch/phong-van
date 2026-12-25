@@ -2,9 +2,9 @@
 
 ![Hạ Phong](dung.png) ![Bạch Mộc](thay.png) ![Mộc nhân](moc.png) ![Đấm](dam.png) ![Đá](da.png)
 
-Bản 0.42.7 ngày 25/12/2026. Ba dáng đứng lấy từ [ảnh mẫu của chủ dự án](../../game/anh-mau/man-hinh-2.png). [Chín tư thế](dong-tac.png) do ImageGen dựng theo ảnh ấy. Dùng trong sân thử nội bộ. Chưa duyệt quyền phát hành. SHA-256 theo [danh mục](../../kiem-thu/danh-muc.sha256).
+Bản 0.42.7 ngày 25/12/2026. Ba dáng đứng lấy từ [ảnh mẫu của chủ dự án](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png). [Chín tư thế](dong-tac.png) do ImageGen dựng theo ảnh ấy. Dùng trong sân thử nội bộ. Chưa duyệt quyền phát hành. SHA-256 theo [danh mục](../../kiem-thu/danh-muc.sha256).
 
-Chạy `node tai-nguyen/mau-2/khung.cjs` ở gốc kho với @napi-rs/canvas. Mỗi ô 160 × 144, neo chân (80,136), nhìn phải. [Ảnh trong sân web](../../game/san-thu/xem.png). Đã có [sáu dáng bổ sung](ha-phong/muc.json) để thay các dáng tạm khi tích hợp. Mảnh đỏ trên trán theo mẫu minh họa, cần tách ra khi ghép trang bị theo tiến độ học viện.
+Giữ ba tệp dáng đứng đã tách sẵn. Để tạo lại chín tư thế động, chạy `node tai-nguyen/mau-2/khung.cjs` ở gốc kho với @napi-rs/canvas. Mỗi ô 160 × 144, neo chân (80,136), nhìn phải. [Ảnh trong sân web](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/san-thu/xem.png). Đã có [sáu dáng bổ sung](ha-phong/muc.json) để thay các dáng tạm khi tích hợp. Mảnh đỏ trên trán theo mẫu minh họa, cần tách ra khi ghép trang bị theo tiến độ học viện.
 
 ## Sàng lọc toàn kho tại 35f6c7e
 
@@ -20,7 +20,7 @@ Chạy `node tai-nguyen/mau-2/khung.cjs` ở gốc kho với @napi-rs/canvas. M�
 
 ## Bộ bàn giao riêng cho Claude
 
-Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Phong Vân ngày 25/12/2026, dùng thử nội bộ, chưa duyệt phát hành. Mã SHA-256 trong danh mục kho. Đọc từ trái sang phải rồi xuống hàng. Neo tính trong từng ô, tỉ lệ gợi ý trên màn 1366 × 768. Chạy `node tai-nguyen/mau-2/kiem.cjs` với pngjs để kiểm trùng tệp PNG, trùng nội dung giữa các ô mới, độ phủ và mép. Dáng gần giống cần so thêm bằng mắt.
+Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Phong Vân ngày 25/12/2026, dùng thử nội bộ, chưa duyệt phát hành. Mã SHA-256 trong danh mục kho. Đọc từ trái sang phải rồi xuống hàng. Neo tính trong từng ô, tỉ lệ gợi ý trên màn 1366 × 768. Giữ ba tệp dáng đứng đã tách sẵn. Để tạo lại chín tư thế động, chạy `node tai-nguyen/mau-2/kiem.cjs` với pngjs để kiểm trùng tệp PNG, trùng nội dung giữa các ô mới, độ phủ và mép. Dáng gần giống cần so thêm bằng mắt.
 
 ## 0.42.8 · Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc
 

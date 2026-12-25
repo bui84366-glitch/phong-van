@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.35
+# Tiếp quản Phong Vân · 0.43.36
+
+## 0.43.36 · 25/12/2026
+
+Dùng duy nhất [B18](../game/anh-mau/san-nam-nguoi-b18.png) từ cebaf96. Không lấy mẫu từ báo cáo cũ.
 
 ## 0.43.35 · 25/12/2026
 
@@ -202,7 +206,7 @@ Xem [bảng thuật](../tai-nguyen/toan-game/bieu-tuong/thuat.png).
 
 ## 0.42.5 · 25/12/2026
 
-[Ảnh sân](../game/san-thu/xem.png). Nút túi mở tùy chọn.
+[Ảnh sân](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/san-thu/xem.png). Nút túi mở tùy chọn.
 
 ## 0.42.4 · 25/12/2026
 
@@ -394,7 +398,7 @@ Nhánh duy nhất là `main`. Nhánh `codex/phoi-hop-game` đã được chủ d
 
 ## 0.29 · 24/12/2026
 
-Mở [CLAUDE.md](../CLAUDE.md) trên nhánh `main`. Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) cho nét vẽ và bố cục. Dùng [ba hình thử](../tai-nguyen/ban-sua/README.md) để đối chiếu chi tiết, giữ học viên chưa nhận băng trán. Số 3/10 trong ảnh không quyết định chỉ tiêu đánh mộc nhân. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn tham khảo game Naruto](../tai-lieu/NGUON-WEB.md), [hình tìm lại](../tai-nguyen/DOI-CHIEU.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
+Mở [CLAUDE.md](../CLAUDE.md) trên nhánh `main`. Chủ dự án đã chọn [mẫu 2](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png) cho nét vẽ và bố cục. Dùng [ba hình thử](../tai-nguyen/ban-sua/README.md) để đối chiếu chi tiết, giữ học viên chưa nhận băng trán. Số 3/10 trong ảnh không quyết định chỉ tiêu đánh mộc nhân. Hai ZIP trong input thay hai đường dẫn cũ. Xem [nguồn tham khảo game Naruto](../tai-lieu/NGUON-WEB.md), [hình tìm lại](../tai-nguyen/DOI-CHIEU.md) và [quy trình](../tai-lieu/QUY-TRINH.md). Kho đang công khai, chỉ lưu nội dung dự án có thể công khai.
 
 **Đang phân tích giai đoạn 01.** Đọc [nhật ký](../tai-lieu/NHAT-KY-CAU-HOI.md) theo tên câu. Câu 09 về phối hợp ở học viện đã duyệt. Đề xuất hộ tống người đưa thư trong 09-nhiệm-vụ đã rút. Câu 10 cho phép tự luyện khi chờ bạn. [Câu 11](../tai-lieu/NHAT-KY-CAU-HOI.md) đã chốt vào bài chung ngay khi thầy gọi, không chờ hết lượt. Bạn đến sân chưa tự ngắt lượt. Giữ thứ tự [tạo tài nguyên trước, thử 1–3 ảnh, xong mới làm game](../input/CHAT-2026-12-23.md). Đã nhận [bộ ảnh 05](../input/README.md). Giữ nguyên bản chơi đơn. Chưa viết mã game mới, mở thử hoặc phát hành.
 

@@ -113,8 +113,8 @@ Chưa chọn.
 
 ## 23. Nút và khung trên màn hình
 
-- Dùng: Kiểu mẫu 2, bản trưa (`game/san-thu/xem.png`); Giao diện bản đầu (`tai-nguyen/anh-chup/game.png`)
-- Vẽ lại: Bộ nút ô tối
+- Chỉ dùng [sân B18](../../game/anh-mau/san-nam-nguoi-b18.png).
+
 
 ## 24. Biểu tượng thuật và đồ
 

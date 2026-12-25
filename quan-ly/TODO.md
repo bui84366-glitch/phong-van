@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.35
+# Việc tiếp theo · 0.43.36
+
+## 0.43.36 · 25/12/2026
+
+Kiểm bố cục trên máy theo B18 khi tích hợp.
 
 ## 0.43.35 · 25/12/2026
 
@@ -412,7 +416,7 @@ Thiết kế đối chiếu cơ chế NRO, kiểm lại dẫn chứng và thử 
 
 | Ưu tiên | Phụ trách | Kết quả cần có |
 |---|---|---|
-| 1 · Hình ảnh | Phụ trách đồ họa | So bộ 16 tư thế với [mẫu 2](../game/anh-mau/man-hinh-2.png) ở cỡ trong cảnh. Kiểm điểm chân, nhận diện, vùng nút và chữ. Chỉ sửa phần lệch. |
+| 1 · Hình ảnh | Phụ trách đồ họa | So bộ 16 tư thế với [mẫu 2](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png) ở cỡ trong cảnh. Kiểm điểm chân, nhận diện, vùng nút và chữ. Chỉ sửa phần lệch. |
 | 2 · Thiết kế | Phụ trách thiết kế | Dùng [tình huống A và B](../tai-lieu/LUONG-CHOI.md) để kiểm quy tắc thầy gọi. Khi cần chốt tiến độ, làm rõ cách xử lý lượt dở. Tránh suy diễn cách ghép người, điểm hay thưởng. |
 | 3 · Trong giai đoạn 01 | Người phụ trách sản phẩm | Làm rõ người chơi, khó khăn thực tế, thiết bị ưu tiên, giới hạn chi phí và cách đánh giá buổi đầu. Xem [các quyết định còn mở](../tai-lieu/YEU-CAU.md). |
 | 4 · Khi có nguồn bổ sung | Nghiên cứu và quản lý tài nguyên | Kiểm lại [địa chỉ bị chặn](../tai-lieu/NGUON-WEB.md), chín dòng còn dựa vào nguồn cộng đồng trong [101 tên](../tai-lieu/NHAN-VAT-101.csv). Lưu bản gốc nếu nhận được [tệp thiếu](HANDOFF.md), kiểm mã và quyền sử dụng trước khi đóng lỗi. |

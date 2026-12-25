@@ -1,4 +1,8 @@
-# Tiến độ 0.43.35 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.36 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.36 · 25/12/2026
+
+Đã dọn mẫu sân và trang chọn ảnh. Không đổi Godot.
 
 ## 0.43.35 · 25/12/2026
 
@@ -394,7 +398,7 @@ Giai đoạn 01. Đã nối 38 dải tập với mục tiêu chơi và điều k
 
 ## 0.29 · 24/12/2026
 
-**Chủ dự án chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) và vào bài chung ngay khi thầy gọi.** Đã cập nhật thiết kế, chỉ dẫn cho Claude và tình huống kiểm tra. Các quyết định này chưa được lập trình. Bản chơi đơn giữ nguyên.
+**Chủ dự án chọn [mẫu 2](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png) và vào bài chung ngay khi thầy gọi.** Đã cập nhật thiết kế, chỉ dẫn cho Claude và tình huống kiểm tra. Các quyết định này chưa được lập trình. Bản chơi đơn giữ nguyên.
 
 | Phần việc | Kết quả |
 |---|---|

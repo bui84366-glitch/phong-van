@@ -66,7 +66,7 @@ LOAI = [
 ('Cảnh nền', 'Làng sa mạc', [('Làng có đường đá', GY, b('01', 2)), ('Làng cối xay', '', [T + 'canh/lang-sa-mac.png']), ('Hẻm bão cát', '', [M + 'ban-do/hem-bao-cat.png'])]),
 ('Cảnh nền', 'Vùng nước và sương', [('Bến dựng cầu', GY, [M + 'ban-do/cau-suong.png']), ('Làng trong sương', '', b('01', 3)), ('Thành phố mưa', '', [T + 'canh/thanh-pho-mua.png'])]),
 ('Đồ vật và nút', 'Nút và khung trên màn hình', [
- ('Kiểu mẫu 2, bản trưa', GY, ['game/san-thu/xem.png']), ('Bộ nút ô tối', '', [T + 'san-tap/giao-dien.png']), ('Giao diện bản đầu', '', [T + 'anh-chup/game.png'])]),
+ ('Sân học viện B18', 'Đã duyệt', ['game/anh-mau/san-nam-nguoi-b18.png'])]),
 ('Đồ vật và nút', 'Biểu tượng thuật và đồ', [
  ('Mười sáu biểu tượng nét mịn', GY, [B + f'hinh/icons/{x}.png' for x in 'clone fire dash secret kunai star sword scroll'.split()]),
  ('Biểu tượng của 128 thuật', '', [T + 'toan-game/bieu-tuong/thuat.png']), ('Nút thuật viền xanh', '', [T + f'san-tap/png/{x}-thuong.png' for x in 'phan-than phan-than-bong the-than bien-than phi-tieu la hop-kich doi-cho'.split()]),
@@ -135,7 +135,7 @@ for i, (nhom, ten, ban) in enumerate(LOAI, 1):
         tep = sorted({x[0] if isinstance(x, tuple) else x for x in that}); assert all(t in TAT for t in tep), tep
         co.update(tep); xem = XEM / f'{i:02d}-{j}.webp'
         viec.append((dong, (that[0], xem)) if nhom == 'Hiệu ứng' else (tinh, (that, xem)))
-        ds.append({'ten': tb, 'ghi': ghi, 'tep': tep, 'xem': f'xem/{xem.name}'})
+        ds.append({'ten': tb, 'ghi': ghi, 'tep': tep, 'xem': '../../../' + tep[0] if tep == ['game/anh-mau/san-nam-nguoi-b18.png'] else f'xem/{xem.name}'})
     ra.append({'nhom': nhom, 'ten': ten, 'ban': ds})
 def phan(f):
     if '/hieu-ung/frames/' in f: return 'Khung lẻ của hiệu ứng (đã có trong bảng ghép)'

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.35
+# Lỗi và trở ngại · 0.43.36
+
+## 0.43.36 · 25/12/2026
+
+Đã bỏ phụ thuộc vào ảnh mẫu cũ khi dựng khung. Ba dáng đứng có sẵn được giữ nguyên.
 
 ## 0.43.35 · 25/12/2026
 
@@ -405,7 +409,7 @@ DOC-08 · Yêu cầu cũ còn hỏi thời điểm chuyển bài. Đã sửa the
 
 ## 0.28 · 24/12/2026
 
-**ART-04** · Trong [hình 2](../game/anh-mau/man-hinh-2.png), học viên có đai trán, bài thể thuật lại có nút kiếm và số sát thương khi đang đứng. Đã sửa ba điểm trên [hình mới](../tai-nguyen/ban-sua/san-hoc-vien.png). Còn phải kiểm ô kỹ năng thứ hai, mép nút nhảy sát đường và ba gương mặt khó nhìn ở 24 điểm ảnh. Chưa đóng lỗi ở bản chơi.
+**ART-04** · Trong [hình 2](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png), học viên có đai trán, bài thể thuật lại có nút kiếm và số sát thương khi đang đứng. Đã sửa ba điểm trên [hình mới](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/tai-nguyen/ban-sua/san-hoc-vien.png). Còn phải kiểm ô kỹ năng thứ hai, mép nút nhảy sát đường và ba gương mặt khó nhìn ở 24 điểm ảnh. Chưa đóng lỗi ở bản chơi.
 
 ## 0.27 · 24/12/2026
 

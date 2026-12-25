@@ -67,7 +67,7 @@ Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần t
 | 📖 Đọc về game | [tai-lieu/](tai-lieu/README.md) |
 | 📋 Xem tiến độ, lỗi, việc cần làm | [quan-ly/](quan-ly/README.md) |
 | 📥 Xem đề bài và trao đổi gốc | [input/](input/README.md) |
-| 🎨 Chọn tài nguyên | [Hình theo mẫu 2](tai-nguyen/README.md) · [Phân biệt các bản đã sửa](tai-nguyen/ban-sua/README.md) |
+| 🎨 Chọn tài nguyên | [Tài nguyên hình ảnh](tai-nguyen/README.md) · [Phân biệt các bản đã sửa](tai-nguyen/ban-sua/README.md) |
 | 📦 Xem bộ ảnh đầu vào 05 | [Ảnh xem nhanh](bo-tai-nguyen/XEM-NHANH.png), [cả bộ](bo-tai-nguyen/README.md) |
 | 🧪 Kiểm tra dự án | [Cách kiểm](kiem-thu/README.md) · [Lưu và khôi phục từng mốc](kiem-thu/LUU-GIT.md) |
 | 🤖 Giao việc cho AI | [AGENTS.md](AGENTS.md), rồi [bàn giao](quan-ly/HANDOFF.md) |

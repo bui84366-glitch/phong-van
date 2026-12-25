@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.35
+# Kiểm tra bàn giao · 0.43.36
+
+## 0.43.36 · 25/12/2026
+
+So mã ảnh với cebaf96, rà nguồn công cụ cắt hình, trang chọn và liên kết. Không thử trên thiết bị.
 
 ## 0.43.35 · 25/12/2026
 

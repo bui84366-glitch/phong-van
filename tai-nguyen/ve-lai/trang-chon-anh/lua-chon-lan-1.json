@@ -810,26 +810,13 @@
    "daChon": true,
    "dung": [
     {
-     "ten": "Kiểu mẫu 2, bản trưa",
+     "ten": "Sân học viện B18",
      "tep": [
-      "game/san-thu/xem.png"
-     ]
-    },
-    {
-     "ten": "Giao diện bản đầu",
-     "tep": [
-      "tai-nguyen/anh-chup/game.png"
+      "game/anh-mau/san-nam-nguoi-b18.png"
      ]
     }
    ],
-   "khongDung": [
-    {
-     "ten": "Bộ nút ô tối",
-     "tep": [
-      "tai-nguyen/san-tap/giao-dien.png"
-     ]
-    }
-   ]
+   "khongDung": []
   },
   {
    "ten": "Biểu tượng thuật và đồ",

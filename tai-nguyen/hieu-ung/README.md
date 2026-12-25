@@ -11,7 +11,7 @@
 
 **[Mở trình xem](index.html)** sau khi tải và giải nén. Giữ nguyên cấu trúc của cả tai-nguyen và bo-tai-nguyen để so đủ hai bộ. Chọn nhóm Đối chiếu hoặc Giấy thử để xem bản cũ. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
 
-Đồ họa chuyển động gốc do Codex thực hiện ngày 25/12/2026, giờ Việt Nam. Vẽ bằng [mã dựng](dung.cjs), không lấy hình từ game hay phim. Chuẩn tham khảo là [mẫu 2](../../game/anh-mau/man-hinh-2.png), [luật di chuyển](../../game/luat/di-chuyen.js), [quyết định mới](../../game/QUYET-DINH.md) và [đề xuất mỹ thuật](../DE-XUAT-CHATGPT.md). Đây là tài nguyên thử hình, chưa tích hợp hay duyệt phát hành. Giữ nguyên [bộ cũ](../../bo-tai-nguyen/hieu-ung/README.md) và âm thanh cũ. Bài giấy theo quyết định mới cho tự chọn hệ đầu.
+Đồ họa chuyển động gốc do Codex thực hiện ngày 25/12/2026, giờ Việt Nam. Vẽ bằng [mã dựng](dung.cjs), không lấy hình từ game hay phim. Chuẩn tham khảo là [B18](../../game/anh-mau/san-nam-nguoi-b18.png), [luật di chuyển](../../game/luat/di-chuyen.js), [quyết định mới](../../game/QUYET-DINH.md) và [đề xuất mỹ thuật](../DE-XUAT-CHATGPT.md). Đây là tài nguyên thử hình, chưa tích hợp hay duyệt phát hành. Giữ nguyên [bộ cũ](../../bo-tai-nguyen/hieu-ung/README.md) và âm thanh cũ. Bài giấy theo quyết định mới cho tự chọn hệ đầu.
 
 ## Học viện và nguy hiểm · 0.37
 

@@ -14,11 +14,11 @@ Tham khảo [cách game Naruto tổ chức nhiệm vụ và phối hợp](tai-li
 
 | Mở đúng phần | Dùng để làm gì |
 |---|---|
-| [Bốn mẫu dựng và ba ảnh sửa](tai-nguyen/ban-sua/README.md) | Bổ sung chi tiết cảnh, nhân vật và vật phẩm cho mẫu 2. Mỗi hình vẫn cần kiểm tra trước khi dùng. Thiếu tệp gốc của bốn mẫu. |
-| [Sân học viện 0.28](tai-nguyen/ban-sua/san-hoc-vien.png) | Minh họa học viên chưa tốt nghiệp, bài thể thuật đánh tay. Không suy diễn năm kỹ năng hay số lần đánh từ ảnh. |
+| [Bốn mẫu dựng và hai ảnh sửa](tai-nguyen/ban-sua/README.md) | Bổ sung chi tiết cảnh, nhân vật và vật phẩm cho B18. Mỗi hình vẫn cần kiểm tra trước khi dùng. Thiếu tệp gốc của bốn mẫu. |
+| [Sân học viện B18](game/anh-mau/san-nam-nguoi-b18.png) | Chuẩn duy nhất cho bố cục, cảnh và nhân vật. |
 | [Bản web cũ](ban-thu/) và [ảnh chụp thật](tai-nguyen/anh-chup/game.png) | Chơi đơn, dùng để kiểm thử lại. Chưa chạy nội dung trong ba ảnh sửa và chưa có thế giới online. |
 
-**Đọc [thiết kế tổng thể](game/THIET-KE-TONG-THE.md) và đối chiếu 38 chặng với các quyết định đã duyệt.** Rà hình theo mẫu 2 trước khi làm mới. Dùng nhánh `main` trên [GitHub](https://github.com/bui84366-glitch/phong-van), nhánh duy nhất. Đọc [bàn giao](quan-ly/HANDOFF.md), [quy tắc](AGENTS.md) và [tiến độ](quan-ly/PROJECT_STATUS.md). Trả lời chủ dự án bằng tiếng Việt dễ hiểu, mỗi lần hỏi một quyết định còn thiếu.
+**Đọc [thiết kế tổng thể](game/THIET-KE-TONG-THE.md) và đối chiếu 38 chặng với các quyết định đã duyệt.** Rà hình theo B18 trước khi làm mới. Dùng nhánh `main` trên [GitHub](https://github.com/bui84366-glitch/phong-van), nhánh duy nhất. Đọc [bàn giao](quan-ly/HANDOFF.md), [quy tắc](AGENTS.md) và [tiến độ](quan-ly/PROJECT_STATUS.md). Trả lời chủ dự án bằng tiếng Việt dễ hiểu, mỗi lần hỏi một quyết định còn thiếu.
 
 ## Chủ dự án muốn người chơi cảm thấy gì?
 

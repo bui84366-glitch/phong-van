@@ -1,6 +1,6 @@
 # Đề xuất bộ tài nguyên của ChatGPT · 25/12/2026
 
-**Đây là đề xuất, chưa phải quyết định.** ChatGPT trả lời sau khi nhận tài liệu của kho ở bản 0.34 (`172e23e`) và [mẫu 2](../game/anh-mau/man-hinh-2.png). Phần dưới vạch ngang chép nguyên văn. Chỗ nào khác [quyết định của game](../game/QUYET-DINH.md) hoặc `game/luat/` thì theo hai nơi đó.
+**Đây là đề xuất, chưa phải quyết định.** ChatGPT trả lời sau khi nhận tài liệu của kho ở bản 0.34 (`172e23e`) và [mẫu 2](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png). Phần dưới vạch ngang chép nguyên văn. Chỗ nào khác [quyết định của game](../game/QUYET-DINH.md) hoặc `game/luat/` thì theo hai nơi đó.
 
 ## Chỗ đã cũ hoặc không theo
 

@@ -1,5 +1,7 @@
 # Nhật ký câu hỏi của Phong Vân
 
+25/12/2026 · ĐK-18 · Chỉ dùng [sân B18](../game/anh-mau/san-nam-nguoi-b18.png) tại cebaf96. Gỡ các mẫu sân khác. Tài liệu cũ chỉ lưu lịch sử.
+
 25/12/2026 · Đính chính ĐK-18 · Giữ nhân vật theo sân B8 và tranh hộ tống trong kho. Chỉ thay bố cục giao diện theo [B18](../game/SO-SANH-SAN.md).
 
 25/12/2026 · ĐK-18 · Ghép nút B18 trên nền B17, giữ nguyên nhân vật. Bản vẽ mới để xem riêng chưa thay mẫu trong kho.
@@ -18,7 +20,7 @@
 
 ## Quyết định về hình ảnh · 24/12/2026
 
-Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi được đề nghị so các phong cách. Đã ghi [lời đáp kèm ngữ cảnh](../input/CHAT-2026-12-23.md) và [tiêu chí đối chiếu](../game/THIET-KE.md). Không hỏi lại về nét vẽ. Số mộc nhân và mức sát thương chưa được duyệt.
+Chủ dự án đã chọn [mẫu 2](https://github.com/bui84366-glitch/phong-van/blob/cebaf96/game/anh-mau/man-hinh-2.png) khi được đề nghị so các phong cách. Đã ghi [lời đáp kèm ngữ cảnh](../input/CHAT-2026-12-23.md) và [tiêu chí đối chiếu](../game/THIET-KE.md). Không hỏi lại về nét vẽ. Số mộc nhân và mức sát thương chưa được duyệt.
 
 ## Trước 01 · Dự án, nền tảng và quy trình
 
