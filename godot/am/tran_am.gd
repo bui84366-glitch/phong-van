@@ -15,10 +15,12 @@ const DON := {
 }
 const UU_TIEN := ["canh-bao","doi-cho","cham-cuoi","ha","pha-an"]
 var bang: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://am/thuat.json"))
+var chang: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://am/chang.json"))
 var nen := AudioStreamPlayer.new()
 var nhac := AudioStreamPlayer.new()
 var bai := "san-nang"
 var cho_nhac := true
+var trong_san := true
 var kenh: Array[AudioStreamPlayer] = []
 var mau := {}
 var lan_cuoi := {}
@@ -29,7 +31,7 @@ var moc := 0.0
 var muc := -1
 
 func _ready() -> void:
-	for ten in DON.values() + ["chon","buoc-chan","nuoc-chan","dam","go-moc","khoa","ao","ket-an"]:
+	for ten in DON.values() + chang.values() + ["chon","buoc-chan","nuoc-chan","dam","go-moc","khoa","ao","ket-an","ui-mo","ui-dong","chuong","nhan","len","mo-giay","giay-vun","giay-nhan","giay-uot","giay-chay","giay-cat"]:
 		_nap(ten)
 	for bo in bang.values():
 		for ten in bo:
@@ -65,7 +67,9 @@ func _exit_tree() -> void:
 func _dong_bo() -> void:
 	nhac.stream_paused = not (bat and cho_nhac and not tam)
 	if bat and not tam:
-		if not nen.playing:
+		if not trong_san:
+			nen.stop()
+		elif not nen.playing:
 			nen.play()
 	else:
 		nen.stop()
@@ -94,13 +98,21 @@ func _tieng(ten: String) -> void:
 			phat.emit(ten)
 			return
 
+## Gọi đúng lúc sự kiện trong 38-CHANG.md xảy ra, không tự phát khi vào vùng.
+func moc_truyen(id: String) -> void:
+	_tieng(chang.get(id,""))
+
+func giao_dien(ten: String) -> void:
+	if mau.has(ten):
+		_tieng(ten)
+
 func nhan(w: Tran, ds: Array) -> void:
 	moc += Tran.DT
 	if w.p.muc != muc:
 		muc = w.p.muc
 		if muc != -1:
 			_tieng("chon")
-	if w.p.dat and not w.p.ne and absf(w.p.vx) > 25:
+	if w.p.dat and not ds.any(func(e): return e.k == "cham-dat") and not w.p.ne and absf(w.p.vx) > 25:
 		duong += absf(w.p.vx) * Tran.DT
 		if duong >= 85:
 			duong -= 85
@@ -108,9 +120,12 @@ func nhan(w: Tran, ds: Array) -> void:
 	else:
 		duong = 0
 	var ra := {}
+	var hut := {}
 	for e in ds:
 		if e.k == "ra":
 			ra[e.id] = true
+		elif e.k == "hut":
+			hut[e.id] = true
 	for e in ds:
 		var id: String = e.get("id","")
 		var bo: Array = bang.get(id, ["","", ""])
@@ -119,19 +134,23 @@ func nhan(w: Tran, ds: Array) -> void:
 				if not ra.has(id):
 					_tieng(bo[0] if bo[0] else "ket-an")
 			"ra":
-				if id not in ["the-than","phan-than","phan-than-bong"]:
+				if not hut.has(id) and id not in ["the-than","phan-than","phan-than-bong"]:
 					_tieng(bo[1])
 			"nem":
 				if not ra.has(id):
 					_tieng("vat-nem")
 			"trung":
-				var dich := w.muc_tieu(e.ai)
+				var go := w.q.any(func(q): return q.id == e.ai and q.ma.begins_with("moc-"))
 				if e.get("nguon") != "hop-kich":
-					_tieng(bo[2] if bo[2] else ("go-moc" if dich and dich.ma == "moc-nhan" else "dam"))
+					_tieng(bo[2] if bo[2] else ("go-moc" if go else "dam"))
 			"dinh":
 				_tieng({"doc":"doc","ao":"ao","chay":"hoa","te":"chop"}.get(e.hieu,"khoa"))
 			_:
 				_tieng(DON.get(e.k,""))
+
+func dat_nen(on: bool) -> void:
+	trong_san = on
+	_dong_bo()
 
 func doi_nhac(ten: String) -> void:
 	if ten == bai and nhac.stream:

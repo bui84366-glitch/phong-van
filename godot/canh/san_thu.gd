@@ -6,6 +6,8 @@ const VUNG := ["Học viện", "Đường đèo", "Trận trùm"]
 var am := Am.new()
 var w: Tran
 var bam := {}
+var chon := "cau-lua"
+var trang := 0
 var vung := 0
 var cap := 1
 var cuoi := ""
@@ -22,16 +24,18 @@ func mo(i: int) -> void:
 	ket_thuc = false
 	bam.clear()
 	var san := {rong=1366,cao=768,bac=[{a=0,b=1366,y=535,day=true}],cay=[],vach=[],nuoc=[]}
+	var o := O.duplicate()
+	o[3] = chon
 	var hoc := {}
-	for id in O:
+	for id in o:
 		hoc[id] = cap
-	w = Tran.new({san=san,x=360,y=535,sm=20000,thuat=hoc,o=O})
+	w = Tran.new({san=san,x=360,y=535,sm=20000,thuat=hoc,o=o})
 	if i == 2:
 		w.them_boss("hac-van",820,535,1)
 	else:
 		w.them_quai("moc-nhan" if i == 0 else "lon-rung",750,535)
 	am.doi_nhac(["san-nang","vuot-deo","tran-bao"][i])
-	am.nen.volume_db = -12 if i == 0 else -80
+	am.dat_nen(i == 0)
 	am.duong = 0
 	am.muc = -1
 	am.lan_cuoi.clear()
@@ -46,8 +50,25 @@ func _unhandled_key_input(e: InputEvent) -> void:
 		KEY_N:
 			am.cho_nhac = not am.cho_nhac
 			am._dong_bo()
-		KEY_R: mo(vung)
-		KEY_TAB: mo((vung + 1) % 3)
+		KEY_R:
+			mo(vung)
+			am.giao_dien("ui-mo")
+		KEY_BRACKETLEFT, KEY_BRACKETRIGHT:
+			var ds := Bang.thuat.keys()
+			chon = ds[posmod(ds.find(chon) + (1 if e.keycode == KEY_BRACKETRIGHT else -1),ds.size())]
+			w.p.o[3] = chon
+			w.p.thuat[chon] = cap
+			w.biet.cay = chon == "chay-cay"
+			w.biet.nuoc = chon == "chay-nuoc"
+			am.giao_dien("chon")
+		KEY_P:
+			trang = trang % 38 + 1
+			am.moc_truyen("P%02d" % trang)
+		KEY_F:
+			am.giao_dien(am.bang[chon][1])
+		KEY_TAB:
+			mo((vung + 1) % 3)
+			am.giao_dien("ui-dong")
 		KEY_C:
 			cap = 7 if cap == 1 else 1
 			mo(vung)
@@ -114,10 +135,11 @@ func _draw() -> void:
 	else:
 		chu(490,310,"Đã gục · R để thử lại",32)
 	for i in O.size():
-		var id: String = O[i]
+		var id: String = w.p.o[i]
 		var x := 46.0+260*i
 		chu(x,587,"%d   %s" % [i+1,Bang.thuat[id].ten],20,Color("89e5ce"))
 		if w.p.hoi.get(id,0):
 			chu(x,616,"%.1f s" % w.p.hoi[id],16)
-	chu(46,668,"← →  Di chuyển     ↑  Nhảy     Shift  Né / đổi chỗ     Space  Đánh     Z  Nạp     H  Ăn     T  Mục tiêu")
-	chu(46,714,"2 lần nữa  Hợp kích     C  Đổi cấp 1 / 7     Tab  Đổi sân     R  Thử lại",19,Color("aec1cb"))
+	chu(46,662,"← →  Di chuyển     ↑  Nhảy     Shift  Né / đổi chỗ     Space  Đánh     Z  Nạp     H  Ăn     T  Mục tiêu")
+	chu(46,705,"2 lần nữa  Hợp kích     C  Đổi cấp 1 / 7     Tab  Đổi sân     R  Thử lại",19,Color("aec1cb"))
+	chu(46,743,"[ ]  Chọn thuật ô 4     F  Nghe thử thuật     P  Nghe thử chặng %s" % ("P%02d" % trang if trang else "01–38"),18,Color("aec1cb"))

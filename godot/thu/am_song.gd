@@ -35,6 +35,67 @@ func chay() -> void:
 	var peak := dinh()
 	kiem(peak > 0 and peak < 1,"tín hiệu nền + nhạc %f" % peak)
 	kiem(a.bang.size()==128 and a.bang.keys().all(func(k): return Bang.thuat.has(k)) and not a.mau.values().has(null),"128 thuật và mẫu")
+	var sai := []
+	for id in a.bang:
+		if not a.mau.has(a.bang[id][1]):
+			sai.append(id)
+		for ten in a.bang[id]:
+			if ten and not a.mau.has(ten):
+				sai.append(ten)
+	kiem(sai.is_empty(),"đường dẫn theo 128 mã thuật "+str(sai))
+	for id in a.chang:
+		for k in a.kenh:
+			k.stop()
+		a.lan_cuoi.clear()
+		ds.clear()
+		a.moc_truyen(id)
+		if ds != [a.chang[id]]:
+			sai.append(id)
+	kiem(a.chang.size()==38 and sai.is_empty(),"38 tín hiệu cốt truyện")
+	var so := 0
+	for id in Bang.thuat:
+		if Bang.thuat[id].kieu == "bi-dong" or id == "don-chakra":
+			continue
+		san.chon = id
+		san.mo(0)
+		san.w.q[0].x = 435
+		ds.clear()
+		var ra := false
+		for i in 42:
+			var ev = san.w.buoc({o=3} if i == 0 else {})
+			if ev.any(func(e): return e.k == "ra" and e.id == id):
+				ra = true
+			san.am.nhan(san.w,ev)
+		if not ra or (id != "the-than" and not ds.has(a.bang[id][1]) and id not in ["phan-than","phan-than-bong"]):
+			sai.append(id)
+		so += 1
+	kiem(so == 125 and sai.is_empty(),"125 thuật chủ động "+str(sai))
+	san.chon = "cau-lua"
+	san.mo(0)
+	ds.clear()
+	buoc(1,{nap=true})
+	kiem(ds.has("suc"),"nạp chakra")
+	var nhan := InputEventKey.new()
+	nhan.pressed = true
+	nhan.keycode = KEY_BRACKETRIGHT
+	var tap := {}
+	for i in 128:
+		san._unhandled_key_input(nhan)
+		tap[san.w.p.o[3]] = true
+	kiem(tap.size()==128,"đổi ô thuật bằng phím")
+	san.mo(0)
+	a.cho_nhac = false
+	a.dat_nen(false)
+	await create_timer(.2).timeout
+	thu.clear_buffer()
+	buoc(1,{nhay=true})
+	await create_timer(.22).timeout
+	var am_nhay := dinh()
+	kiem(am_nhay>0 and am_nhay<1,"chỉ hiệu ứng nhảy %f" % am_nhay)
+	buoc(100)
+	kiem(ds.has("tiep-dat"),"tiếp đất")
+	a.cho_nhac = true
+	a.dat_nen(true)
 	for i in [1,2,0]:
 		san.mo(i)
 		buoc(90)
@@ -75,6 +136,11 @@ func chay() -> void:
 	ds.clear()
 	buoc(1,{ne=true})
 	kiem(ds.has("doi-cho") and not ds.has("ne"),"đổi chỗ")
+	san.mo(2)
+	san.w.q[0].hp = 0
+	san._physics_process(Tran.DT)
+	kiem(a.bai == "sau-mua" and a.nhac.stream.loop_mode == 0,"nhạc kết không lặp")
+	san.mo(0)
 	a.dat_bat(false)
 	await create_timer(.25).timeout
 	thu.clear_buffer()
@@ -83,6 +149,11 @@ func chay() -> void:
 	a.dat_bat(true)
 	await create_timer(.2).timeout
 	kiem(dinh()>0,"bật lại")
+	a.notification(Node.NOTIFICATION_APPLICATION_FOCUS_OUT)
+	kiem(not a.nen.playing and a.nhac.stream_paused,"rời ứng dụng")
+	a.dat_bat(false)
+	a.notification(Node.NOTIFICATION_APPLICATION_FOCUS_IN)
+	kiem(not a.nen.playing and a.nhac.stream_paused,"trở lại vẫn tắt")
 	san.queue_free()
 	await create_timer(.35).timeout
 	AudioServer.remove_bus_effect(0,0)
