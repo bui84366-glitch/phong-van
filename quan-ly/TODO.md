@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.39
+# Việc tiếp theo · 0.43.40
+
+## 0.43.40 · 25/12/2026
+
+[Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Dùng mẫu B để rà các dáng Hạ Phong và đối chiếu Bạch Mộc ở hai cảnh.
 
 ## 0.43.39 · 25/12/2026
 

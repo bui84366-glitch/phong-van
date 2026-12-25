@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+25/12/2026 · [Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+
 Tra [bản đồ công việc](../quan-ly/BAN-DO.md) để tìm tài liệu, phần thực hiện và phép thử tương ứng. Khi đổi cấu trúc, cập nhật [mục lục](../kiem-thu/README.md).
 
 1. Đọc [quy tắc chung](../AGENTS.md), [bàn giao hiện hành](../quan-ly/HANDOFF.md) và làm theo thứ tự ở đó.

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.39 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.40 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.40 · 25/12/2026
+
+[Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Chốt tạo hình năm người trên đường. Giữ B18 và các bộ động tác hiện tại.
 
 ## 0.43.39 · 25/12/2026
 

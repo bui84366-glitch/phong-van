@@ -1,5 +1,7 @@
 # Phong Vân · Sổ nhân vật và kế hoạch vẽ
 
+25/12/2026 · [Năm nhân vật đã chốt](../chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+
 Đối chiếu ảnh tĩnh ngày 25/12/2026 ở bản b3b0230. Giữ [sân B18](../../../game/anh-mau/san-nam-nguoi-b18.png) làm chuẩn kích thước khi ghép cảnh. Chưa thay tài nguyên trong Godot hay duyệt chuyển động.
 
 **[Xem đủ 19 trang](So-nhan-vat.pdf)** · [Lọc theo tên, mã, đợt và việc cần làm](Danh-muc.csv) · [Tra ảnh gốc](Phieu-anh-goc.csv)

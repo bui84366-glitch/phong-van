@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.39
+# Kiểm tra bàn giao · 0.43.40
+
+## 0.43.40 · 25/12/2026
+
+[Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Đối chiếu tranh nhóm với ảnh chủ dự án gửi. Hai tệp tranh rừng trúc trong kho trùng SHA-256. Chưa kiểm chuyển động.
 
 ## 0.43.39 · 25/12/2026
 

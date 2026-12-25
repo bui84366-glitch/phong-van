@@ -749,6 +749,13 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [NGOAI-HINH.md](../../tai-nguyen/nhan-vat/NGOAI-HINH.md) | Chọn ngoại hình · Nhân vật nam trước |
 | [README.md](../../tai-nguyen/nhan-vat/README.md) | 01 · Nhân vật Phong Vân |
 
+## tai-nguyen/nhan-vat/chot-05
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-05/README.md) | Năm nhân vật đã chốt · 25/12/2026 |
+| [ha-phong-chon-B.png](../../tai-nguyen/nhan-vat/chot-05/ha-phong-chon-B.png) | Ảnh |
+
 ## tai-nguyen/nhan-vat/gia-toc-02
 
 | Mở tệp | Nội dung hoặc loại |

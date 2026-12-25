@@ -1,5 +1,7 @@
 # Quy tắc làm việc của Phong Vân
 
+25/12/2026 · [Năm nhân vật đã chốt](tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+
 **Bổ sung 25/12/2026 · Tra cứu và bảo toàn.** Dùng [bản đồ](quan-ly/BAN-DO.md) và [mục lục](quan-ly/tra-cuu/README.md) khi rà toàn kho. Đọc kỹ phần đang làm, nguồn liên quan và các điểm phụ thuộc. Không cần chép lại cả kho vào câu trả lời. Bổ sung đường dẫn cho chức năng mới. [Lập và kiểm mục lục](kiem-thu/README.md) trước khi lập danh mục mã tệp. Giữ nguyên tư liệu và lịch sử.
 
 Trước mỗi lượt, cả ba AI đọc [bộ nhớ chung](memory/handoff.md) cùng bản bàn giao. ChatGPT Codex giữ quyền ghép, lưu và tổng hợp tài liệu. Claude Code triển khai trong thư mục riêng. [Google AI](GEMINI.md) kiểm độc lập. Chỉ một người sửa mỗi tệp. Không đẩy từ thư mục phụ.

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.40 · 25/12/2026
+
+[Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Lưu ảnh đối chiếu Hạ Phong, chọn B và bổ sung hướng dẫn cho mọi nhân vật mới hoặc sửa lại.
+
 ## 0.43.39 · 25/12/2026
 
 [Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Thêm 5 bảng ảnh, PDF, hai danh mục và kế hoạch vẽ theo vai.

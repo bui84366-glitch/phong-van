@@ -11,7 +11,7 @@ Thiết kế ngoại hình gốc nhất quán cho học viên, thầy và đối
 
 ## Quy trình
 
-1. Đọc mô tả bốn ảnh mẫu. Ghi tỷ lệ đầu, thân, dấu hiệu nhận dạng, bảng màu và vai trò.
+1. Khi tạo hoặc sửa, mở [năm mẫu đã chốt](../../../tai-nguyen/nhan-vat/chot-05/README.md) trước. Chọn Hạ Phong B, giữ nét tranh rừng trúc, đối chiếu cảnh phim và phân biệt từng người bằng dáng, mặt và cử chỉ. Ghi tỷ lệ đầu, thân, dấu hiệu nhận dạng, bảng màu và vai trò.
 2. Tạo đề xuất cho dáng đứng nghiêng, chuyển hướng và tư thế hành động. Tách trang phục với phần phải nhất quán khi đổi đồ.
 3. So dáng nhân vật trên làng sáng và cảnh đêm, cùng kích thước hiển thị thực. Ghi nguồn của từng tham chiếu.
 

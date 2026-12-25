@@ -1,5 +1,7 @@
 # Phong Vân · Yêu cầu sản phẩm
 
+25/12/2026 · [Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+
 25/12/2026 · ĐK-18 · Chốt duy nhất [B18](../game/anh-mau/san-nam-nguoi-b18.png) tại `4eef5d5`. Năm nhân vật tăng 5% so với bản gốc. Các lựa chọn cũ chỉ còn giá trị lịch sử.
 
 **ĐK-18 · 25/12/2026** · [B18](../game/DIEU-KHIEN-B18.md) dùng cần trái kéo lên để nhảy, bỏ nút nhảy riêng, hạ cần so với B17. Nút đổi mục tiêu trên Kunai, cơm bên trái. Vị trí và vùng chạm cần thử.

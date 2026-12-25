@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.39
+# Tiếp quản Phong Vân · 0.43.40
+
+## 0.43.40 · 25/12/2026
+
+[Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Mở hai ảnh chuẩn trước khi vẽ. Chỉ chọn Hạ Phong B.
 
 ## 0.43.39 · 25/12/2026
 

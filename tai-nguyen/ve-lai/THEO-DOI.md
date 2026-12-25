@@ -1,5 +1,7 @@
 # Theo dõi vẽ lại ảnh
 
+25/12/2026 · [Năm nhân vật đã chốt](../nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+
 **Kiểm bổ sung 0.43.21** · [Xem nhân vật đang chạy](../nhan-vat/README.md). Mẫu 04 đã dùng thử, chưa duyệt. Bộ nam nét mịn đang dùng có 15 hình riêng trong 16 ô. Các dòng bên dưới giữ lịch sử kế hoạch vẽ lại.
 
 Yêu cầu của chủ dự án ngày 25/12/2026: “Mấy cái không dùng cần tạo lại theo cùng phong cách hoặc sửa để cùng phong vách đẹp lên”. Không bỏ hình nào, vẽ lại theo **nét mịn**, giữ người cũ.

@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+25/12/2026 · [Năm nhân vật đã chốt](chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+
 [Sổ nhân vật · 19 trang và kế hoạch vẽ](ra-soat/README.md) · 25/12/2026
 
 [Bản 02 · Huy hiệu, dấu gia tộc và cách chọn 3 bộ nam](NGOAI-HINH.md)
