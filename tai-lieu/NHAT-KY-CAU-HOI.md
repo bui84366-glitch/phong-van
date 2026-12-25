@@ -481,3 +481,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Kết hợp 1 và 3. Người chơi chọn mẫu ngoại hình có sẵn theo cách của NRO. Mỗi gia tộc có nét riêng và chỉ cho chỉnh một số bộ phận. Giữ ba kiểu tóc đã ghi. Chưa chốt thêm phần nào khác được chỉnh.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md), [lựa chọn trước đây](../input/CHAT-2026-12-24-LAM-GAME.md#L165-L167) và [bảng hình](../tai-nguyen/nhan-vat/NGOAI-HINH.md).
+
+## 32 · NV-05 · Mẫu nam và dấu gia tộc · 25/12/2026
+
+**Câu hỏi** — Ngoài ba kiểu tóc đã có, bạn muốn cho phép người chơi lựa chọn thêm những gì?
+
+1. Chỉ chọn kiểu tóc, còn lại theo mẫu gia tộc.
+2. Kiểu tóc và khuôn mặt.
+3. Kiểu tóc, khuôn mặt và màu tóc.
+4. Mỗi gia tộc có ba bộ ngoại hình hoàn chỉnh riêng, người chơi chọn một bộ.
+5. Kết hợp 1 và 4.
+
+**Trả lời** — “1 và sửa lain 4 và sửa lại 2 ảnh kia cho đẹp phù hợp game”. Làm rõ “Mỗi gia tộc có 3 bộ ngoại hình riêng, mỗi bộ còn được đổi tóc” và “Bảng 18 huy hiệu và bảng 18 dấu gia tộc”.
+
+**Trạng thái** — Mỗi gia tộc có 3 bộ ngoại hình nam riêng. Người chơi chọn một bộ rồi đổi kiểu tóc trong bộ đó. Hai bảng mới chờ xem trong game.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md) bổ sung NV-04. [Xem hình](../tai-nguyen/nhan-vat/NGOAI-HINH.md).

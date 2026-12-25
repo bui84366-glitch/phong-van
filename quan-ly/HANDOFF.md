@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.22
+# Tiếp quản Phong Vân · 0.43.23
+
+## 0.43.23 · 25/12/2026
+
+Đọc [NV-05 và hai bảng mới](../tai-nguyen/nhan-vat/NGOAI-HINH.md). Giữ bản gốc, chưa thay hình trong sân.
 
 ## 0.43.22 · 25/12/2026
 

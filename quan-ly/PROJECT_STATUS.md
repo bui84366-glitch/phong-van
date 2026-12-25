@@ -1,4 +1,8 @@
-# Tiến độ 0.43.22 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.23 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.23 · 25/12/2026
+
+Mỗi gia tộc có 3 bộ ngoại hình nam riêng. Người chơi chọn một bộ rồi đổi kiểu tóc trong bộ đó. Đã có hai bảng hình 02. 54 bộ nam là kế hoạch.
 
 ## 0.43.22 · 25/12/2026
 

@@ -1,5 +1,7 @@
 # Phong Vân · Yêu cầu sản phẩm
 
+**NV-05 · 25/12/2026** · Mỗi gia tộc có 3 bộ ngoại hình nam riêng. Người chơi chọn một bộ rồi đổi kiểu tóc trong bộ đó. [Xem hai bảng hình mới](../tai-nguyen/nhan-vat/NGOAI-HINH.md).
+
 **NV-04 · 25/12/2026** · Người chơi chọn mẫu ngoại hình có sẵn theo cách của NRO. Mỗi gia tộc có nét riêng và chỉ cho chỉnh một số bộ phận. [Xem mẫu tóc và dấu gia tộc](../tai-nguyen/nhan-vat/NGOAI-HINH.md).
 
 **Giai đoạn 01 · Đang làm rõ phạm vi.** Tên phát hành chưa chốt. [Nhật ký](NHAT-KY-CAU-HOI.md) giữ lời đáp và đính chính. [Bảng đối chiếu](DOI-CHIEU.md) giải thích căn cứ. Ưu tiên bối cảnh học viên và tổ mới tốt nghiệp cho hành trình đầu tiên.

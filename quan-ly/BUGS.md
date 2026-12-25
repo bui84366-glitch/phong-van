@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.22
+# Lỗi và trở ngại · 0.43.23
+
+## 0.43.23 · 25/12/2026
+
+Ảnh lớn không chia hết cho lưới 6 × 3. Đã xuất riêng bản ô 64 có lề để tránh cắt sang hình bên cạnh. Chưa kiểm ghép lên thân.
 
 ## 0.43.22 · 25/12/2026
 

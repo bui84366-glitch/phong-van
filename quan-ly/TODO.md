@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.22
+# Việc tiếp theo · 0.43.23
+
+## 0.43.23 · 25/12/2026
+
+Thử trên một gia tộc trước. Kiểm đổi tóc mà không đổi bộ và thử dấu khi đứng, chạy, quay người.
 
 ## 0.43.22 · 25/12/2026
 

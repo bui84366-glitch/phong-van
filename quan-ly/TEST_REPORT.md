@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.22
+# Kiểm tra bàn giao · 0.43.23
+
+## 0.43.23 · 25/12/2026
+
+Kiểm cả 36 ô trên hai bản xuất. Đúng 384 × 192, mỗi bảng đủ 18 ô khác nhau, có hình và lề trong suốt tối thiểu 2 điểm ảnh. Đã xem ảnh lớn và bản nhỏ. Chưa thử trong Godot.
 
 ## 0.43.22 · 25/12/2026
 

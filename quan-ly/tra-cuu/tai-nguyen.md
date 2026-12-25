@@ -750,6 +750,16 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [NGOAI-HINH.md](../../tai-nguyen/nhan-vat/NGOAI-HINH.md) | Chọn ngoại hình · Nhân vật nam trước |
 | [README.md](../../tai-nguyen/nhan-vat/README.md) | 01 · Nhân vật Phong Vân |
 
+## tai-nguyen/nhan-vat/gia-toc-02
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/gia-toc-02/README.md) | Hình gia tộc · Bản 02 |
+| [dau-toc-64.png](../../tai-nguyen/nhan-vat/gia-toc-02/dau-toc-64.png) | Ảnh |
+| [dau-toc.png](../../tai-nguyen/nhan-vat/gia-toc-02/dau-toc.png) | Ảnh |
+| [huy-hieu-64.png](../../tai-nguyen/nhan-vat/gia-toc-02/huy-hieu-64.png) | Ảnh |
+| [huy-hieu.png](../../tai-nguyen/nhan-vat/gia-toc-02/huy-hieu.png) | Ảnh |
+
 ## tai-nguyen/nhan-vat/hoc-vien
 
 | Mở tệp | Nội dung hoặc loại |

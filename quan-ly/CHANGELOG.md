@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.23 · 25/12/2026
+
+Lưu NV-05. Thêm hai ảnh lớn, hai bảng 64 và nguồn. Giữ bảng cũ.
+
 ## 0.43.22 · 25/12/2026
 
 Lưu lựa chọn 1 và 3, thêm bảng tra dấu của 18 gia tộc theo ô ảnh.

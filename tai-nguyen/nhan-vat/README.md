@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+[Bản 02 · Huy hiệu, dấu gia tộc và cách chọn 3 bộ nam](NGOAI-HINH.md)
+
 **[Chọn ngoại hình theo gia tộc · Xem mẫu tóc nam và 18 dấu](NGOAI-HINH.md)**
 
 [Trang chính](../../README.md) · [Mở từng ảnh trong 8 nhóm](DANH-SACH.md) · [Lựa chọn vòng 1](../ve-lai/chon-anh-vong-1.md) · [Đính chính vòng 2](../ve-lai/chon-anh-vong-2.md)
