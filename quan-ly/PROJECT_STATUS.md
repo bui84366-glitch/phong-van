@@ -1,4 +1,8 @@
-# Tiến độ 0.43.50 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.51 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.51 · 25/12/2026
+
+[Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Đã có trang xem 50 ảnh và năm nhịp đánh. Chưa tích hợp sân B18 vào Godot.
 
 ## 0.43.50 · 25/12/2026
 

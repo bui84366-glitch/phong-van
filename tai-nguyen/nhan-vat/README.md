@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+**[B18 · 50 ảnh gốc và năm nhịp đánh thử](kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
+
 **[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
 
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
@@ -95,7 +97,7 @@ Các bảng động tác và sổ kiểm tra ghi lại bản thử. Dùng hồ s
 
 [Dáng đứng nét mịn](../../bo-tai-nguyen/hinh/sprites/idle.png)
 
-Bạn đã chọn nét mịn. [Bảng nam trong game](../../godot/hinh/hoc-vien.png) có 16 ô, mỗi ô 384 × 320. Ô đứng và ô viết bài giống nhau từng điểm ảnh. Chưa thấy cảnh gọi dáng viết bài. Có [dáng viết cũ](hoc-vien/viet-bai.png) để đối chiếu tư thế khi làm lại đúng nét.
+Bạn đã chọn nét mịn. [Bảng nam trong game](../../godot/hinh/hoc-vien.png) có 16 ô, mỗi ô 384 × 320. Ô viết đã dùng [dáng ngồi kèm đạo cụ](kiem-b18/viet.png) từ 0.43.51. Chưa thấy cảnh gọi dáng viết bài. Có [dáng viết cũ](hoc-vien/viet-bai.png) để đối chiếu tư thế khi làm lại đúng nét.
 
 <details>
 <summary>Xem 16 ô nam · so ô đầu hàng 1 và ô đầu hàng 4</summary>

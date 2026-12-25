@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.50
+# Lỗi và trở ngại · 0.43.51
+
+## 0.43.51 · 25/12/2026
+
+[Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Đã sửa ô viết trùng ô đứng. Chưa có cảnh gọi động tác viết. Bộ nữ vẫn là bộ đang dùng.
 
 ## 0.43.50 · 25/12/2026
 

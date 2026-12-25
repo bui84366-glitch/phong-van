@@ -1,5 +1,7 @@
 # Nhận ra nhân vật qua cách đánh
 
+**[B18 · 50 ảnh gốc và năm nhịp đánh thử](../tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
+
 **Đã duyệt hướng thiết kế ngày 25/12/2026.** Mục tiêu là người chơi vẫn nhận ra từng người khi che tên và bỏ màu trang phục. Dùng chung cách điều khiển dễ học, tạo khác biệt qua dáng nghỉ, nhịp di chuyển, tầm đánh và thời điểm ra đòn.
 
 Đây là kế hoạch cho bản thử. [Sân Godot hiện có](../godot/PHAN-THAN.md) dùng để thử phân thân. Các chuỗi đòn và trận đấu dưới đây chưa được lập trình.

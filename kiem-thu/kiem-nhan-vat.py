@@ -70,9 +70,20 @@ def inventory():
 
 
 def check():
+    locked = ROOT / 'tai-nguyen/nhan-vat/kiem-b18/mau-goc.json'
+    originals = json.loads(locked.read_text(encoding='utf-8'))
+    if len(originals) != 56:
+        raise ValueError('Cần sân B18, 50 mẫu và 5 dáng nghỉ')
+    for path, expected in originals.items():
+        if hashlib.sha256((ROOT / path).read_bytes()).hexdigest() != expected:
+            raise ValueError(f'Ảnh khác mẫu lưu. Cần đối chiếu quyết định trước khi thay {path}')
+    print('B18, 50 mẫu và 5 dáng nghỉ giữ nguyên')
     male = frames('godot/hinh/hoc-vien.png', 4, 4, 384, 320)
     if male[0] == male[12]:
-        print('LƯU Ý · ô viết bài nam trùng ô đứng')
+        raise ValueError('Ô viết bài nam trùng ô đứng')
+    writing = read('tai-nguyen/nhan-vat/kiem-b18/viet.png')
+    if writing.size != (384, 320) or hashlib.sha256(writing.tobytes()).digest() != male[12]:
+        raise ValueError('Dáng viết trong bảng nam lệch ảnh nguồn')
     female = frames('godot/hinh/buoi-hoc/hoc-vien-nu.png', 4, 4, 384, 320)
     source = frames('tai-nguyen/toan-game/nguoi-choi/nu.png', 4, 4, 384, 320)
     if female == [source[i] for i in (0,1,2,3,4,5,6,7,8,9,13,10,14,12,15,11)]:

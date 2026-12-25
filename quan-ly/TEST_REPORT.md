@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.50
+# Kiểm tra bàn giao · 0.43.51
+
+## 0.43.51 · 25/12/2026
+
+[Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Kiểm đúng 56 ảnh nguồn. 16 ô nam khác nhau, chỉ ô thứ 13 đổi. Tạo lại bảng bằng công cụ và mở cảnh lớp học Godot 4.7.2 không đồ họa. Chromium 390 và 1060 px tải đủ 12 lựa chọn, phát và dừng được năm hiệu ứng. Chưa thử trên điện thoại thật.
 
 ## 0.43.50 · 25/12/2026
 

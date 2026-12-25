@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[B18 · 50 ảnh gốc và năm nhịp đánh thử](tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
+
 **[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
 
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
@@ -103,4 +105,4 @@ Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần t
 
 ## Góp ý và sửa
 
-Kho riêng tư. Chỉ người có quyền mới xem được. Bạn có thể góp ý trong cuộc trò chuyện bằng tên màn chơi, điều bạn thấy và điều bạn muốn đổi. Người cùng làm cần được chủ dự án cấp quyền. Cách gửi bản sửa qua **Fork** và **Pull request** phụ thuộc quyền của kho.
+Kho công khai theo lựa chọn của chủ dự án. Ai có liên kết cũng xem được. Bạn có thể góp ý trong cuộc trò chuyện bằng tên màn chơi, điều bạn thấy và điều bạn muốn đổi. Người cùng làm cần được chủ dự án cấp quyền. Cách gửi bản sửa qua **Fork** và **Pull request** phụ thuộc quyền của kho.

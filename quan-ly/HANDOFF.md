@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.50
+# Tiếp quản Phong Vân · 0.43.51
+
+## 0.43.51 · 25/12/2026
+
+[Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
 
 ## 0.43.50 · 25/12/2026
 

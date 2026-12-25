@@ -934,6 +934,15 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [trung-don.png](../../tai-nguyen/nhan-vat/hoc-vien/trung-don.png) | Ảnh |
 | [viet-bai.png](../../tai-nguyen/nhan-vat/hoc-vien/viet-bai.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/kiem-b18
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/kiem-b18/README.md) | Sân B18 và 50 nhân vật |
+| [mau-goc.json](../../tai-nguyen/nhan-vat/kiem-b18/mau-goc.json) | Dữ liệu |
+| [viet.png](../../tai-nguyen/nhan-vat/kiem-b18/viet.png) | Ảnh |
+| [xem.html](../../tai-nguyen/nhan-vat/kiem-b18/xem.html) | Trang web |
+
 ## tai-nguyen/nhan-vat/mau-21-30
 
 | Mở tệp | Nội dung hoặc loại |

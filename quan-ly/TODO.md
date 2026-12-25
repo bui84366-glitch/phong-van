@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.50
+# Việc tiếp theo · 0.43.51
+
+## 0.43.51 · 25/12/2026
+
+[Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Đối chiếu từng khung chuyển động với mẫu gốc. Kiểm tra nét và tư thế trước khi dùng trong game.
 
 ## 0.43.50 · 25/12/2026
 

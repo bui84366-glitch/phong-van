@@ -1,5 +1,7 @@
 # Quy tắc làm việc của Phong Vân
 
+**[Mẫu nhân vật và sân B18](tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc. Không đổi tạo hình khi bổ sung động tác. Kiểm lại bằng `python3 kiem-thu/kiem-nhan-vat.py`.
+
 [Đối chiếu NRO và Naruto · 31–40](tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
 
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
@@ -40,5 +42,5 @@ Trước mỗi lượt, cả ba AI đọc [bộ nhớ chung](memory/handoff.md) 
 | [TEST_REPORT](quan-ly/TEST_REPORT.md) | Môi trường, cách kiểm, kỳ vọng, thực tế, lỗi, lần thử lại và phần chưa thử. |
 
 1. Theo [quy trình kiểm tra](kiem-thu/README.md), rà tệp chưa theo dõi, tệp bị bỏ qua và bí mật. Kiểm phạm vi đã chọn, lập lại danh mục, chạy `git diff --cached --check` và thử trên bản sao sạch. Ghi đúng kết quả, kể cả khi chưa đạt.
-2. Chủ dự án yêu cầu lưu từng mốc ngay, kể cả tài liệu. Xác nhận tên kho, chế độ hiển thị và quyền ghi, commit rồi đẩy thẳng lên `main`. Không tạo lại nhánh `codex/phoi-hop-game` đã xóa. Kho riêng tư từ 25/12/2026, vẫn không đưa hội thoại riêng, đường dẫn chia sẻ hoặc tài sản chưa được phép lên kho. Không ép ghi hoặc xóa lịch sử. Khi lịch sử lệch, giữ hai bản và tìm nguyên nhân. Nếu mất quyền thì giữ commit tại máy và báo rõ.
+2. Chủ dự án yêu cầu lưu từng mốc ngay, kể cả tài liệu. Xác nhận tên kho, chế độ hiển thị và quyền ghi, commit rồi đẩy thẳng lên `main`. Không tạo lại nhánh `codex/phoi-hop-game` đã xóa. Chủ dự án xác nhận giữ kho công khai ngày 25/12/2026. Không đưa hội thoại riêng, đường dẫn chia sẻ hoặc tài sản chưa được phép lên kho. Không ép ghi hoặc xóa lịch sử. Khi lịch sử lệch, giữ hai bản và tìm nguyên nhân. Nếu mất quyền thì giữ commit tại máy và báo rõ.
 3. So mã từ xa với HEAD trước khi tiếp tục phần game. Tải lại, lập ZIP từ commit đã xác minh gồm cả .agents, loại .git, giải nén và kiểm lại. Báo mã thực tế cùng đường dẫn, tệp thiếu và việc còn chờ. Không tạo thêm commit chỉ để ghi mã của chính nó.

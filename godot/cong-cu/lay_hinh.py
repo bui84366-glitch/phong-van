@@ -9,7 +9,7 @@ MAU, MIN = KHO / 'tai-nguyen/mau-2', KHO / 'bo-tai-nguyen/hinh/sprites'
 O, CAO = 384, 320      # khung một dáng, chân ở (192, 304)
 # Chủ dự án chọn nét mịn ngày 25/12/2026. Thứ tự khớp HinhNguoi.Dang. Tên là hình lẻ, bốn số là vùng trong bảng 16 dáng.
 DANG = ['idle', 'run-a', 'run-pass', 'run-b', 'jump', (330, 950, 612, 1236), (628, 950, 920, 1236), (940, 985, 1246, 1236), 'strike',
-    'seal', (962, 40, 1212, 300), (645, 20, 912, 300), 'idle', (326, 10, 582, 300), (22, 950, 276, 1236), 'down']
+    'seal', (962, 40, 1212, 300), (645, 20, 912, 300), KHO / 'tai-nguyen/nhan-vat/kiem-b18/viet.png', (326, 10, 582, 300), (22, 950, 276, 1236), 'down']
 QUAI = {'moc': 'dummy', 'cao': 'fox', 'bong': 'rogue', 'quy': 'oni', 'ma': 'wisp'}
 BIEU_TUONG = ['clone', 'portrait', 'wood', 'fire', 'wind', 'star', 'sword', 'up', 'dash', 'auto', 'onigiri', 'sound', 'mute', 'shop', 'coin', 'gem', 'chat', 'close']
 HIEU_UNG = ['ket-an', 'phan-than', 'khoi-guc', 'dam', 'da', 'va-dap', 'vet-lao', 'bui', 'the-than', 'hoa-cau', 'hoa-vung', 'bao-lao', 'bao-nhay', 'bao-chem', 'bao-nem', 'go-vo', 'hoi', 'phong-vung', 'tt-chay', 'tt-choang', 'tt-hat']
@@ -22,6 +22,7 @@ def bang(ten, hinh, cot):
     to.save(RA / 'hinh' / ten, optimize=True)
 
 def dang(d):
+    if isinstance(d, pathlib.Path): return d
     if isinstance(d, str): return MIN / f'{d}.png'
     h = Image.open(KHO / 'bo-tai-nguyen/atlas/src/art/trainee.png').convert('RGBA').crop(d)
     h.putalpha(h.getchannel('A').point(lambda a: max(0, min(255, (a - 40) * 255 // 200))))

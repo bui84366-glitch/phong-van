@@ -1,0 +1,312 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Sân B18</title>
+<style>
+*{box-sizing:border-box}body{background:#10232b;color:#f8f5e9;font:16px/1.45 system-ui;margin:auto;max-width:1060px;padding:14px}
+h1{font-size:clamp(21px,3vw,30px);margin:2px 0 12px}span{color:#fec778}p{color:#cee1e2;margin:10px 0}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+button,select{font:600 15px system-ui;color:inherit;background:#23404a;border:1px solid #55717b;border-radius:9px;padding:8px 11px;min-height:44px;max-width:100%;touch-action:manipulation}
+button:active,button[aria-pressed=true],#tap{background:#ffc778;color:#202b32}
+#stage{position:relative}#stage img{display:block;width:100%;border-radius:9px}canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#pad{position:absolute;left:86%;top:80%;width:11%;height:19%;background:transparent;border:none;min-height:0;border-radius:50%;touch-action:none}
+#list{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}figure{margin:0;text-align:center;min-width:0}figure img{width:100%;aspect-ratio:1;object-fit:contain;background:#fffbee;border-radius:9px}figcaption{font-size:14px}.hide figcaption{visibility:hidden}.grey img{filter:grayscale(1)}
+@media(max-width:620px){#list{grid-template-columns:repeat(2,1fr)}}
+</style>
+<h1><span>Phong Vân</span>　Sân B18 và 50 nhân vật</h1>
+<div id="stage"><img alt="Ảnh sân B18 đã chốt" src="../../../game/anh-mau/san-nam-nguoi-b18.png"><canvas width="1670" height="941"></canvas><button id="pad" aria-label="Đánh trên sân"></button></div>
+<nav><select aria-label="Nhịp thử" id="style">
+<option>Hạ Phong · Đấm</option><option>Tiểu Hổ · Đá</option><option>Ngọc Liên · Đập đất</option><option>Bạch Dực · Chưởng</option><option>Ảnh Lộc · Kéo bóng</option>
+</select><button id="tap">Thử đòn</button><button id="repeat">Lặp lại</button><button id="stop">Dừng</button></nav>
+<p id="info" aria-live="polite"></p>
+<p>Chạm nút đánh trên ảnh để thử nhịp và hiệu ứng từ vị trí Hạ Phong đến mộc nhân. Năm người trên ảnh đứng yên. Đây là ảnh B18 đã tăng 5% cho nhân vật, thu theo chiều rộng màn hình.</p>
+<h2>Đối chiếu ảnh gốc</h2>
+<nav><select aria-label="Nhóm ảnh" id="group"></select><button id="names">Ẩn tên</button><button id="grey">Bỏ màu</button></nav>
+<section id="list"></section><p id="desc"></p>
+<script>
+const people= [
+ [
+  "Hạ Phong",
+  "../chot-05/ha-phong/ha-phong-B.png"
+ ],
+ [
+  "Tiểu Mai",
+  "../chot-05/tieu-mai/tieu-mai.png"
+ ],
+ [
+  "Thầy Bạch Mộc",
+  "../chot-05/bach-moc/bach-moc.png"
+ ],
+ [
+  "Chú Tín",
+  "../chot-05/chu-tin/chu-tin.png"
+ ],
+ [
+  "Thanh Trúc",
+  "../chot-05/thanh-truc/thanh-truc.png"
+ ],
+ [
+  "Nữ kiếm khách",
+  "../chot-06-10/06-nu-kiem-khach/06-nu-kiem-khach.png"
+ ],
+ [
+  "Lá",
+  "../chot-06-10/07-la/07-la.png"
+ ],
+ [
+  "Đấu",
+  "../chot-06-10/08-dau/08-dau.png"
+ ],
+ [
+  "Kính",
+  "../chot-06-10/09-kinh/09-kinh.png"
+ ],
+ [
+  "Bím",
+  "../chot-06-10/10-bim/10-bim.png"
+ ],
+ [
+  "Thầy khăn xanh",
+  "../chot-11-20/11-khan-xanh/11-khan-xanh.png"
+ ],
+ [
+  "Bạn cầm cờ",
+  "../chot-11-20/12-co/12-co.png"
+ ],
+ [
+  "Bạn cầm đèn",
+  "../chot-11-20/13-den/13-den.png"
+ ],
+ [
+  "Bóng Tím",
+  "../chot-11-20/14-bong-tim/14-bong-tim.png"
+ ],
+ [
+  "Cô Lam Chi",
+  "../chot-11-20/15-lam-chi/15-lam-chi.png"
+ ],
+ [
+  "Thầy Hắc Vân",
+  "../chot-11-20/16-hac-van/16-hac-van.png"
+ ],
+ [
+  "Lãnh Phong",
+  "../chot-11-20/17-lanh-phong/17-lanh-phong.png"
+ ],
+ [
+  "Thầy Ngân Hạc",
+  "../chot-11-20/18-ngan-hac/18-ngan-hac.png"
+ ],
+ [
+  "Nhật Minh",
+  "../chot-11-20/19-nhat-minh/19-nhat-minh.png"
+ ],
+ [
+  "Đào Chi",
+  "../chot-11-20/20-dao-chi/20-dao-chi.png"
+ ],
+ [
+  "Thầy Hoàng Sa",
+  "../mau-21-30/21-hoang-sa/21-hoang-sa.png"
+ ],
+ [
+  "Bà Mộc Hương",
+  "../mau-21-30/22-moc-huong/22-moc-huong.png"
+ ],
+ [
+  "Thầy Hải Vân",
+  "../mau-21-30/23-hai-van/23-hai-van.png"
+ ],
+ [
+  "Cô Tuyết Ngân",
+  "../mau-21-30/24-tuyet-ngan/24-tuyet-ngan.png"
+ ],
+ [
+  "Thầy Lôi Hạc",
+  "../mau-21-30/25-loi-hac/25-loi-hac.png"
+ ],
+ [
+  "Cô Kim Vũ",
+  "../mau-21-30/26-kim-vu/26-kim-vu.png"
+ ],
+ [
+  "Thầy Thạch Sơn",
+  "../mau-21-30/27-thach-son/27-thach-son.png"
+ ],
+ [
+  "Cô Hồng Ngọc",
+  "../mau-21-30/28-hong-ngoc/28-hong-ngoc.png"
+ ],
+ [
+  "Ông Cổ Tùng",
+  "../mau-21-30/29-co-tung/29-co-tung.png"
+ ],
+ [
+  "Hoàng Quang",
+  "../mau-21-30/30-hoang-quang/30-hoang-quang.png"
+ ],
+ [
+  "Bà Ngọc Liên",
+  "../mau-31-40/31-ngoc-lien/31-ngoc-lien.png"
+ ],
+ [
+  "Thầy Vân Du",
+  "../mau-31-40/32-van-du/32-van-du.png"
+ ],
+ [
+  "Thầy Lam Yên",
+  "../mau-31-40/33-lam-yen/33-lam-yen.png"
+ ],
+ [
+  "Thầy Thanh Hổ",
+  "../mau-31-40/34-thanh-ho/34-thanh-ho.png"
+ ],
+ [
+  "Thầy Thiết Diện",
+  "../mau-31-40/35-thiet-dien/35-thiet-dien.png"
+ ],
+ [
+  "Cô Xà Vũ",
+  "../mau-31-40/36-xa-vu/36-xa-vu.png"
+ ],
+ [
+  "Tiểu Hổ",
+  "../mau-31-40/37-tieu-ho/37-tieu-ho.png"
+ ],
+ [
+  "Hyūga Bạch Dực",
+  "../mau-31-40/38-bach-duc/38-bach-duc.png"
+ ],
+ [
+  "Hyūga Nguyệt Hà",
+  "../mau-31-40/39-nguyet-ha/39-nguyet-ha.png"
+ ],
+ [
+  "Nara Ảnh Lộc",
+  "../mau-31-40/40-anh-loc/40-anh-loc.png"
+ ],
+ [
+  "Akimichi Đại Phúc",
+  "../mau-41-50/41-dai-phuc/41-dai-phuc.png"
+ ],
+ [
+  "Yamanaka Lan Hương",
+  "../mau-41-50/42-lan-huong/42-lan-huong.png"
+ ],
+ [
+  "Inuzuka Dã Lang",
+  "../mau-41-50/43-da-lang/43-da-lang.png"
+ ],
+ [
+  "Aburame Tĩnh Lâm",
+  "../mau-41-50/44-tinh-lam/44-tinh-lam.png"
+ ],
+ [
+  "Mặc Họa",
+  "../mau-41-50/45-mac-hoa/45-mac-hoa.png"
+ ],
+ [
+  "Thầy Mộc Vân",
+  "../mau-41-50/46-moc-van/46-moc-van.png"
+ ],
+ [
+  "Nara Lộc Sơn",
+  "../mau-41-50/47-loc-son/47-loc-son.png"
+ ],
+ [
+  "Tiểu Diệp",
+  "../mau-41-50/48-tieu-diep/48-tieu-diep.png"
+ ],
+ [
+  "Sa Lam",
+  "../mau-41-50/49-sa-lam/49-sa-lam.png"
+ ],
+ [
+  "Phong Cầm",
+  "../mau-41-50/50-phong-cam/50-phong-cam.png"
+ ],
+ [
+  "Thầy Mộc Vân",
+  "../mau-41-50/46-moc-van/nghi.png"
+ ],
+ [
+  "Nara Lộc Sơn",
+  "../mau-41-50/47-loc-son/nghi.png"
+ ],
+ [
+  "Tiểu Diệp",
+  "../mau-41-50/48-tieu-diep/nghi.png"
+ ],
+ [
+  "Sa Lam",
+  "../mau-41-50/49-sa-lam/nghi.png"
+ ],
+ [
+  "Phong Cầm",
+  "../mau-41-50/50-phong-cam/nghi.png"
+ ],
+ [
+  "Viết bài",
+  "viet.png"
+ ]
+]
+const $=id=>document.getElementById(id),ctx=document.querySelector('canvas').getContext('2d')
+let loop=false,raf=0
+function stop(){
+ cancelAnimationFrame(raf)
+ loop=false
+ $('repeat').setAttribute('aria-pressed','false')
+ ctx.clearRect(0,0,1670,941)
+ $('info').textContent='Sân gốc · Chưa phát hiệu ứng'
+}
+function play(){
+ cancelAnimationFrame(raf)
+ const id=$('style').selectedIndex,time=[560,410,1040,690,1200][id],wind=[.25,.15,.58,.33,.35][id],t=performance.now()
+ const color=['#fff0a2','#f28330','#733619','#38ecff','#272939'][id]
+ function animate(now){
+  const f=Math.max(0,(now-t)/time)
+  ctx.clearRect(0,0,1670,941)
+  if(f>=1){if(loop)play();else stop();return}
+  const p=Math.max(0,(f-wind)/(1-wind)),u=Math.min(1,p*1.6)
+  const state=p===0?'Lấy đà':u<1?'Ra đòn':id===4?'Giữ chân':'Chạm mục tiêu'
+  if($('info').textContent!==state)$('info').textContent=state
+  ctx.lineCap='round';ctx.strokeStyle=color;ctx.shadowColor='#212130';ctx.shadowBlur=4;ctx.lineWidth=8
+  function path(fn){ctx.beginPath();fn();ctx.stroke()}
+  if(!p)path(()=>ctx.ellipse(1062,655,28+f/wind*44,9,0,0,Math.PI*2))
+  else{
+   ctx.globalAlpha=Math.min(1,(1-p)*4)
+   const x=1110+148*u
+   if(id===4){
+    path(()=>{ctx.moveTo(1060,653);ctx.quadraticCurveTo(1125,668,x,652)})
+    if(u===1)path(()=>ctx.ellipse(1260,650,43,11,0,0,Math.PI*2))
+   }else if(id===2){
+    path(()=>{ctx.moveTo(1110,651);for(let k=0;k<=u*12;k++)ctx.lineTo(1110+k*13,651-(k%2)*22)})
+   }else if(id===1)path(()=>ctx.arc(x-40,589,51,(u-1)*2-1.3,(u-1)*2+.7))
+   else if(id===3){for(let d of [0,18,36])path(()=>ctx.arc(x-d,600,42,-1,1))}
+   else path(()=>{ctx.moveTo(x-38,598);ctx.lineTo(x,598)})
+   if(u===1&&id!==4)path(()=>ctx.arc(1250,id===2?640:600,10+65*(p-.62),0,2*Math.PI))
+  }
+  ctx.globalAlpha=1
+  raf=requestAnimationFrame(animate)
+ }
+ raf=requestAnimationFrame(animate)
+}
+$('tap').onclick=$('pad').onclick=play
+$('repeat').onclick=()=>{if(loop)return stop();loop=true;$('repeat').setAttribute('aria-pressed','true');play()}
+$('stop').onclick=stop
+$('style').onchange=stop
+stop()
+for(let k=0;k<10;k++)$('group').add(new Option('Nhóm '+(5*k+1)+' – '+(5*k+5)))
+$('group').add(new Option('46 – 50 · Nghỉ'))
+$('group').add(new Option('Ô viết bài nam'))
+function show(){
+ let g=$('group').selectedIndex
+ $('list').replaceChildren()
+ for(let [name,file] of people.slice(g*5,g*5+5)){
+  const figure=document.createElement('figure'),img=new Image(),label=document.createElement('figcaption')
+  img.src=file;img.alt=name;label.textContent=name;figure.append(img,label);$('list').append(figure)
+ }
+ $('desc').textContent=g===11?'Dùng dáng ngồi sẵn có trong game và thêm bàn, giấy, bút.':g===10?'Năm ảnh nghỉ đã lưu trong hồ sơ.':g>=8?'Ảnh xem trước, chưa chốt.':g>=6?'Ảnh gốc trong từng hồ sơ. Các phương án sửa vẫn chờ duyệt.':'Ô ảnh chỉ dùng để đối chiếu. Kích thước các ô không quy định chiều cao trong game.'
+}
+$('group').onchange=show
+for(let [id,css] of [['names','hide'],['grey','grey']])$(id).onclick=()=>$(id).setAttribute('aria-pressed',$('list').classList.toggle(css))
+show()
+</script></html>

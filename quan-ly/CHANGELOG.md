@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.51 · 25/12/2026
+
+[Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Thử hiệu ứng trên nền B18 gốc. Dùng lại dáng ngồi trong bảng nam cho ô viết. Thêm bước kiểm 56 ảnh.
+
 ## 0.43.50 · 25/12/2026
 
 [Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · Thêm 10 vai, năm dáng nghỉ và hai bảng thu nhỏ.
