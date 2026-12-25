@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.15
+# Tiếp quản Phong Vân · 0.43.16
+
+## 0.43.16 · 25/12/2026
+
+Áp dụng [TH-11](../game/LAM-THAY.md#sau-khi-được-làm-thầy) cùng TH-10 khi thiết kế phần nhận trò.
 
 ## 0.43.15 · 25/12/2026
 

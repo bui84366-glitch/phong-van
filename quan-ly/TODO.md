@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.15
+# Việc tiếp theo · 0.43.16
+
+## 0.43.16 · 25/12/2026
+
+Khi thử nhận trò, kiểm tra đơn chờ duyệt, đơn bị từ chối và hai đơn cùng xin chỗ cuối.
 
 ## 0.43.15 · 25/12/2026
 

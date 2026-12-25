@@ -1,4 +1,8 @@
-# Tiến độ 0.43.15 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.16 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.16 · 25/12/2026
+
+Học viên chủ động gửi đơn xin học. Thầy xét duyệt từng đơn. Chỉ khi thầy chấp nhận, học viên mới trở thành học trò chính thức. Đã ghi thiết kế, chưa triển khai.
 
 ## 0.43.15 · 25/12/2026
 

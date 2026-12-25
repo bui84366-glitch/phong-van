@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.15
+# Kiểm tra bàn giao · 0.43.16
+
+## 0.43.16 · 25/12/2026
+
+Đối chiếu TH-11 với giới hạn của TH-10 trong tài liệu. Chưa thử gửi và duyệt đơn trong game.
 
 ## 0.43.15 · 25/12/2026
 

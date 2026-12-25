@@ -53,6 +53,8 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 
 **TH-10 · 25/12/2026** · Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức. Thầy có thể nhận ít hơn 3 trò. Nếu đã có 2 trò thì còn 1 chỗ. Khi đã đủ 3 trò, thầy không thể nhận thêm người thứ tư.
 
+**TH-11 · 25/12/2026** · Học viên chủ động gửi đơn xin học. Thầy xét duyệt từng đơn. Chỉ khi thầy chấp nhận, học viên mới trở thành học trò chính thức. Đơn chờ duyệt hoặc bị từ chối không tính vào 3 suất. Việc tham gia buổi sát hạch không tự động tạo quan hệ thầy trò.
+
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 
 ## Ví dụ về một buổi học
@@ -72,7 +74,7 @@ Ngày đầu bạn đến sân, thầy chỉ cách đánh mộc nhân. Sau này,
 | Người chơi chọn | Điều xảy ra |
 |---|---|
 | Tiếp tục hành trình | Đi tiếp bình thường dù chưa nhận trò. |
-| Trở thành thầy | Xem lời mời hướng dẫn riêng trong sổ nhiệm vụ. Hai bên cùng đồng ý mới ghi nhận quan hệ. |
+| Trở thành thầy | Xem đơn xin học trong sổ nhiệm vụ và quyết định nhận hoặc từ chối từng đơn. |
 | Tạm dừng hướng dẫn | Mỗi người giữ tiến độ của mình. Khi thầy vắng mặt, trò vẫn tự học và trả bài được. |
 
 **Còn cần quyết định** · Kỳ sát hạch gồm những bài nào và thế nào là đạt?

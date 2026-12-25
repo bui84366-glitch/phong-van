@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.16 · 25/12/2026
+
+Ghi phương án 2 của TH-11 và cập nhật cách nhận trò sau sát hạch.
+
 ## 0.43.15 · 25/12/2026
 
 Lưu phương án 2 của TH-10, phân biệt 10 học viên sát hạch với tối đa 3 trò chính thức.

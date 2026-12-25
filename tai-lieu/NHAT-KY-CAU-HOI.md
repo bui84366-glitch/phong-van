@@ -373,3 +373,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 2. Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Giữ yêu cầu 10 học viên khi bắt đầu thi. [Quy định sau khi đỗ](../game/LAM-THAY.md#sau-khi-được-làm-thầy).
+
+## 25 · TH-11 · Cách nhận học trò · 25/12/2026
+
+**Câu hỏi** — Ba học trò chính thức sẽ được lựa chọn như thế nào?
+
+1. Thầy tự chọn trong 10 học viên tham gia sát hạch.
+2. Học viên tự đăng ký, thầy xét duyệt.
+3. Hệ thống tự phân tổ như trong phim.
+4. Thầy và trò tự lựa chọn nhau, hai bên cùng đồng ý.
+
+**Trả lời** — “2”
+
+**Trạng thái** — Đã chốt phương án 2. Học viên chủ động gửi đơn xin học. Thầy xét duyệt từng đơn. Chỉ khi thầy chấp nhận, học viên mới trở thành học trò chính thức.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Áp dụng cùng [giới hạn 3 học trò của TH-10](../game/LAM-THAY.md#sau-khi-được-làm-thầy).
