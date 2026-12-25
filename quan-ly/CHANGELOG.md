@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.20 · 25/12/2026
+
+Lưu phương án 5 tại TH-15, cập nhật người giao nhiệm vụ cuối và giữ nguyên hai điều kiện trưởng thành.
+
 ## 0.43.19 · 25/12/2026
 
 Lưu phương án 5 tại TH-14, bổ sung hai ví dụ chờ duyệt.

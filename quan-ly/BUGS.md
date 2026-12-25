@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.19
+# Lỗi và trở ngại · 0.43.20
+
+## 0.43.20 · 25/12/2026
+
+Tránh tự giao bài sau 7 ngày hoặc yêu cầu làm hai nhiệm vụ khi thầy quay lại.
 
 ## 0.43.19 · 25/12/2026
 

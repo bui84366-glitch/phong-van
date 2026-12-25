@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.19
+# Tiếp quản Phong Vân · 0.43.20
+
+## 0.43.20 · 25/12/2026
+
+Áp dụng [TH-15](../game/LAM-THAY.md#nhiệm-vụ-cuối-của-học-trò) cùng TH-12 đến TH-14. Trò chọn người giao bài sau 7 ngày thầy không đăng nhập.
 
 ## 0.43.19 · 25/12/2026
 

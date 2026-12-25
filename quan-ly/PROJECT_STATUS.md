@@ -1,4 +1,8 @@
-# Tiến độ 0.43.19 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.20 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.20 · 25/12/2026
+
+Nếu thầy không đăng nhập đủ 7 ngày liên tiếp và trò chưa nhận nhiệm vụ cuối, trò có thể tiếp tục chờ thầy hoặc nhận nhiệm vụ từ trưởng làng. Đã ghi thiết kế, chưa triển khai.
 
 ## 0.43.19 · 25/12/2026
 

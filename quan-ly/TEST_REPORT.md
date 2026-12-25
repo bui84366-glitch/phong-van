@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.19
+# Kiểm tra bàn giao · 0.43.20
+
+## 0.43.20 · 25/12/2026
+
+Đối chiếu TH-15 với TH-12 đến TH-14 trong tài liệu. Chưa thử đăng nhập hay nhận nhiệm vụ trong game.
 
 ## 0.43.19 · 25/12/2026
 

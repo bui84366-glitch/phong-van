@@ -59,7 +59,7 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 
 **Ví dụ** · Thầy đang hướng dẫn 3 trò. Khi 1 trò trưởng thành, thầy còn 2 trò đang học và 1 chỗ trống. Sau khi nhận thêm 1 trò, thầy có 3 trò đang học và vẫn được ghi nhận là thầy của trò đã trưởng thành.
 
-**TH-13 · 25/12/2026** · Học trò được công nhận trưởng thành khi đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng do thầy giao.
+**TH-13 · 25/12/2026** · Học trò được công nhận trưởng thành khi đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng.
 
 | Tình trạng của trò | Thầy có thêm chỗ nhận trò mới? |
 |---|---|
@@ -69,7 +69,14 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 
 ### Nhiệm vụ cuối của học trò
 
-**TH-14 · 25/12/2026** · Thầy chọn một trong nhiều thử thách lấy cảm hứng từ Naruto và Naruto Shippuden để giao cho từng học trò. Trò chỉ cần hoàn thành bài thầy đã chọn và đạt Trung nhẫn để được công nhận trưởng thành theo TH-13.
+**TH-14 · 25/12/2026** · Thầy chọn một trong nhiều thử thách lấy cảm hứng từ Naruto và Naruto Shippuden để giao cho từng học trò. Trò chỉ cần hoàn thành một bài được giao và đạt Trung nhẫn để được công nhận trưởng thành theo TH-13.
+
+**Khi thầy vắng mặt · TH-15 · 25/12/2026** · Nếu thầy không đăng nhập đủ 7 ngày liên tiếp và trò chưa nhận nhiệm vụ cuối, trò có thể tiếp tục chờ thầy hoặc nhận nhiệm vụ từ trưởng làng.
+
+- **Chờ thầy** · Trò tự quyết định tiếp tục chờ. Hệ thống không tự giao bài khi đủ 7 ngày.
+- **Nhận từ trưởng làng** · Bài này được tính như bài do thầy giao. Trò không phải làm thêm một bài khi thầy trở lại.
+
+Cả hai lựa chọn đều giữ quan hệ thầy trò vĩnh viễn. Chỉ khi trò đủ điều kiện trưởng thành, thầy mới có thêm một chỗ nhận trò.
 
 **Hai ví dụ đề xuất, chưa chốt nội dung**
 
@@ -80,7 +87,7 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 
 [Bảng đối chiếu trong kho](../tai-lieu/DOI-CHIEU-720.csv) ghi tóm tắt hai tập. Tên, bối cảnh và mục tiêu của hai bài là đề xuất riêng cho Phong Vân.
 
-**Còn mở** · Danh sách thử thách chính thức và cách giao nhiệm vụ nếu thầy vắng mặt lâu ngày.
+**Còn mở** · Danh sách thử thách chính thức.
 
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 

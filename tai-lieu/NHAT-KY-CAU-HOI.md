@@ -435,3 +435,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 5. Thầy chọn một trong nhiều thử thách lấy cảm hứng từ Naruto và Naruto Shippuden để giao cho từng học trò.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Giữ điều kiện trưởng thành TH-13. [Các ví dụ](../game/LAM-THAY.md#nhiệm-vụ-cuối-của-học-trò) còn chờ duyệt.
+
+## 29 · TH-15 · Khi thầy vắng mặt · 25/12/2026
+
+**Câu hỏi** — Nếu người thầy nghỉ game lâu ngày, học trò không thể nhận nhiệm vụ cuối thì xử lý thế nào?
+
+1. Chờ thầy quay lại.
+2. Sau 7 ngày thầy không đăng nhập, trưởng làng giao nhiệm vụ thay.
+3. Sau 14 ngày thầy không đăng nhập, trưởng làng giao nhiệm vụ thay.
+4. Học trò được xin chuyển sang thầy khác.
+5. Cho phép học trò lựa chọn chờ thầy hoặc nhận nhiệm vụ từ trưởng làng sau 7 ngày.
+
+**Trả lời** — “5”
+
+**Trạng thái** — Đã chốt phương án 5. Nếu thầy không đăng nhập đủ 7 ngày liên tiếp và trò chưa nhận nhiệm vụ cuối, trò có thể tiếp tục chờ thầy hoặc nhận nhiệm vụ từ trưởng làng.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Trưởng làng chỉ thay thầy giao bài. Giữ quan hệ thầy trò và [điều kiện trưởng thành](../game/LAM-THAY.md#nhiệm-vụ-cuối-của-học-trò).

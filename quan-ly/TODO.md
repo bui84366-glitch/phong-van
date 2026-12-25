@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.19
+# Việc tiếp theo · 0.43.20
+
+## 0.43.20 · 25/12/2026
+
+Kiểm trước và sau mốc 7 ngày, hai lựa chọn của trò và trường hợp thầy trở lại khi trò đã nhận bài. Danh sách thử thách còn chờ duyệt.
 
 ## 0.43.19 · 25/12/2026
 
