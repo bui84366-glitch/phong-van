@@ -1,5 +1,11 @@
 # 32 · Thầy Vân Du
 
+[Xem dáng sửa để duyệt](../doi-chieu/32.png) · Jiraiya · [Naruto tập 96](https://naruto-official.com/en/anime/naruto1/list/01_320) · Lấy vẻ hào sảng và mối liên hệ với cóc. Dáng kết ấn một chân làm rõ tính cách phóng khoáng.
+
+[So với nhóm](../doi-chieu/README.md)
+
+## Mẫu trước
+
 ![Thầy Vân Du](32-van-du.png)
 
 Núi Cóc · Thầy dạy thuật cao

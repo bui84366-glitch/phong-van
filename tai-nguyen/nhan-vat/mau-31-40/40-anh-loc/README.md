@@ -1,5 +1,11 @@
 # 40 · Nara Ảnh Lộc
 
+[Xem dáng sửa để duyệt](../doi-chieu/40.png) · Shikamaru Nara · [Naruto tập 64](https://naruto-official.com/en/anime/naruto1/list/01_288) · Ngồi thấp chụm tay tính nước đi. Bóng sát chân và ánh mắt lơ đãng thay cành lá.
+
+[So với nhóm](../doi-chieu/README.md)
+
+## Mẫu trước
+
 ![Nara Ảnh Lộc](40-anh-loc.png)
 
 Làng Lá · Bạn cùng lứa

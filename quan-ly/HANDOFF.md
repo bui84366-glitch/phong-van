@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.47
+# Tiếp quản Phong Vân · 0.43.48
+
+## 0.43.48 · 25/12/2026
+
+[So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
 
 ## 0.43.47 · 25/12/2026
 

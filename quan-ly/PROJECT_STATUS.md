@@ -1,4 +1,8 @@
-# Tiến độ 0.43.47 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.48 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.48 · 25/12/2026
+
+[So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Đã có mười dáng sửa để duyệt, giữ bản gốc.
 
 ## 0.43.47 · 25/12/2026
 

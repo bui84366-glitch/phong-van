@@ -1,5 +1,7 @@
 # Ngọc Rồng Online · Cách đưa thế giới truyện vào trò chơi
 
+[Đối chiếu NRO và Naruto · 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
+
 [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
 
 ## Di chuyển, chọn địch và ra chiêu · 25/12/2026

@@ -1,5 +1,7 @@
 # Hướng D · Phong Vân độc bản
 
+[Đối chiếu NRO và Naruto · 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
+
 **Chủ dự án đã chọn ngày 25/12/2026.** Lấy [năm mẫu 01–05](../tai-nguyen/nhan-vat/chot-05/README.md) làm chuẩn nét vẽ. Tham khảo độ dễ nhìn của NRO trên điện thoại và cách diễn tả chuyển động chiến đấu trong anime.
 
 ## Bảy quy chuẩn đã chốt

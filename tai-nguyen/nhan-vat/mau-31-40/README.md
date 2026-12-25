@@ -1,5 +1,7 @@
 # Nhân vật 31–40
 
+**[So sánh nhóm 31–40 trước và sau khi sửa](doi-chieu/README.md)** · Có ảnh cỡ nhỏ và vai Naruto tương ứng. Bản sửa đang chờ duyệt.
+
 [Chuẩn 01–05](../chot-05/README.md) · [Hướng D](../../../game/PHONG-CACH-D.md) · [Nhóm 21–30](../mau-21-30/README.md) · [Tất cả nhân vật](../README.md)
 
 Bấm vào tên để xem ảnh riêng. Bảng nhóm dùng tên ngắn cho ba học viên cuối. Hồ sơ giữ họ tên trong sổ dự án.

@@ -1110,6 +1110,25 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-31-40/README.md) | Nhân vật 31–40 |
 
+## tai-nguyen/nhan-vat/mau-31-40/doi-chieu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [31-35.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/31-35.png) | Ảnh |
+| [31.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/31.png) | Ảnh |
+| [32.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/32.png) | Ảnh |
+| [33.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/33.png) | Ảnh |
+| [34.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/34.png) | Ảnh |
+| [35.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/35.png) | Ảnh |
+| [36-40.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/36-40.png) | Ảnh |
+| [36.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/36.png) | Ảnh |
+| [37.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/37.png) | Ảnh |
+| [38.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/38.png) | Ảnh |
+| [39.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/39.png) | Ảnh |
+| [40.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/40.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) | Nhóm 31–40 · So dáng cũ và mới |
+| [co-nho.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/co-nho.png) | Ảnh |
+
 ## tai-nguyen/nhan-vat/ra-soat
 
 | Mở tệp | Nội dung hoặc loại |

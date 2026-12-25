@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.48 · 25/12/2026
+
+[So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Thêm bảng so sánh và nguồn tham khảo cho mười vai.
+
 ## 0.43.47 · 25/12/2026
 
 [Nhóm 31–40](../tai-nguyen/nhan-vat/mau-31-40/README.md) · Thêm hai bảng và mười hồ sơ. Thầy Ngân Hạc đã có ở số 18.

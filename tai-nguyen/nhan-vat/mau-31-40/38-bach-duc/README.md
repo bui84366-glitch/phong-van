@@ -1,5 +1,11 @@
 # 38 · Hyūga Bạch Dực
 
+[Xem dáng sửa để duyệt](../doi-chieu/38.png) · Neji Hyūga · [Naruto tập 46](https://naruto-official.com/en/anime/naruto1/list/01_270) · Tấn dài, hai tay mở rộng và mắt nhìn thẳng để thể hiện sự tự tin.
+
+[So với nhóm](../doi-chieu/README.md)
+
+## Mẫu trước
+
 ![Hyūga Bạch Dực](38-bach-duc.png)
 
 Làng Lá · Bạn cùng lứa

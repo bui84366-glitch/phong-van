@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.47
+# Kiểm tra bàn giao · 0.43.48
+
+## 0.43.48 · 25/12/2026
+
+[So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Đã xem ảnh trong ô 110 × 76, chưa chạy trong game.
 
 ## 0.43.47 · 25/12/2026
 

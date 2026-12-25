@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.47
+# Việc tiếp theo · 0.43.48
+
+## 0.43.48 · 25/12/2026
+
+[So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · So dáng nghỉ và kiểm tra nhóm 01–30 theo cùng tiêu chí.
 
 ## 0.43.47 · 25/12/2026
 

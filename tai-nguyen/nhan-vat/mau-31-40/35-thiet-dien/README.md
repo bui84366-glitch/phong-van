@@ -1,5 +1,11 @@
 # 35 · Thầy Thiết Diện
 
+[Xem dáng sửa để duyệt](../doi-chieu/35.png) · Ibiki Morino · [Naruto tập 25](https://naruto-official.com/en/anime/naruto1/list/01_249) · Giám khảo gây áp lực bằng dáng đứng thẳng, vai vuông và tay khoanh.
+
+[So với nhóm](../doi-chieu/README.md)
+
+## Mẫu trước
+
 ![Thầy Thiết Diện](35-thiet-dien.png)
 
 Làng Lá · Người giúp đỡ

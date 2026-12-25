@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.47
+# Lỗi và trở ngại · 0.43.48
+
+## 0.43.48 · 25/12/2026
+
+[So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Thế đánh khác nhau có thể che việc dáng nghỉ còn giống nhau.
 
 ## 0.43.47 · 25/12/2026
 
