@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.10
+# Kiểm tra bàn giao · 0.42.11
+
+## 0.42.11 · 25/12/2026
+
+Kiểm 58 ô. So bảng 5 × 4 trên nền xanh, căn lại ranh giới bia và cờ.
 
 ## 0.42.10 · 25/12/2026
 

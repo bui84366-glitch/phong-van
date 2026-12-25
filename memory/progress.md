@@ -29,3 +29,5 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.42.9 · Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi.
 
 0.42.10 · Dáng phòng thủ và trúng đòn cho tám thú.
+
+0.42.11 · Biểu tượng học viện và chặng P01 đến P19.

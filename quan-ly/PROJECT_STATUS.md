@@ -1,4 +1,8 @@
-# Tiến độ 0.42.10 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.11 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.11 · 25/12/2026
+
+Hai mươi biểu tượng dùng trong sổ hành trình, neo tâm. HV là học viện, P01 là nhiệm vụ đầu tiên.
 
 ## 0.42.10 · 25/12/2026
 

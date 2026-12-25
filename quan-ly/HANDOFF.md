@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.10
+# Tiếp quản Phong Vân · 0.42.11
+
+## 0.42.11 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
 
 ## 0.42.10 · 25/12/2026
 

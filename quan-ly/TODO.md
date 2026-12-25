@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.10
+# Việc tiếp theo · 0.42.11
+
+## 0.42.11 · 25/12/2026
+
+Tách biểu tượng khỏi tranh nền và hiệu ứng chiến đấu.
 
 ## 0.42.10 · 25/12/2026
 

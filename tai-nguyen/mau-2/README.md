@@ -33,3 +33,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.10 · Dáng phòng thủ và trúng đòn cho tám thú
 
 [Bảng PNG](bao-ve/bang.png) · [Tọa độ và thứ tự](bao-ve/muc.json). Hai hàng trên đỡ đòn, hai hàng dưới trúng đòn, cùng thứ tự với bảng di chuyển. Khiên xanh đã vẽ trên ô đỡ, tránh chồng thêm hiệu ứng khiên.
+
+## 0.42.11 · Biểu tượng học viện và chặng P01 đến P19
+
+[Bảng PNG](hanh-trinh-a/bang.png) · [Tọa độ và thứ tự](hanh-trinh-a/muc.json). Hai mươi biểu tượng dùng trong sổ hành trình, neo tâm. HV là học viện, P01 là nhiệm vụ đầu tiên. Tách biểu tượng khỏi tranh nền và hiệu ứng chiến đấu.
