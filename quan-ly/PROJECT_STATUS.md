@@ -1,4 +1,8 @@
-# Tiến độ 0.43.40 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.41 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.41 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Đã tách năm ảnh tham chiếu, giữ nguyên hình trong Godot.
 
 ## 0.43.40 · 25/12/2026
 

@@ -754,7 +754,47 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/chot-05/README.md) | Năm nhân vật đã chốt · 25/12/2026 |
+
+## tai-nguyen/nhan-vat/chot-05/bach-moc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-05/bach-moc/README.md) | Thầy Bạch Mộc · Tạo hình đã chốt |
+| [bach-moc.png](../../tai-nguyen/nhan-vat/chot-05/bach-moc/bach-moc.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-05/chu-tin
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-05/chu-tin/README.md) | Chú Tín · Tạo hình đã chốt |
+| [chu-tin.png](../../tai-nguyen/nhan-vat/chot-05/chu-tin/chu-tin.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-05/ha-phong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-05/ha-phong/README.md) | Hạ Phong · Tạo hình đã chốt |
+| [ha-phong-B.png](../../tai-nguyen/nhan-vat/chot-05/ha-phong/ha-phong-B.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-05
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
 | [ha-phong-chon-B.png](../../tai-nguyen/nhan-vat/chot-05/ha-phong-chon-B.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-05/thanh-truc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-05/thanh-truc/README.md) | Thanh Trúc · Tạo hình đã chốt |
+| [thanh-truc.png](../../tai-nguyen/nhan-vat/chot-05/thanh-truc/thanh-truc.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-05/tieu-mai
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-05/tieu-mai/README.md) | Tiểu Mai · Tạo hình đã chốt |
+| [tieu-mai.png](../../tai-nguyen/nhan-vat/chot-05/tieu-mai/tieu-mai.png) | Ảnh |
 
 ## tai-nguyen/nhan-vat/gia-toc-02
 

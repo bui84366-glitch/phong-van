@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.40
+# Kiểm tra bàn giao · 0.43.41
+
+## 0.43.41 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Đã xem từng PNG, kiểm bốn ô trên nền xám và đối chiếu Hạ Phong với nửa phải của ảnh duyệt.
 
 ## 0.43.40 · 25/12/2026
 

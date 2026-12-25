@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.40
+# Tiếp quản Phong Vân · 0.43.41
+
+## 0.43.41 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Mỗi người có một thư mục, một PNG và hồ sơ riêng.
 
 ## 0.43.40 · 25/12/2026
 

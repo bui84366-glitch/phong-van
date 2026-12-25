@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.41 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Thêm hồ sơ và PNG riêng của Hạ Phong B, Bạch Mộc, Tiểu Mai, Chú Tín và Thanh Trúc.
+
 ## 0.43.40 · 25/12/2026
 
 [Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Lưu ảnh đối chiếu Hạ Phong, chọn B và bổ sung hướng dẫn cho mọi nhân vật mới hoặc sửa lại.

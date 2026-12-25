@@ -1,5 +1,9 @@
 # Năm nhân vật đã chốt · 25/12/2026
 
+## Hồ sơ riêng
+
+[Hạ Phong](ha-phong/README.md) · [Tiểu Mai](tieu-mai/README.md) · [Thầy Bạch Mộc](bach-moc/README.md) · [Chú Tín](chu-tin/README.md) · [Thanh Trúc](thanh-truc/README.md)
+
 **Hạ Phong dùng mẫu B bên phải.** Giữ ảnh so sánh nguyên bản để tra quyết định. Loại A khỏi các lần vẽ sau. Khi hình Hạ Phong trong tranh nhóm khác mẫu B, ưu tiên B về mặt, tóc và trang phục. Dáng tay không là một tư thế, chưa quyết định vũ khí cho mọi cảnh.
 
 ![Hạ Phong · Chỉ chọn B bên phải](ha-phong-chon-B.png)
