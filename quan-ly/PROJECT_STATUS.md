@@ -1,4 +1,8 @@
-# Tiến độ 0.42.19 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.0 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.0 · 25/12/2026
+
+Đã có sân tập chạy trên Godot 4.8 của chủ máy. Có ảo ảnh, bóng tự đánh, hợp kích, né đổi chỗ, dấu người thật, cấp 1–7, trùm và âm thanh. Mốc trước trên main riêng tư là 6ca4d87. Mã đang xem tra bằng Git. Chưa phát hành, chưa có chơi mạng hay cửa hàng hoạt động.
 
 ## 0.42.19 · 25/12/2026
 

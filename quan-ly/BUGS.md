@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.42.19
+# Lỗi và trở ngại · 0.43.0
+
+## 0.43.0 · 25/12/2026
+
+Đã khắc phục bốn ca âm thanh do lệch tên sự kiện. Đã sửa nạp bằng S, phản hồi đánh tay và giữ đích khi hợp kích. Ép dừng sau 10 khung còn báo giữ ba tài nguyên âm. Khi đóng qua yêu cầu cửa sổ, sân dừng âm, đợi giải phóng rồi thoát. Bài phím S có thể bị ảnh hưởng khi đổi cửa sổ. Ba mộc nhân vẽ trên nền dễ nhầm với hai bia có máu. Quái còn ít tư thế.
 
 ## 0.42.19 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.19
+# Tiếp quản Phong Vân · 0.43.0
+
+## 0.43.0 · 25/12/2026
+
+Mở [bộ nhớ chung](../memory/handoff.md), [hướng dẫn chơi](../godot/PHAN-THAN.md) và [kết quả](TEST_REPORT.md). Bản ghép từ 6ca4d87 nhận sân Claude ec2ac52. F5 mở sân tập. F6 ở san_am.tscn mở sân kiểm âm. Không chép đè thư mục Claude hoặc bản chơi cũ. Đọc phần dưới theo ngày, các mốc thiếu sân là lịch sử.
 
 ## 0.42.19 · 25/12/2026
 

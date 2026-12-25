@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.42.19
+# Kiểm tra bàn giao · 0.43.0
+
+## 0.43.0 · 25/12/2026
+
+Windows 11, Godot 4.8, PowerShell. Chạy [ba bước kiểm](../dieu-phoi/kiem-godot.ps1) với tham số -Godot trỏ tới ứng dụng trên máy. Nhập dự án thành công, 54/54 bài đạt, có bộ độc lập, 10 tình huống Google và thử hạ đích bằng bóng thứ hai khi đổi chọn. Sáu bóng tan, địch bên cạnh không mất máu. Mở cảnh chính, chạy nhạc, gửi yêu cầu đóng sau 10 khung và kiểm giải phóng đạt sau khi sửa hai lỗi cú pháp của bài thử. Không dùng kết quả ép thoát để kết luận nút X.
+
+Trước đó Godot 4.7.2 qua 53 bài, 24 kiểm âm sau khi sửa bốn ca trượt. Bản trước đo 1.946 khung trong 5 giây ở 1366 × 768 trên GTX 1660 SUPER, đủ tám bóng và tám đối thủ đứng làm bia, trung bình 389 hình/giây. Chưa đại diện mọi máy. Lần thử né ban đầu sai thời điểm, kiểm lại theo tín hiệu đòn đạt. Bộ JS cũ 175/175. Google ra tình huống, kiểm cục bộ, không coi là Google chạy bản ghép.
 
 ## 0.42.19 · 25/12/2026
 

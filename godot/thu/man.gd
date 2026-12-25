@@ -195,5 +195,5 @@ func chay() -> void:
 		print("Đo lúc đủ 8 bóng, %d quái có trùm: %d hình/giây trung bình, %d khung, 1%% chậm nhất %.1f ms" % [san.w.q.size(), ds.size() * 1e6 / tong, ds.size(), ds[int(ds.size() * .99)] / 1000.0])
 	print("%d đạt, %d trượt" % [dat, loi])
 	san.queue_free()
-	await process_frame
+	await create_timer(.4).timeout
 	quit(1 if loi else 0)

@@ -1,6 +1,6 @@
 # Nghe thử Phong Vân trong Godot 4.7.2
 
-Mở project.godot trong trình quản lý dự án, chờ nhập tài nguyên rồi bấm F5. Đây là sân kiểm âm bàn phím, dùng hình tạm và bộ luật Tran. Cấp, kỹ năng và đối thủ trên sân là thiết lập thử, không ghi vào tiến độ người chơi.
+Mở project.godot, chờ nhập tài nguyên, mở [sân kiểm âm](canh/san_am.tscn) rồi bấm F6. F5 chạy [sân chơi phân thân](PHAN-THAN.md). Các phím dưới đây chỉ áp dụng cho sân kiểm âm. Cấp, kỹ năng và đối thủ là thiết lập thử, không ghi vào tiến độ người chơi.
 
 - M bật tắt toàn bộ âm. N bật tắt riêng nhạc. Khi mất tiêu điểm, sân tạm dừng, nền dừng và nhạc tạm ngưng. Tab chuyển học viện, đường đèo, trùm. R thử lại. Sân trùm dùng Sau mưa một lần khi thắng để kiểm nhạc kết. Trong cốt truyện chỉ dùng bản này ở kết P34.
 - Trái phải di chuyển, lên để nhảy, Shift né, Space đánh, H ăn, Z nạp, T chuyển mục tiêu. Các phím 1 đến 5 dùng thuật. C thử cấp 1 hoặc 7. Bấm 2 lần nữa sau ít nhất 0,6 giây khi có địch trong tầm để thử hợp kích. Thử né trong 0,4 giây trước cú đánh của mộc nhân khi còn bóng ở vị trí an toàn.

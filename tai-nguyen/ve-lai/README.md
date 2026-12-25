@@ -2,6 +2,7 @@
 
 Trạng thái ngày 25/12/2026: **chờ chủ dự án duyệt, chưa đưa vào game**. Vẽ hàng loạt chỉ bắt đầu sau khi duyệt mẫu.
 
+- [Theo dõi vẽ lại ảnh](THEO-DOI.md)
 - [Chủ dự án chọn ảnh, vòng 1](chon-anh-vong-1.md) và [vòng 2](chon-anh-vong-2.md)
 - [Báo mốc sân chơi ec2ac52](bao-moc-ec2ac52.md)
 - [Xem nhanh mười hiệu ứng](hieu-ung/xem.png). Mỗi hàng là 12 khung của một hiệu ứng, từ trên xuống: gọi bóng, tan bóng, đổi chỗ, lao chung, va chạm cuối, cầu lửa, va đập, dòng sét, lưỡi gió, hồi thiên.

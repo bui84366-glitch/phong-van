@@ -1,5 +1,9 @@
 # Phong Vân
 
+**[Chơi Phong Vân trong Godot](godot/PHAN-THAN.md)** · [Chạy game](godot/Choi.cmd) · [Mở sân để chỉnh sửa](godot/Mo-Godot.cmd) · [Tiến độ](quan-ly/PROJECT_STATUS.md)
+
+Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần từ cấp 1 rồi bấm 2 để gọi tám bóng. Khi có địch ở gần, bấm 2 lần nữa sau khi bóng hiện đủ 0,6 giây. Giữ quyền di chuyển hoặc bấm J để lao theo.
+
 **[Bộ sân tập · Giao diện và phân thân](tai-nguyen/san-tap/README.md)** · [Xem nút và thanh trạng thái](tai-nguyen/san-tap/giao-dien.png) · [Xem 7 hiệu ứng](tai-nguyen/san-tap/phan-than.gif)
 
 [Xem thử 12 thuật có tiếng](tai-nguyen/am-thanh/minh-hoa.mp4) · **[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · [Phòng nghe 128 thuật sau khi tải](tai-nguyen/am-thanh/index.html)

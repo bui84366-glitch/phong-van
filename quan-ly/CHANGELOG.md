@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.0 · 25/12/2026
+
+Ghép luật, bài kiểm và cảnh của Claude ec2ac52. Giữ cảnh nghe ở san_am.tscn. Thêm DongSan, kiểm mở đóng, bài kiểm độc lập và hai lối mở trên Windows. Hình lấy từ kho qua [công cụ của Claude](../godot/cong-cu/lay_hinh.py), phông chữ kèm [giấy phép](../godot/chu/OFL.txt). Mã từng tệp nằm trong danh mục SHA-256. Dùng nội bộ. Khôi phục nền cũ bằng bản sao riêng của 6ca4d87.
+
 ## 0.42.19 · 25/12/2026
 
 Hẻm bão cát lúc chiều tà. Không sửa mã game.
