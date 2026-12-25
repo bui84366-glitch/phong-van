@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.49
+# Tiếp quản Phong Vân · 0.43.50
+
+## 0.43.50 · 25/12/2026
+
+[Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · Chờ duyệt mẫu. Tiếp theo trong sổ là Mộc Khôi.
 
 ## 0.43.49 · 25/12/2026
 

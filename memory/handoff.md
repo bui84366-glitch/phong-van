@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+**[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](../tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
+
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
 
 [Đối chiếu NRO và Naruto · 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.

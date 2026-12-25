@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.50 · 25/12/2026
+
+[Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · Thêm 10 vai, năm dáng nghỉ và hai bảng thu nhỏ.
+
 ## 0.43.49 · 25/12/2026
 
 [Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Lưu mười lối đánh, năm chuỗi ba đòn, trận minh họa và ước lượng công vẽ.

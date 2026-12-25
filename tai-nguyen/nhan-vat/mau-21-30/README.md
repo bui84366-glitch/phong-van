@@ -1,6 +1,6 @@
 # Nhân vật 21–30
 
-[Chuẩn 01–05](../chot-05/README.md) · [Nhóm 11–20](../chot-11-20/README.md) · [Danh sách 40 người](../README.md)
+[Chuẩn 01–05](../chot-05/README.md) · [Nhóm 11–20](../chot-11-20/README.md) · [Danh sách 50 người](../README.md)
 
 Chọn tên để xem ảnh riêng. Tám thầy cô được xếp theo từng cặp của làng Cát, Sương Mù, Mây và Đá. Hai người cuối thuộc làng Lá.
 

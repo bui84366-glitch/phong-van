@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.49
+# Việc tiếp theo · 0.43.50
+
+## 0.43.50 · 25/12/2026
+
+[Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · Đặt Mộc Vân cạnh Thạch Sơn và thử dáng mở quạt, hạ bình cát trên sân B18.
 
 ## 0.43.49 · 25/12/2026
 

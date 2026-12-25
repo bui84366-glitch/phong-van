@@ -1,5 +1,7 @@
 # Phong Vân · Sổ nhân vật và kế hoạch vẽ
 
+**[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](../mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
+
 **[Nhóm 31–40 · Xem hai bảng và từng nhân vật](../mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
 
 **[Xem mẫu 21–30 và ảnh riêng từng người](../mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.

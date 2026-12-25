@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+**[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
+
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
 
 [Đối chiếu NRO và Naruto · 31–40](mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
@@ -67,6 +69,17 @@
 - [38 · Hyūga Bạch Dực](mau-31-40/38-bach-duc/README.md)
 - [39 · Hyūga Nguyệt Hà](mau-31-40/39-nguyet-ha/README.md)
 - [40 · Nara Ảnh Lộc](mau-31-40/40-anh-loc/README.md)
+
+- [41 · Akimichi Đại Phúc](mau-41-50/41-dai-phuc/README.md)
+- [42 · Yamanaka Lan Hương](mau-41-50/42-lan-huong/README.md)
+- [43 · Inuzuka Dã Lang](mau-41-50/43-da-lang/README.md)
+- [44 · Aburame Tĩnh Lâm](mau-41-50/44-tinh-lam/README.md)
+- [45 · Mặc Họa](mau-41-50/45-mac-hoa/README.md)
+- [46 · Thầy Mộc Vân](mau-41-50/46-moc-van/README.md)
+- [47 · Nara Lộc Sơn](mau-41-50/47-loc-son/README.md)
+- [48 · Tiểu Diệp](mau-41-50/48-tieu-diep/README.md)
+- [49 · Sa Lam](mau-41-50/49-sa-lam/README.md)
+- [50 · Phong Cầm](mau-41-50/50-phong-cam/README.md)
 
 ## Tài liệu kỹ thuật trước khi chốt
 

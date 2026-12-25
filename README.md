@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
+
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
 
 **[So sánh nhóm 31–40 trước và sau khi sửa](tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md)** · Có ảnh cỡ nhỏ và vai Naruto tương ứng. Bản sửa đang chờ duyệt.
@@ -44,7 +46,7 @@ Ví dụ, nếu đóng game rồi mất bài đang học, mở **Tìm theo việ
 
 | Bạn muốn | Cách xem |
 |---|---|
-| Xem trên GitHub | [Mở danh sách 40 nhân vật](tai-nguyen/nhan-vat/README.md) rồi chọn tên để xem ảnh riêng. |
+| Xem trên GitHub | [Mở danh sách 50 nhân vật](tai-nguyen/nhan-vat/README.md) rồi chọn tên để xem ảnh riêng. |
 | Chơi buổi học đầu | Trên Windows có Godot, chọn **Code → Download ZIP**, giải nén, mở thư mục **godot** rồi nhấp đúp **Buoi-hoc.cmd**. |
 | Thử chiến đấu | Mở **Choi.cmd**. Đây cũng là sân hiện ra khi nhấn F5 trong Godot. |
 | Xem nhóm trong sân | Mở **Xem-lop.cmd**, nhấn 1 để nhìn cả sân, 2 để xem gần, 3 để so với tranh. |

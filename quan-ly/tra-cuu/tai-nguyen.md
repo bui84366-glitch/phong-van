@@ -1129,6 +1129,102 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [README.md](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) | Nhóm 31–40 · So dáng cũ và mới |
 | [co-nho.png](../../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/co-nho.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/mau-41-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [41-45.png](../../tai-nguyen/nhan-vat/mau-41-50/41-45.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50/41-dai-phuc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [41-dai-phuc.png](../../tai-nguyen/nhan-vat/mau-41-50/41-dai-phuc/41-dai-phuc.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/41-dai-phuc/README.md) | 41 · Akimichi Đại Phúc |
+
+## tai-nguyen/nhan-vat/mau-41-50/42-lan-huong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [42-lan-huong.png](../../tai-nguyen/nhan-vat/mau-41-50/42-lan-huong/42-lan-huong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/42-lan-huong/README.md) | 42 · Yamanaka Lan Hương |
+
+## tai-nguyen/nhan-vat/mau-41-50/43-da-lang
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [43-da-lang.png](../../tai-nguyen/nhan-vat/mau-41-50/43-da-lang/43-da-lang.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/43-da-lang/README.md) | 43 · Inuzuka Dã Lang |
+
+## tai-nguyen/nhan-vat/mau-41-50/44-tinh-lam
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [44-tinh-lam.png](../../tai-nguyen/nhan-vat/mau-41-50/44-tinh-lam/44-tinh-lam.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/44-tinh-lam/README.md) | 44 · Aburame Tĩnh Lâm |
+
+## tai-nguyen/nhan-vat/mau-41-50/45-mac-hoa
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [45-mac-hoa.png](../../tai-nguyen/nhan-vat/mau-41-50/45-mac-hoa/45-mac-hoa.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/45-mac-hoa/README.md) | 45 · Mặc Họa |
+
+## tai-nguyen/nhan-vat/mau-41-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [46-50.png](../../tai-nguyen/nhan-vat/mau-41-50/46-50.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50/46-moc-van
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [46-moc-van.png](../../tai-nguyen/nhan-vat/mau-41-50/46-moc-van/46-moc-van.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/46-moc-van/README.md) | 46 · Thầy Mộc Vân |
+| [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/46-moc-van/nghi.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50/47-loc-son
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [47-loc-son.png](../../tai-nguyen/nhan-vat/mau-41-50/47-loc-son/47-loc-son.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/47-loc-son/README.md) | 47 · Nara Lộc Sơn |
+| [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/47-loc-son/nghi.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50/48-tieu-diep
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [48-tieu-diep.png](../../tai-nguyen/nhan-vat/mau-41-50/48-tieu-diep/48-tieu-diep.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/48-tieu-diep/README.md) | 48 · Tiểu Diệp |
+| [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/48-tieu-diep/nghi.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50/49-sa-lam
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [49-sa-lam.png](../../tai-nguyen/nhan-vat/mau-41-50/49-sa-lam/49-sa-lam.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/49-sa-lam/README.md) | 49 · Sa Lam |
+| [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/49-sa-lam/nghi.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50/50-phong-cam
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [50-phong-cam.png](../../tai-nguyen/nhan-vat/mau-41-50/50-phong-cam/50-phong-cam.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/50-phong-cam/README.md) | 50 · Phong Cầm |
+| [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/50-phong-cam/nghi.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-41-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-41-50/README.md) | Nhóm 41–50 · Từ Đại Phúc đến Phong Cầm |
+| [co-nho.png](../../tai-nguyen/nhan-vat/mau-41-50/co-nho.png) | Ảnh |
+| [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/nghi.png) | Ảnh |
+| [xam.png](../../tai-nguyen/nhan-vat/mau-41-50/xam.png) | Ảnh |
+
 ## tai-nguyen/nhan-vat/ra-soat
 
 | Mở tệp | Nội dung hoặc loại |

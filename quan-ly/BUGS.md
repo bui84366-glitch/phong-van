@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.49
+# Lỗi và trở ngại · 0.43.50
+
+## 0.43.50 · 25/12/2026
+
+[Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · Quạt gấp dễ nhìn thành gậy ở cỡ nhỏ.
 
 ## 0.43.49 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.49 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.50 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.50 · 25/12/2026
+
+[Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · 50 hồ sơ Phong Vân. Chưa bao phủ toàn bộ nhân vật Naruto.
 
 ## 0.43.49 · 25/12/2026
 

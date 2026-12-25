@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.49
+# Kiểm tra bàn giao · 0.43.50
+
+## 0.43.50 · 25/12/2026
+
+[Nhóm 41–50](../tai-nguyen/nhan-vat/mau-41-50/README.md) · Xem ảnh màu và ảnh xám ở ô 110 × 76. Chưa thử chuyển động.
 
 ## 0.43.49 · 25/12/2026
 

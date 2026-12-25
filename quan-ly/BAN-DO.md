@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+**[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](../tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
+
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
 
 **[Nhóm 31–40 · Xem hai bảng và từng nhân vật](../tai-nguyen/nhan-vat/mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
