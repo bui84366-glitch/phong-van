@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.4
+# Tiếp quản Phong Vân · 0.42.5
+
+## 0.42.5 · 25/12/2026
+
+[Ảnh sân](../game/san-thu/xem.png). Nút túi mở tùy chọn.
 
 ## 0.42.4 · 25/12/2026
 

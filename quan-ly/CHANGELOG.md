@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.5 · 25/12/2026
+
+Thu gọn HUD, sáng sân học viện, chạm đôi cần né, giữ thanh chakra nạp.
+
 ## 0.42.4 · 25/12/2026
 
 Thêm sân thử, cần di chuyển, năm ô thuật, hiệu ứng, âm báo, thời gian tốt nhất và lộ trình. Tách khỏi dữ liệu bản cũ.

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.4
+# Kiểm tra bàn giao · 0.42.5
+
+## 0.42.5 · 25/12/2026
+
+Chromium 1366×768 và 844×390 chạm đôi, bật tắt tiếng, đổi sân, tung thuật. Giữ J qua bài đầu trên máy tính. Không lỗi trang hay tải ảnh.
 
 ## 0.42.4 · 25/12/2026
 

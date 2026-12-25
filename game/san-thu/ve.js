@@ -92,10 +92,12 @@
     } else {
       c.fillStyle = '#223657'; c.fillRect(0, 0, RONG, CAO);
     }
-    const vien = c.createLinearGradient(0, 0, 0, CAO);
-    vien.addColorStop(0, '#070f32a6'); vien.addColorStop(.23, '#0e1c3900');
-    vien.addColorStop(.71, '#03062300'); vien.addColorStop(1, '#070d2ada');
-    c.fillStyle = vien; c.fillRect(0, 0, RONG, CAO);
+    if (q.kieu !== 'dung') {
+      const vien = c.createLinearGradient(0, 0, 0, CAO);
+      vien.addColorStop(0, '#070f32a6'); vien.addColorStop(.23, '#0e1c3900');
+      vien.addColorStop(.71, '#03062300'); vien.addColorStop(1, '#070d2ada');
+      c.fillStyle = vien; c.fillRect(0, 0, RONG, CAO);
+    }
     if (giam.matches) return;
     // Cánh hoa trôi chậm ở sâu trong cảnh. Đom đóm ở rừng và tàn lửa trong đêm.
     for (let i = 0; i < 34; i++) {

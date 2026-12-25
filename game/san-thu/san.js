@@ -5,7 +5,7 @@
   const ctx = $('#canh').getContext('2d');
   const san = { rong:1366, cao:768, bac:[{a:0,b:1366,y:552,day:true}], vach:[], cay:[], nuoc:[] };
   const bai = [
-    ['Sân học viện', 'Mộc nhân', 'Liên hoàn quyền', 'Giữ J hoặc nút đấm để áp sát và đánh.'],
+    ['Sân học viện', 'Mộc nhân', 'Liên hoàn quyền', 'Giữ J hoặc nút kiếm để áp sát và đánh.'],
     ['Rừng trúc', 'Cáo rừng', 'Phản công', 'Khi cáo vồ, bấm K để né hoặc 1 để thế thân.'],
     ['Đêm trăng đỏ', 'Hắc Vân', 'Đối đầu Hắc Vân', 'Né đòn đỏ. Dùng Cầu Lửa khi ở xa.']
   ];
@@ -23,6 +23,7 @@
     const el = document.createElement('button');
     const ten = Thuat.THUAT[id].ten;
     el.dataset.nut = String(i+1);
+    el.setAttribute('aria-label',ten);
     el.title = ten + ' (' + (i+1) + ')';
     el.innerHTML = '<img alt="" src="../../bo-tai-nguyen/hinh/icons/'+icon[i]+'.png"><span>'+ten+'</span><small>'+(i+1)+'</small><i hidden></i>';
     $('#thuat').append(el);
@@ -44,7 +45,7 @@
   $('#tieng').onclick = () => {
     coTieng = !coTieng;
     $('#tieng').setAttribute('aria-pressed', String(coTieng));
-    $('#tieng').setAttribute('aria-label', coTieng ? 'Tắt âm thanh' : 'Bật âm thanh');
+    $('#tieng').textContent = coTieng ? 'Tắt âm thanh' : 'Bật âm thanh';
     if (coTieng) phat('chon'); else im();
   };
   $('#rong').hidden = !document.fullscreenEnabled;
@@ -64,6 +65,7 @@
     document.querySelectorAll('.giu').forEach(el => el.classList.remove('giu'));
   }
   async function vao(i) {
+    $('#tuyChon').hidden = true;
     nhaHet();
     im();
     daTai = false;
@@ -72,16 +74,16 @@
     $('#tai').textContent = 'Đang mở sân tập…';
     so = i; batDau = null; xong = false; ketThuc = 0;
     const thuat = Object.fromEntries(o.map(id => [id,1]));
-    w = Tran.tao({ san, sm:20000, x:475, y:552, thuat, o, he:['hoa'], hat:5, com:3 });
+    w = Tran.tao({ san, sm:20000, x:555, y:552, thuat, o, he:['hoa'], hat:5, com:3 });
     const ma = ['moc-nhan','cao-rung','hac-van'][i];
     q = i === 2 ? Tran.themBoss(w,ma,955,552,1) :
-      Tran.them(w,{...Quai.QUAI[ma],ma,sm:20000,bac:i ? 'dau-dan':'tinh-anh',x:i ? 905:812,y:552});
+      Tran.them(w,{...Quai.QUAI[ma],ma,sm:20000,bac:i ? 'dau-dan':'tinh-anh',x:i ? 905:760,y:552});
     q.ten = bai[i][1];
     w.p.muc = q.id;
     mucTieu = i === 2 ? Math.ceil(q.max * .1) : q.max;
     $('#chon span').textContent = bai[i][0];
     $('#viec strong').textContent = 'Bài '+(i+1)+' · '+bai[i][2];
-    $('#goi').textContent = bai[i][3];
+    nut.forEach((el,j)=>el.classList.toggle('chon',j===0));
     try {
       await VeSan.sanSang(w);
       VeSan.ve(ctx,w,[],0);
@@ -95,6 +97,7 @@
   }
 
   function bang(tua, html, ds) {
+    $('#tuyChon').hidden = true;
     nhaHet();
     im();
     $('#tua').textContent = tua;
@@ -118,6 +121,7 @@
     bang('Tạm dừng','<p>'+bai[so][0]+' · '+bai[so][1]+'</p>',[
       ['Tiếp tục',tiep],['Tập lại',()=>vao(so)],['Đổi sân',chonSan]
     ]);
+    $('#tuyChon').hidden = false;
   }
   function cachChoi() {
     const ds = [
@@ -129,7 +133,7 @@
       ['H · Giữ R','Ăn cơm hồi máu · Đứng yên nạp chakra']
     ];
     bang('Cách chơi',ds.map(([a,b])=>'<div class="dong"><b>'+a+'</b>'+b+'</div>').join('')+
-      '<p>Chạm đối thủ để đánh. Đòn tay thứ ba mạnh gấp rưỡi. Chạm tên sân để đổi bài.</p>',[['Đã hiểu',tiep]]);
+      '<p>'+bai[so][3]+' Chạm đôi cần để né. Giữ thanh xanh dương để nạp. Chạm tên sân để đổi bài.</p>',[['Đã hiểu',tiep]]);
   }
   $('#giup').onclick = cachChoi;
   $('#chon').onclick = chonSan;
@@ -159,7 +163,10 @@
     if (batDau === null) batDau = w.t;
     if (n === 'com' && (w.p.hp === w.p.hpMax || !w.p.com)) nhac(!w.p.com ? 'Đã hết cơm nắm' : 'Máu đã đầy');
     giu.set(key,n);
-    if (/^[1-5]$/.test(n)) bam.o = Number(n)-1;
+    if (/^[1-5]$/.test(n)) {
+      bam.o = Number(n)-1;
+      nut.forEach((el,j)=>el.classList.toggle('chon',j===bam.o));
+    }
     else bam[n] = true;
     $('[data-nut="'+n+'"]')?.classList.add('giu');
   }
@@ -190,9 +197,13 @@
     if (Math.abs(x)<12) giu.delete('can');
     else an('can', x>0?'phai':'trai');
   }
+  let lanCham = -Infinity;
   can.onpointerdown = e => {
     if (ngon !== null) return;
     ngon = e.pointerId; can.setPointerCapture(ngon); keo(e);
+    if (e.timeStamp-lanCham < 300) {
+      an('doi','ne'); nha('doi'); lanCham = -Infinity;
+    } else lanCham = e.timeStamp;
   };
   can.onpointermove = keo;
   can.onlostpointercapture = e => { if (ngon === e.pointerId) resetCan(); };
@@ -246,7 +257,7 @@
       if (t) i.textContent = t>=1 ? Math.ceil(t) : t.toFixed(1);
     }
     nut.forEach((el,i)=>hoi(el,p.hoi[o[i]]));
-    hoi($('[data-nut=ne]'),p.neCd);
+    can.classList.toggle('hoi',p.neCd>0);
     hoi($('[data-nut=com]'),p.comCd);
   }
   function frame(ms) {

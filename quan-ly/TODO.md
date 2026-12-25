@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.4
+# Việc tiếp theo · 0.42.5
+
+## 0.42.5 · 25/12/2026
+
+So tiếp trên điện thoại thật.
 
 ## 0.42.4 · 25/12/2026
 
