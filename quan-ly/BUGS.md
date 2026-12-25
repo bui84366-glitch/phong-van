@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.1
+# Lỗi và trở ngại · 0.41.2
+
+## 0.41.2 · 25/12/2026
+
+Hai hình nắm đấm khó phân biệt khi thu nhỏ. Đã đổi Hợp kích thành ba mũi tên hội tụ. Chưa đo khả năng nhận diện khi giao tranh.
 
 ## 0.41.1 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.41.2 · 25/12/2026
+
+Thêm tai-nguyen/san-tap gồm 14 nút × 3 trạng thái và 12 thành phần rời, tờ duyệt, bảng JSON, nguồn dựng và kiểm ảnh. Ghi yêu cầu mới và lối vào thư viện.
+
 ## 0.41.1 · 25/12/2026
 
 Thêm GEMINI.md, 5 mục [bộ nhớ](../memory/handoff.md), thống nhất AGENTS và CLAUDE, ghi PT-01, PT-02, sửa thứ tự thử trong [kế hoạch](../godot/PHAN-THAN.md). Giữ nguyên mã game ở mốc này.

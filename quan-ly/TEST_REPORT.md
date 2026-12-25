@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.1
+# Kiểm tra bàn giao · 0.41.2
+
+## 0.41.2 · 25/12/2026
+
+Debian 13, Python 3.12, Pillow 13, Chromium 156. Lần đầu Chromium bị chặn khi khởi động, chạy lại với quyền cho phép đã xuất đủ ảnh. Chạy python tai-nguyen/san-tap/kiem.py kiểm 54 ảnh RGBA, kích thước, nền trong suốt và ảnh trùng. Đạt sau khi đổi Hợp kích. Đã xem bảng tổng hợp. Godot 4.7.2 nạp 54 Texture2D từ dự án trống dù trình sửa báo lỗi mở cổng cục bộ trong môi trường giới hạn. Bản nguồn đạt 915 mã, 1.117 liên kết, hai ZIP đọc được. Chưa rà thủ công hết ảnh, âm thanh và từng nguồn nghiên cứu. Chưa thử trên Windows hoặc thiết bị cảm ứng.
 
 ## 0.41.1 · 25/12/2026
 

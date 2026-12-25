@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.1
+# Tiếp quản Phong Vân · 0.41.2
+
+## 0.41.2 · 25/12/2026
+
+Mở [bộ sân tập](../tai-nguyen/san-tap/README.md) và [tờ xem nhanh](../tai-nguyen/san-tap/giao-dien.png). Dùng dấu cá nhân theo PT-02. Hình ở ngoài dự án Godot để không ghi chồng lên phần sân đang làm.
 
 ## 0.41.1 · 25/12/2026
 

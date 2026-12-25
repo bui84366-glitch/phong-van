@@ -1,4 +1,8 @@
-# Tiến độ 0.41.1 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.41.2 · Giai đoạn 01 · 25/12/2026
+
+## 0.41.2 · 25/12/2026
+
+Mốc e7935b1 trên main của kho riêng tư. Theo yêu cầu tạo bộ tài nguyên, đã có 54 PNG giao diện tách rời. Chưa tích hợp, không thay đổi tiến độ luật và cảnh.
 
 ## 0.41.1 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.1
+# Việc tiếp theo · 0.41.2
+
+## 0.41.2 · 25/12/2026
+
+Codex bổ sung hiệu ứng riêng cho phân thân. Khi lắp thử vào sân, người giữ cảnh kiểm tên dài, vị trí hai dấu, chuyển nút theo luật và độ rõ trên màn hình nhỏ.
 
 ## 0.41.1 · 25/12/2026
 
