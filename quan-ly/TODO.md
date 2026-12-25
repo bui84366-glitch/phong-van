@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.33
+# Việc tiếp theo · 0.43.34
+
+## 0.43.34 · 25/12/2026
+
+Khi triển khai, đối chiếu vị trí nút với ảnh ghép B18.
 
 ## 0.43.33 · 25/12/2026
 

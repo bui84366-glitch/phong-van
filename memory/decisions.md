@@ -1,5 +1,7 @@
 # Quyết định
 
+25/12/2026 · ĐK-18 · Ghép nút B18 trên nền B17, giữ nguyên nhân vật. Bản vẽ mới để xem riêng chưa thay mẫu trong kho.
+
 25/12/2026 · ĐK-18 · Chủ dự án đồng ý khôi phục [B18 gốc](../game/SO-SANH-SAN.md) và chỉ tăng nét nhẹ bằng bộ lọc. Không vẽ lại hình để làm nét.
 
 25/12/2026 · [B18](../game/DIEU-KHIEN-B18.md) đã duyệt, thay các mẫu sân trước. Kéo cần lên để nhảy.

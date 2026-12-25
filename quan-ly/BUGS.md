@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.33
+# Lỗi và trở ngại · 0.43.34
+
+## 0.43.34 · 25/12/2026
+
+Tránh sai lệch mặt nhân vật bằng cách dùng đúng điểm ảnh B17.
 
 ## 0.43.33 · 25/12/2026
 

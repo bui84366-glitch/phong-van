@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.34 · 25/12/2026
+
+Thay ảnh sân hiện hành bằng bản ghép. Không thêm mẫu vào kho.
+
 ## 0.43.33 · 25/12/2026
 
 Thay PNG B18 tại đường dẫn cũ và cập nhật kích thước, nguồn cùng mã kiểm tra.

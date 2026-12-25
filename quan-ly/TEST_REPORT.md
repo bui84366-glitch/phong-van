@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.33
+# Kiểm tra bàn giao · 0.43.34
+
+## 0.43.34 · 25/12/2026
+
+Đối chiếu B17 bằng ImageMagick. Vùng 1090 × 210 từ (270, 460) có 0 điểm ảnh khác biệt. Ngoài mặt nạ ghép nút, sai khác lớn nhất bằng 0.
 
 ## 0.43.33 · 25/12/2026
 

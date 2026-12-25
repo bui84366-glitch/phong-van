@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.33
+# Tiếp quản Phong Vân · 0.43.34
+
+## 0.43.34 · 25/12/2026
+
+Mẫu hiện hành dùng nền và năm nhân vật B17, nút điều khiển B18.
 
 ## 0.43.33 · 25/12/2026
 
