@@ -187,7 +187,7 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối 
 
 **Điều đã chốt** · Không dùng Boruto làm nguồn. Chưa thấy lời dặn riêng yêu cầu xóa ba nhiệm vụ. Bản mới không bắt buộc dùng nhân vật, số khu vực hay thứ tự nhiệm vụ của bản cũ.
 
-**Hướng mới ngày 25/12/2026** · [Trở thành thầy](../game/LAM-THAY.md) là hướng phát triển một nhánh riêng. Vẫn giữ quan hệ thầy trò ở mức danh nghĩa. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. Chưa chốt bài cụ thể, số vòng hay việc dùng lại thử thách năm trận. Giữ nguyên cả ba nhiệm vụ trong bản cũ. Xem [các phần đã chốt và đề xuất trong luồng chơi](LUONG-CHOI.md).
+**Hướng mới ngày 25/12/2026** · [Trở thành thầy](../game/LAM-THAY.md) là hướng phát triển một nhánh riêng. Vẫn giữ quan hệ thầy trò ở mức danh nghĩa. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Chưa chốt bài cụ thể, số vòng hay việc dùng lại thử thách năm trận. Giữ nguyên cả ba nhiệm vụ trong bản cũ. Xem [các phần đã chốt và đề xuất trong luồng chơi](LUONG-CHOI.md).
 
 ## 7. Nếu chỉ muốn xem tiến độ thì đọc đâu?
 

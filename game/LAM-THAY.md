@@ -16,9 +16,11 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **TH-03 · Chọn E ngày 25/12/2026** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Số vòng, nội dung từng bài và cách chấm còn mở.
 
-**TH-04 · Chọn B ngày 25/12/2026** · Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. Người dự thi được tính riêng theo cách hiểu hiện tại. Không dùng nhân vật máy thay học viên. Con số này chỉ áp dụng trong buổi thi, không giới hạn số trò sau khi đỗ.
+**TH-04 và TH-05 · Cập nhật ngày 25/12/2026** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Người dự thi được tính riêng theo cách hiểu hiện tại. Không dùng nhân vật máy thay học viên. Con số này chỉ áp dụng trong buổi thi, không giới hạn số trò sau khi đỗ.
 
-**Còn mở** · Số học viên tối thiểu để bắt đầu, thời gian chờ và cách xử lý khi có người rời buổi thi. Khi thử chơi mạng, cần đo thời gian ghép lớp và kiểm trường hợp một học viên mất kết nối giữa bài.
+**Trước giờ thi** · Nếu mới có 9 học viên hoặc một người rời đi khiến lớp còn 9, tiếp tục chờ. Khi đủ 10 học viên thật, lớp đạt điều kiện về số người.
+
+**Còn mở** · Thời gian chờ và cách xử lý khi có người rời buổi thi. Khi thử chơi mạng, cần đo thời gian ghép lớp và kiểm trường hợp một học viên mất kết nối giữa bài.
 
 ### Đề xuất · Qua cầu trong sương
 

@@ -1,6 +1,6 @@
 # Quyết định
 
-TH-04 · B · Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. [Số tối thiểu còn mở](../game/LAM-THAY.md).
+TH-04 và TH-05 · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. [Điều kiện bắt đầu](../game/LAM-THAY.md).
 
 TH-03 · E · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Qua cầu trong sương](../game/LAM-THAY.md) là ví dụ chờ duyệt. Chưa chốt ba vòng.
 

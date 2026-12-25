@@ -1,4 +1,8 @@
-# Tiến độ 0.43.9 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.10 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.10 · 25/12/2026
+
+Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Đã ghi thiết kế, chưa triển khai.
 
 ## 0.43.9 · 25/12/2026
 

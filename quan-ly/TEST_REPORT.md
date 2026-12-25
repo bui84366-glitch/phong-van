@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.9
+# Kiểm tra bàn giao · 0.43.10
+
+## 0.43.10 · 25/12/2026
+
+Kiểm tài liệu với hai trường hợp 9 và 10 học viên thật. Chưa thử ghép lớp qua mạng.
 
 ## 0.43.9 · 25/12/2026
 

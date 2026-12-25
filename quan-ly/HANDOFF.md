@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.9
+# Tiếp quản Phong Vân · 0.43.10
+
+## 0.43.10 · 25/12/2026
+
+Áp dụng [TH-05](../game/LAM-THAY.md) trước giờ thi. Không dùng máy bù chỗ.
 
 ## 0.43.9 · 25/12/2026
 

@@ -1,6 +1,6 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
-**TH-04 · B** · Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. [Quy định riêng cho buổi thi](LAM-THAY.md). Không ghép bạn máy vào chỗ trống.
+**TH-04 và TH-05** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. [Quy định riêng cho buổi thi](LAM-THAY.md). Không ghép bạn máy vào chỗ trống.
 
 **TH-03 · E** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Xem ví dụ đang đề xuất](LAM-THAY.md).
 

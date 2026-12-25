@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.10 · 25/12/2026
+
+Ghi TH-05, đồng bộ điều kiện bắt đầu và giữ lời gốc TH-04.
+
 ## 0.43.9 · 25/12/2026
 
 Lưu lựa chọn B của TH-04 và bổ sung ví dụ chia cặp cho buổi thi.

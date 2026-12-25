@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.9
+# Lỗi và trở ngại · 0.43.10
+
+## 0.43.10 · 25/12/2026
+
+Đã phân biệt việc thiếu người trước giờ thi với việc mất kết nối khi đang thi.
 
 ## 0.43.9 · 25/12/2026
 

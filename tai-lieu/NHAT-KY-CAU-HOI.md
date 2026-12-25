@@ -282,3 +282,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Chốt B. Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. Tạm tính người dự thi riêng vì câu hỏi nói về học trò. Chưa chốt số tối thiểu để bắt đầu.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Chỉ áp dụng cho [sát hạch làm thầy](../game/LAM-THAY.md), giữ quy định tổ ba người ở phần chơi khác.
+
+## 19 · TH-05 · Số học viên để bắt đầu · 25/12/2026
+
+**Câu hỏi** — Nếu chưa đủ 10 học viên đăng ký tham gia sát hạch thì xử lý thế nào?
+
+- A. Phải đủ 10 người mới bắt đầu.
+- B. Tối thiểu 8 người, tối đa 10 người.
+- C. Tối thiểu 6 người, tối đa 10 người, tự điều chỉnh độ khó.
+- D. Tổ chức sát hạch theo khung giờ cố định, cho đăng ký trước và ghép người chơi từ nhiều làng.
+
+**Trả lời** — “1”
+
+**Trạng thái** — Hiểu là phương án đầu tiên (A). Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md) bổ sung ngưỡng còn mở ở TH-04. Giữ cách tính riêng người dự thi. [Xem các trường hợp](../game/LAM-THAY.md).

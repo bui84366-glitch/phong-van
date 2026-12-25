@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.9
+# Việc tiếp theo · 0.43.10
+
+## 0.43.10 · 25/12/2026
+
+Xác định cách xử lý học viên rời giữa bài. Điều kiện bắt đầu đã chốt ở TH-05.
 
 ## 0.43.9 · 25/12/2026
 
