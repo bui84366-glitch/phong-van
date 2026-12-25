@@ -1,4 +1,8 @@
-# Tiến độ 0.42.7 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.8 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.8 · 25/12/2026
+
+Gậy xoắn cùng phía trong cả sáu dáng. Dùng bảng này thay các tư thế tương ứng trong nhóm 04 khi thử mẫu 2.
 
 ## 0.42.7 · 25/12/2026
 

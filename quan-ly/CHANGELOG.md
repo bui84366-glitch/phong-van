@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.8 · 25/12/2026
+
+Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc. Giữ nguyên mã game.
+
 ## 0.42.7 · 25/12/2026
 
 Ba hình từ mẫu, chín dáng vẽ thêm.

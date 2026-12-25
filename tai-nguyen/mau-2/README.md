@@ -17,3 +17,11 @@ Chạy `node tai-nguyen/mau-2/khung.cjs` ở gốc kho với @napi-rs/canvas. M�
 | Đối thủ | Lợn rừng và Hắc Vân bộ 05 dùng thử với Godot | [Bảng toàn game](../toan-game/) có nhiều dáng cùng hình thân, cần làm rõ từng loài trước khi đưa vào cảnh |
 | Nút và thuật | [Nút chạm](../san-tap/png/) và [ô thuật](../toan-game/bieu-tuong/) | Hình phóng to từ ô 32 và các bản nút cùng chức năng khác phong cách |
 | Hiệu ứng | [Bộ 128 thuật](../hieu-ung/) tra theo mã | Các khung rời trong bộ cũ cần so chuyển động, không chọn bằng kích thước tệp |
+
+## Bộ bàn giao riêng cho Claude
+
+Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Phong Vân ngày 25/12/2026, dùng thử nội bộ, chưa duyệt phát hành. Mã SHA-256 trong danh mục kho. Đọc từ trái sang phải rồi xuống hàng. Neo tính trong từng ô, tỉ lệ gợi ý trên màn 1366 × 768. Chạy `node tai-nguyen/mau-2/kiem.cjs` với pngjs để kiểm trùng tệp PNG, trùng nội dung giữa các ô mới, độ phủ và mép. Dáng gần giống cần so thêm bằng mắt.
+
+## 0.42.8 · Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc
+
+[Bảng PNG](bach-moc/bang.png) · [Tọa độ và thứ tự](bach-moc/muc.json). Gậy xoắn cùng phía trong cả sáu dáng. Dùng bảng này thay các tư thế tương ứng trong nhóm 04 khi thử mẫu 2. Trao cuộn giấy khác với trao băng tốt nghiệp.

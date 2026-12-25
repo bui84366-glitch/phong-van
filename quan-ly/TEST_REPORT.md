@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.7
+# Kiểm tra bàn giao · 0.42.8
+
+## 0.42.8 · 25/12/2026
+
+6 ô không trùng, không chạm biên. Xem bằng mắt cả sáu dáng, bỏ bản nháp đổi tay gậy.
 
 ## 0.42.7 · 25/12/2026
 

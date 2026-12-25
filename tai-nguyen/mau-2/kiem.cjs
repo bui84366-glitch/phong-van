@@ -1,0 +1,38 @@
+// Kiểm theo ô và theo nội dung các PNG trong kho. Chạy từ gốc kho.
+const {PNG}=require('pngjs'),fs=require('fs'),hash=b=>require('crypto').createHash('sha256').update(b).digest('hex')
+const assert=require('assert/strict')
+process.chdir(__dirname+'/../..')
+const root='tai-nguyen/mau-2/',frames=new Set(),ids=new Set(),sheets=new Map()
+for(const dir of fs.readdirSync(root)){
+ const base=root+dir+'/'
+ if(!fs.existsSync(base+'muc.json'))continue
+ const {cot,hang,ten}=JSON.parse(fs.readFileSync(base+'muc.json'))
+ const file=base+'bang.png',buf=fs.readFileSync(file),a=PNG.sync.read(buf)
+ assert(!sheets.has(hash(buf)),file)
+ sheets.set(hash(buf),file)
+ assert.equal(cot*hang,ten.length)
+ let w=a.width/cot,h=a.height/hang
+ assert(Number.isInteger(w)&&Number.isInteger(h))
+ for(const [i,id] of ten.entries()){
+  const raw=Buffer.alloc(w*h*4)
+  let n=0,l=w,t=h,r=0,b=0
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+   const j=((Math.floor(i/cot)*h+y)*a.width+i%cot*w+x)*4
+   if(a.data[j+3]<64)continue
+   n++;l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);b=Math.max(b,y)
+   raw.writeUInt32LE(a.data.readUInt32LE(j),(y*w+x)*4)
+  }
+  console.log(dir,id,l,t,r,b)
+  assert(n>w*h*.025&&l>0&&r<w-1&&t>0&&b<h-1,id)
+  const key=hash(raw)
+  assert(!frames.has(key)&&!ids.has(dir+'/'+id),id)
+  frames.add(key);ids.add(dir+'/'+id)
+ }
+}
+for(const d of ['tai-nguyen','bo-tai-nguyen','game','godot','ban-thu','tai-lieu']){
+ for(const f of fs.readdirSync(d,{recursive:true}).filter(s=>s.endsWith('.png'))){
+  const path=d+'/'+f,match=sheets.get(hash(fs.readFileSync(path)))
+  if(match)assert.equal(path,match)
+ }
+}
+console.log(sheets.size,'bảng,',ids.size,'ô đạt')

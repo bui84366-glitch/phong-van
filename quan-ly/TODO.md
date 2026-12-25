@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.7
+# Việc tiếp theo · 0.42.8
+
+## 0.42.8 · 25/12/2026
+
+Trao cuộn giấy khác với trao băng tốt nghiệp.
 
 ## 0.42.7 · 25/12/2026
 
