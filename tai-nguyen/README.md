@@ -1,5 +1,7 @@
 # Tài nguyên hình · đợt 1
 
+[Ảnh toàn game theo mẫu 2](toan-game/README.md)
+
 **[Bộ sân tập](san-tap/README.md)** · [Xem nhanh giao diện](san-tap/giao-dien.png)
 
 [Video 12 thuật](am-thanh/minh-hoa.mp4) · [Âm thanh Phong Vân](am-thanh/README.md) · [Hiệu ứng hình](hieu-ung/README.md) · [Bộ cũ để đối chiếu](../bo-tai-nguyen/hieu-ung/README.md)

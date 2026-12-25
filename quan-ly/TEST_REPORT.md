@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.6
+# Kiểm tra bàn giao · 0.42.1
+
+## 0.42.1 · 25/12/2026
+
+Kiểm PNG và danh mục trên Linux cho 16 tư thế nữ, băng trán và phụ kiện hai nhân vật. Chưa thử Windows.
 
 ## 0.41.6 · 25/12/2026
 

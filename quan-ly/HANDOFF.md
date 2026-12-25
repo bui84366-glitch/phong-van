@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.6
+# Tiếp quản Phong Vân · 0.42.1
+
+## 0.42.1 · 25/12/2026
+
+Xem [bộ ảnh toàn game](../tai-nguyen/toan-game/README.md) và quy cách ghép.
 
 ## 0.41.6 · 25/12/2026
 

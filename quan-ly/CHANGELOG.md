@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.1 · 25/12/2026
+
+Thêm 16 tư thế nữ, băng trán và phụ kiện hai nhân vật theo mẫu 2, giữ nguyên hình cũ.
+
 ## 0.41.6 · 25/12/2026
 
 Thêm tám thú triệu hồi ở tư thế chờ, một PNG dùng chung cho tám AtlasTexture.

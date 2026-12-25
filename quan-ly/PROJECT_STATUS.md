@@ -1,4 +1,8 @@
-# Tiến độ 0.41.6 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.1 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.1 · 25/12/2026
+
+Có bản thử 16 tư thế nữ, băng trán và phụ kiện hai nhân vật, chưa ghép vào trận.
 
 ## 0.41.6 · 25/12/2026
 

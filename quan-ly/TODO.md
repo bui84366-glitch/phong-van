@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.6
+# Việc tiếp theo · 0.42.1
+
+## 0.42.1 · 25/12/2026
+
+Thử 16 tư thế nữ, băng trán và phụ kiện hai nhân vật trên nền sáng, tối và trong Godot. Đối chiếu với từng sự kiện luật trước khi dùng.
 
 ## 0.41.6 · 25/12/2026
 

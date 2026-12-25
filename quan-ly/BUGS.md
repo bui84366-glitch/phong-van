@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.6
+# Lỗi và trở ngại · 0.42.1
+
+## 0.42.1 · 25/12/2026
+
+Chưa kiểm trong cảnh chơi. Cần kiểm độ rõ và điểm gắn của 16 tư thế nữ, băng trán và phụ kiện hai nhân vật ở tỉ lệ thật.
 
 ## 0.41.6 · 25/12/2026
 

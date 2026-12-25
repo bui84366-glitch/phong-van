@@ -9,3 +9,5 @@ Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [vi�
 0.41.4 · Có sáu bộ địch học viện trong tai-nguyen/san-tap/hoc-vien, tách khỏi cảnh Godot.
 
 0.41.6 · Có tám thú triệu hồi ở tư thế chờ trong tai-nguyen/san-tap/thu, tách khỏi cảnh Godot.
+
+0.42.1 · 16 tư thế nữ, băng trán và phụ kiện hai nhân vật trong tai-nguyen/toan-game.
