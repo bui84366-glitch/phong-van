@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.12
+# Việc tiếp theo · 0.42.13
+
+## 0.42.13 · 25/12/2026
+
+Các đầu linh vật chỉ là ký hiệu nhận biết, cần hình ngón tay riêng cho bài dạy kết ấn.
 
 ## 0.42.12 · 25/12/2026
 

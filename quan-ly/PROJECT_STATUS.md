@@ -1,4 +1,8 @@
-# Tiến độ 0.42.12 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.13 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.13 · 25/12/2026
+
+Mười hai ấn đầu dùng linh vật gợi nhớ, Mão dùng thỏ. Hai ấn đặc biệt dùng tay, hai ô cuối là nắm và mở bàn tay.
 
 ## 0.42.12 · 25/12/2026
 

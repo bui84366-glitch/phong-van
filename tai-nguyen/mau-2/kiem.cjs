@@ -48,3 +48,8 @@ for(const [dir,cot] of [['trieu-hoi',['di','danh']],['bao-ve',['do','trung']]]){
  assert.deepEqual(require('./'+dir+'/muc.json').ten,cot.flatMap(d=>thu.map(k=>k+'-'+d)))
 }
 console.log('Khớp 38 chặng và 8 thú × 4 động tác')
+const {AN,THUAT}=require('../../game/luat/thuat.js')
+const an=require('./an/muc.json').ten.slice(0,14)
+assert.deepEqual(an,Object.keys(AN))
+for(const t of Object.values(THUAT))assert(t.an.every(s=>an.includes(s)),t.ten)
+console.log('Khớp 14 mã ấn trong',Object.keys(THUAT).length,'thuật')

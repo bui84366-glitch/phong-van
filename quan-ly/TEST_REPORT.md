@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.12
+# Kiểm tra bàn giao · 0.42.13
+
+## 0.42.13 · 25/12/2026
+
+94 ô qua kiểm. Đọc đủ 14 mã AN và kiểm từng chuỗi trong 128 thuật.
 
 ## 0.42.12 · 25/12/2026
 

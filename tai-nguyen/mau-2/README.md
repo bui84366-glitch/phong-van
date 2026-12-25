@@ -41,3 +41,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.12 · Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ
 
 [Bảng PNG](hanh-trinh-b/bang.png) · [Tọa độ và thứ tự](hanh-trinh-b/muc.json). Đủ 38 biểu tượng theo thứ tự truyện, thêm HV và bìa sổ. Hai bảng cùng cỡ ô 320 × 320. Biểu tượng sổ hành trình chưa thay cho phông cảnh từng chặng.
+
+## 0.42.13 · Bảng ấn 64 × 64 theo 14 mã luật
+
+[Bảng PNG](an/bang.png) · [Tọa độ và thứ tự](an/muc.json). Mười hai ấn đầu dùng linh vật gợi nhớ, Mão dùng thỏ. Hai ấn đặc biệt dùng tay, hai ô cuối là nắm và mở bàn tay. Các đầu linh vật chỉ là ký hiệu nhận biết, cần hình ngón tay riêng cho bài dạy kết ấn.

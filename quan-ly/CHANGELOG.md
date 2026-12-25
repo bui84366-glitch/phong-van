@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.13 · 25/12/2026
+
+Bảng ấn 64 × 64 theo 14 mã luật. Giữ nguyên mã game.
+
 ## 0.42.12 · 25/12/2026
 
 Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ. Giữ nguyên mã game.
