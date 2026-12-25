@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.1
+# Tiếp quản Phong Vân · 0.43.2
+
+## 0.43.2 · 25/12/2026
+
+Mốc e611ea1 giữ cả bảng hình 64cdce7 và sân bậc gỗ. Đọc [phân công](../dieu-phoi/README.md) và [HA-01](../tai-lieu/NHAT-KY-CAU-HOI.md). Mở Xem-lop.cmd để đối chiếu, Choi.cmd vào sân, Mo-Godot.cmd chỉnh sửa. Không lấy việc thích tranh làm quyết định đổi cốt truyện.
 
 ## 0.43.1 · 25/12/2026
 

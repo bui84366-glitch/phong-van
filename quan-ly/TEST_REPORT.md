@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.1
+# Kiểm tra bàn giao · 0.43.2
+
+## 0.43.2 · 25/12/2026
+
+Đã tải lại e611ea1, giải nén kiểm 1.775 mã tệp, có .agents và không có .git. Đã kiểm 312 tệp trong thư mục chơi riêng và thấy nhân vật trên sân Godot 4.8. Bài tự động điều khiển đạt ở mốc trước. Lần bấm 2 qua điều khiển máy sau khi mở riêng chưa quan sát được bóng do chuyển cửa sổ.
+
+Cảnh nhóm dùng Godot 4.8 ở 1366 × 768. Chạy thu/xem_lop.gd kiểm đủ tài nguyên, đúng kích thước hai ảnh và chuyển 1 → 2 → 3 → 2 → 1 → 3 qua sự kiện chuột, bàn phím. Lần đầu thấy chân thấp và dòng bị cắt. Sau chỉnh, 8 kiểm tra đạt, ảnh chụp xác nhận người đứng trên đường và chú thích hiện đủ. Mới kiểm hình đứng, chưa có động tác hay nhiệm vụ mới.
 
 ## 0.43.1 · 25/12/2026
 

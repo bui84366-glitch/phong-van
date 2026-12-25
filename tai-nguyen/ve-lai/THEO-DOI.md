@@ -6,7 +6,7 @@ Thứ tự làm. Mỗi nhóm vẽ mẫu trước, chủ dự án duyệt rồi m
 
 | Thứ tự | Nhóm | Ai làm | Tình trạng 25/12 |
 |---:|---|---|---|
-| 1 | Bốn bạn cùng lớp | ChatGPT vẽ mẫu đứng yên | Chưa có hình |
+| 1 | Bốn bạn cùng lớp | ChatGPT vẽ mẫu đứng yên | [Mẫu 01](ban-cung-lop/mau-dung-01.png) · xem trong Godot theo [HA-01](../../tai-lieu/NHAT-KY-CAU-HOI.md), chờ duyệt |
 | 2 | Hạ Phong nét mịn, thầy Bạch Mộc, hai bạn cầm cờ và đèn | Chưa giao | Chưa làm |
 | 3 | Mộc nhân, cáo, lợn rừng, quái bay, kẻ áo choàng, trùm học viện | Chưa giao | Chưa làm |
 | 4 | Hiệu ứng phân thân và chiến đấu, nút Đánh | Claude Code | Có mẫu mười hiệu ứng, chờ duyệt. Sóng nước, nút Đánh và các hiệu ứng còn lại chưa làm |
@@ -48,7 +48,7 @@ Thứ tự làm. Mỗi nhóm vẽ mẫu trước, chủ dự án duyệt rồi m
 
 ## Vòng 2, 158 hình vẽ lại
 
-Tám thú gọi cũng vẽ lại đẹp hơn. Mới có mẫu cho vài hiệu ứng ở nhóm 4, các hình khác chưa làm.
+Tám thú gọi cũng vẽ lại đẹp hơn. Có mẫu ở nhóm 1 và 4. Chưa vẽ hàng loạt.
 
 - **Đã chọn ở vòng 1 nhưng muốn đẹp hơn**: Thầy Bạch Mộc, Hai bạn cầm cờ, cầm đèn, Lợn nâu, Lợn nanh tím, Nổ nét mịn, Tia đá, Tia đấm, Va đập, Nổ cam, Vệt lao, Vệt cam, Cầu lửa
 - **Thanh và nút rời**: Nút đánh

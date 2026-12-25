@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · Sân nhiều bậc đã ghép với bảng hình ở e611ea1. Mẫu bốn bạn có [cảnh so với Hạ Phong và tranh hộ tống](../godot/canh/xem_lop.tscn). Xem [phân công](../dieu-phoi/README.md).
+
 25/12/2026 · [Sân nhiều bậc](../godot/PHAN-THAN.md) đã qua kiểm Godot 4.8. Mẫu hình ở 59cad1f đang đợi duyệt. Mốc trước 227d341 đã kiểm sau giải nén, có .agents, không có .git.
 
 25/12/2026 · Đã ghép sân phân thân của Claude từ ec2ac52, thêm đóng cửa sổ và hai cách mở Godot. Xem [mốc kiểm mới nhất](../quan-ly/TEST_REPORT.md).

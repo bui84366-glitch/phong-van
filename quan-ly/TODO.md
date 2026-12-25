@@ -1,4 +1,9 @@
-# Việc tiếp theo · 0.43.1
+# Việc tiếp theo · 0.43.2
+
+## 0.43.2 · 25/12/2026
+
+1. Đợi Văn Anh nhận xét về nhóm đứng trong sân trước khi vẽ các dáng khác. Mười hiệu ứng cũng chờ duyệt.
+2. Claude triển khai thử buổi học đầu trong cảnh riêng. Codex kiểm giữ tiến độ thật và tránh thưởng lặp. Google nêu ca biên. Giữ sân phân thân ổn định. Các bước sau theo [phân công](../dieu-phoi/README.md).
 
 ## 0.43.1 · 25/12/2026
 

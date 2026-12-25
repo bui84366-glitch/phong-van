@@ -1,5 +1,7 @@
 # Yêu cầu
 
+- 25/12/2026 · Mỗi mốc tự kiểm tính hợp lý, phần còn thiếu, tiêu chuẩn và kết quả trước khi chuyển sang việc khác. Đưa mốc đã kiểm vào Godot trên máy và lưu GitHub ngay.
+
 - 25/12/2026 · Dùng Godot đang có trên máy, để lại dự án mở được lần sau. Sau mỗi mốc nhỏ đã kiểm, đẩy ngay lên main riêng tư để ChatGPT đọc được tiến độ. Không đợi xong cả game.
 
 - [Chỉ đạo của chủ dự án](../input/QUY-TAC-BA-AI-25-12.md) và [lịch sử](../input/CHAT-2026-12-23.md). Tên đúng là Phong Vân. Dùng tiếng Việt, kiểm trên Windows, không tự chi tiền, công khai hay phát hành.

@@ -1,5 +1,20 @@
 # Điều phối ba AI
 
+## Phân công tiếp sau sân tập · 25/12/2026
+
+Theo [kế hoạch](../game/KE-HOACH.md) và [lộ trình](../game/LO-TRINH.md), Claude Code viết cảnh, luật, lưu, hiệu ứng, âm và kiểm tại thư mục riêng. Codex giữ mẫu hình, kiểm chéo, ghép, sáu báo cáo, bản chơi và đẩy từng mốc lên main. Google AI nêu tình huống từ luật. Văn Anh duyệt hình, chi phí và phát hành. Chuyển mã qua nhật ký ngoài kho. Chỉ Codex đẩy vì các phần cùng cập nhật một danh mục.
+
+| Mốc dự kiến | Thử và tiêu chí trước khi ghép |
+|---|---|
+| Buổi học đầu | Claude làm cảnh riêng và bài kiểm lưu trong godot. Codex kiểm đóng và mở lại đúng bài, không mất lưu cũ, không nhận thưởng hai lần. Dùng hình có sẵn. |
+| Trọn học viện | Kiểm kết ấn, ném bia, đấu tập, thi tốt nghiệp và thử hệ. |
+| Hệ thống chung | Kiểm nhiệm vụ, nhặt và nâng đồ, chuyển bản đồ, hoạt động theo giờ bằng dữ liệu mẫu. |
+| Hành trình | Đối chiếu 22 chặng nhiệm vụ với 38 mốc truyện. Thử từng chặng và đường đi ít người. |
+| Điện thoại và web | Đo trên máy thật, kiểm điều khiển chạm và màn hình nằm ngang. |
+| Chơi mạng | Chờ duyệt máy chủ và chi phí trước khi triển khai. |
+
+Dùng Git, PowerShell và Godot trên Windows. Tách bản theo mã đã kiểm, khi lỗi mở lại bản trước. Mỗi lần chỉ triển khai mốc đang giao trong phạm vi đã chốt.
+
 ## Quy trình áp dụng 25/12/2026
 
 Đọc [bộ nhớ](../memory/handoff.md) trước. Dùng ngay sân Godot Phong Vân làm phép thử nhỏ. Không thêm máy chủ hoặc ứng dụng quản lý. Các mẫu bên dưới là lựa chọn của chủ dự án. Kiểm tra lại tên mẫu và hạn mức trên máy mỗi phiên.
