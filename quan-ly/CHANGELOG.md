@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.2 · 25/12/2026
+
+Thêm 126 quái, 42 trùm và sửa nền trong bảng nữ theo mẫu 2, giữ nguyên hình cũ.
+
 ## Âm thanh · 0.42.2 · 25/12/2026
 
 63bb1c1 đưa thư viện vào Godot. a027168 nối sân và sự kiện phân thân. dcdaf3a bổ sung 12 tiếng web. 105a741 bổ sung chọn thuật và tín hiệu hành trình.

@@ -1,5 +1,9 @@
 # Việc tiếp theo · 0.42.2
 
+## 0.42.2 · 25/12/2026
+
+Thử 126 quái, 42 trùm và sửa nền trong bảng nữ trên nền sáng, tối và trong Godot. Đối chiếu với từng sự kiện luật trước khi dùng.
+
 ## Âm thanh · 0.42.2 · 25/12/2026
 
 Thử bằng loa và tai nghe trên điện thoại. Khi có cảnh truyện, nối moc_truyen theo đúng hành động. Kiểm địa hình nước, cây, đánh trùm và né khi nhiều đối thủ.

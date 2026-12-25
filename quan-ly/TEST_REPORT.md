@@ -1,5 +1,9 @@
 # Kiểm tra bàn giao · 0.42.2
 
+## 0.42.2 · 25/12/2026
+
+Kiểm PNG và danh mục trên Linux cho 126 quái, 42 trùm và sửa nền trong bảng nữ. Chưa thử Windows.
+
 ## Âm thanh · 0.42.2 · 25/12/2026
 
 Godot 4.7.2 từ bản giải nén sạch đạt 3 bài luật và 24 kiểm tra âm thanh. Kiểm đủ bảng 128, chạy 125 thuật chủ động và nạp chakra, thử tín hiệu 38 chặng độc lập. Đỉnh đo nền cùng nhạc 0,095 và nhảy riêng 0,050. Khi tắt đo được 0. Chromium chạy 29 tiếng, ẩn trang và bật lại không có lỗi JavaScript. So mã blob 86 tệp với GitHub ở 105a741 đều khớp. Chưa nghe trên thiết bị thật.

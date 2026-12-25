@@ -9,3 +9,11 @@ Codex, 25/12/2026. Dùng nội bộ, chưa duyệt phát hành. Mã SHA-256 tron
 [Thứ tự động tác và tọa độ](nguoi-choi/neo.json). Bảng nữ ImageGen 4 × 4, ô 384 × 320, neo chân (192,304). Nam dùng lại [16 ảnh rời](../nhan-vat/hoc-vien/) theo tên trong pose. Chồng đúng ô trong [băng nam](nguoi-choi/bang-nam.png) hoặc [băng nữ](nguoi-choi/bang-nu.png) sau tốt nghiệp. Giữ trán trần ở học viện.
 
 [Phụ kiện](nguoi-choi/phu-kien.png) gồm 5 ô 32 × 32 theo layers. Mỗi dòng toa gồm x, y trán, góc theo độ, rồi 4 cặp tọa độ vai, cổ tay, đai, ống giày. Nhân tọa độ và kích thước phụ kiện với 4 khi ghép ở độ phân giải gốc. Dùng huy hiệu thay giáp vai. [Nguồn](nguoi-choi/ghep.cjs). Đây là lớp phủ bổ sung. 20 mảnh thay thân trong nhóm 07 cũ vẫn cần khớp từng tư thế.
+
+## 02 · Đối thủ
+
+[Tra hàng và cột](doi-thu/muc.json) theo mã [luật](../../game/luat/quai.js). Mỗi khóa là tên bảng PNG trong doi-thu. Mỗi hàng một mã ids, mỗi cột một tư thế poses, ô 112 × 112, neo (56,100). Cỡ nhỏ để thử màn ngang. Không phải khung nguồn 384 × 320. [Quái P01](doi-thu/quai-P01.png) · [Trùm P01](doi-thu/trum-P01.png).
+
+126 quái × 4 tư thế, 42 trùm × 8 tư thế. HV dùng lại [sáu bộ cũ](../san-tap/hoc-vien/) và 05-001 đến 008 của [Hắc Vân](../anh-phong-van-25-12/). Hình dựng theo nhóm cơ thể để thử đủ mã, chưa thể hiện hết đặc điểm của từng đòn hay các thân phụ của trùm. Nguồn doi-thu/tao.cjs. Kiểm bằng node kiem.cjs với pngjs.
+
+Bảng nữ mốc 0.42.1 đã được đóng gói lại ở 0.42.2 để loại nền trắng khi ghép ô. Dùng bản hiện tại.
