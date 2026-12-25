@@ -1,4 +1,8 @@
-# Tiến độ 0.43.45 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.46 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.46 · 25/12/2026
+
+[Phong Vân độc bản](../game/PHONG-CACH-D.md) · Đã chốt phong cách chung, giữ nguyên 30 mẫu hiện có.
 
 ## 0.43.45 · 25/12/2026
 

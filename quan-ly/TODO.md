@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.45
+# Việc tiếp theo · 0.43.46
+
+## 0.43.46 · 25/12/2026
+
+[Phong Vân độc bản](../game/PHONG-CACH-D.md) · Đối chiếu mẫu tiếp theo với nhóm 01–05 và kiểm tra ở cỡ chơi thật.
 
 ## 0.43.45 · 25/12/2026
 

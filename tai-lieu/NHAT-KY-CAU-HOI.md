@@ -1,5 +1,7 @@
 # Nhật ký câu hỏi của Phong Vân
 
+**[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](../game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
+
 **[Xem 10 nhân vật 11–20 đã chốt](../tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](../tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md)
 
 25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.

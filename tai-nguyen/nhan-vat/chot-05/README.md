@@ -1,5 +1,7 @@
 # Năm nhân vật đã chốt · 25/12/2026
 
+**[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](../../../game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
+
 Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
 
 **Phong cách trong game** · Khi vẽ mới hoặc sửa, tham khảo phong cách Ngọc Rồng Online (NRO) ở cỡ chơi trên điện thoại. Dùng dáng chibi gọn, viền đậm, mảng màu tách rõ, ít chi tiết vụn. Giữ nét riêng của Phong Vân và nhận dạng đã chốt. Đối chiếu tư thế với phim. Thu nhỏ để kiểm mắt, tay, vũ khí và hướng ra đòn trước khi giao.

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.45
+# Tiếp quản Phong Vân · 0.43.46
+
+## 0.43.46 · 25/12/2026
+
+[Phong Vân độc bản](../game/PHONG-CACH-D.md) · Đọc bảy quy chuẩn trước khi tạo hoặc sửa hình.
 
 ## 0.43.45 · 25/12/2026
 

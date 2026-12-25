@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
+
 **[Xem mẫu 21–30 và ảnh riêng từng người](tai-nguyen/nhan-vat/mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.
 
 **[Xem 10 nhân vật 11–20 đã chốt](tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](tai-nguyen/nhan-vat/chot-06-10/README.md)

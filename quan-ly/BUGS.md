@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.45
+# Lỗi và trở ngại · 0.43.46
+
+## 0.43.46 · 25/12/2026
+
+[Phong Vân độc bản](../game/PHONG-CACH-D.md) · Chưa đánh giá từng ảnh cũ theo bảy quy chuẩn mới.
 
 ## 0.43.45 · 25/12/2026
 

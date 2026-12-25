@@ -18,6 +18,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [LO-TRINH.md](../../game/LO-TRINH.md) | Phong Vân · Từ sân thử đến bản phát hành |
 | [NGOAI-TRUYEN.md](../../game/NGOAI-TRUYEN.md) | Phong Vân · Ngoại truyện và hoạt động phụ |
 | [NHAT-KY.md](../../game/NHAT-KY.md) | Nhật ký làm game |
+| [PHONG-CACH-D.md](../../game/PHONG-CACH-D.md) | Hướng D · Phong Vân độc bản |
 | [QUYET-DINH.md](../../game/QUYET-DINH.md) | Điều chủ dự án đã chọn cho cách chơi |
 | [README.md](../../game/README.md) | Thư mục game |
 | [SO-SANH-SAN.md](../../game/SO-SANH-SAN.md) | Sân học viện B18 · Mẫu duy nhất đã duyệt |

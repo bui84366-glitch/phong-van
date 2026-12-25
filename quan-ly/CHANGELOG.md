@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.46 · 25/12/2026
+
+[Phong Vân độc bản](../game/PHONG-CACH-D.md) · Ghi lựa chọn D và liên kết từ trang chính, quyết định và hồ sơ nhân vật.
+
 ## 0.43.45 · 25/12/2026
 
 [Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Thêm hai bảng và mười hồ sơ có ảnh riêng. Giữ nguyên nhóm 01–20.

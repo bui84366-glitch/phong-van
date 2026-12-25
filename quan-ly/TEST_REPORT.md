@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.45
+# Kiểm tra bàn giao · 0.43.46
+
+## 0.43.46 · 25/12/2026
+
+[Phong Vân độc bản](../game/PHONG-CACH-D.md) · Kiểm tra đủ bảy quy chuẩn và đường dẫn nội bộ. Chỉ cập nhật tài liệu.
 
 ## 0.43.45 · 25/12/2026
 
