@@ -8,6 +8,7 @@ const tick = (() => {
   const decay = (value,dt) => Math.max(0,value-dt);
 
   function timers(dt){
+    if(hero.clone>0 && hero.clone<=dt) sfx("vanish");
     for(const key of heroTimers) hero[key]=decay(hero[key],dt);
     for(let i=0;i<cd.length;i++) cd[i]=decay(cd[i],dt);
     shake=decay(shake,dt*34);
@@ -93,6 +94,7 @@ const tick = (() => {
         h.x+=dx;
         h.dir=Math.sign(dx);
         h.walk=true;
+        if(!h.y && !h.vy && Math.floor(h.run*4)!==Math.floor((h.run+dt)*4)) sfx('step');
         h.run+=dt;
       }
       if(Math.abs(h.x-end)<.01&&!target&&h.job!=='collect'&&!dir){
@@ -107,6 +109,7 @@ const tick = (() => {
       h.vy-=1750*dt;
       if(h.y<=0){
         h.y=h.vy=h.jumps=0;
+        sfx('land');
         burst(h.x,2,'#e8c896',5);
       }
     }
@@ -166,6 +169,7 @@ const tick = (() => {
         shot.seen.add(e);
         if(shot.id===2){
           shot.exploded=true;
+          sfx('burst');
           burst(e.x,shot.y,'#ff7924',34);
           burst(e.x,shot.y,'#ffde51',18);
           for(const a of enemies) if(Math.abs(e.x-a.x)<185) impact(a,shot.dmg,2);
@@ -210,6 +214,7 @@ const tick = (() => {
       const distance=Math.abs(dx);
       const reach=e.type==='wraith'?490:e.boss?191:133;
       if(distance<=reach&&!e.delay){
+        sfx('warn');
         e.wind=e.boss?.76:.50;
         e.aim=hero.x;
         continue;

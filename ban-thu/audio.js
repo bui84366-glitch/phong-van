@@ -193,6 +193,45 @@
         tone('triangle', t + .79, 293.665, .83, .121);
         break;
       case 'lose': chime([7, 3, 0, -5, -12], .172, .8, .14); break;
+      case 'step':
+        rush(t, 810, 235, .081, .085);
+        tone('sine', t, 122, .067, .045, 76);
+        break;
+      case 'land':
+        rush(t, 1650, 155, .18, .24);
+        tone('sine', t, 142, .134, .14, 49);
+        break;
+      case 'warn':
+        tone('triangle', t, 640, .095, .084, 950);
+        tone('triangle', t + .09, 920, .125, .07, 1180);
+        break;
+      case 'fail': tone('triangle', t, 288, .18, .09, 132); break;
+      case 'wind': rush(t, 410, 4600, .32, .34, effects, .08); break;
+      case 'water':
+        rush(t, 190, 1850, .42, .26, effects, .06);
+        for (let i=0;i<5;i++) tone('sine', t+i*.052, 340+i*63, .079, .057, 810+i*55);
+        break;
+      case 'earth':
+        for (let i=0;i<3;i++) rush(t+i*.055, 810+i*211, 88, .16, .29);
+        tone('triangle', t, 156, .36, .17, 53);
+        break;
+      case 'guard':
+        tone('triangle', t, 840, .108, .123, 460);
+        rush(t, 2100, 320, .09, .23);
+        break;
+      case 'clone':
+        rush(t, 260, 1980, .2, .32);
+        tone('sine', t, 390, .24, .07, 1150);
+        break;
+      case 'vanish': rush(t, 2310, 142, .27, .23, effects, .04); break;
+      case 'wood':
+        tone('triangle', t, 266, .105, .15, 105);
+        rush(t+.04, 2850, 340, .21, .27);
+        break;
+      case 'burst':
+        rush(t, 1950, 88, .31, .43);
+        tone('sine', t, 161, .32, .19, 38);
+        break;
       case 'jump':
         tone('triangle', t, 190, .248, .127, 760);
         rush(t, 500, 2300, .173, .094);

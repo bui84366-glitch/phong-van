@@ -128,7 +128,7 @@ function speak(){
  if(mission()?.kind==='talk'){if(!p.stage){showPanel('choose');return}advance();showPanel('reward')}
  else showPanel('master')
 }
-function notifyFail(msg){if(real>notifyFail.after||!notifyFail.after){notice(msg);notifyFail.after=real+1.1}}
+function notifyFail(msg){if(real>notifyFail.after||!notifyFail.after){notice(msg);sfx("fail");notifyFail.after=real+1.1}}
 function burst(x,y,color,n=12){
  if(!p.fx)return;
  for(let i=0;i<n;i++){
@@ -166,7 +166,7 @@ function hurt(e){
  if(hero.inv>0||hero.y>98||p.hp<=0)return;
  const dmg=Math.round(e.atk*(hero.shield>0?.25:1));
  p.hp=Math.max(0,p.hp-dmg);hero.hit=.23;hero.inv=.45;blink=.54;shake=7;
- sfx('hurt');popup(hero.x,hero.y+156,'−'+dmg,'#ff635e');updateHUD();
+ sfx(hero.shield>0?'guard':'hurt');popup(hero.x,hero.y+156,'−'+dmg,'#ff635e');updateHUD();
  if(!p.hp)lose()
 }
 function lose(){
@@ -203,7 +203,7 @@ function useTech(id){
  if(!auto && (id!==0||h.job!=='strike'))resetTarget();
  selected=id;h.pose=id===0?(h.combo%2?6:5):id===1||id===4?6:7;
  h.attack=id===0?.24:.33;active=true;cd[id]=cdTime(id);p.mp-=cost;
- const c=sparkColor[id],dmg=strength(id);sfx(id===0?'slash':id>5?(id===8?'hit':'dash'):name);
+ const c=sparkColor[id],dmg=strength(id);sfx(id===0?'slash':name);
  if(id===0){
   h.combo=(h.comboTime>0?h.combo:0)+1;h.comboTime=1;
   effect('slash',h.x+60*h.dir,h.y+63,.2,{dir:h.dir,color:h.combo%3?'#d9f8ff':'#ffe060'});

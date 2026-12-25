@@ -20,7 +20,7 @@ with sync_playwright() as p:
     page.wait_for_timeout(500)
     print(page.evaluate('[context.state,peak()]'))
     assert page.evaluate('context.state==="running" && peak()>0')
-    page.evaluate('''async () => { audioGame.setBattle(true);for (const event of 'jump hit slash star fire dash bolt heal coin win lose level accept talk open close hurt'.split(' ')) {
+    page.evaluate('''async () => { audioGame.setBattle(true);for (const event of 'step land warn fail wind water earth guard clone vanish wood burst jump hit slash star fire dash bolt heal coin win lose level accept talk open close hurt'.split(' ')) {
         audioGame.sfx(event);
         await new Promise(resolve=>setTimeout(resolve,80));
     }}''')
