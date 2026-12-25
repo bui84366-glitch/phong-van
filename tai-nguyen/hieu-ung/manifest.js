@@ -1397,6 +1397,929 @@ window.PVFX = {
       ],
       "at": "Phía trước, lật theo hướng ra đòn",
       "note": "Vệt đỏ thẫm bện như sống rồng dọc cú lao, đầu mũi tách thành hai sừng."
+    },
+    "r-phi-tieu": {
+      "label": "Ném Phi Tiêu",
+      "group": "Thuật riêng",
+      "src": "sheets/r-phi-tieu.png",
+      "durationMs": 400,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Cánh xoay để lại các nét vòng cung đứt quãng, tâm kim loại giữ rõ."
+    },
+    "r-kunai": {
+      "label": "Ném Kunai",
+      "group": "Thuật riêng",
+      "src": "sheets/r-kunai.png",
+      "durationMs": 390,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Mũi nhọn giữ thẳng theo hướng bay, vòng cán kéo vệt bạc mảnh ở đuôi."
+    },
+    "r-bua-no": {
+      "label": "Bùa Nổ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bua-no.png",
+      "durationMs": 560,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Mảnh giấy có dấu vuông co lại ở tâm vụ nổ, mép giấy hóa thành tàn đen."
+    },
+    "r-coi-xay": {
+      "label": "Ba Lưỡi Cối Xay Gió",
+      "group": "Thuật riêng",
+      "src": "sheets/r-coi-xay.png",
+      "durationMs": 640,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Ba lưỡi cong xoay chung một trục, đường dây mảnh bắt sáng dọc đường đi."
+    },
+    "r-day-thep": {
+      "label": "Bẫy Dây Thép",
+      "group": "Thuật riêng",
+      "src": "sheets/r-day-thep.png",
+      "durationMs": 480,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Các sợi thép mảnh bắt chéo, lóe trắng riêng tại nút thắt."
+    },
+    "r-song-long": {
+      "label": "Song Long Thăng Thiên",
+      "group": "Thuật riêng",
+      "src": "sheets/r-song-long.png",
+      "durationMs": 750,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Hai dải nhẫn cụ uốn xoắn đối chiều, bóng vũ khí tách theo hình quạt."
+    },
+    "r-phi-tieu-bong": {
+      "label": "Phi Tiêu Phân Bóng",
+      "group": "Thuật riêng",
+      "src": "sheets/r-phi-tieu-bong.png",
+      "durationMs": 560,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Bóng các cánh kim loại tách từ hình chính, vệt sau mảnh và nhạt dần."
+    },
+    "r-trang-khuyet-vu": {
+      "label": "Điệu Vũ Trăng Khuyết",
+      "group": "Thuật riêng",
+      "src": "sheets/r-trang-khuyet-vu.png",
+      "durationMs": 530,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Bóng lưỡi kiếm thành những cung trăng lệch pha hội tụ một điểm."
+    },
+    "r-cau-lua": {
+      "label": "Cầu Lửa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cau-lua.png",
+      "durationMs": 570,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Khối cầu tròn nặng, tâm vàng trắng, đuôi lửa ngắn bốc ngược lên."
+    },
+    "r-hoa-lua": {
+      "label": "Hoa Lửa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-hoa-lua.png",
+      "durationMs": 520,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Những đốm lửa nhỏ xòe thành cánh hoa quanh quỹ đạo chính rồi tàn riêng."
+    },
+    "r-rong-lua": {
+      "label": "Rồng Lửa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-rong-lua.png",
+      "durationMs": 730,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Đầu lửa có hàm há, thân uốn thành chữ S và vảy lửa tách khỏi đuôi."
+    },
+    "r-tro-no": {
+      "label": "Tro Nổ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-tro-no.png",
+      "durationMs": 690,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Cụm tro tối tụ lại, ánh than nứt từ giữa rồi bung thành hạt đỏ."
+    },
+    "r-bien-lua": {
+      "label": "Biển Lửa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bien-lua.png",
+      "durationMs": 790,
+      "loop": true,
+      "anchor": [
+        64,
+        92
+      ],
+      "at": "Mặt đất",
+      "note": "Sóng lửa bò sát nền, các ngọn lửa cao thấp xen kẽ theo mép sóng."
+    },
+    "r-gio-lon": {
+      "label": "Gió Lớn",
+      "group": "Thuật riêng",
+      "src": "sheets/r-gio-lon.png",
+      "durationMs": 470,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Dải gió ngang rộng, hai mép cuộn ngược, lá và bụi bị kéo dọc theo luồng."
+    },
+    "r-chuong-gio": {
+      "label": "Chưởng Gió",
+      "group": "Thuật riêng",
+      "src": "sheets/r-chuong-gio.png",
+      "durationMs": 410,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Nếp gió dẹt hình lòng bàn tay với các gợn đồng tâm nở về trước."
+    },
+    "r-dan-gio": {
+      "label": "Đạn Gió",
+      "group": "Thuật riêng",
+      "src": "sheets/r-dan-gio.png",
+      "durationMs": 480,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Khối khí nhỏ thon như giọt nước, đuôi để lại các vòng nén thưa."
+    },
+    "r-luoi-gio": {
+      "label": "Lưới Gió",
+      "group": "Thuật riêng",
+      "src": "sheets/r-luoi-gio.png",
+      "durationMs": 530,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Các dải gió đan chéo thành mắt lưới, khe hở ở giữa từng mắt."
+    },
+    "r-luoi-bay": {
+      "label": "Lưỡi Gió Én Bay",
+      "group": "Thuật riêng",
+      "src": "sheets/r-luoi-bay.png",
+      "durationMs": 490,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Viền gió mỏng kéo dài theo cạnh nhẫn cụ và chẻ đôi như đuôi én."
+    },
+    "r-nanh-set": {
+      "label": "Nanh Sét",
+      "group": "Thuật riêng",
+      "src": "sheets/r-nanh-set.png",
+      "durationMs": 380,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Hai nhánh sét cong vào nhau như răng nanh, đầu nhọn gặp nhau trước đích."
+    },
+    "r-kim-set": {
+      "label": "Kim Sét",
+      "group": "Thuật riêng",
+      "src": "sheets/r-kim-set.png",
+      "durationMs": 350,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Các vệt điện thẳng mảnh như kim, đuôi gãy góc rất ngắn."
+    },
+    "r-dong-set": {
+      "label": "Dòng Sét",
+      "group": "Thuật riêng",
+      "src": "sheets/r-dong-set.png",
+      "durationMs": 480,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Mặt đất",
+      "note": "Điện bò từ chân ra những nhánh gãy sát đất rồi co ngược về tâm."
+    },
+    "r-bon-cot-set": {
+      "label": "Bốn Cột Sét",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bon-cot-set.png",
+      "durationMs": 620,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Bốn cột sáng ở các góc, tia ngang bắc cầu giữa các đỉnh cột."
+    },
+    "r-keo-dat": {
+      "label": "Kéo Xuống Đất",
+      "group": "Thuật riêng",
+      "src": "sheets/r-keo-dat.png",
+      "durationMs": 510,
+      "loop": false,
+      "anchor": [
+        64,
+        82
+      ],
+      "at": "Mặt đất",
+      "note": "Ngón đất nhô lên sát cổ chân, khe nứt kéo đất vụn vào dưới chân."
+    },
+    "r-tuong-dat": {
+      "label": "Tường Đất",
+      "group": "Thuật riêng",
+      "src": "sheets/r-tuong-dat.png",
+      "durationMs": 590,
+      "loop": false,
+      "anchor": [
+        64,
+        99
+      ],
+      "at": "Mặt đất",
+      "note": "Phiến đất thẳng đứng mọc nối nhau, mép trên lở vụn khi dựng xong."
+    },
+    "r-rong-dat-dan": {
+      "label": "Đạn Rồng Đất",
+      "group": "Thuật riêng",
+      "src": "sheets/r-rong-dat-dan.png",
+      "durationMs": 600,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Mõm rồng đất đùn viên bùn nặng có đuôi sỏi vụn và vệt bùn rơi."
+    },
+    "r-dam-lay": {
+      "label": "Đầm Lầy",
+      "group": "Thuật riêng",
+      "src": "sheets/r-dam-lay.png",
+      "durationMs": 870,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Mặt đất",
+      "note": "Mặt bùn lõm ở tâm, bọt lớn vỡ theo các vòng xoáy hẹp dần."
+    },
+    "r-song-du": {
+      "label": "Sóng Dữ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-song-du.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Mép sóng cong về trước, mào bọt trắng đổ theo chiều cuộn."
+    },
+    "r-tuong-nuoc": {
+      "label": "Tường Nước",
+      "group": "Thuật riêng",
+      "src": "sheets/r-tuong-nuoc.png",
+      "durationMs": 830,
+      "loop": true,
+      "anchor": [
+        64,
+        101
+      ],
+      "at": "Mặt đất",
+      "note": "Màn nước dựng dọc với luồng từ dưới dội lên và giọt chảy dọc hai cạnh."
+    },
+    "r-rong-nuoc": {
+      "label": "Rồng Nước",
+      "group": "Thuật riêng",
+      "src": "sheets/r-rong-nuoc.png",
+      "durationMs": 880,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Đầu sóng nhô sừng, thân rồng lượn qua những khúc nước trong rỗng."
+    },
+    "r-thac-lon": {
+      "label": "Thác Lớn",
+      "group": "Thuật riêng",
+      "src": "sheets/r-thac-lon.png",
+      "durationMs": 750,
+      "loop": false,
+      "anchor": [
+        64,
+        98
+      ],
+      "at": "Mặt đất",
+      "note": "Cột nước rộng đổ thẳng xuống, chân thác tách thành hai lớp bọt lan ngang."
+    },
+    "r-ao-canh": {
+      "label": "Ảo Cảnh Địa Ngục",
+      "group": "Thuật riêng",
+      "src": "sheets/r-ao-canh.png",
+      "durationMs": 670,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Viền tối co thành răng cưa quanh mép bóng, dấu xoáy nhỏ đọng trên trán."
+    },
+    "r-canh-gia": {
+      "label": "Cảnh Giả",
+      "group": "Thuật riêng",
+      "src": "sheets/r-canh-gia.png",
+      "durationMs": 830,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Bóng cảnh lệch ngang theo lớp mỏng, chân ảnh lượn như hơi nóng."
+    },
+    "r-cay-troi": {
+      "label": "Cây Trói",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cay-troi.png",
+      "durationMs": 800,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Rễ nổi từ hai bên chân, nhánh cây vươn lên khép quanh thân thành hình vòm."
+    },
+    "r-long-vu": {
+      "label": "Lông Vũ Ru Ngủ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-long-vu.png",
+      "durationMs": 980,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trên đầu",
+      "note": "Lông trắng chao nghiêng phía trên đầu, mỗi chiếc rơi theo một vòng cung."
+    },
+    "r-man-dem": {
+      "label": "Màn Đêm",
+      "group": "Thuật riêng",
+      "src": "sheets/r-man-dem.png",
+      "durationMs": 680,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Vệt đen như cánh màn khép từ hai bên đầu, chừa sáng ở đường viền mục tiêu."
+    },
+    "r-suong-mu": {
+      "label": "Sương Mù",
+      "group": "Thuật riêng",
+      "src": "sheets/r-suong-mu.png",
+      "durationMs": 1360,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Lớp sương thấp trôi ngang với các khoảng rỗng đan nhau, mỏng ở phần đầu."
+    },
+    "r-ban-tay-lanh": {
+      "label": "Bàn Tay Lành",
+      "group": "Thuật riêng",
+      "src": "sheets/r-ban-tay-lanh.png",
+      "durationMs": 820,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm bàn tay",
+      "note": "Vầng sáng lượn sát hai tay, những đốm mầm nhỏ dâng lên từ chỗ tiếp xúc."
+    },
+    "r-dao-chakra": {
+      "label": "Dao Chakra",
+      "group": "Thuật riêng",
+      "src": "sheets/r-dao-chakra.png",
+      "durationMs": 330,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm bàn tay",
+      "note": "Viền sáng mỏng ôm sát cạnh bàn tay như lưỡi dao, dừng gọn tại điểm chạm."
+    },
+    "r-rut-doc": {
+      "label": "Rút Độc",
+      "group": "Thuật riêng",
+      "src": "sheets/r-rut-doc.png",
+      "durationMs": 610,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm bàn tay",
+      "note": "Giọt sẫm bị kéo ra khỏi vết độc rồi tan trong bọt sáng của bàn tay."
+    },
+    "r-tram-ngay": {
+      "label": "Dấu Trăm Ngày",
+      "group": "Thuật riêng",
+      "src": "sheets/r-tram-ngay.png",
+      "durationMs": 620,
+      "loop": false,
+      "anchor": [
+        64,
+        38
+      ],
+      "at": "Trán",
+      "note": "Dấu hình thoi trên trán mở ra thành những nhánh sáng mảnh dọc hai bên mặt."
+    },
+    "r-cuon-phong": {
+      "label": "Phong Vào Cuộn",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cuon-phong.png",
+      "durationMs": 790,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Mép cuộn giấy mở ngang, nét mực thu về dấu khóa tròn rồi cuộn lại."
+    },
+    "r-khoa-ngu-hanh": {
+      "label": "Khóa Năm Ngón",
+      "group": "Thuật riêng",
+      "src": "sheets/r-khoa-ngu-hanh.png",
+      "durationMs": 590,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm bàn tay",
+      "note": "Năm chấm đầu ngón sáng lần lượt rồi khép thành vòng nhỏ ở tâm ấn."
+    },
+    "r-bon-lua-tim": {
+      "label": "Bốn Ngọn Lửa Tím",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bon-lua-tim.png",
+      "durationMs": 860,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Bốn góc bùng lửa tím, các cạnh đứng chụm thành màn chắn trong mờ."
+    },
+    "r-vong-tay": {
+      "label": "Vòng Tay Đá",
+      "group": "Thuật riêng",
+      "src": "sheets/r-vong-tay.png",
+      "durationMs": 430,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Cổ tay",
+      "note": "Hai vành đá khuyết bật lên rồi khép quanh cổ tay bằng chốt vuông."
+    },
+    "r-phan-than-bong": {
+      "label": "Phân Thân Bóng",
+      "group": "Thuật riêng",
+      "src": "sheets/r-phan-than-bong.png",
+      "durationMs": 580,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Khói tách ngang để lộ bóng đặc có viền chân rõ, khác ảo ảnh mỏng của học viên."
+    },
+    "r-cau-xoay-he-hoa": {
+      "label": "Cầu Xoáy Mang Hệ · Hỏa",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cau-xoay-he-hoa.png",
+      "durationMs": 780,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Hạt nhân xoay giữ ở giữa, viền ngoài có hình đặc trưng của hệ được dùng."
+    },
+    "r-cau-xoay-he-phong": {
+      "label": "Cầu Xoáy Mang Hệ · Phong",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cau-xoay-he-phong.png",
+      "durationMs": 780,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Hạt nhân xoay giữ ở giữa, viền ngoài có hình đặc trưng của hệ được dùng."
+    },
+    "r-cau-xoay-he-loi": {
+      "label": "Cầu Xoáy Mang Hệ · Lôi",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cau-xoay-he-loi.png",
+      "durationMs": 780,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Hạt nhân xoay giữ ở giữa, viền ngoài có hình đặc trưng của hệ được dùng."
+    },
+    "r-cau-xoay-he-tho": {
+      "label": "Cầu Xoáy Mang Hệ · Thổ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cau-xoay-he-tho.png",
+      "durationMs": 780,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Hạt nhân xoay giữ ở giữa, viền ngoài có hình đặc trưng của hệ được dùng."
+    },
+    "r-cau-xoay-he-thuy": {
+      "label": "Cầu Xoáy Mang Hệ · Thủy",
+      "group": "Thuật riêng",
+      "src": "sheets/r-cau-xoay-he-thuy.png",
+      "durationMs": 780,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Hạt nhân xoay giữ ở giữa, viền ngoài có hình đặc trưng của hệ được dùng."
+    },
+    "r-ky-lan": {
+      "label": "Kỳ Lân Sấm",
+      "group": "Thuật riêng",
+      "src": "sheets/r-ky-lan.png",
+      "durationMs": 510,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Nhánh điện đổ từ trên cao, cặp sừng sáng gãy góc chạm đất trước thân sét."
+    },
+    "r-don-doi": {
+      "label": "Đòn Đôi",
+      "group": "Thuật riêng",
+      "src": "sheets/r-don-doi.png",
+      "durationMs": 470,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Hai dải năng lượng song song bện vào nhau, để khe sáng ở giữa đến điểm chạm."
+    },
+    "r-nhu-quyen": {
+      "label": "Nhu Quyền",
+      "group": "Thuật riêng",
+      "src": "sheets/r-nhu-quyen.png",
+      "durationMs": 290,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm bàn tay",
+      "note": "Vệt ngắn tỏa từ đầu ngón, điểm chạm thu thành chấm sáng nhỏ thay vì tia nổ."
+    },
+    "r-hoi-thien": {
+      "label": "Hồi Thiên",
+      "group": "Thuật riêng",
+      "src": "sheets/r-hoi-thien.png",
+      "durationMs": 550,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Các vòng xoay ngang xếp tầng thành vòm bao quanh thân, bụi tản ở chân."
+    },
+    "r-sau-tu-chuong": {
+      "label": "Sáu Mươi Tư Chưởng",
+      "group": "Thuật riêng",
+      "src": "sheets/r-sau-tu-chuong.png",
+      "durationMs": 780,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Mặt đất",
+      "note": "Mặt ấn nhiều cung chia đều dưới chân, dấu chưởng nối nhau thành từng cụm nhỏ."
+    },
+    "r-bong-troi": {
+      "label": "Bóng Trói",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bong-troi.png",
+      "durationMs": 600,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Mặt đất",
+      "note": "Dải bóng phẳng bò sát đất, đầu bóng mở rộng đúng đường viền chân mục tiêu."
+    },
+    "r-bong-bop": {
+      "label": "Bóng Bóp Cổ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bong-bop.png",
+      "durationMs": 640,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Các ngón tay bóng tối tách khỏi mặt đất và co dần ở hai bên vai."
+    },
+    "r-bong-khau": {
+      "label": "Bóng Khâu",
+      "group": "Thuật riêng",
+      "src": "sheets/r-bong-khau.png",
+      "durationMs": 570,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Kim bóng đan lên từ nhiều điểm dưới đất, để lại những đường chỉ mảnh bắt chéo."
+    },
+    "r-phinh-to": {
+      "label": "Phình To",
+      "group": "Thuật riêng",
+      "src": "sheets/r-phinh-to.png",
+      "durationMs": 670,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Viền thân nở lần lượt từ bụng ra vai và tay, làn hơi nhẹ thoát quanh thắt lưng."
+    },
+    "r-xe-lan": {
+      "label": "Bánh Xe Thịt",
+      "group": "Thuật riêng",
+      "src": "sheets/r-xe-lan.png",
+      "durationMs": 470,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Đường xoắn ốc bám quanh khối lăn tròn, hạt đất bật ra ở mép chạm nền."
+    },
+    "r-canh-buom": {
+      "label": "Đấm Cánh Bướm",
+      "group": "Thuật riêng",
+      "src": "sheets/r-canh-buom.png",
+      "durationMs": 610,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Hai cánh sáng mở sau lưng, vảy cánh tụ về nắm đấm rồi bung ra khi chạm."
+    },
+    "r-nanh-xoay": {
+      "label": "Nanh Xoáy",
+      "group": "Thuật riêng",
+      "src": "sheets/r-nanh-xoay.png",
+      "durationMs": 470,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm vật bay",
+      "note": "Mũi xoáy hình nón có rãnh chéo giống nanh, phía sau rải hạt đất thành vệt."
+    },
+    "r-nguoi-cho": {
+      "label": "Người Chó Đổi Dạng",
+      "group": "Thuật riêng",
+      "src": "sheets/r-nguoi-cho.png",
+      "durationMs": 600,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Khói tách thành hai dáng song hành, vài dấu chân thú thoáng hiện trong làn khói."
+    },
+    "r-soi-hai-dau": {
+      "label": "Sói Hai Đầu",
+      "group": "Thuật riêng",
+      "src": "sheets/r-soi-hai-dau.png",
+      "durationMs": 630,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Hai mõm sói cách nhau một khe nhỏ dẫn đầu hai vệt xoắn chung trục."
+    },
+    "r-chuyen-tam": {
+      "label": "Chuyển Tâm",
+      "group": "Thuật riêng",
+      "src": "sheets/r-chuyen-tam.png",
+      "durationMs": 520,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Một vòng mảnh rời hai tay và thu thành một chấm đúng giữa trán mục tiêu."
+    },
+    "r-loan-tam": {
+      "label": "Loạn Tâm",
+      "group": "Thuật riêng",
+      "src": "sheets/r-loan-tam.png",
+      "durationMs": 670,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Đầu mục tiêu",
+      "note": "Ba vòng méo lệch tâm đảo chiều quanh đầu, mảnh nhỏ tách ra như gương nứt."
+    },
+    "r-truyen-tam": {
+      "label": "Nối Tâm Cả Đội",
+      "group": "Thuật riêng",
+      "src": "sheets/r-truyen-tam.png",
+      "durationMs": 870,
+      "loop": true,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Hai bên thái dương",
+      "note": "Các điểm sáng nhỏ sát thái dương nối bằng nét đứt, từng gợn chạy dọc đường nối."
+    },
+    "r-dan-bo": {
+      "label": "Đàn Bọ Hút",
+      "group": "Thuật riêng",
+      "src": "sheets/r-dan-bo.png",
+      "durationMs": 800,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Phía trước, lật theo hướng ra đòn",
+      "note": "Hạt đen có cánh kéo thành dải dày ở đầu, khép thành vòng nhỏ tại điểm bám."
+    },
+    "r-tuong-bo": {
+      "label": "Phân Thân Bọ",
+      "group": "Thuật riêng",
+      "src": "sheets/r-tuong-bo.png",
+      "durationMs": 750,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm người dùng",
+      "note": "Bóng người kết từ đàn bọ, viền tay và vai tách thành các chấm bay khi tan."
+    },
+    "r-quan-tai-cat": {
+      "label": "Quan Tài Cát",
+      "group": "Thuật riêng",
+      "src": "sheets/r-quan-tai-cat.png",
+      "durationMs": 760,
+      "loop": false,
+      "anchor": [
+        64,
+        64
+      ],
+      "at": "Tâm mục tiêu",
+      "note": "Những dải cát bản rộng khép chồng như lớp vải, trên đỉnh còn khe hẹp."
+    },
+    "r-mo-cat": {
+      "label": "Thác Cát Chôn Vùi",
+      "group": "Thuật riêng",
+      "src": "sheets/r-mo-cat.png",
+      "durationMs": 660,
+      "loop": false,
+      "anchor": [
+        64,
+        98
+      ],
+      "at": "Mặt đất",
+      "note": "Tầng cát dày tràn xuống như thác, gợn cát lăn theo mép vùi."
     }
   }
 };

@@ -103,4 +103,288 @@ module.exports=({clip,oval,poly,line,spark,around})=>{
    both(h=>curve(h>0?R:D,7,u=>[10+80*u,64+h*15*S(9*u+5*t)]))
    head(94,64,0,R);both(h=>path(Y,3,[93,64],[109,64+h*19]))
  })
+ // Nhẫn cụ
+ function star(turn,fill,dot,x,y,z,r,col){
+   turn(x,y,z,()=>{
+     many(4,(j,u,v)=>turn(0,0,v,()=>fill(col,[-r*.36,0],[r,-r*.25],[r*.35,r*.25],[0,r*.34])))
+     dot(0,0,r*.22,N)
+   })
+ }
+ add('phi-tieu',orb,-400,({turn,fill,dot,a,cres})=>{
+   many(4,(j,u,v)=>cres(64,64,35,a+v,.98,5,I))
+   star(turn,fill,dot,64,64,a,26,W)
+ })
+ add('kunai',orb,-390,({path,fill,ring,a})=>{
+   many(3,j=>path(j===1?W:I,2,[12+6*S(a+j),60+4*j],[47,64]))
+   ring(48,64,7,7,W,3);path(N,6,[55,64],[76,64])
+   fill(W,[68,64],[80,54],[115,64],[80,74]);path(N,2,[73,64],[104,64])
+ })
+ add('bua-no',target,560,({turn,fill,gem,burst,t,q,a})=>{
+   burst(64,64,14+37*t,15,t<.6?O:K,t)
+   turn(64,64,.65*q,()=>{
+     fill(W,[-13*q-2,-24*q-2],[13*q+2,-24*q-2],[13*q+2,24*q+2],[-13*q-2,24*q+2])
+     gem(0,0,12*q+2,R,4,.78)
+     gem(0,0,6*q+1,Y,4,a)
+   })
+ })
+ add('coi-xay',orb,-640,({path,cres,a,ring,mark})=>{
+   path(W,2,[7,91],[64,64]);mark(30+15*C(a),80-7*S(a),4)
+   many(3,(j,u,v)=>cres(64+21*C(v+a),64+21*S(v+a),21,v+a+PI,2.98,13,I))
+   ring(64,64,9,9,W,5)
+ })
+ add('day-thep',target,480,({path,mark,t})=>{
+   both(h=>many(3,j=>path(I,1.6,[18,64+h*(12+j*12)],[64,64],[110,64-h*(12+j*12)*(1-.65*t)])))
+   mark(64,64,5+13*t,W)
+ })
+ add('song-long',front,750,({leaf,curve,t})=>both(h=>{
+   curve(H,2,u=>[13+96*u,64+h*25*S(8*u+4*t)])
+   many(6,(j,u)=>leaf(17+98*u,64+h*25*S(8*u+4*t),h*(u-.4)*2,10,W))
+ }))
+ add('phi-tieu-bong',front,560,({turn,fill,dot,t})=>{
+   both(h=>many(3,j=>star(turn,fill,dot,66-j*20*t,64+h*(j+1)*15*t,t*6+j,12-j*2,[I,W,'#cadbfeaa'][j])))
+   star(turn,fill,dot,64+33*t,64,8*t,18,W)
+ })
+ add('trang-khuyet-vu',target,530,({cres,t})=>many(3,(j,u,v)=>cres(64,64,49-29*t+6*j,v+t*1.7+u*t,2,8,W)))
+ // Hỏa, phong, lôi, thổ và thủy
+ add('cau-lua',orb,-570,({dot,leaf,a})=>{
+   many(5,j=>leaf(42+4*j,50+j*7,.8+.3*S(a+j),23,O))
+   dot(73,65,30,R);dot(76,64,25+2*S(a),O);dot(80,64,18,Y);dot(83,63,11,W)
+ })
+ add('hoa-lua',orb,520,({leaf,dot,t})=>{
+   many(7,(j,u,v)=>{const r=10+32*t;leaf(64+r*C(v+t),64+r*S(v+t),v+t,11-6*t*u,j%2?Y:O)})
+   dot(64,64,13-7*t,Y)
+ })
+ add('rong-lua',orb,-730,({curve,a,head,leaf})=>{
+   const y=u=>64+19*S(7*u+a)
+   curve(R,16,u=>[18+76*u,y(u)]);curve(Y,6,u=>[18+76*u,y(u)])
+   many(5,(j,u)=>leaf(16+64*u,y(u)-13,.6,7,O))
+   head(95,y(1),0,O)
+ })
+ add('tro-no',target,690,({dot,burst,path,t,b})=>{
+   many(11,(j,u,v)=>dot(64+33*C(v+t)*(1-b*.5),64+24*S(v+t),13-8*t,N))
+   path(O,2+6*b,[32,60],[57,67],[70,52],[93,63])
+   burst(64,64,3+48*t*t,17,R,t)
+ })
+ add('bien-lua',floor,-790,({fill,dot,a})=>{
+   many(9,j=>{const x=16+12*j,y=53+18*S(j*4+a);fill(R,[x-9,87],[x+6,y],[x+10,87]);dot(x,82,8,Y,14+5*C(a+j))})
+ },null,[64,92])
+ add('gio-lon',front,470,({ring,path,leaf,t})=>both(h=>{
+   path(P,6,[14,64+h*10],[89,64+h*22]);ring(90,64+h*10,16,13,W,4,h*1.57,-h*(2+t*3))
+   leaf(18+78*t,64+h*33,h*5*t,9,G)
+ }))
+ add('chuong-gio',front,410,({ring,t,dot})=>{
+   many(4,j=>ring(32+13*j+22*t,64,6+j*2,18+7*j,P,3))
+   many(4,j=>dot(26+4*C(j),40+13*j,4,W,6))
+ })
+ add('dan-gio',orb,-480,({ring,fill,a,dot})=>{
+   many(3,j=>ring(21+j*14+5*S(a+j),64,5,21-j*3,I,2))
+   fill(P,[35,64],[80,48],[103,64],[80,80]);dot(83,64,12,W)
+ })
+ add('luoi-gio',target,530,({path,t})=>both(h=>many(5,j=>{
+   const x=34+j*15
+   path(h>0?W:A,3,[x-h*19,23+16*t],[x+h*19,104-16*t])
+ })))
+ add('luoi-bay',orb,-490,({fill,path,a})=>{
+   both(h=>path(P,3,[10,64+h*(16+5*S(a+h))],[46,64+h*7],[110,64]))
+   fill(W,[35,64],[77,55],[111,64],[77,73])
+ })
+ add('nanh-set',front,380,({path,t})=>both(h=>path(I,5,[18,64+h*29],[50,64+h*(41-21*t)],[60,64+h*20],[88,64+h*24],[107,64])))
+ add('kim-set',orb,-350,({path,a})=>many(5,j=>{
+   const x=21+9*S(a+j),y=36+14*j
+   path(j%2?L:I,2,[x-6,y+4],[x+4,y-4],[x+7,y],[110-3*j,y])
+ }))
+ add('dong-set',floor,480,({path,b,t})=>many(8,(j,u,v)=>{
+   const r=9+42*b
+   path(I,3,[64,64],[64+r*.4*C(v+t),64+r*.3*S(v+t)],[64+r*.7*C(v-.3),64+r*.35*S(v-.3)],[64+r*C(v),64+r*.55*S(v)])
+ }))
+ add('bon-cot-set',target,-620,({path,a})=>{
+   both(h=>both(k=>{const x=64+h*(35+k*9),y=32+k*13;path(I,5,[x,y+66],[x+6*S(a+k),y+31],[x,y]);path(W,2,[x,y],[64,y+8*S(a+h)],[128-x,y])}))
+ })
+ add('keo-dat',floor,510,({fill,gem,t,path})=>both(h=>{
+   many(3,j=>{const x=64+h*(13+j*12);fill(H,[x-7,83],[x-4,71-37*t+j*9],[x+7,80]);gem(x,93-16*t,4,D,5,t)})
+   path(D,3,[64,86],[64+h*24,80],[64+h*49,91])
+ }),null,[64,82])
+ add('tuong-dat',floor,590,({fill,gem,t})=>many(6,j=>{
+   const x=19+j*18,y=83-56*min(1,max(0,t*1.9-j*.2))+5*S(j)
+   fill(H,[x-9,99],[x-9,y],[x+4,y-6],[x+9,y],[x+9,99])
+   gem(x,y-9+6*t,4,D,5,j+t)
+ }),null,[64,99])
+ add('rong-dat-dan',front,600,({head,dot,gem,t})=>{
+   head(27,63,0,H);dot(45+56*t,55+19*t*t,13,D)
+   many(6,(j,u)=>gem(41+56*t-29*u,60+17*t*t+24*u*u,5-3*u,H,5,j+t))
+ })
+ add('dam-lay',floor,-870,({dot,curve,a})=>{
+   dot(64,64,51,D,22)
+   curve(H,3,u=>[64+45*u*C(a+16*u),64+18*u*S(a+16*u)],50)
+   many(5,(j,u)=>dot(26+78*u,57+7*S(j+a),5+3*S(a+j),H))
+ })
+ add('song-du',front,620,({cres,dot,t})=>{
+   cres(50+26*t,65,42,2.1,4.5,24,B)
+   many(9,(j,u)=>dot(56+24*t+30*S(u*2),24+36*u*u+21*t*u,7-4*u,W))
+ })
+ add('tuong-nuoc',floor,-830,({path,dot,a,t})=>{
+   many(8,j=>path(j%2?I:B,10,[29+j*10,101],[29+j*10+4*S(a+j),24+10*C(a+j)]))
+   both(h=>many(4,(j,u)=>dot(64+47*h,23+79*((t+u)%1),4,W,7)))
+ },null,[64,101])
+ add('rong-nuoc',orb,-880,({head,ring,path,a})=>{
+   many(9,(j,u)=>ring(19+77*u,64+19*S(a+7*u),9,12,I,4))
+   const y=64+19*S(a+7)
+   head(94,y,0,B);both(h=>path(W,3,[90,y],[83,y+17*h]))
+ })
+ add('thac-lon',floor,750,({path,dot,t})=>{
+   many(7,j=>path(j%2?I:B,10,[34+10*j,16],[34+10*j,42+48*t]))
+   both(h=>many(8,(j,u)=>dot(64+h*(5+48*t*u),42+48*t+14*(j%2)-9*S(u*PI),7-4*u,W)))
+ },null,[64,98])
+ // Ảo thuật và y thuật
+ add('ao-canh',target,670,({curve,t})=>{
+   curve(N,5,(u,j)=>[64+(43-18*t+7*(j%2))*C(T*u),64+(48-9*t+6*(j%2))*S(T*u)],36)
+   curve(L,2,u=>[64+11*u*C(12*u+4*t),41+11*u*S(12*u+4*t)])
+ })
+ add('canh-gia',target,-830,({path,a})=>many(12,j=>{
+   const x=40+13*S(a+j*.8),y=26+7*j
+   path(j%2?L:V,4,[x,y],[x+43,y+4*S(a+j)])
+ }))
+ add('cay-troi',target,800,({curve,leaf,t})=>both(h=>{
+   curve(D,8,u=>[64+h*(39-28*t*u*u+6*S(u*10)),104-83*u*(.25+.75*t)])
+   many(5,(j,u)=>leaf(64+h*(37-22*t*u*u),96-81*u*t,h*1.1,9,G))
+ }))
+ add('long-vu','Phía trên đầu',980,({turn,leaf,path,t})=>many(5,(j,u,v)=>{
+   turn(29+17*j+7*S(v+5*t),29+61*t+9*S(j),1+S(v+t*5),()=>{
+     leaf(0,0,0,13,W);path(I,1,[-15,0],[8,0])
+   })
+ }))
+ add('man-dem',target,680,({fill,path,t})=>both(h=>{
+   const x=64+h*(48-29*t)
+   fill(K,[64+h*52,15],[x,28],[x-h*4,56],[x+h*6,93],[64+h*51,110])
+   path(L,2,[x,28],[x-h*4,56],[x+h*6,93])
+ }))
+ add('suong-mu',target,-1360,({curve,a})=>many(4,j=>curve('#c5e2f8bb',5+j*2,u=>[14+100*u,47+j*14+7*S(7*u+a+j)])))
+ add('ban-tay-lanh',hand,-820,({ring,a,dot,t})=>{
+   both(h=>ring(64+h*19,69,17,12,G,5,a+h,4.6))
+   many(9,(j,u)=>dot(34+62*u,76-47*((t+u)%1),2+j%3,P))
+ })
+ add('dao-chakra',hand,330,({fill,t,path})=>{
+   const x=83+29*t
+   fill(A,[20,71],[60,49],[x,55],[64,71]);path(W,3,[20,71],[64,71],[x,55])
+ })
+ add('rut-doc',hand,610,({dot,t,burst})=>{
+   burst(64,36,12+13*t,9,G,t)
+   dot(64+8*S(6*t),94-58*t,12-9*t,V,16-13*t)
+ })
+ add('tram-ngay','Trán',620,({gem,t,path})=>{
+   gem(64,38,9+4*t,V,4)
+   both(h=>path(L,3,[64,38],[64+24*h*t,47],[64+17*h*t,47+21*t],[64+31*h*t,47+46*t]))
+ },null,[64,38])
+ add('cuon-phong',target,790,({fill,b,path,t,ring})=>{
+   const r=14+31*b
+   fill(W,[64-r,40],[64+r,40],[64+r,88],[64-r,88])
+   both(h=>{path(H,8,[64+r*h,33],[64+r*h,95]);path(K,2,[64+h*r*.8,64],[64,64])})
+   ring(64,64,5+8*t,5+8*t,R,4)
+ })
+ add('khoa-ngu-hanh',hand,590,({dot,t,ring})=>{
+   many(5,(j,u,v)=>dot(64+(42-31*t)*C(v),64+(42-31*t)*S(v),t>=u?6:3,[R,A,L,H,I][j]))
+   ring(64,64,6,6,W,2,0,.5+5.7*t)
+ })
+ add('bon-lua-tim',target,-860,({fill,a,path})=>{
+   fill('#ac56de66',[25,36],[103,36],[103,102],[25,102])
+   both(h=>both(k=>{const x=64+h*39,y=69+k*33;path(V,5,[x,y],[x,69]);fill(L,[x-9,y],[x+5*S(a+k),y-22],[x+9,y])}))
+ })
+ add('vong-tay','Cổ tay',430,({ring,gem,t})=>{
+   both(h=>ring(64+22*h*(1-t),64,22,26,H,10,h>0?-1.57:1.57,PI))
+   gem(64,38,3+6*t,Y,4,.785)
+ })
+ add('phan-than-bong',mid,580,({body,dot,t})=>{
+   body((x,y,r,h)=>dot(x,y,r,N,h))
+   both(h=>{dot(64+11*h,106,10,K,4);many(6,j=>dot(64+h*(6+38*t+5*S(j)),34+12*j,11-6*t,W))})
+ })
+ add('cau-xoay-he',orb,-780,({key,ring,a,leaf,gem,path,dot})=>{
+   dot(64,64,26,B)
+   both(h=>ring(64,64,22,14+h*6,I,4,h*a,4.8))
+   many(6,(j,u,v)=>{
+     const x=64+40*C(v+a),y=64+40*S(v+a)
+     if(key==='hoa')leaf(x,y,v+a+1,13,O)
+     if(key==='phong')ring(x,y,10,10,P,3,a+v,2.7)
+     if(key==='loi')path(L,3,[x-8,y+9],[x+3,y],[x-3,y],[x+8,y-9])
+     if(key==='tho')gem(x,y,9,H,5,a+v)
+     if(key==='thuy'){dot(x,y,7,I);dot(x+4,y-6,3,W)}
+   })
+ },{hoa:'Hỏa',phong:'Phong',loi:'Lôi',tho:'Thổ',thuy:'Thủy'})
+ add('ky-lan',target,510,({path,t})=>{
+   const y=45+42*t
+   path(I,10,[73,12],[52,32],[71,30],[64,y])
+   both(h=>path(W,4,[64,y],[64+h*27,y-9],[64+h*21,y+9],[64+h*35,y+23]))
+ })
+ add('don-doi',front,470,({curve,t})=>both(h=>curve(h>0?Y:A,6,u=>[11+105*u,64+h*(30-26*u)*C(u*9+5*t)])))
+ // Thuật gia tộc
+ add('nhu-quyen',hand,290,({path,t,dot})=>{
+   many(5,j=>path(P,2,[33,44+10*j],[80+18*t,64+(j-2)*7*(1-t)]));dot(98,64,10-7*t,W)
+ })
+ add('hoi-thien',mid,-550,({ring,a,dot})=>{
+   many(6,j=>ring(64,32+12*j,16+j*6,10,I,5,a+j,5.5))
+   many(8,(j,u,v)=>dot(64+47*C(a+v),99+9*S(a+v),3,H))
+ })
+ add('sau-tu-chuong',floor,780,({ring,a,mark,t})=>{
+   many(8,(j,u,v)=>{ring(64,64,49,34,A,4,v,.64);mark(64+32*C(v+.5*t),64+21*S(v+.5*t),4+3*S(a+v),Y)})
+   ring(64,64,18,11,W)
+ })
+ add('bong-troi',floor,600,({path,dot,t})=>{
+   const x=27+71*t
+   path(N,7,[13,64],[x,64]);both(h=>dot(x,64+h*9,5+10*t,K,5))
+ })
+ add('bong-bop',target,640,({path,t})=>both(h=>{
+   many(5,j=>path(N,5,[64+32*h,104],[64+h*(29+4*j),74],[64+h*(25+j*5-16*t),55-21*t+j*5]))
+ }))
+ add('bong-khau',target,570,({path,leaf,t})=>many(7,j=>{
+   const x=19+j*15,y=88-t*(51+j%3*10)
+   path(N,2,[x,105],[128-x,y]);leaf(128-x,y,-1.55,12,K)
+ }))
+ add('phinh-to',mid,670,({ring,t,dot})=>{
+   many(3,j=>ring(64,73-12*j,18+max(0,t*32-j*6),21+12*t,H,3))
+   both(h=>dot(64+h*(22+24*t),83-11*t,6,W))
+ })
+ add('xe-lan',mid,-470,({curve,a,dot})=>{
+   curve(H,7,u=>[64+44*u*C(17*u+a),60+44*u*S(17*u+a)],54)
+   many(6,j=>dot(20+8*j,103+7*S(a+j),3,D))
+ })
+ add('canh-buom',mid,610,({leaf,burst,b,t})=>{
+   both(h=>both(k=>leaf(64+h*(12+16*b),64+k*19,h*k*.62,25,I)))
+   burst(86,64,6+23*(1-b),13,P,t)
+ })
+ add('nanh-xoay',orb,-470,({fill,curve,a,dot})=>{
+   fill(W,[36,30],[111,64],[36,98])
+   curve(B,4,u=>[36+70*u,64+(1-u)*31*S(a+18*u)],40)
+   many(8,j=>dot(17+8*S(j+a),33+9*j,3,H))
+ })
+ add('nguoi-cho',mid,600,({paw,dot,t})=>both(h=>{
+   many(5,j=>dot(64+h*(10+30*t+5*S(j)),34+13*j,12-5*t,W))
+   paw(64+h*(8+22*t),56+13*h,9,H)
+ }))
+ add('soi-hai-dau',front,-630,({head,curve,a})=>both(h=>{
+   curve(W,7,u=>[13+76*u,64+h*19*S(9*u+a)])
+   head(95,64+h*17,0,N)
+ }))
+ add('chuyen-tam',front,520,({ring,t})=>ring(32+65*t,83-42*t,24-21*t,20-17*t,L,4))
+ add('loan-tam','Đầu mục tiêu',670,({ring,gem,t})=>many(3,j=>{
+   ring(53+11*j,64,33,19+j*5,L,3,j+5*t*(j%2?1:-1),5.3)
+   gem(24+36*j,48-27*t,6,V,3,t+j)
+ }))
+ add('truyen-tam','Hai bên thái dương',-870,({dot,t,ring})=>{
+   many(10,j=>dot(19+10*j,64,j===0||j===9?6:2,L))
+   ring(19+90*t,64,7,16,V,3)
+ })
+ add('dan-bo',front,800,({dot,t})=>many(30,(j,u,v)=>{
+   const x=24+69*t+u*15*C(4*v+t),y=64+(12+21*(1-t))*S(4*v+5*t)
+   dot(x,y-3,4,I,2);dot(x,y,3,K)
+ }))
+ add('tuong-bo',mid,750,({body,dot,t})=>body((x,y,r,h)=>many(16,(j,u,v)=>{
+   dot(x+(r+t*12)*C(v+t),y+(h+t*8)*S(v+t),3,j%3?K:N)
+ })))
+ add('quan-tai-cat',target,760,({path,t})=>many(7,j=>{
+   const x=17+24*t+4*S(j),y=32+11*j
+   path(j%2?Y:H,10,[x,y-4],[64,y+7],[128-x,y-4])
+ }))
+ add('mo-cat',floor,660,({path,t,dot})=>many(9,j=>{
+   const x=24+j*10,y=40+56*t+8*S(j+4*t)
+   path(H,10,[x,18],[x,y]);dot(x,y,8,Y)
+ }),null,[64,98])
 }
