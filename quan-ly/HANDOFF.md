@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.30
+# Tiếp quản Phong Vân · 0.43.31
+
+## 0.43.31 · 25/12/2026
+
+Đọc đầu [NRO](../tai-lieu/NRO.md) trước khi sửa cách dùng thuật.
 
 ## 0.43.30 · 25/12/2026
 

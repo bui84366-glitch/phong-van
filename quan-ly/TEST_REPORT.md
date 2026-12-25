@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.30
+# Kiểm tra bàn giao · 0.43.31
+
+## 0.43.31 · 25/12/2026
+
+Đọc ảnh PC, di động và mã sân 5e19b83. Chưa đo trực tiếp trên thiết bị. Không đổi mã chạy.
 
 ## 0.43.30 · 25/12/2026
 

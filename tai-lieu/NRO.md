@@ -1,5 +1,34 @@
 # Ngọc Rồng Online · Cách đưa thế giới truyện vào trò chơi
 
+## Di chuyển, chọn địch và ra chiêu · 25/12/2026
+
+**Kết luận cho sân tập.** Phải tách ba trạng thái để kiểm thử riêng. Ai đang bị nhắm tới? Chiêu nào đang được chọn? Nhân vật đã thực hiện đòn nào? Viền xanh của một ô không chứng minh đòn đã trúng.
+
+| Việc | Bằng chứng NRO | Giới hạn |
+|---|---|---|
+| Di chuyển | [Bài Android](https://download.com.vn/chu-be-rong-cho-android-113918) nhắc cần ảo và nút chiêu. [Ảnh trên PC](https://st.download.com.vn/data/image/2016/10/12/Chu-be-rong-chieu-tan-cong.jpg) có nhân vật ở trên không khi có đòn tầm xa. | Không suy ra cử chỉ bay hoặc mức tiêu hao KI từ ảnh. |
+| Nhận mục tiêu | [Ảnh mục tiêu Mộc nhân](https://st.download.com.vn/data/image/2017/11/24/Chu-be-rong-online-choi-game.jpg) có tên ở góc trái và dấu tam giác trên đầu mộc nhân. [Hướng dẫn nhiệm vụ](https://www.thegioididong.com/game-app/tong-hop-danh-sach-nhiem-vu-ngoc-rong-online-tu-a-z-moi-nhat-1354624) ghi đánh ngã 5 mộc nhân. | Phân biệt số địch hạ với số lần đánh. Không áp chỉ tiêu 5 cho Phong Vân. |
+| Học và dùng chiêu | [TeaMobi, ảnh 2/6](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi) hiển thị cấp chiêu. [Bài PC](https://download.com.vn/chu-be-rong-104686) có ảnh Q, W, E với W viền xanh. [Bài iOS](https://download.com.vn/chu-be-rong-online-cho-ios-119612) có ảnh năm ô và ô đầu viền xanh. | Ảnh cũ minh họa nhiều bố cục. Không lấy phím PC làm mặc định cho di động. |
+| Đánh và hồi chiêu | Ảnh người chơi gửi có nút nắm đấm riêng và số giây trên vài ô. Ảnh PC có số sát thương. | Chưa xác minh chạm để chọn hay thi triển ngay, giữ đánh có lặp không, nút nắm đấm có dùng chiêu đã chọn không. |
+
+### Đối chiếu Phong Vân B18
+
+Đọc mã tại mốc 5e19b83. Đây là hành vi của sân thử Phong Vân. Chưa kiểm chứng bằng chơi NRO.
+
+- [Chạm màn hình](../godot/canh/san_thu.gd) chọn địch còn sống hoặc đặt điểm chạy ngang trên đất. [Cần trái B18](../game/DIEU-KHIEN-B18.md) dự kiến kéo lên nhảy, kéo chéo nhảy có hướng. Thử đi và nhả trước khi đánh để tránh lẫn lệnh.
+- [Xử lý trong trận](../godot/luat/tran.gd) ưu tiên địch đã chọn, tìm địch gần khi mất mục tiêu. Chạm đánh gửi một lệnh. Giữ cho phép lặp khi không kéo ngang. Với đòn tấn công ngoài tầm, nhân vật có điểm chạy tới. Thử đổi địch giữa đường và kiểm tra lệnh cũ bị hủy.
+- Chạm ô thuật chủ động gửi lệnh dùng thuật một lần sau khi kiểm tra hồi và chakra. Không cần bấm Kunai để xác nhận. Có nhánh xử lý lần bấm thứ hai cho [Phân thân](../godot/luat/phan_than.gd). Thử riêng kỹ năng tự dùng khi không có địch. Không tự chuyển sang đánh thường khi thiếu chakra.
+- Giữ cách dùng hiện có trong lúc khảo sát. Nếu muốn đánh bằng chiêu đang chọn, phải thử riêng vì thay đổi này ảnh hưởng thao tác bấm lần hai, tiêu hao và nhịp đánh.
+
+### Cách xác minh trên bản NRO cụ thể
+
+Ghi phiên bản, nền tảng, chế độ điều khiển. Quay màn hình có chỉ điểm chạm. Mỗi lần thử chờ hồi xong, đủ KI và không bật hỗ trợ tự đánh.
+
+1. Đứng yên, kéo ngang rồi nhả. Lặp với kéo lên ngắn, giữ lên và kéo chéo. Ghi lúc rời đất, hạ xuống, thay đổi KI.
+2. Đứng gần hai mộc nhân. Chạm một mục tiêu đúng một lần, chờ rồi chạm lần hai. Ghi lúc đổi tên, hiện dấu, tự chạy và mất HP. Thử nút vòng riêng.
+3. Chọn địch trong tầm. Chạm một chiêu tầm xa một lần, không bấm gì thêm. Kiểm tra viền, KI, hồi và HP địch. Khi chiêu sẵn sàng, thử chạm lần hai rồi thử nút nắm đấm ở lượt riêng. So với một chiêu cận chiến ngoài tầm.
+4. So sánh chạm và giữ nắm đấm 3 giây. Đếm lần gây sát thương, nhả tay, thử kéo lùi và đổi mục tiêu. Chỉ kết luận đánh lặp nếu quan sát được nhiều đòn riêng biệt.
+
 ## Giao diện điện thoại · Đối chiếu 25/12/2026
 
 [Thiết kế Phong Vân B18](../game/DIEU-KHIEN-B18.md) ghi cách áp dụng và điều kiện thử. Đã đọc lại [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) và sáu ảnh [TeaMobi trên Google Play](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi). Chưa chơi thử NRO. Trang ngocrongonline.com chặn truy cập.

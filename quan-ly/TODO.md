@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.30
+# Việc tiếp theo · 0.43.31
+
+## 0.43.31 · 25/12/2026
+
+Codex · Khi có bản chơi hoặc video hiện điểm chạm, kiểm tra bốn nhóm thao tác trong [NRO](../tai-lieu/NRO.md).
 
 ## 0.43.30 · 25/12/2026
 

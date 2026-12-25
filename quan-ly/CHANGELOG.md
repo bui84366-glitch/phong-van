@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.31 · 25/12/2026
+
+Bổ sung căn cứ điều khiển, cách thử đánh thường và dùng chiêu vào tai-lieu/NRO.md.
+
 ## 0.43.30 · 25/12/2026
 
 Thêm ảnh B17 và [B18](../game/DIEU-KHIEN-B18.md), bổ sung nguồn giao diện NRO, nhật ký và chỉ dẫn bàn giao. Không sửa mã chạy.

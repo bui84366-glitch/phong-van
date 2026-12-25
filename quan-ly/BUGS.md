@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.30
+# Lỗi và trở ngại · 0.43.31
+
+## 0.43.31 · 25/12/2026
+
+Ảnh tĩnh chưa phân biệt chọn chiêu và ra đòn. Không kết luận từ màu viền.
 
 ## 0.43.30 · 25/12/2026
 
