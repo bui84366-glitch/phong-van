@@ -67,7 +67,20 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 | Đã đạt Trung nhẫn nhưng chưa hoàn thành nhiệm vụ cuối | Chưa |
 | Đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối | Có, thêm đúng 1 chỗ. Quan hệ thầy trò vẫn giữ vĩnh viễn. |
 
-**Còn mở** · Nội dung nhiệm vụ cuối và cách giao nhiệm vụ nếu thầy vắng mặt lâu ngày.
+### Nhiệm vụ cuối của học trò
+
+**TH-14 · 25/12/2026** · Thầy chọn một trong nhiều thử thách lấy cảm hứng từ Naruto và Naruto Shippuden để giao cho từng học trò. Trò chỉ cần hoàn thành bài thầy đã chọn và đạt Trung nhẫn để được công nhận trưởng thành theo TH-13.
+
+**Hai ví dụ đề xuất, chưa chốt nội dung**
+
+| Thầy muốn đánh giá | Thử thách trong Phong Vân | Tình huống tham khảo |
+|---|---|---|
+| Khả năng bảo vệ người khác | **Chuyến đò cuối** · Hộ tống một thầy thuốc qua bến sông. Khi bị đánh lạc hướng, trò phải đưa thầy thuốc lên đò an toàn. | Nhiệm vụ bảo vệ trong [Naruto tập 6](https://naruto-official.com/en/anime/naruto1/list/01_230). |
+| Khả năng phối hợp | **Hai ngọn đèn** · Trò cùng đồng đội chia nhau giữ hai trạm gác và phối hợp thắp sáng cả hai đèn để báo đường an toàn. | Cách phối hợp sau thời gian luyện tập trong [Naruto Shippuden tập 3](https://naruto-official.com/en/anime/naruto2/list/01_447). |
+
+[Bảng đối chiếu trong kho](../tai-lieu/DOI-CHIEU-720.csv) ghi tóm tắt hai tập. Tên, bối cảnh và mục tiêu của hai bài là đề xuất riêng cho Phong Vân.
+
+**Còn mở** · Danh sách thử thách chính thức và cách giao nhiệm vụ nếu thầy vắng mặt lâu ngày.
 
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 

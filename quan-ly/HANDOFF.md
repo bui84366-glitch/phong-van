@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.18
+# Tiếp quản Phong Vân · 0.43.19
+
+## 0.43.19 · 25/12/2026
+
+Áp dụng [TH-14](../game/LAM-THAY.md#nhiệm-vụ-cuối-của-học-trò) cùng TH-13. Các bài ví dụ chưa được duyệt.
 
 ## 0.43.18 · 25/12/2026
 

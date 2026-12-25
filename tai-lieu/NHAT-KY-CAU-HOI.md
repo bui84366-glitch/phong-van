@@ -419,3 +419,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 5. Học trò được công nhận trưởng thành khi đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng do thầy giao.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Bổ sung điều kiện còn mở ở [TH-12](../game/LAM-THAY.md#sau-khi-được-làm-thầy).
+
+## 28 · TH-14 · Chọn nhiệm vụ cuối · 25/12/2026
+
+**Câu hỏi** — Nhiệm vụ cuối cùng do thầy giao nên được tổ chức thế nào?
+
+1. Thầy trực tiếp đấu với học trò.
+2. Thầy chọn nhiệm vụ từ danh sách có sẵn.
+3. Học trò tự mình hoàn thành một nhiệm vụ khó.
+4. Thiết kế theo tình huống trong Naruto và Naruto Shippuden.
+5. Thầy lựa chọn một trong nhiều thử thách được thiết kế theo phim.
+
+**Trả lời** — “5”
+
+**Trạng thái** — Đã chốt phương án 5. Thầy chọn một trong nhiều thử thách lấy cảm hứng từ Naruto và Naruto Shippuden để giao cho từng học trò.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Giữ điều kiện trưởng thành TH-13. [Các ví dụ](../game/LAM-THAY.md#nhiệm-vụ-cuối-của-học-trò) còn chờ duyệt.

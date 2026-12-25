@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.18
+# Lỗi và trở ngại · 0.43.19
+
+## 0.43.19 · 25/12/2026
+
+Cần tránh yêu cầu trò hoàn thành toàn bộ danh sách khi thầy chỉ chọn một thử thách.
 
 ## 0.43.18 · 25/12/2026
 

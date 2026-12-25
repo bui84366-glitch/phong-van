@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.19 · 25/12/2026
+
+Lưu phương án 5 tại TH-14, bổ sung hai ví dụ chờ duyệt.
+
 ## 0.43.18 · 25/12/2026
 
 Lưu phương án 5 tại TH-13 và bổ sung bảng điều kiện trưởng thành.

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.18
+# Việc tiếp theo · 0.43.19
+
+## 0.43.19 · 25/12/2026
+
+Xác định cách giao nhiệm vụ nếu thầy vắng lâu. Duyệt danh sách thử thách và kiểm độ khó giữa các lựa chọn.
 
 ## 0.43.18 · 25/12/2026
 

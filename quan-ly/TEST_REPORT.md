@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.18
+# Kiểm tra bàn giao · 0.43.19
+
+## 0.43.19 · 25/12/2026
+
+Đối chiếu TH-13 và TH-14 với tóm tắt ở dòng 7 và 224 của DOI-CHIEU-720.csv. Chỉ kiểm tài liệu, chưa thử trong game.
 
 ## 0.43.18 · 25/12/2026
 

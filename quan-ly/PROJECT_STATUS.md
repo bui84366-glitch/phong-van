@@ -1,4 +1,8 @@
-# Tiến độ 0.43.18 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.19 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.19 · 25/12/2026
+
+Thầy chọn một trong nhiều thử thách lấy cảm hứng từ Naruto và Naruto Shippuden để giao cho từng học trò. Đã ghi thiết kế, chưa triển khai.
 
 ## 0.43.18 · 25/12/2026
 
