@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.14
+# Tiếp quản Phong Vân · 0.42.15
+
+## 0.42.15 · 25/12/2026
+
+[Chỉ mục hình](../tai-nguyen/mau-2/tra-cuu.json) theo mã, đường dẫn từ gốc kho.
 
 ## 0.42.14 · 25/12/2026
 

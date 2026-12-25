@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.14
+# Việc tiếp theo · 0.42.15
+
+## 0.42.15 · 25/12/2026
+
+Còn dáng ghép trang bị, tóc, nhân vật nữ, cảnh chơi và các hình nháp cần duyệt.
 
 ## 0.42.14 · 25/12/2026
 

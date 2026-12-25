@@ -1,4 +1,4 @@
-# Hạ Phong và thầy Bạch Mộc
+# Tài nguyên Phong Vân theo mẫu 2
 
 ![Hạ Phong](dung.png) ![Bạch Mộc](thay.png) ![Mộc nhân](moc.png) ![Đấm](dam.png) ![Đá](da.png)
 
@@ -49,3 +49,18 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.14 · Bổ sung sáu dáng còn thiếu của Hạ Phong
 
 [Bảng PNG](ha-phong/bang.png) · [Tọa độ và thứ tự](ha-phong/muc.json). Né, ngồi thiền, viết bài, cúi chào, mừng và kiệt sức. Cộng với mười tư thế sẵn có thành 16 dáng. Dùng neo chân từng ô, kiểm khi chuyển dáng.
+
+## Danh mục bàn giao 0.42.15
+
+[Tra 1.489 mục trong 126 tệp](tra-cuu.json). Mỗi khóa chỉ một hình hoặc một vùng ảnh. Đường dẫn tính từ gốc kho. `cat` là x, y, rộng, cao theo pixel, null dùng cả tệp. `neo` tính từ góc trái trên của ô sau cắt. `tiLe` là gợi ý ban đầu. `thu` dùng thử, `nhap` chỉ so chuyển động và bố cục. Chưa có nhóm nào được duyệt phát hành.
+
+| Nhóm | Số ô | Phạm vi |
+|---|---:|---|
+| ha-phong, bach-moc | 23 | 16 dáng học viên và 7 dáng thầy. Dùng dáng mẫu khi đứng. |
+| thu | 40 | 8 loài, mỗi loài đứng, di chuyển, đánh, đỡ, trúng đòn |
+| chang, an, thuat | 184 | 38 chặng, học viện, sổ, 14 ấn, 2 dấu tay, 128 thuật |
+| toc, dan | 346 | 18 huy hiệu và 82 nhân vật khác, mỗi người 4 dáng thử |
+| quai, trum | 872 | 132 quái và 43 trùm. Mộc nhân đứng theo mẫu, ba dáng khác vẫn là bản cũ. |
+| dao-cu, canh | 24 | 16 đạo cụ và 8 cảnh tham khảo từ bộ gốc 05, 01 và 02 |
+
+Tra hiệu ứng và âm thanh cùng mã trong [bảng hình](../hieu-ung/thuat.json) và [bảng tiếng](../am-thanh/thuat.json). Chưa đưa các kiểu tóc, mảnh giáp chưa khớp và bộ nữ cũ vào danh mục này. Không dùng biểu tượng chặng thay phông chơi. Cần duyệt lại nét vẽ của nhóm nháp, chuyển động giữa khung, điểm chân và tỉ lệ khi ghép từng cảnh.

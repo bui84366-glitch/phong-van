@@ -53,3 +53,28 @@ const an=require('./an/muc.json').ten.slice(0,14)
 assert.deepEqual(an,Object.keys(AN))
 for(const t of Object.values(THUAT))assert(t.an.every(s=>an.includes(s)),t.ten)
 console.log('Khớp 14 mã ấn trong',Object.keys(THUAT).length,'thuật')
+const index=require('./tra-cuu.json'),nguon=new Map(),oDaDung=new Set()
+for(const [ma,{tep,cat,neo}] of Object.entries(index)){
+ const key=tep+JSON.stringify(cat)
+ assert(!oDaDung.has(key),ma)
+ oDaDung.add(key)
+ if(!nguon.has(tep)){
+  const b=fs.readFileSync(tep)
+  nguon.set(tep,tep.endsWith('.png')?[b.readUInt32BE(16),b.readUInt32BE(20)]:null)
+ }
+ const size=nguon.get(tep)
+ if(cat){
+  const [x,y,w,h]=cat
+  assert(x>=0&&y>=0&&w>0&&h>0&&x+w<=size[0]&&y+h<=size[1],ma)
+ }
+ if(neo){
+  const [w,h]=cat?cat.slice(2):size
+  assert(neo[0]>=0&&neo[0]<w&&neo[1]>=0&&neo[1]<h,ma)
+ }
+}
+const {QUAI,BOSS}=require('../../game/luat/quai.js')
+for(const [nhom,luat] of [['quai',QUAI],['trum',BOSS],['thuat',THUAT]]){
+ const co=new Set(Object.keys(index).filter(k=>k.startsWith(nhom+'/')).map(k=>k.split('/')[1]))
+ assert.deepEqual(co,new Set(Object.keys(luat)),nhom)
+}
+console.log(oDaDung.size,'mục,',nguon.size,'tệp')

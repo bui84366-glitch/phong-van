@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.42.14
+# Lỗi và trở ngại · 0.42.15
+
+## 0.42.15 · 25/12/2026
+
+Chưa nghiệm thu khi ghép chuyển động trong cảnh.
 
 ## 0.42.14 · 25/12/2026
 

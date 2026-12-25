@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.15 · 25/12/2026
+
+Liên kết tài nguyên hiện có, không sao chép lại tệp.
+
 ## 0.42.14 · 25/12/2026
 
 Bổ sung sáu dáng còn thiếu của Hạ Phong. Giữ nguyên mã game.

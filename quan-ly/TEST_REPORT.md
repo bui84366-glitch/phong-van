@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.14
+# Kiểm tra bàn giao · 0.42.15
+
+## 0.42.15 · 25/12/2026
+
+Kiểm mã 132 quái, 43 trùm, 128 thuật, tọa độ và trùng vùng. 7 bảng mới có 100 ô đạt.
 
 ## 0.42.14 · 25/12/2026
 
