@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.42.1
+# Lỗi và trở ngại · 0.42.2
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Lệnh thoát cưỡng bức --quit-after có thể báo còn tài nguyên âm thanh ở bộ trộn. Kiểm khi giải phóng cảnh và chờ 0,35 giây không còn cảnh báo. Chưa nghiệm thu đầy đủ luật phân thân ngoài sân kiểm âm.
 
 ## 0.42.1 · 25/12/2026
 

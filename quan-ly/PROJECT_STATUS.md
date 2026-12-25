@@ -1,4 +1,8 @@
-# Tiến độ 0.42.1 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.2 · Giai đoạn 01 · 25/12/2026
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Sân kiểm âm dùng Tran, ba vùng thử, bốn bản nhạc, 67 hiệu ứng và một nền. P nghe tín hiệu từng chặng. Chưa có đủ 38 cảnh để tự phát theo truyện.
 
 ## 0.42.1 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.1
+# Việc tiếp theo · 0.42.2
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Thử bằng loa và tai nghe trên điện thoại. Khi có cảnh truyện, nối moc_truyen theo đúng hành động. Kiểm địa hình nước, cây, đánh trùm và né khi nhiều đối thủ.
 
 ## 0.42.1 · 25/12/2026
 

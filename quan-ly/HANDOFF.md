@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.1
+# Tiếp quản Phong Vân · 0.42.2
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Đọc [hướng dẫn nghe trong Godot](../godot/AM-THANH.md). Mở project.godot, nhập tài nguyên, F5. Bản web chạy độc lập.
 
 ## 0.42.1 · 25/12/2026
 
