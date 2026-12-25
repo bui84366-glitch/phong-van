@@ -2,7 +2,7 @@ class_name Nhom
 extends RefCounted
 ## Năm người hộ tống vẽ chung một ảnh: bốn bạn (0..3) và Hạ Phong (4).
 ## O: vùng nguyên pixel của từng người, có lề trong suốt. TAM: x chân tính từ mép trái ô.
-## Chân sát đáy ô. Ảnh do cong-cu/tach_nam_nguoi.py xếp lại từ tranh gốc trong tai-nguyen/ve-lai/ban-cung-lop.
+## Chân sát đáy ô. Ảnh do cong-cu/tach_nam_nguoi.py xếp lại từ nam-nguoi-03.png trong tai-nguyen/ve-lai/ban-cung-lop.
 
 const HINH := preload("res://mau/nam-nguoi.png")
 const HA_PHONG := 4

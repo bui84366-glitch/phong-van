@@ -7,3 +7,7 @@ Ngày 25/12/2026, ChatGPT tạo bằng ImageGen để so nét trong dự án ri�
 Giữ lá trên tóc, đai xanh, kính đỏ và bím tóc theo các ảnh do chủ dự án cung cấp ở [bộ gốc](../../anh-phong-van-25-12/), lần lượt 04-033, 04-037, 04-041, 04-045. Nét đối chiếu theo [Hạ Phong](../../../bo-tai-nguyen/hinh/sprites/idle.png). Tham khảo [Clip Studio về tạo hình chibi](https://www.clipstudio.net/how-to-draw/archives/155423) để giữ đặc điểm nhận dạng khi thu nhỏ.
 
 Theo [HA-01](../../../tai-lieu/NHAT-KY-CAU-HOI.md), so với [tranh nhóm đi nhiệm vụ](../../thu-nghiem/ho-tong-rung-truc.png), mã SHA-256 `30a70425ecad9e55969e68860852300a9b3bde4facf57f28be4b37563f6d89f9`. Đây là tranh lưu trong kho, dùng đối chiếu mỹ thuật. Năm người trong tranh có vai trò khác với năm học viên ở màn thử. Chưa dùng ảnh này làm bìa chính thức.
+
+## Mẫu 03 · Claude vẽ lại quần áo
+
+[nam-nguoi-03.png](nam-nguoi-03.png) giữ mặt, tóc và dáng của [mẫu 02](nam-nguoi-02.png), vẽ thêm bằng mã `godot/cong-cu/ve_nam_ban.py`: hoa văn thêu, phụ kiện, màu quần giày riêng từng người, nét điểm ảnh sắc hơn. Chờ chủ dự án duyệt.
