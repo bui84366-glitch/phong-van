@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## Sân tập · 0.41.5 · 25/12/2026
+
+Thêm bảy WAV theo tên hoạt ảnh, nền Ogg Vorbis và bảng nghe thử. Giữ bộ 60 tiếng trước.
+
 ## 0.41.4 · 25/12/2026
 
 Thêm sáu bộ địch học viện, mỗi loại một SpriteFrames dùng lại bốn ảnh.

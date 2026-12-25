@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.4
+# Kiểm tra bàn giao · 0.41.5
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Kiểm bằng Python, FFmpeg và git hash-object. Bảy WAV mono PCM16 và một Ogg mono cùng tần số 48 kHz. Mã blob khớp bản xuất. Chưa thử trong trận.
 
 ## 0.41.4 · 25/12/2026
 

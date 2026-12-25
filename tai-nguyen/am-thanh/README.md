@@ -1,5 +1,9 @@
 # Âm thanh Phong Vân
 
+## Sân tập · 0.41.5 · 25/12/2026
+
+[Nghe và ghép bảy hiệu ứng phân thân cùng nền sân tập](san-tap/). Bộ này dùng riêng cho sân Godot, chưa nối vào phòng nghe 128 thuật.
+
 [Xem thử 12 thuật trong 28,8 giây](minh-hoa.mp4) · [Hình và tiếng cho 38 chặng](38-CHANG.md) · [Căn cứ từ phim và NRO](NGUON.md) · [Nghe nhạc](nhac/) · [Hiệu ứng](tieng/)
 
 **Tài nguyên rời để thử.** Giữ quyết định [không dùng giọng nói](../../game/QUYET-DINH.md). Chưa nối với vòng chơi. Bản web cũ vẫn dùng âm thanh riêng. Không phát cả hai bộ cho cùng sự kiện.

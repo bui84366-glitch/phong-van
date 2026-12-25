@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.4
+# Việc tiếp theo · 0.41.5
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Thử với 2 và 8 bóng, đổi chỗ hụt, hủy lao và rời sân khi đang phát nền.
 
 ## 0.41.4 · 25/12/2026
 

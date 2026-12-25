@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.4
+# Tiếp quản Phong Vân · 0.41.5
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Xem [tiếng sân tập](../tai-nguyen/am-thanh/san-tap/). Dùng mã hoạt ảnh để ghép với sự kiện trận.
 
 ## 0.41.4 · 25/12/2026
 

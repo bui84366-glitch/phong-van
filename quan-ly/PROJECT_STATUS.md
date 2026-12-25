@@ -1,4 +1,8 @@
-# Tiến độ 0.41.4 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.41.5 · Giai đoạn 01 · 25/12/2026
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Đã có 7 tiếng riêng cho phân thân và 1 vòng âm nền sân tập. Chưa gắn vào Godot.
 
 ## 0.41.4 · 25/12/2026
 

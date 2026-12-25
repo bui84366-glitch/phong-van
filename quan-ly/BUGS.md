@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.4
+# Lỗi và trở ngại · 0.41.5
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Cần thử trên thiết bị thật để xác định độ trễ và mức chồng tiếng khi nhiều bóng cùng tan.
 
 ## 0.41.4 · 25/12/2026
 
