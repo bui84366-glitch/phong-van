@@ -208,3 +208,17 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt. Dấu theo người thật ngay sau đổi chỗ, chỉ thuộc phần vẽ của người điều khiển.
 
 **Căn cứ** — Câu hỏi trực tiếp trong phiên điều phối. [Đối chiếu](DOI-CHIEU.md) và [NRO](NRO.md) gợi ý giữ thao tác và mục tiêu dễ nhìn. Hình dấu do Phong Vân chọn.
+
+## 14 · HA-01 · Mẫu bốn bạn cùng lớp · 25/12/2026
+
+**Câu hỏi** — “Anh duyệt nét vẽ của bốn bạn cùng lớp vừa hiện ở trên đến mức nào? Tôi khuyên thử ở kích thước thật trong sân trước vì kính và bím tóc có thể khó nhìn khi thu nhỏ.”
+
+1. Thử bốn dáng đứng trong sân trước. Dễ đánh giá, thêm một lượt xem.
+2. Duyệt nét này cho các dáng tiếp theo. Nhanh hơn, có thể phải sửa khi thu nhỏ.
+3. Chỉnh mẫu trước. Anh ghi giúp chi tiết cần đổi.
+
+**Trả lời** — “XEM TRONG DỰ ÁN PHONGVAQN CHO HỢP LÝ MÌNH THÍCH CÁI ẢNH BÌA GAME ẢNH LÀM NV 5 NGƯỜI ẤY”
+
+**Trạng thái** — Xem trong dự án trước. Chủ dự án thích hình nhóm năm người đi làm nhiệm vụ. Chưa chốt mẫu mới hay vẽ tiếp mọi dáng.
+
+**Căn cứ** — Phản hồi trực tiếp trong phiên. Ảnh khớp nhất trong kho là [hộ tống rừng trúc](../tai-nguyen/thu-nghiem/ho-tong-rung-truc.png). Chỉ đối chiếu cách vẽ và bố cục, không khôi phục luật 09A đã rút. [Mẫu 01](../tai-nguyen/ve-lai/ban-cung-lop/mau-dung-01.png) giữ bốn bạn cũ, đặt cạnh Hạ Phong ở cảnh xem riêng.

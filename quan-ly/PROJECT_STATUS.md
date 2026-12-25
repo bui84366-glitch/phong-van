@@ -1,4 +1,8 @@
-# Tiến độ 0.43.1 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.2 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.2 · 25/12/2026
+
+Sân thử giữ nguyên. Có [cảnh xem ba chế độ](../godot/canh/xem_lop.tscn) độc lập trên Godot 4.8. Mẫu 01 chờ chủ dự án xem. ZIP GitHub e611ea1 khớp 1.775 tệp danh mục, bản chơi riêng đã kiểm 312 tệp Godot rồi mở được.
 
 ## 0.43.1 · 25/12/2026
 

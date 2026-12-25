@@ -165,16 +165,18 @@ static func _tep(noi: String):
 	var j := JSON.new()
 	return j.data if j.parse(FileAccess.get_file_as_string(noi)) == OK else null
 
-static func _moi_hon(d) -> bool:
-	return d is Dictionary and _nguyen(d.get("ban")) and d.ban > BAN
+## Có bản lưu của game mới hơn ở tệp chính, tệp tạm hay tệp dự phòng không.
+static func _moi_hon(noi: String) -> bool:
+	return ["", ".tam", ".cu"].any(func(duoi):
+		var d = _tep(noi + duoi)
+		return d is Dictionary and _nguyen(d.get("ban")) and d.ban > BAN)
 
 ## {hs, nguon}. nguon: "chinh", "tam" hoặc "cu" là đọc từ đâu, "moi-hon" là bản lưu của game mới hơn, "hong" là hỏng hết, "" là chưa có.
 static func doc(noi := NOI) -> Dictionary:
+	if _moi_hon(noi):
+		return {hs = null, nguon = "moi-hon"}
 	for v in [["", "chinh"], [".tam", "tam"], [".cu", "cu"]]:
-		var d = _tep(noi + v[0])
-		if _moi_hon(d):
-			return {hs = null, nguon = "moi-hon"}
-		var h := vao(d)
+		var h := vao(_tep(noi + v[0]))
 		if h:
 			return {hs = h, nguon = v[1]}
 		if v[0] == "" and FileAccess.file_exists(noi):      # giữ tệp hỏng lại để còn cứu được
@@ -183,9 +185,9 @@ static func doc(noi := NOI) -> Dictionary:
 
 ## Ghi tệp tạm, đọc lại thấy đúng rồi mới thay. Luôn giữ bản liền trước ở đuôi .cu.
 static func luu(h: HoSo, noi := NOI) -> bool:
-	var cu = _tep(noi)
-	if _moi_hon(cu):
+	if _moi_hon(noi):
 		return false
+	var cu = _tep(noi)
 	var f := FileAccess.open(noi + ".tam", FileAccess.WRITE)
 	if f == null:
 		return false

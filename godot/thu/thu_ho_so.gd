@@ -180,3 +180,18 @@ func kiem_chua_co_ban_luu() -> void:
 	_don()
 	var d := HoSo.doc(TEP)
 	dung(d.hs == null and d.nguon == "", "lần đầu mở game")
+
+func kiem_ban_moi_hon_nam_o_tep_phu_cung_duoc_giu() -> void:
+	for duoi in [".tam", ".cu"]:
+		for co_chinh in [true, false]:
+			_don()
+			if co_chinh:
+				HoSo.luu(_moi(), TEP)
+			var x := _moi().ra()
+			x.ban = HoSo.BAN + 1
+			var chu := JSON.stringify(x)
+			_ghi(duoi, chu)
+			bang(HoSo.doc(TEP).nguon, "moi-hon", "đọc khi bản mới hơn ở %s" % duoi)
+			dung(not HoSo.luu(_moi(), TEP), "không lưu đè khi bản mới hơn ở %s" % duoi)
+			bang(FileAccess.get_file_as_string(TEP + duoi), chu, "tệp %s còn nguyên" % duoi)
+	_don()

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.2 · 25/12/2026
+
+Bổ sung [bốn bạn](../tai-nguyen/ve-lai/ban-cung-lop/README.md) và hai hình đối chiếu trong godot/mau. Claude viết cảnh xem và Xem-lop.cmd. Codex kiểm chuyển chế độ và tổng hợp kế hoạch. Có thể quay lại e611ea1 để chơi cùng sân không kèm màn duyệt.
+
 ## 0.43.1 · 25/12/2026
 
 Thêm hai bậc gỗ do Claude vẽ bằng mã trong bac_go.gd, dùng chung tọa độ vẽ và chỗ đứng. Gắn vào san_thu.tscn và thêm tám bài kiểm. Giữ nguyên mẫu hình từ 59cad1f. Mốc trước có thể mở riêng là 227d341.

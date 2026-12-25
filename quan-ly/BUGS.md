@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.1
+# Lỗi và trở ngại · 0.43.2
+
+## 0.43.2 · 25/12/2026
+
+Hai lượt đẩy cùng sửa danh mục khiến GitHub từ chối bản 75b59cc. Đã nhập cả hai lịch sử ở e611ea1, không ép ghi. Cảnh xem gần ban đầu đặt chân dưới mặt đường và cắt cuối chú thích tranh. Điều chỉnh vị trí và rút ngắn chú thích. Tranh đối chiếu không xác nhận luật nhiệm vụ. Còn bốn hình gốc lịch sử chưa có tệp.
 
 ## 0.43.1 · 25/12/2026
 

@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Xem năm học viên trong Godot](godot/Xem-lop.cmd)** · [Mẫu đứng 01](tai-nguyen/ve-lai/ban-cung-lop/README.md). Phím 1 xem trong sân, 2 xem gần, 3 xem tranh hộ tống. Có thể mở [cảnh xem](godot/canh/xem_lop.tscn) rồi bấm F6. F5 vẫn chơi phân thân.
+
 **[Chơi Phong Vân trong Godot](godot/PHAN-THAN.md)** · [Chạy game](godot/Choi.cmd) · [Mở sân để chỉnh sửa](godot/Mo-Godot.cmd) · [Tiến độ](quan-ly/PROJECT_STATUS.md)
 
 Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần từ cấp 1 rồi bấm 2 để gọi tám bóng. Khi có địch ở gần, bấm 2 lần nữa sau khi bóng hiện đủ 0,6 giây. Giữ quyền di chuyển hoặc bấm J để lao theo.
