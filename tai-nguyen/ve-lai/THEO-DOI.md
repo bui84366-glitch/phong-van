@@ -14,7 +14,7 @@ Thứ tự làm. Mỗi nhóm vẽ mẫu trước, chủ dự án duyệt rồi m
 | 6 | Tám thú gọi, nhân vật các tộc | Chưa giao | Chưa làm |
 | 7 | Dân làng và phần còn lại | Chưa giao | Chưa làm |
 
-## Danh sách chủ dự án đánh dấu vẽ lại
+## Vòng 1, vẽ lại
 
 - **1. Hạ Phong · nhân vật chính**: Bộ học viên 16 dáng, Kiểu tranh phẳng, Bản chơi thử đầu tiên, Kiểu nét đậm, băng cam
 - **2. Nhân vật nữ**: Nữ 16 dáng, Nữ tranh phẳng
@@ -41,18 +41,32 @@ Thứ tự làm. Mỗi nhóm vẽ mẫu trước, chủ dự án duyệt rồi m
 - **24. Biểu tượng thuật và đồ**: Nút thuật viền xanh
 - **25. Bia tập**: Bia nét mịn, Bảng gốc
 - **26. Kunai và phi tiêu**: Kunai nhỏ, Phi tiêu nhỏ
-- **27. Giấy thử hệ và đồ học viện**: không
-- **28. Hiện phân thân**: không
-- **29. Tan trong khói**: không
-- **30. Thế thân, đổi chỗ**: không
 - **31. Biến thân**: Khói nét mịn
 - **32. Cầu lửa**: Hỏa cầu, Cầu lửa thuật
-- **33. Lao tới**: không
-- **34. Trúng đòn**: không
 - **35. Hồi máu**: Dấu cộng xanh
-- **36. Tụ chakra**: không
 - **37. Phi tiêu và kunai bay**: Kunai, Phi tiêu
-- **38. Nước**: không
-- **39. Gió**: không
-- **40. Đất**: không
-- **41. Sét**: không
+
+## Vòng 2, 158 hình vẽ lại
+
+Tám thú gọi cũng vẽ lại đẹp hơn. Mới có mẫu cho vài hiệu ứng ở nhóm 4, các hình khác chưa làm.
+
+- **Đã chọn ở vòng 1 nhưng muốn đẹp hơn**: Thầy Bạch Mộc, Hai bạn cầm cờ, cầm đèn, Lợn nâu, Lợn nanh tím, Nổ nét mịn, Tia đá, Tia đấm, Va đập, Nổ cam, Vệt lao, Vệt cam, Cầu lửa
+- **Thanh và nút rời**: Nút đánh
+- **Hiệu ứng · Thể thuật**: Đỡ đòn, Gió Lốc Lá, Đá Bay Nhập Trận, Sư Tử Liên Đòn, Hoa Sen Trước, Gió Lốc Mạnh, Hoa Sen Ngược, Công Buổi Sớm, Hổ Ban Trưa, Rồng Đêm Đỏ
+- **Hiệu ứng · Học viện và báo đòn**: Giữ lá, Mộc nhân vỡ, Kunai trúng bia, Ngắt ấn, Mộc nhân báo xoay, Báo chém gần, Báo lao tới, Báo chỗ giáng, Báo ném ba hướng, Dấu báo nguy hiểm, Giấy nhăn
+- **Hiệu ứng · Hỏa**: Hỏa · Đường phóng, Hỏa · Vùng tác động, Hoa Lửa, Rồng Lửa, Tro Nổ, Biển Lửa
+- **Hiệu ứng · Di chuyển**: Chạy Trên Cây, Thuấn Thân, Bước Qua Cõi
+- **Hiệu ứng · Cơ bản**: Dồn Chakra
+- **Hiệu ứng · Ảo thuật**: Ảo Cảnh Địa Ngục, Cảnh Giả, Cây Trói, Lông Vũ Ru Ngủ, Màn Đêm, Sương Mù
+- **Hiệu ứng · Y thuật**: Giải trạng thái, Bàn Tay Lành, Dao Chakra, Rút Độc, Dấu Trăm Ngày
+- **Hiệu ứng · Phong ấn**: Trận ấn, Dây trói, Khóa chakra, Phong Vào Cuộn, Khóa Năm Ngón, Bốn Ngọn Lửa Tím, Vòng Tay Đá
+- **Hiệu ứng · Triệu hồi**: Chó, Mèo, Rắn, Sên, Rùa, Diều, Cóc, Khỉ
+- **Hiệu ứng · Khiên, giáp, vật chắn**: Vũng độc, Khiên phía trước, Khiên cát, Vỏ đá, Gương băng, Ngục nước, Cầu bọ, Xích phong ấn
+- **Hiệu ứng · Dấu thuật**: Giáp điện, Cầu Xoáy Mang Hệ · Hỏa, Cầu Xoáy Mang Hệ · Phong, Cầu Xoáy Mang Hệ · Lôi, Cầu Xoáy Mang Hệ · Thổ, Cầu Xoáy Mang Hệ · Thủy, Đòn Đôi
+- **Hiệu ứng · Theo chặng truyện**: Lột xác, Vòng che cả tổ
+- **Hiệu ứng · Nhẫn cụ**: Bùa Nổ, Ba Lưỡi Cối Xay Gió, Bẫy Dây Thép, Song Long Thăng Thiên, Phi Tiêu Phân Bóng, Điệu Vũ Trăng Khuyết
+- **Hiệu ứng · Phong**: Gió Lớn, Chưởng Gió, Đạn Gió, Lưới Gió, Lưỡi Gió Én Bay
+- **Hiệu ứng · Lôi**: Nanh Sét, Kim Sét, Dòng Sét, Bốn Cột Sét, Kỳ Lân Sấm
+- **Hiệu ứng · Thổ**: Kéo Xuống Đất, Tường Đất, Đạn Rồng Đất, Đầm Lầy
+- **Hiệu ứng · Thủy**: Sóng Dữ, Tường Nước, Rồng Nước, Thác Lớn
+- **Hiệu ứng · Thuật gia tộc**: Nhu Quyền, Hồi Thiên, Sáu Mươi Tư Chưởng, Bóng Bóp Cổ, Bóng Khâu, Phình To, Bánh Xe Thịt, Đấm Cánh Bướm, Nanh Xoáy, Sói Hai Đầu, Chuyển Tâm, Loạn Tâm, Nối Tâm Cả Đội, Đàn Bọ Hút, Phân Thân Bọ, Quan Tài Cát, Thác Cát Chôn Vùi, Rối Quạ, Rối Bụng Rỗng, Trăm Con Rối, Quạt Lưỡi Hái, Chồn Gió, Bão Lưỡi Hái Lớn, Hóa Nước, Cánh Tay Nước, Súng Nước, Giáo Băng Khổng Lồ, Điệu Vũ Cây Liễu, Điệu Vũ Hoa Trà, Rừng Xương, Đòn Kìm, Vật Sấm, Mắt Mê Hoặc, Roi Nước Đỏ, Rồng Nước Đỏ, Chém Trăng Lưỡi Liềm, Chém Ngược Trước Sau, Kiếm Lửa Mây, Mật Dính, Phân Thân Sáp Ong, Nghìn Ngòi Ong, Chim Đất Sét, Nhện Đất Sét, Rồng Đất Sét, Đá Nhẹ Như Lông, Đá Nặng Như Núi, Khối Bụi Tan Rã
