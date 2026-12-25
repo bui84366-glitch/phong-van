@@ -6,6 +6,6 @@
 
 **Chi tiết cần giữ** · Tóc nâu, hoa và dây hồng, mắt sắc, áo tím hồng, kunai
 
-Ô 1 trong [bảng nhân vật rừng trúc](../../../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png), 340 × 350 px, nền trong suốt.
+Bản vẽ lại 1254 × 1254 px, nền trong suốt. Nguồn đối chiếu từ ô 1 trong [bảng nhân vật rừng trúc](../../../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png), 340 × 350 px.
 
 [Xem chuẩn chung và tranh nhóm](../README.md)

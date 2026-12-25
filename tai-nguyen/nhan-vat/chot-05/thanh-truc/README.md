@@ -6,6 +6,6 @@
 
 **Chi tiết cần giữ** · Tóc nâu, mắt tập trung, áo xanh lá viền vàng
 
-Ô 4 trong [bảng nhân vật rừng trúc](../../../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png), 340 × 350 px, nền trong suốt.
+Bản vẽ lại 1254 × 1254 px, nền trong suốt. Nguồn đối chiếu từ ô 4 trong [bảng nhân vật rừng trúc](../../../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png), 340 × 350 px.
 
 [Xem chuẩn chung và tranh nhóm](../README.md)

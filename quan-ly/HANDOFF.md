@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.41
+# Tiếp quản Phong Vân · 0.43.42
+
+## 0.43.42 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Tham khảo NRO ở cỡ chơi, giữ Hạ Phong B và nét riêng của mỗi vai.
 
 ## 0.43.41 · 25/12/2026
 

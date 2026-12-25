@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.41
+# Việc tiếp theo · 0.43.42
+
+## 0.43.42 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Kiểm các động tác theo hướng dẫn NRO khi đưa vào Godot.
 
 ## 0.43.41 · 25/12/2026
 

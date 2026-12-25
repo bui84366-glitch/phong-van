@@ -17,6 +17,8 @@ Thiết kế ngoại hình gốc nhất quán cho học viên, thầy và đối
 
 ## Tiêu chuẩn chất lượng
 
+Khi vẽ mới hoặc sửa, tham khảo phong cách Ngọc Rồng Online (NRO) ở cỡ chơi trên điện thoại. Dùng dáng chibi gọn, viền đậm, mảng màu tách rõ, ít chi tiết vụn. Giữ nét riêng của Phong Vân và nhận dạng đã chốt. Đối chiếu tư thế với phim. Thu nhỏ để kiểm mắt, tay, vũ khí và hướng ra đòn trước khi giao.
+
 Nhận ra vai trò từ dáng người. Không sao chép nhân vật phim khi chưa có tư liệu tương ứng do chủ dự án cung cấp.
 
 ## Kiểm thử

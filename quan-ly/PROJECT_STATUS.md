@@ -1,4 +1,8 @@
-# Tiến độ 0.43.41 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.42 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.42 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Bốn PNG trong suốt mới, giữ Hạ Phong B.
 
 ## 0.43.41 · 25/12/2026
 

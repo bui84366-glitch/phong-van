@@ -1,5 +1,9 @@
 # Năm nhân vật đã chốt · 25/12/2026
 
+**Phong cách trong game** · Khi vẽ mới hoặc sửa, tham khảo phong cách Ngọc Rồng Online (NRO) ở cỡ chơi trên điện thoại. Dùng dáng chibi gọn, viền đậm, mảng màu tách rõ, ít chi tiết vụn. Giữ nét riêng của Phong Vân và nhận dạng đã chốt. Đối chiếu tư thế với phim. Thu nhỏ để kiểm mắt, tay, vũ khí và hướng ra đòn trước khi giao.
+
+Bốn ảnh riêng được vẽ lại ở 1254 × 1254 px. Hạ Phong giữ B. Các bản lớn dùng để đối chiếu khi dựng chuyển động. Sân B18 và bảng hình Godot vẫn giữ nguyên.
+
 ## Hồ sơ riêng
 
 [Hạ Phong](ha-phong/README.md) · [Tiểu Mai](tieu-mai/README.md) · [Thầy Bạch Mộc](bach-moc/README.md) · [Chú Tín](chu-tin/README.md) · [Thanh Trúc](thanh-truc/README.md)

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.41
+# Kiểm tra bàn giao · 0.43.42
+
+## 0.43.42 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Đã kiểm kích thước, kênh trong suốt và ảnh tĩnh thu nhỏ trong khung 130 × 110 px. Chưa chạy thử trong Godot.
 
 ## 0.43.41 · 25/12/2026
 

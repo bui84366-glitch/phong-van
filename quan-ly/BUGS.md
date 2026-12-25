@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.41
+# Lỗi và trở ngại · 0.43.42
+
+## 0.43.42 · 25/12/2026
+
+[Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Ảnh riêng đã thay. Bảng động tác trong game vẫn dùng nguồn trước.
 
 ## 0.43.41 · 25/12/2026
 
