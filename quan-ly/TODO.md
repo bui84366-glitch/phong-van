@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.9
+# Việc tiếp theo · 0.42.10
+
+## 0.42.10 · 25/12/2026
+
+Khiên xanh đã vẽ trên ô đỡ, tránh chồng thêm hiệu ứng khiên.
 
 ## 0.42.9 · 25/12/2026
 

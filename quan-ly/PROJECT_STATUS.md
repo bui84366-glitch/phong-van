@@ -1,4 +1,8 @@
-# Tiến độ 0.42.9 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.10 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.10 · 25/12/2026
+
+Hai hàng trên đỡ đòn, hai hàng dưới trúng đòn, cùng thứ tự với bảng di chuyển.
 
 ## 0.42.9 · 25/12/2026
 

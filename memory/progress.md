@@ -27,3 +27,5 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.42.8 · Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc.
 
 0.42.9 · Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi.
+
+0.42.10 · Dáng phòng thủ và trúng đòn cho tám thú.

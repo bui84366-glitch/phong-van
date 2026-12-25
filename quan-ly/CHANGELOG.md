@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.10 · 25/12/2026
+
+Dáng phòng thủ và trúng đòn cho tám thú. Giữ nguyên mã game.
+
 ## 0.42.9 · 25/12/2026
 
 Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi. Giữ nguyên mã game.

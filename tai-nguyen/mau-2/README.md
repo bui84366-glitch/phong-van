@@ -29,3 +29,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.9 · Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi
 
 [Bảng PNG](trieu-hoi/bang.png) · [Tọa độ và thứ tự](trieu-hoi/muc.json). Đủ tám mã THU trong game/luat/thu.js. Giữ [dáng chờ đã có](../san-tap/thu/thu.png). Dùng hai hàng trên khi di chuyển, hai hàng dưới khi đánh. Cần thêm dáng bị thương và bảo vệ.
+
+## 0.42.10 · Dáng phòng thủ và trúng đòn cho tám thú
+
+[Bảng PNG](bao-ve/bang.png) · [Tọa độ và thứ tự](bao-ve/muc.json). Hai hàng trên đỡ đòn, hai hàng dưới trúng đòn, cùng thứ tự với bảng di chuyển. Khiên xanh đã vẽ trên ô đỡ, tránh chồng thêm hiệu ứng khiên.

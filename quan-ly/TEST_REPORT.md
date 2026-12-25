@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.9
+# Kiểm tra bàn giao · 0.42.10
+
+## 0.42.10 · 25/12/2026
+
+38 ô qua kiểm. So nền tối rồi loại vệt trắng giữa sên và chó.
 
 ## 0.42.9 · 25/12/2026
 
