@@ -1,4 +1,4 @@
-# Phong Van · 1506 files
+# Phong Van · 1509 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -716,15 +716,15 @@ b0c380057f69993d8d2dc9980d4f74c1878d3fec5f2815b740123b6f3af25dca  kiem-thu/test_
 f064a8e06deda7ef24b572ca007842cbd43501a5e973dbdd0f7ebd3963f74b8e  memory/decisions.md
 1fe63b845e7f2654ef65b920d5fd14d51a2f5e3b44979d664724a20dabc406eb  memory/handoff.md
 5a235bffaae0473c1b952da156dafeef48813f205eaa35875de1931f8e456e8f  memory/lessons-learned.md
-981f4ee97de4c06814eda45e4004e0ff12c7c25863c207c7c361c9a929574805  memory/progress.md
+ccf41fc29127dc60bb635b5678bb4bc58cce0e6fa7a9f114ccbcb8af4e054702  memory/progress.md
 f58160164f9de4eab24c8f8e91ffe1d8221d6e5ff783ff11c52fb8ddf4831417  memory/requirements.md
-97226798d42a5e6a0cd134ffae4b654b96d11e8f96c12aa8b29ea5ba0b3f484a  quan-ly/BUGS.md
-e5bcda0a048c0cadbf5a8a7886cea47b57ddd421754c0ab6c56393435525c749  quan-ly/CHANGELOG.md
-39a2a826339f702b4555b5aa142fe9a1e28aa29b656a5027320add1cd8c51097  quan-ly/HANDOFF.md
-467e9f3496a0e9a5728fe507e827d6eaaea812d19f3270632454f0203a95bba0  quan-ly/PROJECT_STATUS.md
+8a7b42ae99a8153e51196b0288be3dca68f46aea34cb9973b08c23ce52326ed7  quan-ly/BUGS.md
+cb12322d54d9a15fe7cd496249d5c621cd3ad55b75bd78622eafe6f20371a27e  quan-ly/CHANGELOG.md
+e86b38e6071d530822016143d9e38d55ad558783a2109cfbb3e486f1086424b0  quan-ly/HANDOFF.md
+56373acf3be03495733b4ecebb97e059791a58556732ca9fe1d73d3fcd41a7a0  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-af01b48575ed06ba421d5c6866efdf0665ca81524a3749040701a3df9e5a14a8  quan-ly/TEST_REPORT.md
-debb682777bfa54ba69eadbfbc2e5666839c4d2f151da89061bd51343352cbcc  quan-ly/TODO.md
+998366bbdd22a9bd79319a4c691bc91393d68acb6767d34d42900d5713e74d5f  quan-ly/TEST_REPORT.md
+a47a5155cbd848b3b8ec0954ceffa4015877d07ea954d4cb333ffb8c9e122ccb  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -1288,7 +1288,7 @@ c6feca46861c883d15eaf97e49555212b638c51f7d99438e155a50519cb88e09  tai-nguyen/hie
 20e933c50cbee9ee130df8b88c1cc33b46002323919f419694e63d82b233b1be  tai-nguyen/hieu-ung/trang-thai.cjs
 d30cf9a3260e725dbb0889689a3d4d5d7bed21205c9517e7545a4f9dca86167b  tai-nguyen/hieu-ung/tu-thuat.cjs
 eaf7c5cbccc754e60bc390ae4d9d0b6bea3c1293cd889125a16440b97ef6c097  tai-nguyen/hieu-ung/vat-lieu.cjs
-4cc58746c4a68884b02ae16f5032e1d6e96bfcde249257a2f98be232a3034266  tai-nguyen/mau-2/README.md
+4cdd32b49747fc4bbeccbbf7b759964fc7f5c86e785d31203a017b9c6d32f905  tai-nguyen/mau-2/README.md
 dd466e03619efdeac1e553183903517305d7071464a1ba5970332a3ae892a0c8  tai-nguyen/mau-2/an/bang.png
 195681ca2fb54290e81885153f9de9e20af2dcb77ac3d38bb4fbd15c00b70c12  tai-nguyen/mau-2/an/muc.json
 b187a76e2473cc7bae38838dcf989a654e9201246bc9433864f31790ac8466d2  tai-nguyen/mau-2/bach-moc/bang.png
@@ -1310,14 +1310,17 @@ c6a2304341dfd5898606bf65cbaf69407fce5c33e9d4ef6655423e0b9c662578  tai-nguyen/mau
 47bcd2c3c01077f108eb71b72522248da8dec0fe9a4703b1127fb83e747cd508  tai-nguyen/mau-2/hanh-trinh-b/muc.json
 fdefac606e8129818d1f794f394cef7e6fd3f6749224b5c41412d094406464d1  tai-nguyen/mau-2/ket-an.png
 a21c4d4490a9f224732750e1e33f0fc42ff319fc9bdffd7226f6c7df2c7520c5  tai-nguyen/mau-2/khung.cjs
-3819c10209f5cf987e8898d440482732ef7e8b317a1202720ee29dc6b489a64c  tai-nguyen/mau-2/kiem.cjs
+edbfb87dc911197621053e5896fee0a4c6d78a10feb8b2f0cb499336d7928747  tai-nguyen/mau-2/kiem.cjs
 82ad719a50c14f334c4de515c665772eb31efb3d82487888e42512ff7019a83f  tai-nguyen/mau-2/moc.png
 196ed2ada3071c7fb38f4a7cfbe29e163b254fd2be751566c72b13c3b392b162  tai-nguyen/mau-2/nem.png
 5a0a71d9cb66ffb6d0febcd267fb4f494ad6e2d631d92c0d51e51364aad4f053  tai-nguyen/mau-2/nhay.png
+7465246012f4b8429e4d4503bab3b5f013948c178a9f292e5a692939968248f8  tai-nguyen/mau-2/than/bang.png
+5a6494d342c1fb30c6dd57c0d5d305ff57d9c3963ee50a95202efdc5b5ddfa13  tai-nguyen/mau-2/than/muc.json
+417488a116619429d9fe68f4c438208391891dcb484e71b777d4ddc70a48a350  tai-nguyen/mau-2/than/so-dang.png
 557c906169e19e052062d22c9f1929e3e8a7f743bf51b1b48e22a0494f7ec520  tai-nguyen/mau-2/thay.png
 71d58f19ca81820c1582a051d83903b23f495d7eca3cc28b5569a09f128cfa8b  tai-nguyen/mau-2/toc/bang.png
-7656f567c8e482e9747583396982ed818fa2862b3d046e28095a63a947af3022  tai-nguyen/mau-2/toc/muc.json
-351f0bca5ffc0fc61f4c76f21c0277002332d1d726269e31119fc26221f9eb1c  tai-nguyen/mau-2/tra-cuu.json
+ec74390711138b90c64a15942a2ea114da6c85babd2fa06ebfa1d41fd0015339  tai-nguyen/mau-2/toc/muc.json
+f9b76b2874ffe8289560c2aa47b98b08753f0e6d52cb02aa7209c16ad9644bca  tai-nguyen/mau-2/tra-cuu.json
 8fd579428a1c3a2d960b4827054c64323a6bcedab86d3fc5f6f1fe15a3df7e01  tai-nguyen/mau-2/trieu-hoi/bang.png
 3bb178f7de0a5a35f6d5591a292099f01225c0a620179b72566ff521653d4182  tai-nguyen/mau-2/trieu-hoi/muc.json
 e0687aebe64e7c3dfd3fda9ed15b383b706985c9ff2748ea49d1936562b47db1  tai-nguyen/mau-2/trung-don.png

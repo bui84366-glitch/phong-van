@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.16
+# Kiểm tra bàn giao · 0.42.17
+
+## 0.42.17 · 25/12/2026
+
+So 18 cách ghép trên hai nền ở cỡ chơi. 112 ô qua kiểm, 1.517 mục tra cứu.
 
 ## 0.42.16 · 25/12/2026
 

@@ -78,3 +78,9 @@ for(const [nhom,luat] of [['quai',QUAI],['trum',BOSS],['thuat',THUAT]]){
  assert.deepEqual(co,new Set(Object.keys(luat)),nhom)
 }
 console.log(oDaDung.size,'mục,',nguon.size,'tệp')
+const than=require('./than/muc.json'),toc=require('./toc/muc.json')
+for(const [i,k] of than.ten.entries()){
+ const [x,y]=than.co[i]
+ assert(x>=0&&x<than.rong&&y>=0&&y<than.neo[i][1],k)
+ assert.equal(toc.ten.filter(t=>t.split('-')[0]===k.split('-')[0]).length,3)
+}

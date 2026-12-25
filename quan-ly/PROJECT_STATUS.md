@@ -1,4 +1,8 @@
-# Tiến độ 0.42.16 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.17 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.17 · 25/12/2026
+
+Học viện, Thanh Trúc và Xích Giáp có thân riêng cho nam và nữ. Hai tên sau là tên tạm cho bộ hình. Vẽ thân theo điểm chân neo và tỉ lệ 0,18. Đặt neo của đầu vào điểm co của thân với tỉ lệ đầu 0,16.
 
 ## 0.42.16 · 25/12/2026
 

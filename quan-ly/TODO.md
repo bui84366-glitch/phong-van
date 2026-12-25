@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.16
+# Việc tiếp theo · 0.42.17
+
+## 0.42.17 · 25/12/2026
+
+Dành cho dáng đứng. Các tư thế khác vẫn dùng hình liền thân.
 
 ## 0.42.16 · 25/12/2026
 

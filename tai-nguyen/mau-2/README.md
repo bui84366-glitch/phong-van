@@ -70,3 +70,9 @@ Tra hiệu ứng và âm thanh cùng mã trong [bảng hình](../hieu-ung/thuat.
 [Đầu và tóc](toc/bang.png) · [Neo cổ](toc/muc.json) · [Bảng nữ đã có](../toan-game/nguoi-choi/nu.png). Tra kieu-toc theo hàng nam rồi nữ. Tra hoc-vien-nu cho 16 dáng gốc, neo chân (192,304). Bảng đầu gồm cả mặt để chọn nhân vật, giữ trán trần.
 
 Chỉ ghép đầu với thân đã tách. Tránh đè lên đầu vẽ liền của bảng nữ.
+
+## 0.42.17 · Ba bộ trang phục ghép được với sáu mẫu đầu
+
+[Bảng thân](than/bang.png) · [Điểm chân và cổ](than/muc.json) · [18 cách phối](than/so-dang.png). Học viện, Thanh Trúc và Xích Giáp có thân riêng cho nam và nữ. Hai tên sau là tên tạm cho bộ hình. Vẽ thân theo điểm chân neo và tỉ lệ 0,18. Đặt neo của đầu vào điểm co của thân với tỉ lệ đầu 0,16.
+
+Dành cho dáng đứng. Các tư thế khác vẫn dùng hình liền thân.
