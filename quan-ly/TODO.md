@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.3
+# Việc tiếp theo · 0.42.4
+
+## 0.42.4 · 25/12/2026
+
+Rà hình thiếu trên toàn game, ưu tiên bộ có thể nhập vào Godot. Kiểm điều khiển trên điện thoại thật.
 
 ## 0.42.3 · 25/12/2026
 

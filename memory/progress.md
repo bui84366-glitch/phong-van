@@ -15,3 +15,5 @@ Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [vi�
 0.42.2 · 126 quái, 42 trùm và sửa nền trong bảng nữ trong tai-nguyen/toan-game.
 
 0.42.3 · 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc trong tai-nguyen/toan-game.
+
+Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.3
+# Kiểm tra bàn giao · 0.42.4
+
+## 0.42.4 · 25/12/2026
+
+Chromium 1366×768, 844×390 giả lập. Đã xem ba cảnh, chuyển sân, thử thuật, hoàn thành mộc nhân bằng J trên máy tính. Không lỗi trang hay HTTP. Chưa thử thắng cả ba bằng cảm ứng.
 
 ## 0.42.3 · 25/12/2026
 

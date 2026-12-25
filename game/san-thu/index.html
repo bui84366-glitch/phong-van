@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#121a31">
+  <title>Phong Vân · Sân thử</title>
+  <link rel="icon" href="../../bo-tai-nguyen/hinh/icons32/secret.png">
+  <link rel="stylesheet" href="san.css">
+</head>
+<body>
+<main id="san" aria-label="Phong Vân · Sân thử chiến đấu">
+  <canvas id="canh" width="1366" height="768" aria-label="Sân đấu. Chạm đối thủ để đánh."></canvas>
+  <div class="hoso">
+    <div class="mat"><img src="../../tai-nguyen/nhan-vat/hoc-vien/dung.png" alt=""></div>
+    <div class="ten">Hạ Phong</div>
+    <div class="thanh mau"><i></i><span></span></div>
+    <div class="thanh ck"><i></i><span></span></div>
+  </div>
+  <button id="chon" aria-label="Chọn sân thử"><span></span><b>▾</b></button>
+  <div class="tienich">
+    <button id="tieng" aria-label="Bật âm thanh" title="Âm thanh">
+      <svg viewBox="0 0 32 32"><path d="M4 12H9L16 6V26L9 20H4Z" fill="currentColor"/><path class="tat" d="M21 12L29 20M21 20L29 12"/><path class="bat" d="M21 11Q26 16 21 21M25 7Q34 16 25 25"/></svg>
+    </button>
+    <button id="rong" aria-label="Toàn màn hình" title="Toàn màn hình"><svg viewBox="0 0 32 32"><path d="M5 12V5H12M20 5H27V12M27 20V27H20M12 27H5V20"/></svg></button>
+    <button id="giup" aria-label="Cách chơi" title="Cách chơi">?</button>
+    <button id="dung" aria-label="Tạm dừng" title="Tạm dừng (Esc)"><svg viewBox="0 0 32 32"><path stroke-width="6" d="M10 7V25M22 7V25"/></svg></button>
+  </div>
+  <div id="viec"><strong></strong><div id="muc"></div><div id="goi"></div></div>
+  <div id="tin" role="status" hidden></div>
+  <div id="can" aria-label="Kéo để di chuyển"><i></i></div>
+  <div id="thuat"></div>
+  <button class="tron" data-nut="com" title="Cơm nắm (H)" aria-label="Ăn cơm nắm"><img src="../../bo-tai-nguyen/hinh/icons/onigiri.png" alt=""><small>H</small><b></b><i hidden></i></button>
+  <button class="tron" data-nut="ne" title="Lướt né (K)" aria-label="Lướt né"><img src="../../bo-tai-nguyen/hinh/icons/dash.png" alt=""><small>K</small><i hidden></i></button>
+  <button class="tron" data-nut="nhay" aria-label="Nhảy" title="Nhảy (W hoặc phím cách)"><svg viewBox="0 0 48 48"><path d="M24 4L45 25H33V42H15V25H3Z" fill="#fff4ba" stroke="#66342c"/></svg><small>W</small></button>
+  <button class="tron" data-nut="danh" aria-label="Đánh" title="Đánh (giữ J để liên kích)">
+    <svg viewBox="0 0 80 80" style="stroke:#571721;fill:#ffca78" stroke-width="3" fill="#ffca78">
+      <g transform="rotate(27 40 40)"><path d="M16 41L22 63H58L66 35L50 18H22Z"/>
+      <rect x="13" y="18" width="14" height="24" rx="5"/><rect x="26" y="12" width="15" height="29" rx="5"/><rect x="40" y="14" width="14" height="26" rx="5"/><rect x="53" y="19" width="13" height="21" rx="5"/>
+      <path d="M58 60L68 44Q70 32 61 32H39Q30 32 33 39Q36 45 48 45Q40 49 41 56"/>
+      <path fill="#f8f2d4" d="M19 57L60 54V68L19 71Z"/><path d="M21 65L58 60" stroke="#b88d71"/></g>
+    </svg><small>J</small>
+  </button>
+  <button class="tron" data-nut="nap" aria-label="Giữ để nạp chakra" title="Đứng yên và giữ R để nạp chakra">
+    <svg viewBox="0 0 48 48"><path fill="#c8fff7" stroke="#124773" d="M24 3Q23 16 12 21Q4 4 6 30A18 18 0 0 0 42 30Q41 18 34 13L33 23Q30 13 24 3Z"/><path fill="#398ded" stroke="none" d="M24 22Q7 40 24 42Q41 40 24 22"/></svg><small>R</small>
+  </button>
+  <div id="man" hidden><section role="dialog" aria-modal="true" aria-labelledby="tua"><h1 id="tua"></h1><div id="noiDung"></div><footer></footer></section></div>
+  <div id="tai">Đang mở sân tập…</div>
+</main>
+<script src="../luat/suc-manh.js"></script>
+<script src="../luat/lang.js"></script>
+<script src="../luat/thuat.js"></script>
+<script src="../luat/quai.js"></script>
+<script src="../luat/di-chuyen.js"></script>
+<script src="../luat/tran.js"></script>
+<script src="../../tai-nguyen/hieu-ung/manifest.js"></script>
+<script src="ve.js"></script>
+<script src="san.js"></script>
+</body>
+</html>

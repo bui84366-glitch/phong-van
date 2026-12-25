@@ -1,4 +1,8 @@
-# Tiến độ 0.42.3 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.4 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.4 · 25/12/2026
+
+Công cụ đối chiếu ba cảnh ở máy, dùng lại luật trận web. Đã nhận các mốc từ GitHub tới a878071. Kho hiện riêng tư.
 
 ## 0.42.3 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.4 · 25/12/2026
+
+Thêm sân thử, cần di chuyển, năm ô thuật, hiệu ứng, âm báo, thời gian tốt nhất và lộ trình. Tách khỏi dữ liệu bản cũ.
+
 ## 0.42.3 · 25/12/2026
 
 Thêm 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc theo mẫu 2, giữ nguyên hình cũ.

@@ -13,12 +13,12 @@
 | 5 | Sửa các tài liệu cũ cho khớp | Bảng quái, trùm, thuật lấy từ luật. Đã sửa hướng dẫn đi thi, cứu người và đánh trùm trong [38 chặng](HANH-TRINH.md). Còn thử đường ít người và nhánh cứu thầy. |
 | 6 | Danh sách hình, hiệu ứng, âm thanh lấy ra từ luật | [Đã ghép 128 mã thuật với hình cơ sở](../tai-nguyen/hieu-ung/README.md). [Danh sách nhân vật và cảnh](CAN-HINH.md) còn thiếu. [60 hiệu ứng và 4 đoạn nhạc](../tai-nguyen/am-thanh/README.md), có [phòng nghe 128 thuật](../tai-nguyen/am-thanh/index.html), chưa nối trận. |
 | 7 | Tạo nốt hình bằng ChatGPT của chủ dự án | Chờ bước 6. Làm cùng đoạn chat vẽ hình. |
-| 8 | **Sân thử** để nhìn thấy quái, trùm, nhân vật đi lại và đánh nhau. Sau đó dựng màn Học viện | Chưa có màn hình nào. |
+| 8 | **Sân thử** để nhìn thấy quái, trùm, nhân vật đi lại và đánh nhau. Sau đó dựng màn Học viện | Có sân thử web riêng cho ba đối thủ. |
 | 9 | Thử trên máy tính và điện thoại nằm ngang | Chưa |
 | 10 | Làm tiếp các chặng sau | Chưa |
 | 11 | Chơi mạng nhiều người | Chưa, cần máy chủ |
 
-**Việc kế tiếp khi chủ dự án bảo làm tiếp:** dựng sân thử web với ba đối thủ, đo nhịp trước khi mở rộng.
+**Việc kế tiếp khi chủ dự án bảo làm tiếp:** đo nhịp trên sân thử, tiếp tục bản Godot theo quyết định mới.
 
 ## Mười bốn hệ thống
 

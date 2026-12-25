@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.42.3
+# Lỗi và trở ngại · 0.42.4
+
+## 0.42.4 · 25/12/2026
+
+Đã sửa trùng tên biến khi đưa thầy vào sân. Dùng HTTP để có hoạt ảnh đầy đủ. Khi mở tệp trực tiếp chỉ dùng hình dự phòng cho hai đối thủ sau.
 
 ## 0.42.3 · 25/12/2026
 

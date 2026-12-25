@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.3
+# Tiếp quản Phong Vân · 0.42.4
+
+## 0.42.4 · 25/12/2026
+
+Xem [sân thử web](../game/san-thu/) và [lộ trình](../game/LO-TRINH.md). Giữ Godot làm bản chính.
 
 ## 0.42.3 · 25/12/2026
 
