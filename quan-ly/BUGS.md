@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.23
+# Lỗi và trở ngại · 0.43.24
+
+## 0.43.24 · 25/12/2026
+
+Nền sau tên ở mẫu sân cũ có nhiều nét đậm. Ghi nhận nguy cơ khó đọc, chưa đo trên thiết bị.
 
 ## 0.43.23 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.23
+# Kiểm tra bàn giao · 0.43.24
+
+## 0.43.24 · 25/12/2026
+
+Đã mở kiểm ảnh tĩnh và so tỷ lệ theo chiều cao. Chưa thử giao diện trên điện thoại.
 
 ## 0.43.23 · 25/12/2026
 

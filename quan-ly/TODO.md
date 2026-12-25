@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.23
+# Việc tiếp theo · 0.43.24
+
+## 0.43.24 · 25/12/2026
+
+Đối chiếu kích thước nhân vật, nhãn và nút trên điện thoại khi có nhiều bóng.
 
 ## 0.43.23 · 25/12/2026
 

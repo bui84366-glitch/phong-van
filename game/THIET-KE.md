@@ -1,5 +1,7 @@
 # Thiết kế màn Học viện ninja
 
+[Đối chiếu mới · Nét nhân vật nhóm hộ tống và cách đọc giao diện](SO-SANH-SAN.md). Bản B là phương án thử. Giữ mẫu 2 để đối chiếu.
+
 [Toàn game](THIET-KE-TONG-THE.md) · [Chín bài và một đêm](COT-TRUYEN.md) · [Mọi điều chủ dự án đã chọn](QUYET-DINH.md)
 
 **Soát lại 25/12/2026.** Phong cách hình theo mẫu 2 bên dưới. Cách chơi theo [quyết định của game](QUYET-DINH.md), mọi điều trước đây ghi là tạm tính đã có câu trả lời ở đó. Màn này chưa dựng. [Bản chơi đơn cũ](../ban-thu/) giữ nguyên.

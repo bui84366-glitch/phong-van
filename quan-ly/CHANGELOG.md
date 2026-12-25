@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.24 · 25/12/2026
+
+Thêm bản B và bảng so sánh. Giữ hình gốc và bản chơi.
+
 ## 0.43.23 · 25/12/2026
 
 Lưu NV-05. Thêm hai ảnh lớn, hai bảng 64 và nguồn. Giữ bảng cũ.

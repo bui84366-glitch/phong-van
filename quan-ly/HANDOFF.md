@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.23
+# Tiếp quản Phong Vân · 0.43.24
+
+## 0.43.24 · 25/12/2026
+
+Đọc [so sánh ba ảnh](../game/SO-SANH-SAN.md) trước khi dựng mẫu nam. Không thay vai trò nhân vật.
 
 ## 0.43.23 · 25/12/2026
 

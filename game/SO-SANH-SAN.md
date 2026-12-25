@@ -1,0 +1,33 @@
+# So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
+
+[Trang chính](../README.md) · [Ngoại hình nhân vật](../tai-nguyen/nhan-vat/NGOAI-HINH.md)
+
+**Hướng chủ dự án muốn** · Giữ nét và dáng của năm nhân vật trong tranh hộ tống. Lấy độ dễ nhìn của giao diện NRO làm chuẩn. Chủ dự án chấm giao diện NRO 8 điểm, phần hình ảnh game 6 điểm. Chưa có điểm cho mẫu mới.
+
+## Bản B · Góc nhìn rộng để chơi thử
+
+[![Bản B](anh-mau/san-nam-nguoi.png)](anh-mau/san-nam-nguoi.png)
+
+**Đề xuất** · Để Hạ Phong cao khoảng 13% chiều cao màn hình. Dùng khăn đỏ và tên xanh viền tối để tìm nhân vật. Tên thầy màu vàng. Mũi tên và thanh máu chỉ vào mộc nhân. Giữ khoảng trời và núi nhạt sau đầu nhân vật, dồn chi tiết ra hai mép. Dòng 3/10 chỉ minh họa cách đọc tiến độ. Các nút và con số trong tranh không thay luật chơi.
+
+| Ảnh do chủ dự án gửi | Điểm dễ nhận ra | Áp dụng cho Phong Vân |
+|---|---|---|
+| 1 · NRO | Nhân vật tóc vàng cao khoảng 12% màn hình. Đường đi thoáng, nhãn ngắn, mục tiêu dễ tìm. Dãy ô kỹ năng chiếm một góc. | Gom thông tin, giữ lối đi thoáng. Dùng biểu tượng riêng. |
+| 2 · Sân học viện | Hạ Phong cao khoảng 15%. Hàng rào, mái nhà, hoa và tên nhân vật cùng có đường nét đậm ở giữa màn hình. | Giữ bố cục điều khiển quen thuộc, giảm tương phản nền phía sau tên và mặt. |
+| 3 · Nhóm hộ tống | Hạ Phong cao khoảng 31%. Tóc, khăn, mũ, cây gậy và màu áo giúp nhận ra từng vai. | Giữ các dấu hiệu đó khi thu nhỏ. Dành góc gần cho xem nhân vật. |
+
+Các tỷ lệ ước lượng từ đỉnh tóc đến chân, không tính tên. Năm người trong tranh là nhóm hộ tống. Mẫu này minh họa nét vẽ, không đổi danh sách bạn học hay vai trò trong truyện.
+
+## Sân cũ trong kho
+
+![Mẫu sân học viện](anh-mau/man-hinh-2.png)
+
+## Tranh tham chiếu trong kho
+
+![Hộ tống rừng trúc](../tai-nguyen/thu-nghiem/ho-tong-rung-truc.png)
+
+## Cần kiểm khi dựng trong game
+
+Trên điện thoại nằm ngang, thử tìm Hạ Phong, đọc tiến độ và xác định đúng mộc nhân khi không phóng to. Sau đó thử lúc tám bóng xuất hiện, khi nhiều người cùng đứng cạnh nhau và khi ngón tay che nút. Cần kiểm đủ các ô kỹ năng và nút thật. Chưa có kết quả thử thiết bị.
+
+25/12/2026 · Bản B do ChatGPT dựng bằng ImageGen từ mẫu gần A trong cuộc trò chuyện, dựa trên ba ảnh chủ dự án gửi. A cao khoảng 20%, được giữ trong chat. Chỉ B có tệp mới trong kho. Dùng nội bộ để duyệt, chưa xác minh quyền phát hành. SHA-256 của bản B là `a6755af7da14dadc6b572e79cfe8a208789f5b3847ac9068992a0acdc5cc45e3`.
