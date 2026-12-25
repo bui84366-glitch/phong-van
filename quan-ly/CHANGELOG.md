@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.22 · 25/12/2026
+
+Lưu lựa chọn 1 và 3, thêm bảng tra dấu của 18 gia tộc theo ô ảnh.
+
 ## 0.43.21 · 25/12/2026
 
 Bổ sung trang xem nhân vật, bảng 96 ảnh, công cụ kiểm và đường dẫn từ trang chính. Ghi nguyên văn TH-16 và tạm gác nhánh thầy trò.

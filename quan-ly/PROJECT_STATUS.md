@@ -1,4 +1,8 @@
-# Tiến độ 0.43.21 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.22 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.22 · 25/12/2026
+
+Người chơi chọn mẫu ngoại hình có sẵn theo cách của NRO. Mỗi gia tộc có nét riêng và chỉ cho chỉnh một số bộ phận. Đã ghi thiết kế, chưa sửa phần hiển thị.
 
 ## 0.43.21 · 25/12/2026
 

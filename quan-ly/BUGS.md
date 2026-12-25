@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.21
+# Lỗi và trở ngại · 0.43.22
+
+## 0.43.22 · 25/12/2026
+
+NV-01 còn mở. Dấu ở tóc có thể bị che khi đổi kiểu. Đây là nguy cơ cần kiểm khi ghép hình.
 
 ## 0.43.21 · 25/12/2026
 

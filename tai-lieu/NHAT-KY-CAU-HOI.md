@@ -466,3 +466,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Ghi nhận một thầy. Tạm gác phần này. Chưa suy ra người nhận thưởng, loại thưởng hay thay đổi luật khác.
 
 **Căn cứ** — [Lời mới nhất](../input/CHAT-2026-12-23.md) chuyển sang kiểm tài nguyên nhân vật.
+
+## 31 · NV-04 · Chọn ngoại hình · 25/12/2026
+
+**Câu hỏi** — Bạn muốn nhân vật người chơi được tùy chỉnh ngoại hình theo hướng nào?
+
+1. Giống NRO, chọn một trong các ngoại hình có sẵn.
+2. Tự chọn tóc, khuôn mặt, mắt, màu da và trang phục.
+3. Mỗi gia tộc có ngoại hình đặc trưng, cho phép tùy chỉnh một số bộ phận.
+4. Kết hợp 2 và 3, mỗi gia tộc có đặc điểm riêng nhưng vẫn cho phép tùy chỉnh ngoại hình.
+
+**Trả lời** — “1 3”
+
+**Trạng thái** — Kết hợp 1 và 3. Người chơi chọn mẫu ngoại hình có sẵn theo cách của NRO. Mỗi gia tộc có nét riêng và chỉ cho chỉnh một số bộ phận. Giữ ba kiểu tóc đã ghi. Chưa chốt thêm phần nào khác được chỉnh.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md), [lựa chọn trước đây](../input/CHAT-2026-12-24-LAM-GAME.md#L165-L167) và [bảng hình](../tai-nguyen/nhan-vat/NGOAI-HINH.md).

@@ -1,5 +1,7 @@
 # Phong Vân
 
+[Xem 3 kiểu tóc nam và bảng dấu của 18 gia tộc](tai-nguyen/nhan-vat/NGOAI-HINH.md)
+
 **Đang kiểm tài nguyên · [01. Xem nhân vật và những điểm cần sửa](tai-nguyen/nhan-vat/README.md)** · [Mở từng ảnh trong 8 nhóm](tai-nguyen/nhan-vat/DANH-SACH.md)
 
 [Nhánh mới · Trở thành thầy](game/LAM-THAY.md) · Đang thiết kế

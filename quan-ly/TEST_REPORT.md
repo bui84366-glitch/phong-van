@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.21
+# Kiểm tra bàn giao · 0.43.22
+
+## 0.43.22 · 25/12/2026
+
+Đối chiếu 18 mã gia tộc giữa lang.json, muc.json và neo.json. Cả 18 ô huy hiệu và 18 ô nhận diện đều có hình. Chưa thử ghép dấu trong game.
 
 ## 0.43.21 · 25/12/2026
 

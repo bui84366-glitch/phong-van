@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+**[Chọn ngoại hình theo gia tộc · Xem mẫu tóc nam và 18 dấu](NGOAI-HINH.md)**
+
 [Trang chính](../../README.md) · [Mở từng ảnh trong 8 nhóm](DANH-SACH.md) · [Lựa chọn vòng 1](../ve-lai/chon-anh-vong-1.md) · [Đính chính vòng 2](../ve-lai/chon-anh-vong-2.md)
 
 **Kiểm ngày 25/12/2026, bản chơi ce5905f.** 96 tệp ảnh trong 8 nhóm của phiếu đầu đều mở được và có hình. Đây là số tệp của phiếu chọn, không phải số nhân vật. Bên dưới còn có các bảng mới trong Godot. Chưa thay ảnh nào.

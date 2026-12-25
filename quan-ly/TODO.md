@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.21
+# Việc tiếp theo · 0.43.22
+
+## 0.43.22 · 25/12/2026
+
+Thử ba kiểu tóc nam với dấu của Ảnh Sơn, Tâm Hoa và Băng Hoa. Xác định phần chỉnh thêm ngoài tóc.
 
 ## 0.43.21 · 25/12/2026
 

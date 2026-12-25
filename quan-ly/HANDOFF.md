@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.21
+# Tiếp quản Phong Vân · 0.43.22
+
+## 0.43.22 · 25/12/2026
+
+Tiếp tục [nhân vật nam](../tai-nguyen/nhan-vat/NGOAI-HINH.md). Giữ nét mịn, ba kiểu tóc và dấu gia tộc. Thầy trò vẫn tạm gác.
 
 ## 0.43.21 · 25/12/2026
 
