@@ -3,7 +3,7 @@ extends Node
 signal phat(ten: String)
 
 const DON := {
-	"luot":"ne", "nhay":"nhay", "cham-dat":"tiep-dat", "tom":"thuy",
+	"cham-bong":"dam", "luot":"ne", "nhay":"nhay", "cham-dat":"tiep-dat", "tom":"thuy",
 	"leo":"go-chan", "truot":"luot-gio", "hut":"luot-gio", "the":"khoi",
 	"nap":"suc", "hong-an":"pha-an", "cho-hoi":"thieu", "thieu-ck":"thieu",
 	"do":"chan", "chan":"chan", "bi-danh":"va-dap", "guc":"ha", "ha":"ha",
@@ -16,6 +16,9 @@ const DON := {
 const UU_TIEN := ["canh-bao","doi-cho","cham-cuoi","ha","pha-an"]
 var bang: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://am/thuat.json"))
 var nen := AudioStreamPlayer.new()
+var nhac := AudioStreamPlayer.new()
+var bai := "san-nang"
+var cho_nhac := true
 var kenh: Array[AudioStreamPlayer] = []
 var mau := {}
 var lan_cuoi := {}
@@ -36,6 +39,9 @@ func _ready() -> void:
 		add_child(a)
 		kenh.append(a)
 	add_child(nen)
+	add_child(nhac)
+	nhac.volume_db = -10
+	doi_nhac(bai)
 	nen.stream = load("res://am/san-tap.ogg")
 	nen.stream.loop = true
 	nen.volume_db = -12
@@ -51,7 +57,13 @@ func _notification(what: int) -> void:
 		if is_node_ready():
 			_dong_bo()
 
+func _exit_tree() -> void:
+	for a in kenh + [nhac,nen]:
+		a.stop()
+		a.stream = null
+
 func _dong_bo() -> void:
+	nhac.stream_paused = not (bat and cho_nhac and not tam)
 	if bat and not tam:
 		if not nen.playing:
 			nen.play()
@@ -69,8 +81,12 @@ func _tieng(ten: String) -> void:
 	if not ten or not bat or tam or moc - lan_cuoi.get(ten, -1.0) < .08:
 		return
 	var uu := ten in UU_TIEN
+	var i := 0
 	for a in kenh:
-		if not a.playing or (uu and a.volume_db < -12):
+		i += 1
+		if not uu and i > 5:
+			return
+		if not a.playing:
 			a.stream = mau[ten]
 			a.volume_db = -10 if uu else -17
 			a.play()
@@ -116,3 +132,17 @@ func nhan(w: Tran, ds: Array) -> void:
 				_tieng({"doc":"doc","ao":"ao","chay":"hoa","te":"chop"}.get(e.hieu,"khoa"))
 			_:
 				_tieng(DON.get(e.k,""))
+
+func doi_nhac(ten: String) -> void:
+	if ten == bai and nhac.stream:
+		return
+	bai = ten
+	var am := load("res://am/" + ten + ".wav") as AudioStreamWAV
+	if not am:
+		return
+	if ten != "sau-mua":
+		am.loop_mode = AudioStreamWAV.LOOP_FORWARD
+		am.loop_end = roundi(am.get_length() * am.mix_rate)
+	nhac.stream = am
+	nhac.play()
+	nhac.stream_paused = not (bat and cho_nhac and not tam)
