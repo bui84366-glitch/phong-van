@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.28
+# Tiếp quản Phong Vân · 0.43.29
+
+## 0.43.29 · 25/12/2026
+
+[B8](../game/SO-SANH-SAN.md) thêm đường chém vào nút đánh, chờ duyệt.
 
 ## 0.43.28 · 25/12/2026
 

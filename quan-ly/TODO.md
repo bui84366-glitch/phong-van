@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.28
+# Việc tiếp theo · 0.43.29
+
+## 0.43.29 · 25/12/2026
+
+Kiểm tra độ rõ của nút đánh B8 trên điện thoại.
 
 ## 0.43.28 · 25/12/2026
 

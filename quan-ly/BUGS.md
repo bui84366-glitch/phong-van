@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.28
+# Lỗi và trở ngại · 0.43.29
+
+## 0.43.29 · 25/12/2026
+
+Đã khôi phục viền xanh ô kỹ năng số 1 trong ảnh B7 và B8.
 
 ## 0.43.28 · 25/12/2026
 

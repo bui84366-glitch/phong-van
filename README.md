@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Xem sân học viện B8 · Nút đánh với đường kiếm cong](game/SO-SANH-SAN.md)**
+
 **[Xem sân học viện B6 · Giao diện bớt bóng](game/SO-SANH-SAN.md)**
 
 **[Xem sân học viện B5](game/SO-SANH-SAN.md)** · Cân bằng cảnh chi tiết của B3 và giao diện dễ đọc của B4.

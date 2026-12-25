@@ -1,5 +1,7 @@
 # Thiết kế màn Học viện ninja
 
+[B8](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. Nút đánh dùng kiếm cong và vệt chém. Giữ nguyên năm nhân vật.
+
 [B6](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. Giảm vệt phản sáng trên các nút và thanh trạng thái.
 
 [B5](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. B3 và B4 dùng để so sánh.

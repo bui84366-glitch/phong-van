@@ -1,5 +1,21 @@
 # So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
 
+## B8 · Nút đánh với đường kiếm cong
+
+[![Sân học viện B8](anh-mau/san-nam-nguoi-b8.png)](anh-mau/san-nam-nguoi-b8.png)
+
+Lưỡi kiếm cong theo vũ khí của Hạ Phong. Vệt chém hình lưỡi liềm gợi chuyển động như trong phim. Các nút nổi hơn B7 một chút. Đây là ảnh tĩnh để duyệt.
+
+25/12/2026 · ChatGPT dùng ImageGen và ImageMagick giữ vùng nhân vật B6. PNG 1670 × 941, chỉ duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `f10b2e3c7a3ca24c19a0f4565fd0d6e5e87a51395a640b7f4791d36f822bdcb8`.
+
+## B7 · Thêm nét cho các ô kỹ năng
+
+[![Sân học viện B7](anh-mau/san-nam-nguoi-b7.png)](anh-mau/san-nam-nguoi-b7.png)
+
+Khôi phục viền xanh cho ô đang chọn. Thêm nét xoáy và bóng đổ nhẹ so với B6.
+
+25/12/2026 · ChatGPT dùng ImageGen và ImageMagick giữ vùng nhân vật B6. PNG 1670 × 941, chỉ duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `1e18ca48aa22c39089284d0b613cac31a5fdfd921d89b63455a5aedf421f8aea`.
+
 ## B6 · Giảm độ bóng
 
 [![Sân học viện B6](anh-mau/san-nam-nguoi-b6.png)](anh-mau/san-nam-nguoi-b6.png)

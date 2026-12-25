@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.29 · 25/12/2026
+
+Tăng nhẹ độ nổi của các nút và đổi biểu tượng đánh thành kiếm cong. Giữ các mẫu trước.
+
 ## 0.43.28 · 25/12/2026
 
 Giảm độ bóng ở thanh trạng thái và nút điều khiển B6. Giữ các mẫu trước.
