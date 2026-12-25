@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.15 · 25/12/2026
+
+Lưu phương án 2 của TH-10, phân biệt 10 học viên sát hạch với tối đa 3 trò chính thức.
+
 ## 0.43.14 · 25/12/2026
 
 Lưu phương án 1 tại TH-09 và thêm ví dụ ghép lớp Làng Cát.

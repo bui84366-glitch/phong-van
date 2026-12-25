@@ -16,7 +16,7 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **TH-03 · Chọn E ngày 25/12/2026** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Số vòng, nội dung từng bài và cách chấm còn mở.
 
-**TH-04 và TH-05 · Cập nhật ngày 25/12/2026** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Người dự thi được tính riêng theo cách hiểu hiện tại. Không dùng nhân vật máy thay học viên. Con số này chỉ áp dụng trong buổi thi, không giới hạn số trò sau khi đỗ.
+**TH-04 và TH-05 · Cập nhật ngày 25/12/2026** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Người dự thi được tính riêng theo cách hiểu hiện tại. Không dùng nhân vật máy thay học viên. Con số 10 chỉ áp dụng khi bắt đầu buổi thi. Xem [giới hạn nhận trò sau khi đỗ](#sau-khi-được-làm-thầy).
 
 **Ai được đăng ký làm học viên? · TH-08 · 25/12/2026** · Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Hạ nhẫn và các cấp cao hơn không được đăng ký vào 10 suất này. Ví dụ, nếu có 9 học viên chưa tốt nghiệp và 1 Hạ nhẫn đăng ký, lớp vẫn thiếu 1 học viên. Thượng nhẫn dự thi được tính riêng.
 
@@ -50,6 +50,8 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 [Bảng đối chiếu tập phim](../tai-lieu/DOI-CHIEU-720.csv) ghi nhận các tình tiết trên từ tóm tắt. Trong phim người thầy thử học trò. Phong Vân đổi góc nhìn để đánh giá người thầy. Cây cầu, túi thuốc và cách chấm là ý tưởng riêng đang chờ duyệt. [Đối chiếu NRO](../tai-lieu/NRO.md) không quy định cách thi này.
 
 ## Sau khi được làm thầy
+
+**TH-10 · 25/12/2026** · Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức. Thầy có thể nhận ít hơn 3 trò. Nếu đã có 2 trò thì còn 1 chỗ. Khi đã đủ 3 trò, thầy không thể nhận thêm người thứ tư.
 
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 

@@ -357,3 +357,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 1. Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Áp dụng cùng TH-05 và TH-08 khi ghép lớp [sát hạch làm thầy](../game/LAM-THAY.md). TH-06 giữ nguyên khi đã vào thi.
+
+## 24 · TH-10 · Số học trò chính thức · 25/12/2026
+
+**Câu hỏi** — Sau khi vượt qua kỳ sát hạch, một người thầy được nhận tối đa bao nhiêu học trò chính thức?
+
+1. Một học trò.
+2. Ba học trò, tương tự tổ nhẫn giả trong phim.
+3. Năm học trò.
+4. Mười học trò.
+5. Không giới hạn.
+
+**Trả lời** — “2”
+
+**Trạng thái** — Đã chốt phương án 2. Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Giữ yêu cầu 10 học viên khi bắt đầu thi. [Quy định sau khi đỗ](../game/LAM-THAY.md#sau-khi-được-làm-thầy).

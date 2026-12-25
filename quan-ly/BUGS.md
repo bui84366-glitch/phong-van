@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.14
+# Lỗi và trở ngại · 0.43.15
+
+## 0.43.15 · 25/12/2026
+
+Đã sửa câu dễ gây hiểu nhầm rằng số học trò chính thức không giới hạn.
 
 ## 0.43.14 · 25/12/2026
 

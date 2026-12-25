@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.14
+# Kiểm tra bàn giao · 0.43.15
+
+## 0.43.15 · 25/12/2026
+
+Đối chiếu TH-10 với TH-05 trong tài liệu. Chưa thử nhận học trò trong game.
 
 ## 0.43.14 · 25/12/2026
 

@@ -1,6 +1,6 @@
 # Phong Vân · Từ học viên đến người dẫn đường
 
-**TH-04 và TH-05** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng. [Quy định riêng cho buổi thi](LAM-THAY.md). Không ghép bạn máy vào chỗ trống.
+**TH-04 và TH-05** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng. Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức. [Quy định riêng cho buổi thi](LAM-THAY.md). Không ghép bạn máy vào chỗ trống.
 
 **TH-03 · E** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Xem ví dụ đang đề xuất](LAM-THAY.md).
 

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.14 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.15 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.15 · 25/12/2026
+
+Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức. Đã cập nhật thiết kế, chưa triển khai.
 
 ## 0.43.14 · 25/12/2026
 

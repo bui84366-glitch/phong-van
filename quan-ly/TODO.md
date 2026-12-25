@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.14
+# Việc tiếp theo · 0.43.15
+
+## 0.43.15 · 25/12/2026
+
+Khi có bản chơi, kiểm nhận trò thứ ba và từ chối trò thứ tư, kể cả khi hai người cùng xin vào chỗ cuối.
 
 ## 0.43.14 · 25/12/2026
 

@@ -1,6 +1,6 @@
 # Quyết định
 
-TH-04 và TH-05 · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng. [Điều kiện bắt đầu](../game/LAM-THAY.md).
+TH-04 và TH-05 · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng. Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức. [Điều kiện bắt đầu](../game/LAM-THAY.md).
 
 TH-03 · E · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Qua cầu trong sương](../game/LAM-THAY.md) là ví dụ chờ duyệt. Chưa chốt ba vòng.
 

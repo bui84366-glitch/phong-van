@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.14
+# Tiếp quản Phong Vân · 0.43.15
+
+## 0.43.15 · 25/12/2026
+
+[TH-10](../game/LAM-THAY.md#sau-khi-được-làm-thầy) giới hạn số trò sau khi đỗ. Giữ TH-05 cho buổi thi.
 
 ## 0.43.14 · 25/12/2026
 
