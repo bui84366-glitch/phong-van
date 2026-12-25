@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.44
+# Tiếp quản Phong Vân · 0.43.45
+
+## 0.43.45 · 25/12/2026
+
+[Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Tiếp tục dùng 01–05 làm chuẩn. Số 21–30 theo thứ tự các vai chưa có hồ sơ riêng trong sổ.
 
 ## 0.43.44 · 25/12/2026
 

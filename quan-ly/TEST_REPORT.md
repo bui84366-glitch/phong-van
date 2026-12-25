@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.44
+# Kiểm tra bàn giao · 0.43.45
+
+## 0.43.45 · 25/12/2026
+
+[Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Đã xem lại mười ảnh ở cỡ nhỏ và đối chiếu tên với sổ nhân vật. Chưa thử chuyển động.
 
 ## 0.43.44 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.45 · 25/12/2026
+
+[Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Thêm hai bảng và mười hồ sơ có ảnh riêng. Giữ nguyên nhóm 01–20.
+
 ## 0.43.44 · 25/12/2026
 
 [Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Thêm hai bảng và mười ảnh riêng. Gỡ 26 ảnh cũ cùng tệp nhập đi kèm. Giữ các bảng chuyển động, cảnh và nguồn đang dùng.

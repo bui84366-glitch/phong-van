@@ -934,6 +934,94 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [trung-don.png](../../tai-nguyen/nhan-vat/hoc-vien/trung-don.png) | Ảnh |
 | [viet-bai.png](../../tai-nguyen/nhan-vat/hoc-vien/viet-bai.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/mau-21-30
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [21-25.png](../../tai-nguyen/nhan-vat/mau-21-30/21-25.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-21-30/21-hoang-sa
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [21-hoang-sa.png](../../tai-nguyen/nhan-vat/mau-21-30/21-hoang-sa/21-hoang-sa.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/21-hoang-sa/README.md) | 21 · Thầy Hoàng Sa |
+
+## tai-nguyen/nhan-vat/mau-21-30/22-moc-huong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [22-moc-huong.png](../../tai-nguyen/nhan-vat/mau-21-30/22-moc-huong/22-moc-huong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/22-moc-huong/README.md) | 22 · Bà Mộc Hương |
+
+## tai-nguyen/nhan-vat/mau-21-30/23-hai-van
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [23-hai-van.png](../../tai-nguyen/nhan-vat/mau-21-30/23-hai-van/23-hai-van.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/23-hai-van/README.md) | 23 · Thầy Hải Vân |
+
+## tai-nguyen/nhan-vat/mau-21-30/24-tuyet-ngan
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [24-tuyet-ngan.png](../../tai-nguyen/nhan-vat/mau-21-30/24-tuyet-ngan/24-tuyet-ngan.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/24-tuyet-ngan/README.md) | 24 · Cô Tuyết Ngân |
+
+## tai-nguyen/nhan-vat/mau-21-30/25-loi-hac
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [25-loi-hac.png](../../tai-nguyen/nhan-vat/mau-21-30/25-loi-hac/25-loi-hac.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/25-loi-hac/README.md) | 25 · Thầy Lôi Hạc |
+
+## tai-nguyen/nhan-vat/mau-21-30
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [26-30.png](../../tai-nguyen/nhan-vat/mau-21-30/26-30.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-21-30/26-kim-vu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [26-kim-vu.png](../../tai-nguyen/nhan-vat/mau-21-30/26-kim-vu/26-kim-vu.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/26-kim-vu/README.md) | 26 · Cô Kim Vũ |
+
+## tai-nguyen/nhan-vat/mau-21-30/27-thach-son
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [27-thach-son.png](../../tai-nguyen/nhan-vat/mau-21-30/27-thach-son/27-thach-son.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/27-thach-son/README.md) | 27 · Thầy Thạch Sơn |
+
+## tai-nguyen/nhan-vat/mau-21-30/28-hong-ngoc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [28-hong-ngoc.png](../../tai-nguyen/nhan-vat/mau-21-30/28-hong-ngoc/28-hong-ngoc.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/28-hong-ngoc/README.md) | 28 · Cô Hồng Ngọc |
+
+## tai-nguyen/nhan-vat/mau-21-30/29-co-tung
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [29-co-tung.png](../../tai-nguyen/nhan-vat/mau-21-30/29-co-tung/29-co-tung.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/29-co-tung/README.md) | 29 · Ông Cổ Tùng |
+
+## tai-nguyen/nhan-vat/mau-21-30/30-hoang-quang
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [30-hoang-quang.png](../../tai-nguyen/nhan-vat/mau-21-30/30-hoang-quang/30-hoang-quang.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/30-hoang-quang/README.md) | 30 · Hoàng Quang |
+
+## tai-nguyen/nhan-vat/mau-21-30
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-21-30/README.md) | Nhân vật 21–30 |
+
 ## tai-nguyen/nhan-vat/ra-soat
 
 | Mở tệp | Nội dung hoặc loại |

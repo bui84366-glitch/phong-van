@@ -1,4 +1,8 @@
-# Tiến độ 0.43.44 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.45 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.45 · 25/12/2026
+
+[Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Có 30 hồ sơ, trong đó nhóm mới gồm 8 giáo viên và 2 nhân vật làng Lá.
 
 ## 0.43.44 · 25/12/2026
 

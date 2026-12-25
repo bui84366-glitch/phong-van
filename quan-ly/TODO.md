@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.44
+# Việc tiếp theo · 0.43.45
+
+## 0.43.45 · 25/12/2026
+
+[Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Khi làm chuyển động, kiểm tra sợi chỉ, giọt nước và mũi kiếm lúc đổi hướng.
 
 ## 0.43.44 · 25/12/2026
 

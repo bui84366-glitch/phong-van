@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.44
+# Lỗi và trở ngại · 0.43.45
+
+## 0.43.45 · 25/12/2026
+
+[Nhóm 21–30](../tai-nguyen/nhan-vat/mau-21-30/README.md) · Các mẫu mới còn nền kem, cần tách nền trước khi dùng trong game.
 
 ## 0.43.44 · 25/12/2026
 

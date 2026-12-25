@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+**[Xem mẫu 21–30 và ảnh riêng từng người](mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.
+
 **[Xem 10 nhân vật 11–20 đã chốt](./chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](./chot-05/README.md) · [Mẫu 06–10](./chot-06-10/README.md)
 
 25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
@@ -36,6 +38,16 @@
 - [18 · Thầy Ngân Hạc](chot-11-20/18-ngan-hac/README.md)
 - [19 · Nhật Minh](chot-11-20/19-nhat-minh/README.md)
 - [20 · Đào Chi](chot-11-20/20-dao-chi/README.md)
+- [21 · Thầy Hoàng Sa](mau-21-30/21-hoang-sa/README.md)
+- [22 · Bà Mộc Hương](mau-21-30/22-moc-huong/README.md)
+- [23 · Thầy Hải Vân](mau-21-30/23-hai-van/README.md)
+- [24 · Cô Tuyết Ngân](mau-21-30/24-tuyet-ngan/README.md)
+- [25 · Thầy Lôi Hạc](mau-21-30/25-loi-hac/README.md)
+- [26 · Cô Kim Vũ](mau-21-30/26-kim-vu/README.md)
+- [27 · Thầy Thạch Sơn](mau-21-30/27-thach-son/README.md)
+- [28 · Cô Hồng Ngọc](mau-21-30/28-hong-ngoc/README.md)
+- [29 · Ông Cổ Tùng](mau-21-30/29-co-tung/README.md)
+- [30 · Hoàng Quang](mau-21-30/30-hoang-quang/README.md)
 
 ## Tài liệu kỹ thuật trước khi chốt
 
