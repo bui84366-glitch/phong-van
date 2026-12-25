@@ -387,4 +387,135 @@ module.exports=({clip,oval,poly,line,spark,around})=>{
    const x=24+j*10,y=40+56*t+8*S(j+4*t)
    path(H,10,[x,18],[x,y]);dot(x,y,8,Y)
  }),null,[64,98])
+ // Rối, quạt, huyết kế và nhẫn thuật đặc biệt
+ add('roi-qua',front,430,({head,path,leaf,t})=>{
+   both(h=>path(A,1,[9,64+34*h],[31-10*t,64+6*h]))
+   head(40-8*t,64,0,H)
+   many(3,j=>leaf(63+37*t,64+(j-1)*(6+15*t),.3*(j-1),12,W))
+ })
+ add('roi-kien',target,550,({fill,dot,t,path})=>both(h=>{
+   const x=64+h*(36-21*t)
+   fill(H,[x,33],[x+h*16,40],[x+h*17,85],[x,96],[x,82],[x+h*6,64],[x,49])
+   dot(x,44,6,D);dot(x,85,6,D);path(Y,5,[x,85],[x-h*15,85])
+ }))
+ add('tram-roi',target,-1120,({dot,path,a})=>many(12,j=>{
+   const x=24+j%4*26,y=38+Math.floor(j/4)*30+5*S(a+j)
+   path(A,1,[64,11],[x,y]);dot(x,y,6,H)
+   both(h=>{path(D,3,[x,y+5],[x+h*9,y+9]);dot(x+h*9,y+9,3,Y)})
+ }))
+ add('quat-bao',front,530,({cres,path,t})=>many(5,j=>{
+   const v=-.9+j*.44
+   path(H,4,[30,64],[30+32*C(v),64+32*S(v)])
+   cres(30,64,36+21*t+j,v,.41,10,P)
+ }))
+ add('chon-gio',front,550,({dot,leaf,ring,cres,t})=>{
+   const x=42+50*t,y=57-11*S(t*PI)
+   cres(63,91,43,3.38,2.53,8,P)
+   ring(x-17,y-9,13,12,H,6,.9,4.4)
+   dot(x,y,14,H,7);leaf(x+13,y-6,-.5,8,Y);dot(x+11,y-5,2,K)
+ })
+ add('quat-lon',front,770,({cres,curve,t})=>{
+   many(4,j=>cres(64,64,24+10*j,j+5*t,2.9,8,P))
+   curve(H,3,u=>[64+35*u*S(17*u+5*t),103-81*u],42)
+ })
+ add('hoa-nuoc',mid,640,({body,dot,ring,t,b})=>{
+   body((x,y,r,h)=>dot(x-18+36*t,y+12*b,r*(1-.6*b),I,h))
+   many(8,(j,u)=>dot(39+52*u,55+44*((u+t)%1),3,W,6))
+   ring(46+36*t,109,24,6,B,3)
+ })
+ add('tay-nuoc',hand,410,({dot,t,fill})=>{
+   fill(B,[17,53],[78,40],[78,88],[17,75])
+   dot(70,64,20+11*t,I)
+   many(4,j=>{dot(82+10*t,43+j*14,9,I);dot(93+18*t,42+j*14+6*S(j+t*5),4,W)})
+ })
+ add('sung-nuoc',front,320,({path,ring,mark,t})=>{
+   path(B,8,[19,64],[110,64]);path(W,3,[19,64],[110,64]);mark(19,64,8+4*t,I)
+   many(4,j=>ring(33+18*j+16*t,64,5,8+3*j,I,2))
+ })
+ add('rong-bang',orb,-610,({fill,path,gem,t,a})=>{
+   fill(I,[29,64],[54,42],[115,64],[54,86]);fill(P,[54,42],[115,64],[49,64])
+   path(B,2,[46,64],[62,58],[68,66],[91,64])
+   many(6,(j,u)=>gem(15+j*5,67+32*((t+u)%1),4,W,3,a+j))
+ })
+ add('dieu-lieu',hand,510,({curve,t})=>many(7,j=>curve(W,3,u=>[64+(j-3)*15*u+8*S(5*t+3*u),31+62*u*u+6*S(j+4*t)])))
+ add('dieu-tra-mi',hand,560,({cres,t,dot})=>{
+   many(7,(j,u,v)=>cres(64+17*C(v+t),64+17*S(v+t),27,v+t-1.4,3.8,10,W))
+   dot(64,64,8,H)
+ })
+ add('rung-xuong',floor,620,({fill,dot,t})=>many(7,j=>{
+   const x=19+j*15
+   fill(W,[x-7,99],[x-3,78-20*t],[x+9,80-t*(31+23*S(j*4))],[x+6,99]);dot(x,90,3,N,5)
+ }),null,[64,99])
+ add('don-kim',target,440,({cres,leaf,t})=>{
+   both(h=>cres(64+18*h*(1-t),64,29,h>0?-1.5:1.64,3,10,Y))
+   leaf(64,64,0,7+16*t,W)
+ })
+ add('vat-sam',target,570,({cres,path,t})=>{
+   cres(64,61,42,3,1+3.95*t,13,Y)
+   both(h=>path(L,3,[64,101],[64+24*h,87],[64+14*h,103],[64+43*t*h,93]))
+ })
+ add('mat-me','Tầm mắt',-940,({ring,dot,a})=>{
+   const r=17+12*S(a)
+   ring(64,64,48,r,R,5);dot(64,64,15,R,r*.66)
+   ring(64,64,10,r*.46,K,2,a,4);dot(64,64,5,K,r*.27)
+ })
+ add('nuoc-do',front,500,({curve,t,dot})=>{
+   curve(R,7,u=>[11+84*u,64+24*S(7*u-4*t)])
+   many(5,j=>dot(96+4*j,64+24*S(7-4*t)+j*6*t,5-j*.6,D))
+ })
+ add('rong-do',target,930,({curve,head,t,b})=>{
+   const f=u=>[64+39*u*b*C(10*u-5*t),64+35*u*b*S(10*u-5*t)]
+   curve(R,11,f,48);head(...f(1),-t,D)
+ })
+ add('trang-khuyet',hand,370,({cres,t})=>cres(62,64,47,2.9-t,-1.5-1.7*t,12,W))
+ add('chem-doi',hand,480,({cres,t})=>both(h=>cres(64+16*h,64,33,h*PI*.5+3*t,3.5,9,h>0?W:I)))
+ add('kiem-set',front,470,({dot,path,leaf,t})=>{
+   many(8,j=>dot(20+12*j,81-j*5-13*t,8+3*S(j+t*5),N))
+   path(W,6,[14,91],[113,36])
+   many(6,j=>leaf(29+14*j,77-8*j,-1.2+.25*S(j+6*t),13,O))
+ })
+ add('mat-dinh',target,660,({gem,path,t})=>both(h=>{
+   path(Y,4,[64+h*42,64],[64+h*31*max(0,2*t-1),64+15*S(PI*t)])
+   gem(64+h*42,64,13,H,6,h*t)
+ }))
+ add('phan-than-sap',mid,770,({body,gem,dot,t})=>{
+   body((x,y,r,h)=>{gem(x,y,r+2,Y,6,t);dot(x,y+h+9*t,r*.46,H,4+4*t)})
+ })
+ add('nghin-ngoi',target,580,({gem,leaf,t})=>many(6,(j,u,v)=>{
+   const x=64+(14+30*t)*C(v),y=64+(14+30*t)*S(v)
+   gem(x,y,9,Y,6);leaf(x,y,v,12,K);leaf(x-6,y-6,v+1,6,I)
+ }))
+ add('chim-dat',orb,480,({fill,dot,t,gem})=>{
+   both(h=>fill(W,[40,64],[27,64+h*(47-32*t)],[77,64+h*12],[90,64]))
+   dot(83,64,21,W,10);dot(95,61,3,K)
+   many(5,j=>gem(11+6*j,70+17*S(j+5*t),3,W,4,t))
+ })
+ add('nhen-no',floor,580,({path,dot,t})=>many(3,j=>{
+   const x=29+j*35,y=48+j%2*34
+   both(h=>many(4,k=>path(N,2,[x,y],[x+h*12,y-15+9*k],[x+h*(14+5*t),y-8+10*k])))
+   dot(x,y,10,K,13);path(O,1+5*t,[x-3,y-7],[x+3,y],[x-3,y+7])
+ }))
+ add('rong-dat',target,780,({gem,head,t,leaf})=>{
+   many(10,(j,u)=>{
+     const v=2.94+3.4*u+.61*t
+     gem(64+41*C(v),71+41*S(v),11,H,6,v)
+     leaf(64+50*C(v),71+50*S(v),v,8,O)
+   })
+   head(64+41*C(.61*t),71+41*S(.61*t),1,H)
+ })
+ add('da-nhe','Mắt cá',670,({curve,leaf,t})=>{
+   curve(H,3,u=>[64-41*S(u*3),99-58*u*t])
+   many(7,j=>leaf(30+j*11,83+11*C(j)-52*t,t*4+j,8,H))
+ },null,[64,99])
+ add('da-nang',floor,520,({fill,path,t})=>{
+   const y=17+34*t
+   fill(H,[39,y],[89,y],[89,y+43],[39,y+43])
+   many(3,j=>path(D,3,[14+8*j,91+6*j],[44,95+6*j],[51,100+6*j],[82,100+6*j],[108-5*j,91+6*j]))
+ },null,[64,99])
+ add('khoi-tran',target,580,({path,gem,t,dot})=>{
+   for(const r of [-9,9])path(I,2,[36+r,36-r],[92+r,36-r],[92+r,92-r],[36+r,92-r],[36+r,36-r])
+   for(const x of [36,92])for(const y of [36,92])path(W,2,[x-9,y+9],[x+9,y-9])
+   dot(64,64,10-8*t,W)
+   many(13,(j,u,v)=>gem(64+47*t*C(v),64+47*t*S(v),3,I,4,.785))
+ })
 }
