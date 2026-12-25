@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.5
+# Kiểm tra bàn giao · 0.43.6
+
+## 0.43.6 · 25/12/2026
+
+Đối chiếu trả lời cũ ở dòng 519–521 trong CHAT-2026-12-24-LAM-GAME.md với TH-01. Chỉ thay tài liệu, chưa có nhánh chơi để thử.
 
 ## 0.43.5 · 25/12/2026
 

@@ -12,6 +12,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [COT-TRUYEN.md](../../game/COT-TRUYEN.md) | Chương mở đầu · Học viện |
 | [HANH-TRINH.md](../../game/HANH-TRINH.md) | Phong Vân · 38 chặng từ học viện đến ngày làm hòa |
 | [KE-HOACH.md](../../game/KE-HOACH.md) | Kế hoạch làm game Phong Vân |
+| [LAM-THAY.md](../../game/LAM-THAY.md) | Trở thành thầy |
 | [LO-TRINH.md](../../game/LO-TRINH.md) | Phong Vân · Từ sân thử đến bản phát hành |
 | [NGOAI-TRUYEN.md](../../game/NGOAI-TRUYEN.md) | Phong Vân · Ngoại truyện và hoạt động phụ |
 | [NHAT-KY.md](../../game/NHAT-KY.md) | Nhật ký làm game |

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.5
+# Tiếp quản Phong Vân · 0.43.6
+
+## 0.43.6 · 25/12/2026
+
+Đọc [nhánh làm thầy](../game/LAM-THAY.md) và TH-01. Giữ quyết định về quyền lợi của thầy.
 
 ## 0.43.5 · 25/12/2026
 

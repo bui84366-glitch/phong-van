@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.5
+# Lỗi và trở ngại · 0.43.6
+
+## 0.43.6 · 25/12/2026
+
+Đề xuất thưởng cho thầy ở lượt trước trái với quyết định chỉ là danh nghĩa. Đã đối chiếu lời gốc và sửa hướng dẫn.
 
 ## 0.43.5 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.6 · 25/12/2026
+
+Thêm [nhánh làm thầy](../game/LAM-THAY.md), lưu TH-01 và liên kết từ yêu cầu, thiết kế, bộ nhớ và trang chính.
+
 ## 0.43.5 · 25/12/2026
 
 Cập nhật yêu cầu, bảng đối chiếu, vai trò nhiệm vụ và liên kết trang chính. Giải thích 24 giai đoạn. Không đổi bản chơi.

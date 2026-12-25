@@ -187,7 +187,7 @@ Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối 
 
 **Điều đã chốt** · Không dùng Boruto làm nguồn. Chưa thấy lời dặn riêng yêu cầu xóa ba nhiệm vụ. Bản mới không bắt buộc dùng nhân vật, số khu vực hay thứ tự nhiệm vụ của bản cũ.
 
-**Điều chờ bạn chọn** · Có muốn giữ ý tưởng trở thành thầy và vượt năm trận trong cốt truyện riêng của Phong Vân không? Trong lúc chờ, giữ đủ bản gốc, chưa đưa ba nhiệm vụ vào bản mới. Xem [các phần đã chốt và đề xuất trong luồng chơi](LUONG-CHOI.md).
+**Hướng mới ngày 25/12/2026** · [Trở thành thầy](../game/LAM-THAY.md) là hướng phát triển một nhánh riêng. Vẫn giữ quan hệ thầy trò ở mức danh nghĩa. Chưa chốt thời điểm mở nhánh hay việc dùng lại thử thách năm trận. Giữ nguyên cả ba nhiệm vụ trong bản cũ. Xem [các phần đã chốt và đề xuất trong luồng chơi](LUONG-CHOI.md).
 
 ## 7. Nếu chỉ muốn xem tiến độ thì đọc đâu?
 

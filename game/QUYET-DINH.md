@@ -1,5 +1,7 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
+**25/12/2026** · [Trở thành thầy](LAM-THAY.md) được đề xuất thành nhánh riêng. Giữ quan hệ danh nghĩa, chưa chốt mốc mở nhánh.
+
 Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lại. [Nguyên văn 106 câu đã hỏi và lời đáp](../input/CHAT-2026-12-24-LAM-GAME.md). Các câu 01–11 nằm ở [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md). Khi hai chỗ nói khác nhau, lấy câu trả lời mới hơn.
 
 ## Hướng chung, mới nhất

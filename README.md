@@ -1,5 +1,7 @@
 # Phong Vân
 
+[Nhánh mới · Trở thành thầy](game/LAM-THAY.md) · Đang thiết kế
+
 [Hành trang, nhiệm vụ và bản đồ theo hướng NRO](tai-lieu/YEU-CAU.md#giao-diện-và-vật-phẩm-sẽ-dùng-thế-nào) · [Ba nhiệm vụ cũ còn ở đâu?](tai-lieu/YEU-CAU.md#6-ba-nhiệm-vụ-cũ-còn-ở-đâu)
 
 **Tra nhanh trên điện thoại** · [Tìm theo việc cần sửa](quan-ly/BAN-DO.md) · [Mẫu nhờ AI làm tiếp](quan-ly/GIAO-VIEC.md) · [Mục lục tất cả tệp](quan-ly/tra-cuu/README.md)

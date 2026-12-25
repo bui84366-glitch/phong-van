@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.5
+# Việc tiếp theo · 0.43.6
+
+## 0.43.6 · 25/12/2026
+
+TH-01 · Xác định thời điểm mở nhánh. Chưa áp dụng thử thách năm trận. Không hỏi lại quyền lợi của thầy.
 
 ## 0.43.5 · 25/12/2026
 

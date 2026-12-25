@@ -222,3 +222,17 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Xem trong dự án trước. Chủ dự án thích hình nhóm năm người đi làm nhiệm vụ. Chưa chốt mẫu mới hay vẽ tiếp mọi dáng.
 
 **Căn cứ** — Phản hồi trực tiếp trong phiên. Ảnh khớp nhất trong kho là [hộ tống rừng trúc](../tai-nguyen/thu-nghiem/ho-tong-rung-truc.png). Chỉ đối chiếu cách vẽ và bố cục, không khôi phục luật 09A đã rút. [Mẫu 01](../tai-nguyen/ve-lai/ban-cung-lop/mau-dung-01.png) giữ bốn bạn cũ, đặt cạnh Hạ Phong ở cảnh xem riêng.
+
+## 15 · TH-01 · Nhánh làm thầy · 25/12/2026
+
+**Câu hỏi** — “Ba nhiệm vụ trên bạn muốn xử lý thế nào?”
+
+- A. Giữ nguyên nội dung cũ.
+- B. Giữ ý tưởng, phát triển thành hệ thống sư đồ, truyền dạy và sát hạch riêng của Phong Vân.
+- C. Chỉ lưu trữ để tham khảo sau.
+
+**Trả lời** — “Mình nghĩ thành thầy sẽ là 1 nhánh mới”
+
+**Trạng thái** — Ghi nhận hướng mở nhánh riêng. Chưa chọn trọn phương án B. Giữ quyết định thầy trò chỉ là danh nghĩa. Thời điểm mở và việc dùng lại thử thách năm trận còn để ngỏ.
+
+**Căn cứ** — [Lời mới](../input/CHAT-2026-12-23.md), [lời đáp về quyền lợi của thầy](../input/CHAT-2026-12-24-LAM-GAME.md#L519-L521) và [thiết kế nhánh](../game/LAM-THAY.md).
