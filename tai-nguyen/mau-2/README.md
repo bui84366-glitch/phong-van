@@ -4,7 +4,7 @@
 
 Bản 0.42.7 ngày 25/12/2026. Ba dáng đứng lấy từ [ảnh mẫu của chủ dự án](../../game/anh-mau/man-hinh-2.png). [Chín tư thế](dong-tac.png) do ImageGen dựng theo ảnh ấy. Dùng trong sân thử nội bộ. Chưa duyệt quyền phát hành. SHA-256 theo [danh mục](../../kiem-thu/danh-muc.sha256).
 
-Chạy `node tai-nguyen/mau-2/khung.cjs` ở gốc kho với @napi-rs/canvas. Mỗi ô 160 × 144, neo chân (80,136), nhìn phải. [Ảnh trong sân web](../../game/san-thu/xem.png). Tư thế né tạm dùng bước chạy, kiệt sức dùng trúng đòn. Mảnh đỏ trên trán theo mẫu minh họa, cần tách ra khi ghép trang bị theo tiến độ học viện.
+Chạy `node tai-nguyen/mau-2/khung.cjs` ở gốc kho với @napi-rs/canvas. Mỗi ô 160 × 144, neo chân (80,136), nhìn phải. [Ảnh trong sân web](../../game/san-thu/xem.png). Đã có [sáu dáng bổ sung](ha-phong/muc.json) để thay các dáng tạm khi tích hợp. Mảnh đỏ trên trán theo mẫu minh họa, cần tách ra khi ghép trang bị theo tiến độ học viện.
 
 ## Sàng lọc toàn kho tại 35f6c7e
 
@@ -28,7 +28,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 
 ## 0.42.9 · Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi
 
-[Bảng PNG](trieu-hoi/bang.png) · [Tọa độ và thứ tự](trieu-hoi/muc.json). Đủ tám mã THU trong game/luat/thu.js. Giữ [dáng chờ đã có](../san-tap/thu/thu.png). Dùng hai hàng trên khi di chuyển, hai hàng dưới khi đánh. Cần thêm dáng bị thương và bảo vệ.
+[Bảng PNG](trieu-hoi/bang.png) · [Tọa độ và thứ tự](trieu-hoi/muc.json). Đủ tám mã THU trong game/luat/thu.js. Giữ [dáng chờ đã có](../san-tap/thu/thu.png). Dùng hai hàng trên khi di chuyển, hai hàng dưới khi đánh. Đã bổ sung hai dáng ở 0.42.10.
 
 ## 0.42.10 · Dáng phòng thủ và trúng đòn cho tám thú
 
@@ -45,3 +45,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.13 · Bảng ấn 64 × 64 theo 14 mã luật
 
 [Bảng PNG](an/bang.png) · [Tọa độ và thứ tự](an/muc.json). Mười hai ấn đầu dùng linh vật gợi nhớ, Mão dùng thỏ. Hai ấn đặc biệt dùng tay, hai ô cuối là nắm và mở bàn tay. Các đầu linh vật chỉ là ký hiệu nhận biết, cần hình ngón tay riêng cho bài dạy kết ấn.
+
+## 0.42.14 · Bổ sung sáu dáng còn thiếu của Hạ Phong
+
+[Bảng PNG](ha-phong/bang.png) · [Tọa độ và thứ tự](ha-phong/muc.json). Né, ngồi thiền, viết bài, cúi chào, mừng và kiệt sức. Cộng với mười tư thế sẵn có thành 16 dáng. Dùng neo chân từng ô, kiểm khi chuyển dáng.

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.14 · 25/12/2026
+
+Bổ sung sáu dáng còn thiếu của Hạ Phong. Giữ nguyên mã game.
+
 ## 0.42.13 · 25/12/2026
 
 Bảng ấn 64 × 64 theo 14 mã luật. Giữ nguyên mã game.

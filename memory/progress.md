@@ -35,3 +35,5 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.42.12 · Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ.
 
 0.42.13 · Bảng ấn 64 × 64 theo 14 mã luật.
+
+0.42.14 · Bổ sung sáu dáng còn thiếu của Hạ Phong.

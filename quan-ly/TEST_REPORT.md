@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.13
+# Kiểm tra bàn giao · 0.42.14
+
+## 0.42.14 · 25/12/2026
+
+Xem sáu ô trên nền xanh, kiểm 100 ô trong bảy bảng. Không trùng ô và không chạm biên.
 
 ## 0.42.13 · 25/12/2026
 

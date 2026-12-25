@@ -1,4 +1,8 @@
-# Tiến độ 0.42.13 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.14 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.14 · 25/12/2026
+
+Né, ngồi thiền, viết bài, cúi chào, mừng và kiệt sức. Cộng với mười tư thế sẵn có thành 16 dáng.
 
 ## 0.42.13 · 25/12/2026
 

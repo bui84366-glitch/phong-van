@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.13
+# Việc tiếp theo · 0.42.14
+
+## 0.42.14 · 25/12/2026
+
+Dùng neo chân từng ô, kiểm khi chuyển dáng.
 
 ## 0.42.13 · 25/12/2026
 
