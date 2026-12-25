@@ -114,6 +114,7 @@ func _physics_process(giay: float) -> void:
 	i.giuNhay = giu("nhay") or hud.giu("nhay")
 	i.len = giu("len") or keo.y < -.6
 	i.xuong = giu("xuong") or keo.y > .6
+	i.nap = i.xuong and not i.x
 	i.giu = giu("danh") or hud.giu("danh")
 	if i.x or i.get("ne"):
 		dich_x = null
@@ -128,6 +129,8 @@ func _physics_process(giay: float) -> void:
 		w.p.hoi.clear()
 		w.p.ck = w.p.ck_max
 	var ds := w.buoc(i)
+	if i.get("danh") and w.p.lenh == null and w.p.hp > 0 and not nguoi.don_t:      # không có địch vẫn vung tay cho biết đã nhận nút
+		nguoi.ra_don(HinhNguoi.Dang.DAM)
 	am.nhan(w, ds)
 	am.doi_nhac("tran-bao" if w.q.any(func(e): return e.boss and e.hp > 0 and absf(e.x - w.p.x) < (700 if am.bai == "tran-bao" else 480)) else "san-nang")
 	_dong_bo_bong()

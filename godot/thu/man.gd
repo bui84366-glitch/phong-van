@@ -93,6 +93,25 @@ func chay() -> void:
 	kiem(q.hp < h0, "giữ nút đánh thì chạy tới đánh")
 	await chup("2-danh")
 
+	san.choi_lai()
+	san.w.p.ck = 10.0
+	var s := InputEventKey.new()
+	s.physical_keycode = KEY_S
+	s.pressed = true
+	Input.parse_input_event(s)
+	await nhip(60)
+	kiem(san.w.p.nap and san.w.p.ck > 80, "giữ S thì ngồi nạp chakra (máy thấy phím đang giữ: %s, mất tiêu điểm thì Godot tự nhả phím)" % Input.is_physical_key_pressed(KEY_S))
+	s = s.duplicate()
+	s.pressed = false
+	Input.parse_input_event(s)
+	await nhip(3)
+	kiem(not san.w.p.nap, "thả S thì thôi nạp")
+	for e in san.w.q: e.hp = 0
+	await bam("danh")
+	kiem(san.nguoi.don_t > 0, "bấm Đánh khi không có địch vẫn vung tay")
+	san.choi_lai()
+	await nhip(5)
+
 	await bam("o0")
 	await nhip(70)
 	kiem(san.w.c.size() == 2, "ô 1 gọi ảo ảnh")

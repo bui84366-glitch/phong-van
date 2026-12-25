@@ -415,3 +415,191 @@ func kiem_bong_leo_cay_khong_ton_chakra() -> void:
 	chay(w, 200)
 	dung(w.q[0].hp < w.q[0].max, "bóng nhảy lên bậc cao và đánh được")
 	dung(w.p.ck >= ck, "không ăn chakra của người chơi")
+
+# ---- Mười ca Google Neon ra ngày 25/12/2026 theo PHAN-THAN.md, không xem mã, và ca đổi mục tiêu giữa đòn chung
+func ngang(w: Tran, x: float, toi: float) -> void:
+	w.d.append({k = "ban", x = x, y = w.p.y - 55, vx = signf(toi - x) * 600.0, vy = 0.0, ta = false, tu = bia(w, 3900), sat = 30.0, t = 3.0})
+
+func kiem_g01_hong_an_khong_mat_chakra_va_goi_lai_sau_1_5_giay() -> void:
+	for o in [0, 1]:
+		var w := tran()
+		var ck := w.p.ck
+		w.buoc({o = o})
+		w.bi_danh(null, 1)
+		chay(w, 60)
+		bang(w.c.size(), 0, "hỏng ấn thì không ra bản nào")
+		bang(w.p.ck, ck, "không mất chakra")
+		w.buoc({o = o})
+		dung(w.p.ket == null, "mới qua 1 giây thì chưa gọi lại được")
+		chay(w, 32)
+		goi(w, o)
+		bang(w.c.size(), 2, "sau 1,5 giây gọi lại được, ô %d" % o)
+
+func kiem_g02_ao_anh_dan_xuyen_khong_sat_thuong_khong_doi_cho() -> void:
+	var w := tran()
+	var e := bia(w, 1640)
+	goi(w, 1)
+	chay(w, 90)
+	bang(e.hp, e.max, "ảo ảnh không gây sát thương")
+	bang(dem(w.buoc({o = 1}), "lao"), 0, "ảo ảnh không có đòn chung")
+	bang(w.c.size(), 2, "vẫn đủ hai ảo ảnh")
+	e.hp = 0      # bỏ con này đi, chỉ xét viên đạn
+	w.c[0].x = w.p.x + 150
+	w.c[0].y = w.p.y
+	w.c[0].yen = 9
+	ngang(w, w.p.x + 400, w.p.x)
+	var hp := w.p.hp
+	var ra := chay(w, 45)
+	dung(w.p.hp < hp, "đạn xuyên ảo ảnh tới người thật")
+	bang(dem(ra, "tan-ao"), 1, "ảo ảnh bị đạn xuyên qua thì tan khói (điều 4), không cản đạn")
+	dan_sap_trung(w, 12)
+	w.p.bat = 0
+	bang(dem(w.buoc({ne = true}), "doi-cho"), 0, "ảo ảnh không đổi chỗ")
+	chay(w, 230)
+	bang(w.c.size(), 0, "sáu giây thì hết")
+
+func kiem_g03_mot_bong_da_ra_mot_bong_con_trong_khoi() -> void:
+	for quet in [false, true]:
+		var w := tran()
+		goi(w)
+		while w.c[0].khoi:
+			w.buoc()
+		dung(w.c[1].khoi > 0, "bóng thứ hai còn trong khói")
+		var hp := w.p.hp
+		if quet:
+			var e := bia(w, 1500)
+			e.no = 1.0 / 60
+			e.hp = 0
+			chay(w, 2)
+			dung(w.p.hp < hp, "đòn quét vẫn trúng người thật")
+			bang(w.c.size(), 1, "bóng trong khói không bị quét")
+		else:
+			w.c[0].x = w.p.x + 40
+			ngang(w, w.p.x + 62, w.p.x)
+			chay(w, 6)
+			bang(w.p.hp, hp, "bóng đã ra khỏi khói đỡ được đạn")
+			bang(w.c.size(), 1, "bóng đỡ đạn thì tan")
+
+func kiem_g04_chi_quai_dang_duoi_trong_tam_moi_chon_lai() -> void:
+	for ca in [["dung", 470, true], ["dung", 500, false], ["boss", 610, true], ["boss", 640, false]]:
+		var nham := 0
+		for hat in 12:
+			var w := tran(7)
+			w.r = Hat.new(str(hat))
+			var them := {kieu = ca[0], sm = 110e3, x = 1500.0 + ca[1], y = 600.0}
+			if ca[0] == "boss":
+				them.merge({boss = true, ma = "hac-van"})
+			var e := w.them(them)
+			goi(w)
+			e.x = 1500.0 + ca[1]
+			e.tt = "duoi"
+			e.giu = w.p.id
+			for m in w.c:      # chỉ xét lúc hiện ra, giữ quái đứng yên tại chỗ
+				m.khoi = 0
+				PhanThan._hien(w, m)
+			nham += int(e.giu != w.p.id)
+		bang(nham > 0, ca[2], "%s cách %d" % [ca[0], ca[1]])
+	var w := tran(7)
+	var e := bia(w, 1800)
+	e.tt = "tuan"
+	goi(w)
+	chay(w, 30)
+	bang(e.tt, "tuan", "quái đi dạo không bị kéo tới")
+
+func kiem_g05_mep_bac_bo_dich_xa_nem_quai_bay_roi_ve() -> void:
+	var w := tran(7, 2990.0, 440.0)
+	goi(w)
+	dung(w.c.all(func(m): return m.x >= 2900 and m.x <= 3000), "hiện ra trong bậc")
+	w = tran()
+	var xa := bia(w, 2450)
+	var bay := bia(w, 2150, "bay")
+	w.p.muc = xa.id
+	goi(w)
+	var ra := chay(w, 200)
+	bang(xa.hp, xa.max, "đích cách 950 thì bỏ")
+	dung(dem(ra, "ban-danh") > 0 and bay.hp < bay.max, "đánh quái bay cách 650 bằng phi tiêu")
+	bay.hp = 0
+	xa.hp = 0
+	chay(w, 150)
+	dung(w.c.size() > 0 and w.c.all(func(m): return absf(m.x - w.p.x) < 130), "hết địch thì chạy về quanh người")
+
+func kiem_g06_bam_lai_khi_dich_o_750_khong_mat_bong() -> void:
+	for nhip in [30, 42]:
+		var w := tran()
+		bia(w, 2250)
+		goi(w)
+		chay(w, nhip)
+		w.buoc({o = 0})
+		chay(w, 5)
+		bang(w.c.size(), 2, "bấm lại sau %.1f giây" % (nhip / 60.0))
+
+func kiem_g07_cap_3_con_3_bong_qua_khien() -> void:
+	var w := tran(3)
+	var e := bia(w, 1700, "khien")
+	e.h = -1
+	w.p.muc = e.id
+	goi(w)
+	chay(w, 37)
+	PhanThan._tan(w, w.c[0], "trung")
+	w.buoc({o = 0})
+	var luc := []
+	var tong := 0
+	for n in 40:
+		var ev: Array = w.buoc()
+		for k in ev:
+			if k.k == "trung" and k.nguon == "hop-kich":
+				luc.append(n)
+				tong += k.sat
+	var du: float = w.p.sd * Thuat.cap(BONG, 3).suc * 5
+	gan(tong, du * 3 / 4, "tổng đúng ba phần tư", 3.0)
+	bang(luc.size(), 3, "ba cú")
+	dung(luc.size() == 3 and luc[1] - luc[0] == 3 and luc[2] - luc[1] == 3, "cách nhau 0,05 giây %s" % [luc])
+	bang(e.tt, "choang", "cú cuối làm choáng")
+
+func kiem_g08_mot_bong_an_toan_doi_cho_truoc_0_3_giay() -> void:
+	var w := tran()
+	goi(w)
+	chay(w, 40)
+	PhanThan._tan(w, w.c[1], "trung")
+	w.c[0].x = 1250
+	w.c[0].yen = 9
+	dan_sap_trung(w, 18)
+	bang(dem(w.buoc({ne = true}), "doi-cho"), 1, "đổi chỗ")
+	gan(w.p.x, 1250, "sang đúng chỗ bóng", 1.0)
+
+func kiem_g09_goi_them_khi_da_du_tam_thi_ao_anh_tan_truoc() -> void:
+	var w := tran(3)
+	goi(w, 1)
+	goi(w, 0)
+	bang(w.c.size(), 8, "bốn ảo ảnh và bốn bóng")
+	w.p.hoi.clear()
+	w.p.ck = w.p.ck_max
+	var cu := w.c.filter(func(m): return m.that).map(func(m): return m.id)
+	w.p.thuat[BONG] = 3
+	PhanThan.goi(w, BONG, Thuat.cap(BONG, 3))
+	bang(w.c.size(), 8, "không quá tám")
+	bang(w.c.filter(func(m): return not m.that).size(), 0, "ảo ảnh nhường chỗ")
+	dung(cu.all(func(id): return w.c.any(func(m): return m.id == id)), "bóng cũ còn đủ")
+
+func kiem_g10_cap_7_nguoi_that_guc_thi_tam_bong_tan() -> void:
+	var w := tran(7)
+	goi(w)
+	chay(w, 40)
+	bang(w.c.size(), 8, "tám bóng")
+	w.p.bat = 0
+	w.bi_danh(null, 1e9)
+	bang(w.c.size(), 0, "người thật gục thì tan hết")
+
+func kiem_g11_doi_muc_tieu_giua_don_chung_van_danh_con_cu() -> void:
+	var w := tran(3)
+	var a := bia(w, 1700)
+	var b := bia(w, 1850)
+	w.p.muc = a.id
+	goi(w)
+	chay(w, 40)
+	var hb: int = b.hp
+	w.buoc({o = 0})
+	w.p.muc = b.id
+	chay(w, 40)
+	bang(b.hp, hb, "con mới chọn không trúng đòn chung")
+	dung(a.hp < a.max, "đòn chung vẫn vào con cũ")
