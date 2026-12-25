@@ -93,7 +93,12 @@ for ten, ds in [
  ('Sét', [('Sét nét mịn', GY, H + 'bolt'), ('Lôi cầu', '', E + 'loi-cau'), ('Sét dài', '', E + 'loi-duong'), ('Vùng sét', '', E + 'loi-vung')])]:
     LOAI.append(('Hiệu ứng', ten, [(t, n, [f + '.png']) for t, n, f in ds]))
 
+THAY = json.loads((RA / 'mau-da-chot.json').read_text(encoding='utf-8'))
+XEM.mkdir(exist_ok=True)
 def tim(m):
+    cu = fnmatch.filter(THAY, m)
+    if cu:
+        return sorted({f for key in cu for f in THAY[key]} | set(fnmatch.filter(TAT, m)))
     k = fnmatch.filter(TAT, m)
     assert k, 'không thấy ' + m
     return k

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.43
+# Tiếp quản Phong Vân · 0.43.44
+
+## 0.43.44 · 25/12/2026
+
+[Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Dùng 01–05 làm chuẩn chính. Đã chốt hai bảng 11–20 và tách ảnh riêng. Tra theo tên khi đọc sổ cũ.
 
 ## 0.43.43 · 25/12/2026
 

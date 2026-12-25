@@ -1,5 +1,7 @@
 # Năm nhân vật đã chốt · 25/12/2026
 
+Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
+
 **Phong cách trong game** · Khi vẽ mới hoặc sửa, tham khảo phong cách Ngọc Rồng Online (NRO) ở cỡ chơi trên điện thoại. Dùng dáng chibi gọn, viền đậm, mảng màu tách rõ, ít chi tiết vụn. Giữ nét riêng của Phong Vân và nhận dạng đã chốt. Đối chiếu tư thế với phim. Thu nhỏ để kiểm mắt, tay, vũ khí và hướng ra đòn trước khi giao.
 
 Bốn ảnh riêng được vẽ lại ở 1254 × 1254 px. Hạ Phong giữ B. Các bản lớn dùng để đối chiếu khi dựng chuyển động. Sân B18 và bảng hình Godot vẫn giữ nguyên.
@@ -8,9 +10,13 @@ Bốn ảnh riêng được vẽ lại ở 1254 × 1254 px. Hạ Phong giữ B. 
 
 [Hạ Phong](ha-phong/README.md) · [Tiểu Mai](tieu-mai/README.md) · [Thầy Bạch Mộc](bach-moc/README.md) · [Chú Tín](chu-tin/README.md) · [Thanh Trúc](thanh-truc/README.md)
 
-**Hạ Phong dùng mẫu B bên phải.** Giữ ảnh so sánh nguyên bản để tra quyết định. Loại A khỏi các lần vẽ sau. Khi hình Hạ Phong trong tranh nhóm khác mẫu B, ưu tiên B về mặt, tóc và trang phục. Dáng tay không là một tư thế, chưa quyết định vũ khí cho mọi cảnh.
+**Hạ Phong dùng mẫu B.** Loại A khỏi các lần vẽ sau. Khi hình Hạ Phong trong tranh nhóm khác mẫu B, ưu tiên B về mặt, tóc và trang phục. Dáng tay không là một tư thế, chưa quyết định vũ khí cho mọi cảnh.
 
-![Hạ Phong · Chỉ chọn B bên phải](ha-phong-chon-B.png)
+<img src="bach-moc/bach-moc.png" width="150" alt="bach-moc">
+<img src="chu-tin/chu-tin.png" width="150" alt="chu-tin">
+<img src="ha-phong/ha-phong-B.png" width="150" alt="ha-phong-B">
+<img src="thanh-truc/thanh-truc.png" width="150" alt="thanh-truc">
+<img src="tieu-mai/tieu-mai.png" width="150" alt="tieu-mai">
 
 ## Nét vẽ chuẩn cho mọi nhân vật mới và sửa lại
 
@@ -28,7 +34,7 @@ Bốn ảnh riêng được vẽ lại ở 1254 × 1254 px. Hạ Phong giữ B. 
 
 ## Trước khi giao một hình
 
-1. Mở hai ảnh trên. Giữ tỷ lệ chibi đầu lớn, thân gọn, viền ngoài đậm, nét mặt rõ, tóc chia lọn lớn và bóng có ranh giới rõ. So nhân vật ở cỡ thật trên [sân B18](../../../game/anh-mau/san-nam-nguoi-b18.png). B18 vẫn là chuẩn bố cục và kích thước.
+1. Mở năm mẫu trên và tranh nhóm. Giữ tỷ lệ chibi đầu lớn, thân gọn, viền ngoài đậm, nét mặt rõ, tóc chia lọn lớn và bóng có ranh giới rõ. So nhân vật ở cỡ thật trên [sân B18](../../../game/anh-mau/san-nam-nguoi-b18.png). B18 vẫn là chuẩn bố cục và kích thước.
 2. Bám sát phim theo [tư liệu đối chiếu](../../../tai-lieu/DOI-CHIEU.md). Ghi tập hoặc cảnh tham khảo cho vai tương ứng, chọn biểu cảm, tư thế và cách ra đòn hợp tính cách. Nếu chưa có căn cứ, ghi rõ phần tự thiết kế. Giữ tạo hình riêng của Phong Vân.
 3. Đặt nhân vật mới cạnh người gần giống nhất. Che tên, thử bỏ màu. Phải phân biệt được qua dáng, mặt, tóc, đồ mang theo hoặc cách đứng. Tránh dùng chung một khuôn mặt rồi đổi màu áo.
 4. Khi sửa, so trước và sau trên cùng đường chân. Kiểm tra mặt, tỷ lệ đầu, phụ kiện ở hai hướng và khi chuyển từ đứng sang hành động. Ghi riêng phần đã sửa. Giữ những chi tiết đã duyệt ngoài phạm vi thay đổi.

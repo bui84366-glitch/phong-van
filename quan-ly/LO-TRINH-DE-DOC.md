@@ -27,7 +27,7 @@ Nếu bị kẹt, chỉ cần ghi kiểu “Tôi gặp Kính rồi, mở lại v
 
 ## Những việc cần bạn quyết định
 
-- **Bây giờ** · [Mẫu 04](../tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png) có đủ dễ phân biệt trong sân để vẽ tiếp động tác không? Nên chỉnh từng người trước khi vẽ hàng loạt để tránh làm lại cả bộ.
+- **Bây giờ** · [Mẫu 04 · lịch sử](https://github.com/bui84366-glitch/phong-van/blob/03bc179976aabe2049abac960c6bba556bc2b5d2/tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png) có đủ dễ phân biệt trong sân để vẽ tiếp động tác không? Nên chỉnh từng người trước khi vẽ hàng loạt để tránh làm lại cả bộ.
 - **Sau khi chốt dáng** · Chọn hiệu ứng giữ hoặc sửa trong [bảng mười mẫu](../tai-nguyen/ve-lai/hieu-ung/xem.png). Nên thử gọi bóng và đổi chỗ trước vì bóng có thể che người thật.
 - **Trước bài chung** · Chốt cách ghép bạn, tính phần đang làm dở, điều kiện đạt và phạm vi thi. Giữ quyết định đã có về tự luyện và vào bài khi thầy gọi. [Xem căn cứ và phương án thử](../tai-lieu/YEU-CAU.md).
 - **Trước khi chi tiền hoặc công bố** · Duyệt ngân sách máy chủ, tên phát hành và phạm vi công bố. Kiểm tra quyền dùng hình, âm thanh và nội dung trước khi phát hành.

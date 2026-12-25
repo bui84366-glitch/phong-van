@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.43
+# Lỗi và trở ngại · 0.43.44
+
+## 0.43.44 · 25/12/2026
+
+[Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Ô viết bài của Hạ Phong còn trùng ô đứng trong bảng nam của game. Cảnh thử còn dùng bảng động tác cũ. Công cụ dựng lại nhóm cũ cần lịch sử Git để đọc mẫu 02 đã gỡ.
 
 ## 0.43.43 · 25/12/2026
 

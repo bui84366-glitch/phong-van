@@ -402,8 +402,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
-| [bon-ban.png](../../godot/mau/bon-ban.png) | Ảnh |
-| [bon-ban.png.import](../../godot/mau/bon-ban.png.import) | Thiết lập nhập tài nguyên |
 | [ho-tong.png](../../godot/mau/ho-tong.png) | Ảnh |
 | [ho-tong.png.import](../../godot/mau/ho-tong.png.import) | Thiết lập nhập tài nguyên |
 | [nam-nguoi.png](../../godot/mau/nam-nguoi.png) | Ảnh |

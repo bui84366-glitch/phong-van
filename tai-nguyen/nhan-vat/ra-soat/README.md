@@ -1,8 +1,10 @@
 # Phong Vân · Sổ nhân vật và kế hoạch vẽ
 
-25/12/2026 · [Mẫu đứng 06–10](../chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+**[Xem 10 nhân vật 11–20 đã chốt](../chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](../chot-05/README.md) · [Mẫu 06–10](../chot-06-10/README.md)
 
-25/12/2026 · [Năm nhân vật đã chốt](../chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
+
+25/12/2026 · [Mẫu đứng 06–10](../chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
 
 Đối chiếu ảnh tĩnh ngày 25/12/2026 ở bản b3b0230. Giữ [sân B18](../../../game/anh-mau/san-nam-nguoi-b18.png) làm chuẩn kích thước khi ghép cảnh. Chưa thay tài nguyên trong Godot hay duyệt chuyển động.
 
@@ -18,7 +20,7 @@ Trang 1–5 so mẫu và phần cần làm. Trang 6–10 tra 83 mã người tro
 | 01–02 · Hạ Phong | Bảng nam có 16 ô nhưng ô 13 viết bài trùng ô đứng. Khăn, trán và chân lệch giữa các bộ. | Đặt đứng, chạy, viết cạnh nhau. Dùng ô 3 [bộ bổ sung](../../mau-2/ha-phong/bang.png) làm mẫu viết. Giữ chân trên cùng đường nền. Tách băng tốt nghiệp để ẩn trước khi nhận. |
 | 04 · Bạch Mộc | Hai cảnh lệch mặt, màu áo và tay cầm gậy. | Đề xuất lấy thầy bên trái làm chuẩn. Thử đứng và trao băng tốt nghiệp ở cả hai cảnh. Giữ tư thế trao cuộn thư cho nhiệm vụ riêng. |
 
-![So sánh sáu cặp hình](01.jpg)
+
 
 ## B · Hoàn thiện Học viện
 
@@ -27,8 +29,8 @@ Trang 1–5 so mẫu và phần cần làm. Trang 6–10 tra 83 mã người tro
 3. **11–14**. Tiểu Mai ném phi tiêu, Chú Tín trao và nhận thư, Thanh Trúc kết ấn, Bóng Tím báo đòn, lao và lùi. Bốn vai này đã có hình tách từ tranh, dùng riêng với nhóm bạn lớp.
 4. **Đấu tập**. Làm động tác dạy ném cho Lam Chi. Lãnh Phong cần chào, thủ, báo đòn, đánh, né, trúng, ngã, hòa giải. Kiểm sáu đối tượng tập ở sân trước khi sửa nét. Hắc Vân đã có tám dáng, cần thêm giả dạng Bạch Mộc và lộ mặt trong cảnh đêm. Bóng Tím là trợ giảng.
 
-![Bạn học và khách](02.jpg)
-![Đấu tập và tốt nghiệp](03.jpg)
+
+
 
 ## C · Bổ sung theo chặng
 

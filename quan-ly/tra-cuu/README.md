@@ -2,7 +2,7 @@
 
 [Trang chính](../../README.md) · [Tìm theo việc cần sửa](../BAN-DO.md)
 
-**1904 tệp** kể cả tệp ẩn và mục lục. Chọn một nhóm rồi tìm theo tên trong trang. Mỗi tên mở đúng bản gốc. Tệp ZIP được tính là một gói. Số tệp không đo tiến độ.
+**1901 tệp** kể cả tệp ẩn và mục lục. Chọn một nhóm rồi tìm theo tên trong trang. Mỗi tên mở đúng bản gốc. Tệp ZIP được tính là một gói. Số tệp không đo tiến độ.
 
 | Nhóm | Số tệp | Bên trong |
 |---|---:|---|
@@ -12,8 +12,8 @@
 | [input](input.md) | 10 | Đề bài và tư liệu ban đầu |
 | [tai-lieu](tai-lieu.md) | 28 | Yêu cầu, quyết định và nguồn đối chiếu |
 | [game](game.md) | 54 | Truyện, thiết kế, luật và mô phỏng |
-| [godot](godot.md) | 362 | Bản thử trên máy, cảnh, luật và bài kiểm |
-| [tai-nguyen](tai-nguyen.md) | 829 | Kho hình, tiếng và các mẫu đang duyệt |
+| [godot](godot.md) | 360 | Bản thử trên máy, cảnh, luật và bài kiểm |
+| [tai-nguyen](tai-nguyen.md) | 828 | Kho hình, tiếng và các mẫu đang duyệt |
 | [bo-tai-nguyen](bo-tai-nguyen.md) | 483 | Bộ tư liệu đầu vào để đối chiếu |
 | [ban-thu](ban-thu.md) | 17 | Bản web cũ để so sánh |
 | [kiem-thu](kiem-thu.md) | 17 | Công cụ kiểm tra và danh mục bảo toàn |

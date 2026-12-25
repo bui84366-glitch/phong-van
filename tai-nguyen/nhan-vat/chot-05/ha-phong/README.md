@@ -6,6 +6,6 @@
 
 **Chi tiết cần giữ** · Tóc xanh tím, mày xếch, băng đỏ có hình thoi vàng khi đeo, áo chàm viền vàng, đai đỏ, hoa văn vàng trên quần
 
-Mẫu B bên phải trong [ảnh duyệt](../ha-phong-chon-B.png), 768 × 740 px. Giữ nền kem và bóng chân của bản gốc.
+Mẫu B đã duyệt, 768 × 740 px. Giữ nền kem và bóng chân của bản gốc.
 
 [Xem chuẩn chung và tranh nhóm](../README.md)

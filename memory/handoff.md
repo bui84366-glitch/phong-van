@@ -1,5 +1,9 @@
 # Tiếp quản Phong Vân
 
+**[Xem 10 nhân vật 11–20 đã chốt](../tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](../tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md)
+
+25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
+
 25/12/2026 · [Mẫu đứng 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
 
 25/12/2026 · [Hướng dẫn nhân vật](../tai-nguyen/nhan-vat/chot-05/README.md) · Khi vẽ mới hoặc sửa, tham khảo phong cách Ngọc Rồng Online (NRO) ở cỡ chơi trên điện thoại. Dùng dáng chibi gọn, viền đậm, mảng màu tách rõ, ít chi tiết vụn. Giữ nét riêng của Phong Vân và nhận dạng đã chốt. Đối chiếu tư thế với phim. Thu nhỏ để kiểm mắt, tay, vũ khí và hướng ra đòn trước khi giao.

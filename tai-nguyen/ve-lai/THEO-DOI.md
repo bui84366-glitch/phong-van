@@ -10,7 +10,7 @@ Thứ tự làm. Mỗi nhóm vẽ mẫu trước, chủ dự án duyệt rồi m
 
 | Thứ tự | Nhóm | Ai làm | Tình trạng 25/12 |
 |---:|---|---|---|
-| 1 | Bốn bạn cùng lớp | ChatGPT vẽ mẫu đứng yên | [Mẫu 04 đang thử](ban-cung-lop/nam-nguoi-04.png) · trước đó [Mẫu 01](ban-cung-lop/mau-dung-01.png) · xem trong Godot theo [HA-01](../../tai-lieu/NHAT-KY-CAU-HOI.md), chờ duyệt |
+| 1 | Bốn bạn cùng lớp | ChatGPT vẽ mẫu đứng yên | [Mẫu 04 đang thử · lịch sử](https://github.com/bui84366-glitch/phong-van/blob/03bc179976aabe2049abac960c6bba556bc2b5d2/tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png) · trước đó [Mẫu 01 · lịch sử](https://github.com/bui84366-glitch/phong-van/blob/03bc179976aabe2049abac960c6bba556bc2b5d2/tai-nguyen/ve-lai/ban-cung-lop/mau-dung-01.png) · xem trong Godot theo [HA-01](../../tai-lieu/NHAT-KY-CAU-HOI.md), chờ duyệt |
 | 2 | Hạ Phong nét mịn, thầy Bạch Mộc, hai bạn cầm cờ và đèn | Chưa giao | Chưa làm |
 | 3 | Mộc nhân, cáo, lợn rừng, quái bay, kẻ áo choàng, trùm học viện | Chưa giao | Chưa làm |
 | 4 | Hiệu ứng phân thân và chiến đấu, nút Đánh | Claude Code | Có mẫu mười hiệu ứng, chờ duyệt. Sóng nước, nút Đánh và các hiệu ứng còn lại chưa làm |

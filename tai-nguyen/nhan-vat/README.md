@@ -1,8 +1,10 @@
 # 01 · Nhân vật Phong Vân
 
-25/12/2026 · [Mẫu đứng 06–10](chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+**[Xem 10 nhân vật 11–20 đã chốt](./chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](./chot-05/README.md) · [Mẫu 06–10](./chot-06-10/README.md)
 
-25/12/2026 · [Năm nhân vật đã chốt](chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
+
+25/12/2026 · [Mẫu đứng 06–10](chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
 
 [Sổ nhân vật · 19 trang và kế hoạch vẽ](ra-soat/README.md) · 25/12/2026
 
@@ -12,20 +14,49 @@
 
 [Trang chính](../../README.md) · [Mở từng ảnh trong 8 nhóm](DANH-SACH.md) · [Lựa chọn vòng 1](../ve-lai/chon-anh-vong-1.md) · [Đính chính vòng 2](../ve-lai/chon-anh-vong-2.md)
 
+## Chọn nhân vật để xem ảnh riêng
+
+- [Thầy Bạch Mộc](chot-05/bach-moc/README.md)
+- [Chú Tín](chot-05/chu-tin/README.md)
+- [Hạ Phong](chot-05/ha-phong/README.md)
+- [Thanh Trúc](chot-05/thanh-truc/README.md)
+- [Tiểu Mai](chot-05/tieu-mai/README.md)
+- [06 · Nữ kiếm khách](chot-06-10/06-nu-kiem-khach/README.md)
+- [07 · Lá](chot-06-10/07-la/README.md)
+- [08 · Đấu](chot-06-10/08-dau/README.md)
+- [09 · Kính](chot-06-10/09-kinh/README.md)
+- [10 · Bím](chot-06-10/10-bim/README.md)
+- [11 · Thầy khăn xanh](chot-11-20/11-khan-xanh/README.md)
+- [12 · Bạn cầm cờ](chot-11-20/12-co/README.md)
+- [13 · Bạn cầm đèn](chot-11-20/13-den/README.md)
+- [14 · Bóng Tím](chot-11-20/14-bong-tim/README.md)
+- [15 · Cô Lam Chi](chot-11-20/15-lam-chi/README.md)
+- [16 · Thầy Hắc Vân](chot-11-20/16-hac-van/README.md)
+- [17 · Lãnh Phong](chot-11-20/17-lanh-phong/README.md)
+- [18 · Thầy Ngân Hạc](chot-11-20/18-ngan-hac/README.md)
+- [19 · Nhật Minh](chot-11-20/19-nhat-minh/README.md)
+- [20 · Đào Chi](chot-11-20/20-dao-chi/README.md)
+
+## Tài liệu kỹ thuật trước khi chốt
+
+Các bảng động tác và sổ kiểm tra ghi lại bản thử. Dùng hồ sơ trên để vẽ. Các số trong sổ cũ chỉ vị trí trên trang, tra theo tên khi đối chiếu.
+
+<details><summary>Xem ghi chú bản thử</summary>
+
 **Kiểm ngày 25/12/2026, bản chơi ce5905f.** 96 tệp ảnh trong 8 nhóm của phiếu đầu đều mở được và có hình. Đây là số tệp của phiếu chọn, không phải số nhân vật. Bên dưới còn có các bảng mới trong Godot. Chưa thay ảnh nào.
 
 ## Xem trước tiên · Nhân vật do bạn điều khiển
 
 ### 1. Hạ Phong
 
-[![Dáng đứng nét mịn](../../bo-tai-nguyen/hinh/sprites/idle.png)](../../bo-tai-nguyen/hinh/sprites/idle.png)
+[Dáng đứng nét mịn](../../bo-tai-nguyen/hinh/sprites/idle.png)
 
 Bạn đã chọn nét mịn. [Bảng nam trong game](../../godot/hinh/hoc-vien.png) có 16 ô, mỗi ô 384 × 320. Ô đứng và ô viết bài giống nhau từng điểm ảnh. Chưa thấy cảnh gọi dáng viết bài. Có [dáng viết cũ](hoc-vien/viet-bai.png) để đối chiếu tư thế khi làm lại đúng nét.
 
 <details>
 <summary>Xem 16 ô nam · so ô đầu hàng 1 và ô đầu hàng 4</summary>
 
-![Bảng nam](../../godot/hinh/hoc-vien.png)
+[Bảng nam](../../godot/hinh/hoc-vien.png)
 
 </details>
 
@@ -35,17 +66,17 @@ Khi đứng trong sân, Hạ Phong dùng phiên bản khăn ngắn ở ô cuối
 
 **Mẫu bạn đã chọn ở vòng 2**
 
-![Nữ kiếm khách tóc tím](../anh-phong-van-25-12/06-001-Linh-thu-roi-kiem-khach.png)
+[Nữ kiếm khách tóc tím](chot-06-10/06-nu-kiem-khach/06-nu-kiem-khach.png)
 
 **Hình đang dùng trong buổi học**
 
-![Bảng nữ trong game](../../godot/hinh/buoi-hoc/hoc-vien-nu.png)
+[Bảng nữ trong game](../../godot/hinh/buoi-hoc/hoc-vien-nu.png)
 
 Mẫu đã chọn có tóc buộc cao, nơ vàng và đai vàng. Bản đang chơi có tóc búi, khăn đỏ và đai đỏ. Cả 16 ô đang dùng đều khớp [bảng nữ cũ](../toan-game/nguoi-choi/nu.png) sau khi đổi thứ tự. Chưa thấy bộ 16 dáng theo đúng mẫu đã chọn trong cảnh này. Nên thử một dáng đứng và một dáng chạy trước khi vẽ đủ.
 
 ### 3. Tóc và trang phục
 
-![Ba lựa chọn nam và ba lựa chọn nữ](../../godot/hinh/buoi-hoc/toc.png)
+[Ba lựa chọn nam và ba lựa chọn nữ](../../godot/hinh/buoi-hoc/toc.png)
 
 **Cần sửa trước** · Chọn kiểu tóc đã lưu vào hồ sơ. Hình xem trước và người trong sân vẫn lấy cả thân theo nam hoặc nữ. Sáu ảnh trên gồm cả mặt và tóc. Nếu ghép thẳng lên thân đã có đầu sẽ bị chồng hình.
 
@@ -57,9 +88,9 @@ Mẫu đã chọn có tóc buộc cao, nơ vàng và đai vàng. Bản đang ch�
 
 ## Bốn bạn và Hạ Phong · Mẫu 04 đang thử
 
-[![Lá, Đấu, Kính, Bím và hai kiểu khăn của Hạ Phong](../../godot/mau/nam-nguoi.png)](../../godot/mau/nam-nguoi.png)
+[Lá, Đấu, Kính, Bím và hai kiểu khăn của Hạ Phong](../../godot/mau/nam-nguoi.png)
 
-Có 5 người trong 6 ô. Hai ô cuối là cùng một Hạ Phong. Bốn bạn lần lượt có nón lá sen, áo lông, cuộn thư và dù hoa. [Bảng trong Godot](../../godot/mau/nam-nguoi.png) trùng [mẫu 04](../ve-lai/ban-cung-lop/nam-nguoi-04.png). Cảnh buổi học dùng bốn ô đầu làm hình đứng. Các dáng cũ vẫn ở [danh sách gốc](DANH-SACH.md). Chưa duyệt vẽ tiếp chuyển động theo mẫu 04.
+Có 5 người trong 6 ô. Hai ô cuối là cùng một Hạ Phong. Bốn bạn lần lượt có nón lá sen, áo lông, cuộn thư và dù hoa. [Bảng trong Godot](../../godot/mau/nam-nguoi.png) dùng mẫu thử 04. Cảnh buổi học dùng bốn ô đầu làm hình đứng. Các dáng cũ vẫn ở [danh sách gốc](DANH-SACH.md). Chưa duyệt vẽ tiếp chuyển động theo mẫu 04.
 
 [So các mẫu 01–04](../ve-lai/ban-cung-lop/README.md) · [Tranh hộ tống](../thu-nghiem/ho-tong-rung-truc.png)
 
@@ -67,11 +98,11 @@ Có 5 người trong 6 ô. Hai ô cuối là cùng một Hạ Phong. Bốn bạn
 
 **Sân phân thân** dùng ảnh này, trùng tệp thầy trong bộ mẫu 2.
 
-![Thầy trong sân tập](../../godot/hinh/thay-bach-moc.png)
+[Thầy trong sân tập](../../godot/hinh/thay-bach-moc.png)
 
 **Buổi học** lấy thầy ở ô thứ hai trong bảng dưới. Từ trái sang phải là Tiểu Mai, thầy, chú Tín, Thanh Trúc và Bóng Tím.
 
-![Năm nhân vật tách từ tranh](../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png)
+[Năm nhân vật tách từ tranh](../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png)
 
 Hai cảnh dùng hai nguồn tạo hình. Nên đối chiếu màu áo, tóc, gậy và tỉ lệ trước khi làm thêm dáng chỉ tay hoặc trao băng. Hai bạn cầm cờ và đèn thuộc danh sách cần vẽ lại, không thay bốn bạn trong lớp.
 
@@ -91,3 +122,5 @@ Hai cảnh dùng hai nguồn tạo hình. Nên đối chiếu màu áo, tóc, g�
 3. Kiểm từng vai dân làng và gia tộc. Quái, thú gọi, bản đồ và âm thanh để lượt riêng.
 
 [Kiểm tra lại](../../kiem-thu/kiem-nhan-vat.py) bằng Python 3 có Pillow, chạy từ gốc kho với lệnh `python3 kiem-thu/kiem-nhan-vat.py`. Tùy chọn `--ghi` chỉ lập lại bảng liên kết. Kiểm tự động phát hiện ảnh trống, kích thước sai và các ô trùng đã nêu. Vẫn cần xem trực tiếp khi nhân vật di chuyển.
+
+</details>

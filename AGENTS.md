@@ -1,6 +1,8 @@
 # Quy tắc làm việc của Phong Vân
 
-25/12/2026 · [Năm nhân vật đã chốt](tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+**[Xem 10 nhân vật 11–20 đã chốt](tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](tai-nguyen/nhan-vat/chot-06-10/README.md)
+
+25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
 
 **Bổ sung 25/12/2026 · Tra cứu và bảo toàn.** Dùng [bản đồ](quan-ly/BAN-DO.md) và [mục lục](quan-ly/tra-cuu/README.md) khi rà toàn kho. Đọc kỹ phần đang làm, nguồn liên quan và các điểm phụ thuộc. Không cần chép lại cả kho vào câu trả lời. Bổ sung đường dẫn cho chức năng mới. [Lập và kiểm mục lục](kiem-thu/README.md) trước khi lập danh mục mã tệp. Giữ nguyên tư liệu và lịch sử.
 

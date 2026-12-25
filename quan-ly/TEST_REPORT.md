@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.43
+# Kiểm tra bàn giao · 0.43.44
+
+## 0.43.44 · 25/12/2026
+
+[Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Đối chiếu đủ 10 ảnh cắt với hai bảng gốc. Kiểm đường dẫn và danh mục tệp. Chưa thử chuyển động trong game.
 
 ## 0.43.43 · 25/12/2026
 

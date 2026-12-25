@@ -7,7 +7,15 @@ from PIL import Image, ImageDraw
 from scipy import ndimage as nd
 
 NHA = Path(__file__).resolve().parents[2] / "tai-nguyen/ve-lai/ban-cung-lop"
-goc = Image.open(NHA / "nam-nguoi-02.png").convert("RGBA")
+# Mẫu 02 đã gỡ. Chỉ công cụ tái dựng lịch sử cần đọc lại bản cũ.
+import io, subprocess
+nguon = NHA / "nam-nguoi-02.png"
+if not nguon.exists():
+    nguon = io.BytesIO(subprocess.check_output([
+        "git", "-C", str(NHA), "show",
+        "03bc179976aabe2049abac960c6bba556bc2b5d2:tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-02.png"
+    ]))
+goc = Image.open(nguon).convert("RGBA")
 A = np.array(goc)
 a = A[..., :3].astype(float)
 H, W = a.shape[:2]

@@ -1,5 +1,9 @@
 # Quyết định
 
+**[Xem 10 nhân vật 11–20 đã chốt](../tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](../tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md)
+
+25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
+
 25/12/2026 · ĐK-18 · Chốt duy nhất [B18](../game/anh-mau/san-nam-nguoi-b18.png) tại `4eef5d5`. Năm nhân vật tăng 5% so với bản gốc. Các lựa chọn cũ chỉ còn giá trị lịch sử.
 
 25/12/2026 · ĐK-18 · Chỉ dùng [sân B18](../game/anh-mau/san-nam-nguoi-b18.png) tại cebaf96. Gỡ các mẫu sân khác. Tài liệu cũ chỉ lưu lịch sử.

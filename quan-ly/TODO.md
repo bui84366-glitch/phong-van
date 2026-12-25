@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.43
+# Việc tiếp theo · 0.43.44
+
+## 0.43.44 · 25/12/2026
+
+[Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Dùng mẫu đã chốt khi vẽ tư thế. Thử trên sân B18 trước khi thay bộ động tác.
 
 ## 0.43.43 · 25/12/2026
 

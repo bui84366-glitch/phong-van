@@ -149,7 +149,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [01-006-Lang-thu-thanh-do.jpg](../../tai-nguyen/anh-phong-van-25-12/01-006-Lang-thu-thanh-do.jpg) | Ảnh |
 | [02-005-Canh-thu-san-bac.jpg](../../tai-nguyen/anh-phong-van-25-12/02-005-Canh-thu-san-bac.jpg) | Ảnh |
 | [02-006-Canh-thu-rung-dem.jpg](../../tai-nguyen/anh-phong-van-25-12/02-006-Canh-thu-rung-dem.jpg) | Ảnh |
-| [04-017-Hoc-vien-bach-moc-dung.png](../../tai-nguyen/anh-phong-van-25-12/04-017-Hoc-vien-bach-moc-dung.png) | Ảnh |
 | [04-018-Hoc-vien-bach-moc-chay.png](../../tai-nguyen/anh-phong-van-25-12/04-018-Hoc-vien-bach-moc-chay.png) | Ảnh |
 | [04-019-Hoc-vien-bach-moc-khen.png](../../tai-nguyen/anh-phong-van-25-12/04-019-Hoc-vien-bach-moc-khen.png) | Ảnh |
 | [04-020-Hoc-vien-bach-moc-chi-tay.png](../../tai-nguyen/anh-phong-van-25-12/04-020-Hoc-vien-bach-moc-chi-tay.png) | Ảnh |
@@ -157,7 +156,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [04-022-Hoc-vien-bach-moc-goi-gio.png](../../tai-nguyen/anh-phong-van-25-12/04-022-Hoc-vien-bach-moc-goi-gio.png) | Ảnh |
 | [04-023-Hoc-vien-bach-moc-ket-an.png](../../tai-nguyen/anh-phong-van-25-12/04-023-Hoc-vien-bach-moc-ket-an.png) | Ảnh |
 | [04-024-Hoc-vien-bach-moc-trao-bang.png](../../tai-nguyen/anh-phong-van-25-12/04-024-Hoc-vien-bach-moc-trao-bang.png) | Ảnh |
-| [04-025-Hoc-vien-thuong-nhan-dung.png](../../tai-nguyen/anh-phong-van-25-12/04-025-Hoc-vien-thuong-nhan-dung.png) | Ảnh |
 | [04-026-Hoc-vien-thuong-nhan-chay.png](../../tai-nguyen/anh-phong-van-25-12/04-026-Hoc-vien-thuong-nhan-chay.png) | Ảnh |
 | [04-027-Hoc-vien-thuong-nhan-luot.png](../../tai-nguyen/anh-phong-van-25-12/04-027-Hoc-vien-thuong-nhan-luot.png) | Ảnh |
 | [04-028-Hoc-vien-thuong-nhan-thu.png](../../tai-nguyen/anh-phong-van-25-12/04-028-Hoc-vien-thuong-nhan-thu.png) | Ảnh |
@@ -165,19 +163,15 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [04-030-Hoc-vien-thuong-nhan-phong.png](../../tai-nguyen/anh-phong-van-25-12/04-030-Hoc-vien-thuong-nhan-phong.png) | Ảnh |
 | [04-031-Hoc-vien-thuong-nhan-ket-an.png](../../tai-nguyen/anh-phong-van-25-12/04-031-Hoc-vien-thuong-nhan-ket-an.png) | Ảnh |
 | [04-032-Hoc-vien-thuong-nhan-quy.png](../../tai-nguyen/anh-phong-van-25-12/04-032-Hoc-vien-thuong-nhan-quy.png) | Ảnh |
-| [04-033-Hoc-vien-ban-la-dung.png](../../tai-nguyen/anh-phong-van-25-12/04-033-Hoc-vien-ban-la-dung.png) | Ảnh |
 | [04-034-Hoc-vien-ban-la-chay.png](../../tai-nguyen/anh-phong-van-25-12/04-034-Hoc-vien-ban-la-chay.png) | Ảnh |
 | [04-035-Hoc-vien-ban-la-dam.png](../../tai-nguyen/anh-phong-van-25-12/04-035-Hoc-vien-ban-la-dam.png) | Ảnh |
 | [04-036-Hoc-vien-ban-la-ket-an.png](../../tai-nguyen/anh-phong-van-25-12/04-036-Hoc-vien-ban-la-ket-an.png) | Ảnh |
-| [04-037-Hoc-vien-ban-dau-dung.png](../../tai-nguyen/anh-phong-van-25-12/04-037-Hoc-vien-ban-dau-dung.png) | Ảnh |
 | [04-038-Hoc-vien-ban-dau-chay.png](../../tai-nguyen/anh-phong-van-25-12/04-038-Hoc-vien-ban-dau-chay.png) | Ảnh |
 | [04-039-Hoc-vien-ban-dau-dam.png](../../tai-nguyen/anh-phong-van-25-12/04-039-Hoc-vien-ban-dau-dam.png) | Ảnh |
 | [04-040-Hoc-vien-ban-dau-ket-an.png](../../tai-nguyen/anh-phong-van-25-12/04-040-Hoc-vien-ban-dau-ket-an.png) | Ảnh |
-| [04-041-Hoc-vien-ban-kinh-dung.png](../../tai-nguyen/anh-phong-van-25-12/04-041-Hoc-vien-ban-kinh-dung.png) | Ảnh |
 | [04-042-Hoc-vien-ban-kinh-chay.png](../../tai-nguyen/anh-phong-van-25-12/04-042-Hoc-vien-ban-kinh-chay.png) | Ảnh |
 | [04-043-Hoc-vien-ban-kinh-dam.png](../../tai-nguyen/anh-phong-van-25-12/04-043-Hoc-vien-ban-kinh-dam.png) | Ảnh |
 | [04-044-Hoc-vien-ban-kinh-ket-an.png](../../tai-nguyen/anh-phong-van-25-12/04-044-Hoc-vien-ban-kinh-ket-an.png) | Ảnh |
-| [04-045-Hoc-vien-ban-bim-dung.png](../../tai-nguyen/anh-phong-van-25-12/04-045-Hoc-vien-ban-bim-dung.png) | Ảnh |
 | [04-046-Hoc-vien-ban-bim-chay.png](../../tai-nguyen/anh-phong-van-25-12/04-046-Hoc-vien-ban-bim-chay.png) | Ảnh |
 | [04-047-Hoc-vien-ban-bim-dam.png](../../tai-nguyen/anh-phong-van-25-12/04-047-Hoc-vien-ban-bim-dam.png) | Ảnh |
 | [04-048-Hoc-vien-ban-bim-ket-an.png](../../tai-nguyen/anh-phong-van-25-12/04-048-Hoc-vien-ban-bim-ket-an.png) | Ảnh |
@@ -233,24 +227,15 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [05-046-Dau-tap-vat-la.png](../../tai-nguyen/anh-phong-van-25-12/05-046-Dau-tap-vat-la.png) | Ảnh |
 | [05-047-Dau-tap-vat-bia-do.png](../../tai-nguyen/anh-phong-van-25-12/05-047-Dau-tap-vat-bia-do.png) | Ảnh |
 | [05-048-Dau-tap-vat-cuon.png](../../tai-nguyen/anh-phong-van-25-12/05-048-Dau-tap-vat-cuon.png) | Ảnh |
-| [06-001-Linh-thu-roi-kiem-khach.png](../../tai-nguyen/anh-phong-van-25-12/06-001-Linh-thu-roi-kiem-khach.png) | Ảnh |
 | [06-002-Linh-thu-roi-cao.png](../../tai-nguyen/anh-phong-van-25-12/06-002-Linh-thu-roi-cao.png) | Ảnh |
 | [06-003-Linh-thu-roi-heo-rung.png](../../tai-nguyen/anh-phong-van-25-12/06-003-Linh-thu-roi-heo-rung.png) | Ảnh |
 | [06-004-Linh-thu-roi-soi.png](../../tai-nguyen/anh-phong-van-25-12/06-004-Linh-thu-roi-soi.png) | Ảnh |
 | [06-005-Linh-thu-roi-chim-lua.png](../../tai-nguyen/anh-phong-van-25-12/06-005-Linh-thu-roi-chim-lua.png) | Ảnh |
 | [06-006-Linh-thu-roi-ao-choang.png](../../tai-nguyen/anh-phong-van-25-12/06-006-Linh-thu-roi-ao-choang.png) | Ảnh |
-| [06-007-Linh-thu-roi-hoc-vien-a.png](../../tai-nguyen/anh-phong-van-25-12/06-007-Linh-thu-roi-hoc-vien-a.png) | Ảnh |
-| [06-008-Linh-thu-roi-hoc-vien-b.png](../../tai-nguyen/anh-phong-van-25-12/06-008-Linh-thu-roi-hoc-vien-b.png) | Ảnh |
-| [06-009-Linh-thu-roi-thay-gia.png](../../tai-nguyen/anh-phong-van-25-12/06-009-Linh-thu-roi-thay-gia.png) | Ảnh |
 | [06-010-Linh-thu-roi-mat-na.png](../../tai-nguyen/anh-phong-van-25-12/06-010-Linh-thu-roi-mat-na.png) | Ảnh |
 | [06-011-Linh-thu-roi-mat-na-don.png](../../tai-nguyen/anh-phong-van-25-12/06-011-Linh-thu-roi-mat-na-don.png) | Ảnh |
 | [06-012-Linh-thu-roi-mat-na-danh.png](../../tai-nguyen/anh-phong-van-25-12/06-012-Linh-thu-roi-mat-na-danh.png) | Ảnh |
-| [06-013-Linh-thu-roi-doi-hieu.png](../../tai-nguyen/anh-phong-van-25-12/06-013-Linh-thu-roi-doi-hieu.png) | Ảnh |
-| [06-014-Linh-thu-roi-ra-hieu.png](../../tai-nguyen/anh-phong-van-25-12/06-014-Linh-thu-roi-ra-hieu.png) | Ảnh |
-| [06-015-Linh-thu-roi-san-sang.png](../../tai-nguyen/anh-phong-van-25-12/06-015-Linh-thu-roi-san-sang.png) | Ảnh |
 | [06-016-Linh-thu-roi-thay-goi.png](../../tai-nguyen/anh-phong-van-25-12/06-016-Linh-thu-roi-thay-goi.png) | Ảnh |
-| [06-017-Linh-thu-roi-ban-den-a.png](../../tai-nguyen/anh-phong-van-25-12/06-017-Linh-thu-roi-ban-den-a.png) | Ảnh |
-| [06-018-Linh-thu-roi-ban-den-b.png](../../tai-nguyen/anh-phong-van-25-12/06-018-Linh-thu-roi-ban-den-b.png) | Ảnh |
 | [06-019-Linh-thu-roi-giap-thu.png](../../tai-nguyen/anh-phong-van-25-12/06-019-Linh-thu-roi-giap-thu.png) | Ảnh |
 | [06-020-Linh-thu-roi-giap-danh.png](../../tai-nguyen/anh-phong-van-25-12/06-020-Linh-thu-roi-giap-danh.png) | Ảnh |
 | [06-021-Linh-thu-roi-giap-vo.png](../../tai-nguyen/anh-phong-van-25-12/06-021-Linh-thu-roi-giap-vo.png) | Ảnh |
@@ -386,7 +371,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [canh-san-tap-nui.png](../../tai-nguyen/gemini-24-12/canh-san-tap-nui.png) | Ảnh |
 | [canh-san-tap-rung.png](../../tai-nguyen/gemini-24-12/canh-san-tap-rung.png) | Ảnh |
 | [giay-thu-phi-tieu-bang-vai.png](../../tai-nguyen/gemini-24-12/giay-thu-phi-tieu-bang-vai.png) | Ảnh |
-| [nhan-vat-bon-ban.png](../../tai-nguyen/gemini-24-12/nhan-vat-bon-ban.png) | Ảnh |
 
 ## tai-nguyen/hieu-ung
 
@@ -776,12 +760,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [README.md](../../tai-nguyen/nhan-vat/chot-05/ha-phong/README.md) | Hạ Phong · Tạo hình đã chốt |
 | [ha-phong-B.png](../../tai-nguyen/nhan-vat/chot-05/ha-phong/ha-phong-B.png) | Ảnh |
 
-## tai-nguyen/nhan-vat/chot-05
-
-| Mở tệp | Nội dung hoặc loại |
-|---|---|
-| [ha-phong-chon-B.png](../../tai-nguyen/nhan-vat/chot-05/ha-phong-chon-B.png) | Ảnh |
-
 ## tai-nguyen/nhan-vat/chot-05/thanh-truc
 
 | Mở tệp | Nội dung hoặc loại |
@@ -837,6 +815,94 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/chot-06-10/README.md) | Nhân vật 06–10 · 25/12/2026 |
 
+## tai-nguyen/nhan-vat/chot-11-20
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [11-15.png](../../tai-nguyen/nhan-vat/chot-11-20/11-15.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-11-20/11-khan-xanh
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [11-khan-xanh.png](../../tai-nguyen/nhan-vat/chot-11-20/11-khan-xanh/11-khan-xanh.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/11-khan-xanh/README.md) | 11 · Thầy khăn xanh |
+
+## tai-nguyen/nhan-vat/chot-11-20/12-co
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [12-co.png](../../tai-nguyen/nhan-vat/chot-11-20/12-co/12-co.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/12-co/README.md) | 12 · Bạn cầm cờ |
+
+## tai-nguyen/nhan-vat/chot-11-20/13-den
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [13-den.png](../../tai-nguyen/nhan-vat/chot-11-20/13-den/13-den.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/13-den/README.md) | 13 · Bạn cầm đèn |
+
+## tai-nguyen/nhan-vat/chot-11-20/14-bong-tim
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [14-bong-tim.png](../../tai-nguyen/nhan-vat/chot-11-20/14-bong-tim/14-bong-tim.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/14-bong-tim/README.md) | 14 · Bóng Tím |
+
+## tai-nguyen/nhan-vat/chot-11-20/15-lam-chi
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [15-lam-chi.png](../../tai-nguyen/nhan-vat/chot-11-20/15-lam-chi/15-lam-chi.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/15-lam-chi/README.md) | 15 · Cô Lam Chi |
+
+## tai-nguyen/nhan-vat/chot-11-20
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [16-20.png](../../tai-nguyen/nhan-vat/chot-11-20/16-20.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/chot-11-20/16-hac-van
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [16-hac-van.png](../../tai-nguyen/nhan-vat/chot-11-20/16-hac-van/16-hac-van.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/16-hac-van/README.md) | 16 · Thầy Hắc Vân |
+
+## tai-nguyen/nhan-vat/chot-11-20/17-lanh-phong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [17-lanh-phong.png](../../tai-nguyen/nhan-vat/chot-11-20/17-lanh-phong/17-lanh-phong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/17-lanh-phong/README.md) | 17 · Lãnh Phong |
+
+## tai-nguyen/nhan-vat/chot-11-20/18-ngan-hac
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [18-ngan-hac.png](../../tai-nguyen/nhan-vat/chot-11-20/18-ngan-hac/18-ngan-hac.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/18-ngan-hac/README.md) | 18 · Thầy Ngân Hạc |
+
+## tai-nguyen/nhan-vat/chot-11-20/19-nhat-minh
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [19-nhat-minh.png](../../tai-nguyen/nhan-vat/chot-11-20/19-nhat-minh/19-nhat-minh.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/19-nhat-minh/README.md) | 19 · Nhật Minh |
+
+## tai-nguyen/nhan-vat/chot-11-20/20-dao-chi
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [20-dao-chi.png](../../tai-nguyen/nhan-vat/chot-11-20/20-dao-chi/20-dao-chi.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/20-dao-chi/README.md) | 20 · Đào Chi |
+
+## tai-nguyen/nhan-vat/chot-11-20
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-11-20/README.md) | Nhân vật 11–20 đã chốt |
+
 ## tai-nguyen/nhan-vat/gia-toc-02
 
 | Mở tệp | Nội dung hoặc loại |
@@ -857,7 +923,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [cui-chao.png](../../tai-nguyen/nhan-vat/hoc-vien/cui-chao.png) | Ảnh |
 | [da.png](../../tai-nguyen/nhan-vat/hoc-vien/da.png) | Ảnh |
 | [dam.png](../../tai-nguyen/nhan-vat/hoc-vien/dam.png) | Ảnh |
-| [dung.png](../../tai-nguyen/nhan-vat/hoc-vien/dung.png) | Ảnh |
 | [ket-an.png](../../tai-nguyen/nhan-vat/hoc-vien/ket-an.png) | Ảnh |
 | [kiet-suc.png](../../tai-nguyen/nhan-vat/hoc-vien/kiet-suc.png) | Ảnh |
 | [mung.png](../../tai-nguyen/nhan-vat/hoc-vien/mung.png) | Ảnh |
@@ -873,9 +938,6 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
-| [01.jpg](../../tai-nguyen/nhan-vat/ra-soat/01.jpg) | Ảnh |
-| [02.jpg](../../tai-nguyen/nhan-vat/ra-soat/02.jpg) | Ảnh |
-| [03.jpg](../../tai-nguyen/nhan-vat/ra-soat/03.jpg) | Ảnh |
 | [04.jpg](../../tai-nguyen/nhan-vat/ra-soat/04.jpg) | Ảnh |
 | [05.jpg](../../tai-nguyen/nhan-vat/ra-soat/05.jpg) | Ảnh |
 | [Danh-muc.csv](../../tai-nguyen/nhan-vat/ra-soat/Danh-muc.csv) | Bảng dữ liệu |
@@ -1146,11 +1208,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
-| [README.md](../../tai-nguyen/ve-lai/ban-cung-lop/README.md) | Bốn bạn cùng lớp · mẫu đứng 01 |
-| [mau-dung-01.png](../../tai-nguyen/ve-lai/ban-cung-lop/mau-dung-01.png) | Ảnh |
-| [nam-nguoi-02.png](../../tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-02.png) | Ảnh |
-| [nam-nguoi-03.png](../../tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-03.png) | Ảnh |
-| [nam-nguoi-04.png](../../tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png) | Ảnh |
+| [README.md](../../tai-nguyen/ve-lai/ban-cung-lop/README.md) | Bạn cùng lớp |
 
 ## tai-nguyen/ve-lai
 
@@ -1188,6 +1246,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [khac.py](../../tai-nguyen/ve-lai/trang-chon-anh/khac.py) | Công cụ Python |
 | [loai.js](../../tai-nguyen/ve-lai/trang-chon-anh/loai.js) | Mã JavaScript |
 | [lua-chon-lan-1.json](../../tai-nguyen/ve-lai/trang-chon-anh/lua-chon-lan-1.json) | Dữ liệu |
+| [mau-da-chot.json](../../tai-nguyen/ve-lai/trang-chon-anh/mau-da-chot.json) | Dữ liệu |
 | [so-sanh.html](../../tai-nguyen/ve-lai/trang-chon-anh/so-sanh.html) | Trang web |
 | [tra-loi-lan-2.json](../../tai-nguyen/ve-lai/trang-chon-anh/tra-loi-lan-2.json) | Dữ liệu |
 | [vong2.html](../../tai-nguyen/ve-lai/trang-chon-anh/vong2.html) | Trang web |

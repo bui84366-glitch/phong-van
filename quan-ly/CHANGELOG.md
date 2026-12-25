@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.44 · 25/12/2026
+
+[Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Thêm hai bảng và mười ảnh riêng. Gỡ 26 ảnh cũ cùng tệp nhập đi kèm. Giữ các bảng chuyển động, cảnh và nguồn đang dùng.
+
 ## 0.43.43 · 25/12/2026
 
 [Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Thêm năm hồ sơ kèm PNG. Thu nón của Lá, rút ngắn gấu váy của Kính.

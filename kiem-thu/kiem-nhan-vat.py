@@ -34,11 +34,12 @@ def frames(path, cols, rows, w, h):
 
 
 def inventory():
+    replacements = json.loads((VOTE.parent / 'mau-da-chot.json').read_text(encoding='utf-8'))
     groups = json.loads(VOTE.read_text(encoding='utf-8'))['loai'][:8]
     entries = defaultdict(list)
     lines = []
     for i, group in enumerate(groups, 1):
-        lines.extend(['', f"## {i}. {group['ten']}", '', '| Bộ ảnh | Vòng 1 | Mở từng ảnh gốc |', '|---|---|---|'])
+        lines.extend(['', f"## {i}. {group['ten']}", '', '| Bộ ảnh | Vòng 1 | Xem mẫu hiện hành |', '|---|---|---|'])
         for key, decision in [('dung', 'Dùng'), ('khongDung', 'Vẽ lại')]:
             for item in group[key]:
                 links = []
@@ -46,6 +47,13 @@ def inventory():
                     p = (ROOT / f).resolve()
                     if ROOT not in p.parents:
                         raise ValueError(f)
+                    if f in replacements:
+                        for current in replacements[f]:
+                            if not read(current).getchannel('A').getbbox():
+                                raise ValueError(current)
+                            links.append(f'[{Path(current).stem} · đã chốt](../../{quote(current)})')
+                        entries[f].append(group['ten'] + ' · ' + item['ten'])
+                        continue
                     im = read(f)
                     if not im.getchannel('A').getbbox():
                         raise ValueError(f'Ảnh trống {f}')
@@ -54,7 +62,7 @@ def inventory():
                 lines.append(f"| {item['ten']} | {decision} | {' · '.join(links)} |")
     header = ['# Tám nhóm ảnh nhân vật trong lần chọn đầu', '',
               '[Kết quả kiểm và ảnh trong game](README.md) · [Lựa chọn vòng 2](../ve-lai/chon-anh-vong-2.md)', '',
-              f'{len(entries)} tệp riêng, {sum(map(len, entries.values()))} lượt tham chiếu. Bảng giữ nguyên lựa chọn vòng 1. Khi có thay đổi, đọc thêm vòng 2 và báo cáo kiểm.']
+              f'{len(entries)} tệp trong phiếu gốc, {sum(map(len, entries.values()))} lượt tham chiếu. Bảng giữ nguyên lựa chọn vòng 1. Khi có thay đổi, đọc thêm vòng 2 và báo cáo kiểm.']
     for f, uses in entries.items():
         if len(uses) > 1:
             header.extend(['', f'Ảnh [{Path(f).name}](../../{quote(f)}) nằm ở các mục ' + ' và '.join(uses) + '.'])
@@ -72,9 +80,7 @@ def check():
     frames('godot/mau/nam-nguoi.png', 6, 1, 380, 300)
     frames('godot/hinh/buoi-hoc/toc.png', 3, 2, 256, 256)
     frames('godot/hinh/buoi-hoc/nguoi-trong-tranh.png', 5, 1, 340, 350)
-    for a,b in [('mau/nam-nguoi','ve-lai/ban-cung-lop/nam-nguoi-04'),
-                ('mau/bon-ban','ve-lai/ban-cung-lop/mau-dung-01'),
-                ('mau/ho-tong','thu-nghiem/ho-tong-rung-truc'),
+    for a,b in [('mau/ho-tong','thu-nghiem/ho-tong-rung-truc'),
                 ('hinh/thay-bach-moc','mau-2/thay')]:
         if (ROOT / f'godot/{a}.png').read_bytes() != (ROOT / f'tai-nguyen/{b}.png').read_bytes():
             print('Cần đối chiếu lại', a, b)

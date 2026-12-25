@@ -1,8 +1,10 @@
 # Phong Vân
 
-25/12/2026 · [Mẫu đứng 06–10](tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+**[Xem 10 nhân vật 11–20 đã chốt](tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](tai-nguyen/nhan-vat/chot-06-10/README.md)
 
-25/12/2026 · [Năm nhân vật đã chốt](tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
+25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
+
+25/12/2026 · [Mẫu đứng 06–10](tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
 
 [Sổ nhân vật · 19 trang và kế hoạch vẽ](tai-nguyen/nhan-vat/ra-soat/README.md) · 25/12/2026
 
@@ -32,14 +34,14 @@ Ví dụ, nếu đóng game rồi mất bài đang học, mở **Tìm theo việ
 
 | Bạn muốn | Cách xem |
 |---|---|
-| Xem trên GitHub | Bấm ảnh bên dưới để phóng to. So với [mẫu 03](tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-03.png) và [tranh hộ tống](tai-nguyen/thu-nghiem/ho-tong-rung-truc.png). |
+| Xem trên GitHub | [Mở danh sách 20 nhân vật](tai-nguyen/nhan-vat/README.md) rồi chọn tên để xem ảnh riêng. |
 | Chơi buổi học đầu | Trên Windows có Godot, chọn **Code → Download ZIP**, giải nén, mở thư mục **godot** rồi nhấp đúp **Buoi-hoc.cmd**. |
 | Thử chiến đấu | Mở **Choi.cmd**. Đây cũng là sân hiện ra khi nhấn F5 trong Godot. |
 | Xem nhóm trong sân | Mở **Xem-lop.cmd**, nhấn 1 để nhìn cả sân, 2 để xem gần, 3 để so với tranh. |
 
-**Đang chờ bạn chọn** · Mẫu 04 đã được đưa vào cảnh thử. Hãy nhìn nón lá sen, áo lông, cuộn thư, dù hoa và khăn dài khi thu nhỏ. Bạn có thể trả lời “Giữ cả năm” hoặc ghi tên người và chi tiết muốn sửa.
+![Nhóm 11–15](tai-nguyen/nhan-vat/chot-11-20/11-15.png)
 
-[![Mẫu 04 · Năm học viên và một dáng khăn ngắn của Hạ Phong](tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png)](tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png)
+![Nhóm 16–20](tai-nguyen/nhan-vat/chot-11-20/16-20.png)
 
 ### Hướng dẫn chi tiết và các bản trước
 

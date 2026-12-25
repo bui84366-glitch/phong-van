@@ -1,4 +1,8 @@
-# Tiến độ 0.43.43 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.44 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.44 · 25/12/2026
+
+[Nhân vật 11–20](../tai-nguyen/nhan-vat/chot-11-20/README.md) · Đủ 20 hồ sơ tạo hình. Mẫu 11–20 có nền kem, chưa dùng làm hoạt ảnh.
 
 ## 0.43.43 · 25/12/2026
 
