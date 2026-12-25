@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.5 · 25/12/2026
+
+Cập nhật yêu cầu, bảng đối chiếu, vai trò nhiệm vụ và liên kết trang chính. Giải thích 24 giai đoạn. Không đổi bản chơi.
+
 ## 0.43.4 · 25/12/2026 · Tra cứu
 
 Thêm [bản đồ](BAN-DO.md), [mẫu giao việc](GIAO-VIEC.md), [các trang tra cứu](tra-cuu/README.md) và [công cụ lập mục lục](../kiem-thu/muc-luc.py). Bổ sung lối vào ở trang chính, bộ nhớ và quy trình kiểm.

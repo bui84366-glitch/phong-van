@@ -1,5 +1,7 @@
 # Phong Vân
 
+[Hành trang, nhiệm vụ và bản đồ theo hướng NRO](tai-lieu/YEU-CAU.md#giao-diện-và-vật-phẩm-sẽ-dùng-thế-nào) · [Ba nhiệm vụ cũ còn ở đâu?](tai-lieu/YEU-CAU.md#6-ba-nhiệm-vụ-cũ-còn-ở-đâu)
+
 **Tra nhanh trên điện thoại** · [Tìm theo việc cần sửa](quan-ly/BAN-DO.md) · [Mẫu nhờ AI làm tiếp](quan-ly/GIAO-VIEC.md) · [Mục lục tất cả tệp](quan-ly/tra-cuu/README.md)
 
 Ví dụ, nếu đóng game rồi mất bài đang học, mở **Tìm theo việc cần sửa**, xem dòng **04**. Bạn chỉ cần kể đã làm gì và thấy gì.

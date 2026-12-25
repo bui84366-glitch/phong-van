@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.3
+# Việc tiếp theo · 0.43.5
+
+## 0.43.5 · 25/12/2026
+
+Chờ chủ dự án quyết định có dùng lại ý tưởng làm thầy và đấu năm trận. Khi thử hành trang, kiểm thay đồ không mất món và bản đồ đổi đích lúc trả bài.
 
 ## 0.43.4 · 25/12/2026 · Tra cứu
 

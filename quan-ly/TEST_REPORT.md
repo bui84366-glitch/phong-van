@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.3
+# Kiểm tra bàn giao · 0.43.5
+
+## 0.43.5 · 25/12/2026
+
+Đối chiếu dữ liệu bản web dòng 62–67 và 94 với tài liệu 43fa56a, thay đổi 2594351 và lời dặn gốc. Chỉ sửa tài liệu, không kiểm thao tác trong game.
 
 ## 0.43.4 · 25/12/2026 · Tra cứu
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.3
+# Tiếp quản Phong Vân · 0.43.5
+
+## 0.43.5 · 25/12/2026
+
+Đọc [mục 6](../tai-lieu/YEU-CAU.md#6-ba-nhiệm-vụ-cũ-còn-ở-đâu) trước khi xử lý nội dung Kaito. Không dùng Boruto làm nguồn.
 
 ## 0.43.4 · 25/12/2026 · Tra cứu
 

@@ -23,9 +23,20 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 | Hình ảnh | Lấy [mẫu sân học viện 2](../game/THIET-KE.md) làm chuẩn nét vẽ và bố cục từ mốc 0.29. Bốn ảnh đầu bổ sung chi tiết theo từng loại tài nguyên. Dùng pixel art 2D nhiều chi tiết, nhân vật chibi, màu sắc rõ và hoạt ảnh dễ đọc khi chiến đấu. |
 | Chuyển động và hiệu ứng | Đối chiếu tư thế di chuyển, kết ấn, thi triển thuật, né tránh và phản ứng trúng đòn với logic của phim. Mỗi thuật cần có dấu hiệu hình ảnh và âm thanh nhất quán. |
 | Âm thanh | Tham khảo không khí và nhịp cảm xúc trong phim khi thiết kế nhạc nền, tiếng môi trường, bước chân, vũ khí và nhẫn thuật. Nếu có lồng tiếng, áp dụng cùng nguyên tắc cho diễn xuất giọng nói. |
-| Giao diện và vật phẩm | Thiết kế bản đồ, biểu tượng, trang bị, túi đồ và sổ nhiệm vụ theo thế giới nhẫn giả. Giữ thông tin dễ đọc trên điện thoại và máy tính. |
+| Giao diện và vật phẩm | Tham khảo cách thao tác của [Ngọc Rồng Online (NRO)](NRO.md). Mở **Hành trang** để xem đồ đang mặc và đồ trong túi. Mở **Nhiệm vụ** để xem việc cần làm và tìm đường trên bản đồ. Dùng biểu tượng riêng của Phong Vân, chữ dễ đọc và nút dễ bấm trên điện thoại lẫn máy tính. |
 | Quyền sử dụng | Tìm hiểu cách Ngọc Rồng Online chuyển thể tác phẩm. Ghi rõ nguồn, giới hạn của thông tin và quyền sử dụng tư liệu dự kiến đưa vào game. |
 | Cách làm việc | Dùng tiếng Việt dễ hiểu. Phỏng vấn từng bước, giải thích lựa chọn cho người không chuyên. Chưa viết mã mới cho đến khi làm rõ yêu cầu, phạm vi và kế hoạch. |
+
+### Giao diện và vật phẩm sẽ dùng thế nào?
+
+**Hướng thiết kế theo NRO.** Giữ phong cách sân học viện mẫu 2. Các thao tác dưới đây là đề xuất cho Phong Vân, chưa phải danh sách tính năng đã chơi được.
+
+- **Hành trang** · Phía trên là trang bị đang dùng, bên dưới là túi đồ. Mỗi món có biểu tượng, tên và số lượng. Chạm hoặc nhấp vào áo mới để so với áo đang mặc. Chọn **Mặc** thì áo cũ về túi. Chọn **Tháo** để cất áo. Với cơm nắm, nút hiện **Dùng** kèm tác dụng.
+- **Nhiệm vụ** · Sổ nhiệm vụ ghi tên bài, người giao, việc tiếp theo và tiến độ. Ví dụ, khi đã đánh trúng 6 lần, màn hình ghi “Đánh mộc nhân 6/10”. Đủ 10 lần thì đổi thành “Về gặp thầy trả bài”.
+- **Bản đồ** · Từ nhiệm vụ, chọn **Xem bản đồ**. Đánh dấu riêng “Bạn ở đây” và “Nơi cần đến”. Khi trả bài, dấu đích chuyển từ mộc nhân sang thầy.
+- **Điện thoại và máy tính** · Chạm hoặc nhấp để xem tác dụng trước khi dùng. Tên dài xuống dòng, số lượng luôn nhìn thấy. Khi đóng bảng, người chơi vẫn ở đúng vị trí và giữ nguyên tiến độ.
+
+[Đối chiếu NRO](NRO.md) ghi nhận cách chỉ vị trí và mục tiêu. Cách xếp túi, tên nút và ví dụ trên là phương án riêng để thử. Chưa chốt số ô túi hay chi phí nâng cấp.
 
 ### Cách duyệt ý tưởng
 
@@ -162,8 +173,24 @@ Phỏng vấn lần lượt, mỗi lượt chỉ hỏi một quyết định. Kh
 
 Chưa chốt tên game, doanh thu, máy chủ, công nghệ, sức chứa tối đa hoặc ngày phát hành.
 
-## 6. Giới hạn sử dụng bản thử
+## 6. Ba nhiệm vụ cũ còn ở đâu?
 
-Bản thử cũ chỉ dùng đối chiếu và kiểm thử hồi quy. Loại nhiệm vụ chính 11–12 và ngoại truyện 11 khỏi cơ sở thiết kế theo yêu cầu mới. Bản thử cũ mang tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Các lựa chọn của bản cũ chưa ràng buộc sản phẩm mới. [Luồng chơi](LUONG-CHOI.md) phân biệt các quyết định hiện có với đề xuất cần duyệt.
+**Cả ba vẫn còn trong [bản web cũ](../ban-thu/).** Bản này tên Nhẫn Giả Phong Vân, có Kaito, 12 nhiệm vụ chính, 11 ngoại truyện và 5 khu vực. Nhóm giữ bản cũ để so sánh và thử lại sau mỗi lần sửa, xem những phần từng chạy tốt có bị hỏng không.
 
-Quy trình và báo cáo được quản lý tại [AGENTS](../AGENTS.md), [24 giai đoạn](../quan-ly/PROJECT_STATUS.md) và [đề bài gốc](../input/TRO-CHUYEN.md).
+| Mục trong bản cũ | Người chơi làm gì? |
+|---|---|
+| [Chính 11 · Thế hệ kế tiếp](../ban-thu/data.js#L62-L64) | Sau nhiều năm, Kaito về gặp thầy Ren và nhận dẫn dắt một tổ học viên mới. |
+| [Chính 12 · Người truyền lửa](../ban-thu/data.js#L65-L67) | Kaito làm mẫu cho học viên bằng cách đấu liên tiếp với năm đối thủ. Nếu thua phải đấu lại từ đầu lượt. |
+| [Ngoại truyện 11 · Kỳ sát hạch cuối](../ban-thu/data.js#L94) | Dẫn thế hệ sau qua năm trận liên tiếp, không được dùng bình hồi phục. |
+
+**Vì sao trước đây ghi “loại”?** [Bảng đối chiếu thời đó](https://github.com/bui84366-glitch/phong-van/blob/43fa56a05659f0834e2632e5c107cd65bd2cf6e9/tai-lieu/DOI-CHIEU.md#L23-L43) gắn hai nhiệm vụ chính với loạt phim Boruto và ngoại truyện với phim điện ảnh Boruto. Sau [lời dặn không nghiên cứu Boruto](../input/CHAT-2026-12-23.md#L249), [lần sửa 2594351](https://github.com/bui84366-glitch/phong-van/commit/2594351) đưa cả ba ra khỏi kế hoạch sử dụng lại.
+
+**Điều đã chốt** · Không dùng Boruto làm nguồn. Chưa thấy lời dặn riêng yêu cầu xóa ba nhiệm vụ. Bản mới không bắt buộc dùng nhân vật, số khu vực hay thứ tự nhiệm vụ của bản cũ.
+
+**Điều chờ bạn chọn** · Có muốn giữ ý tưởng trở thành thầy và vượt năm trận trong cốt truyện riêng của Phong Vân không? Trong lúc chờ, giữ đủ bản gốc, chưa đưa ba nhiệm vụ vào bản mới. Xem [các phần đã chốt và đề xuất trong luồng chơi](LUONG-CHOI.md).
+
+## 7. Nếu chỉ muốn xem tiến độ thì đọc đâu?
+
+- [24 giai đoạn làm game](../quan-ly/PROJECT_STATUS.md#kiểm-tra-24-giai-đoạn-trên-nhánh-dự-án) là bảng việc của nhóm phát triển, từ phân tích tới vận hành. Đây là cách theo dõi dự án, không tính vào số màn hay nhiệm vụ người chơi phải vượt.
+- [AGENTS](../AGENTS.md) hướng dẫn AI cách sửa, kiểm tra và lưu dự án. Bạn không cần đọc tệp này để chơi.
+- [Đề bài gốc](../input/TRO-CHUYEN.md) lưu yêu cầu ban đầu để tra lại khi có điểm chưa rõ.

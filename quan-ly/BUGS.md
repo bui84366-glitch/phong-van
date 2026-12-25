@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.3
+# Lỗi và trở ngại · 0.43.5
+
+## 0.43.5 · 25/12/2026
+
+Câu “loại ... theo yêu cầu mới” dễ khiến người đọc hiểu chủ dự án đã yêu cầu xóa ba nhiệm vụ. Đã tách lời dặn về nguồn khỏi quyết định sử dụng lại.
 
 ## 0.43.4 · 25/12/2026 · Tra cứu
 

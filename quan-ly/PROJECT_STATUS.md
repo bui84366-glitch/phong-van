@@ -1,4 +1,8 @@
-# Tiến độ 0.43.3 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.5 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.5 · 25/12/2026
+
+Đã cập nhật yêu cầu giao diện theo NRO. Mới ở bước thiết kế. Ba nhiệm vụ cũ còn nguyên.
 
 ## 0.43.4 · 25/12/2026 · Tra cứu
 

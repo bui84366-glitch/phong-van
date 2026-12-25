@@ -42,7 +42,7 @@ Cột cuối ghi kết quả rà hồ sơ 0.17 và những kiểm tra còn thi�
 | 10 | [Combat System](../.agents/skills/combat-system/SKILL.md) | Xác định vùng đánh, né, trúng đòn, sát thương, gục và hồi phục. | 25 lượt mô phỏng chiến đấu thuộc bản cũ. |
 | 11 | [Ability System](../.agents/skills/ability-system/SKILL.md) | Quản lý điều kiện học, dùng thuật, tiêu hao chakra và hồi chiêu. | Đổi hệ tự do trong bản cũ lệch luật đã duyệt. |
 | 12 | [Enemy AI](../.agents/skills/enemy-ai/SKILL.md) | Thiết kế hành vi đối thủ và trùm theo tình trạng chiến đấu. | 280 lượt vẽ đối thủ chưa kiểm hành vi nhiều người. |
-| 13 | [Quest System](../.agents/skills/quest-system/SKILL.md) | Quản lý nhận, theo dõi và trả nhiệm vụ chính, phụ, cá nhân hoặc tổ đội. | Nhiệm vụ 11–12 cũ nằm ngoài phạm vi tham khảo. |
+| 13 | [Quest System](../.agents/skills/quest-system/SKILL.md) | Quản lý nhận, theo dõi và trả nhiệm vụ chính, phụ, cá nhân hoặc tổ đội. | [Hai nhiệm vụ chính 11–12 và ngoại truyện 11](YEU-CAU.md#6-ba-nhiệm-vụ-cũ-còn-ở-đâu) còn ở bản cũ, chờ duyệt trước khi dùng lại. |
 | 14 | [Inventory System](../.agents/skills/inventory-system/SKILL.md) | Quản lý vật phẩm trong túi, trang bị và sử dụng. | Chỉ có túi cục bộ, chưa xác minh lưu nhiều thiết bị. |
 | 15 | [NPC System](../.agents/skills/npc-system/SKILL.md) | Điều khiển tương tác với thầy, người bán và nhân vật trong làng. | Thầy và đồng đội cục bộ không chứng minh có người thật. |
 | 16 | [Map System](../.agents/skills/map-system/SKILL.md) | Quản lý khu vực, địa hình, lối chuyển và camera. | Năm khu cũ chưa được duyệt thành năm làng. |
