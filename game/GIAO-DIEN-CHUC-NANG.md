@@ -1,5 +1,7 @@
 # Giao diện chức năng và phần cần bổ sung cho Phong Vân
 
+[Xem bộ 10 ảnh](giao-dien/README.md) · Hành trang dùng danh sách dọc, phần mở rộng ở cuối túi. Kỹ năng gộp chỉ số và chiêu thức, mở bảng riêng để xem chi tiết và gán ô.
+
 **Đã chốt hình sân B18 ngày 25/12/2026.** Năm nhân vật cao và rộng bằng 105% mẫu gốc. Giữ nguyên nền, mộc nhân, chữ và nút. [Ảnh chuẩn](anh-mau/san-nam-nguoi-b18.png) · [Tọa độ và thao tác](DIEU-KHIEN-B18.md). Các bảng bên dưới là đề xuất để thử trong Godot.
 
 ## Từ quan sát NRO đến cách dùng trong Phong Vân

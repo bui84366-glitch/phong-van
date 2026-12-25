@@ -30,6 +30,22 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [san-nam-nguoi-b18.png](../../game/anh-mau/san-nam-nguoi-b18.png) | Ảnh |
 
+## game/giao-dien
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [01-nhiem-vu.jpg](../../game/giao-dien/01-nhiem-vu.jpg) | Ảnh |
+| [02-ban-do.jpg](../../game/giao-dien/02-ban-do.jpg) | Ảnh |
+| [03A-hanh-trang.jpg](../../game/giao-dien/03A-hanh-trang.jpg) | Ảnh |
+| [03B-mo-rong.jpg](../../game/giao-dien/03B-mo-rong.jpg) | Ảnh |
+| [05A-ky-nang.jpg](../../game/giao-dien/05A-ky-nang.jpg) | Ảnh |
+| [05B-chi-tiet.jpg](../../game/giao-dien/05B-chi-tiet.jpg) | Ảnh |
+| [05C-gan-o.jpg](../../game/giao-dien/05C-gan-o.jpg) | Ảnh |
+| [07-chuc-nang.jpg](../../game/giao-dien/07-chuc-nang.jpg) | Ảnh |
+| [08-ban-be.jpg](../../game/giao-dien/08-ban-be.jpg) | Ảnh |
+| [09-doi-khu.jpg](../../game/giao-dien/09-doi-khu.jpg) | Ảnh |
+| [README.md](../../game/giao-dien/README.md) | Phong Vân · 10 ảnh giao diện |
+
 ## game/he-thong
 
 | Mở tệp | Nội dung hoặc loại |

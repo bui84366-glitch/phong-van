@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.37
+# Việc tiếp theo · 0.43.38
+
+## 0.43.38 · 25/12/2026
+
+Đối chiếu mã ảnh khi nhận góp ý. Chưa chốt giá mở ô.
 
 ## 0.43.37 · 25/12/2026
 

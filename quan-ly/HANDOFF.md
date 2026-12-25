@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.37
+# Tiếp quản Phong Vân · 0.43.38
+
+## 0.43.38 · 25/12/2026
+
+Dùng [10 ảnh giao diện](../game/giao-dien/README.md) để đối chiếu các bảng. Giữ nguyên ảnh sân B18.
 
 ## 0.43.37 · 25/12/2026
 

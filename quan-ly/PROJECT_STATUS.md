@@ -1,4 +1,8 @@
-# Tiến độ 0.43.37 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.38 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.38 · 25/12/2026
+
+Đã tổng hợp [10 ảnh giao diện](../game/giao-dien/README.md). Đây là thiết kế tĩnh, chưa đổi Godot.
 
 ## 0.43.37 · 25/12/2026
 

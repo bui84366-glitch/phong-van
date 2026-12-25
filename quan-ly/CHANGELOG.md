@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.38 · 25/12/2026
+
+Thêm game/giao-dien với 10 ảnh và trang xem chung. Giữ các mã ảnh để tra cứu.
+
 ## 0.43.37 · 25/12/2026
 
 Chốt ảnh 4eef5d5, cập nhật mã SHA-256, nguồn đối chiếu và danh sách chức năng. [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)

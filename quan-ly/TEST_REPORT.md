@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.37
+# Kiểm tra bàn giao · 0.43.38
+
+## 0.43.38 · 25/12/2026
+
+Kiểm tra 10 JPEG 1280 × 720 và giải nén thử bộ ảnh. Không thay đổi mã chơi.
 
 ## 0.43.37 · 25/12/2026
 

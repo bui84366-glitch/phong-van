@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.37
+# Lỗi và trở ngại · 0.43.38
+
+## 0.43.38 · 25/12/2026
+
+Ảnh minh họa không kiểm chứng được vùng chạm hoặc thao tác cuộn trên máy thật.
 
 ## 0.43.37 · 25/12/2026
 

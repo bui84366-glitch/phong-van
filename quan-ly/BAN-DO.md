@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[10 ảnh giao diện](../game/giao-dien/README.md) · Xem theo mã 01–09, gồm các trạng thái 03A–B và 05A–C.
+
 [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
 
 05 · [B18](../game/DIEU-KHIEN-B18.md) · Cần trái, nhảy, đổi mục tiêu, cơm, hồi chiêu và phép thử cảm ứng.
