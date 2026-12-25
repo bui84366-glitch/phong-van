@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.51
+# Lỗi và trở ngại · 0.43.52
+
+## 0.43.52 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Chi tiết tay áo và đạo cụ ở khung thử có thể lệch. Nút trong tranh chỉ hoạt động theo hướng dẫn.
 
 ## 0.43.51 · 25/12/2026
 

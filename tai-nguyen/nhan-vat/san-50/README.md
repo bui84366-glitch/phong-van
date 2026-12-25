@@ -1,0 +1,23 @@
+# Sân luyện Phong Vân · 50 người
+
+[50 hồ sơ kèm ảnh](HO-SO.md) · [Thử đồ 18 tộc](PHOI.md) · [Xem 10 người tiếp theo](../mau-51-60/README.md) · [B18 gốc](../../../game/anh-mau/san-nam-nguoi-b18.png)
+
+![Mẫu 01–50 từ trái sang phải](tong.jpg)
+
+## Thử chơi
+
+Tải ZIP từ GitHub, giải nén rồi mở **tai-nguyen → nhan-vat → san-50 → index.html** trong trình duyệt. Mở **phoi.html** để thử phối đồ. GitHub chỉ hiển thị mã HTML. Đây là sân thử riêng, chưa ghép vào trò chơi Godot.
+
+- Chọn một người. Kéo cần trái để đi, kéo lên để nhảy. Nhấn dao hoặc giữ để đánh. Trên máy tính dùng ← →, Space, J đánh, K né, L dùng kỹ năng. Có thể nhấn nút phía dưới sân.
+- Tập với mộc nhân hoặc thử Tiểu Hổ gặp Ảnh Lộc ở giữa và sát mép sân. Khi Ảnh Lộc kết ấn, nhảy qua bóng hoặc né trước khi bóng chạm chân. Ba lần bấm nối đòn. Các vai hỗ trợ chỉ diễn động tác.
+- Chọn so năm người, ẩn tên và bỏ màu để so dáng. Chọn ảnh B18 gốc để xem bản chốt nguyên vẹn. Bản chơi ghép một phần hàng rào và mặt đất vào chỗ năm hình đứng cũ để có chỗ di chuyển. Giữ nguyên tệp B18, không nhân thêm 5%.
+
+## Phần có thể kiểm tra ngay
+
+[Ảnh nền trong](anh) · [Năm dáng nghỉ](nghi) · [40 khung của năm người](dong) · [180 khung của 45 vai khác](vai) · [Bảng nguồn thử](nguon) · [Mẫu áo đang chuẩn bị](nguon/ao.png)
+
+Mỗi ô 256 × 192, đặt đường chân ở hàng 180. Chiều cao tùy nhóm. Các ảnh đứng là bản tách nền từ nguồn đã lưu. Cần kiểm riêng bóng, bọ, sợi chỉ, ngón tay và vị trí thực của bàn chân khi nhấc chân. Mép tệp có khoảng trống không bảo đảm khôi phục được chi tiết đã mất ở bản gốc.
+
+Năm người gồm Hạ Phong, Ngọc Liên, Tiểu Hổ, Bạch Dực và Ảnh Lộc. Mỗi người có bốn khung chạy, hai khung chuẩn bị, một khung ra đòn, một khung trúng đòn. Các vai khác có hai khung chạy và hai khung động tác. Chưa có đủ hình riêng cho từng đòn liên hoàn, biểu cảm, ngã, đứng lên hoặc mọi kỹ năng. Né và nhảy dùng lại tư thế. Thông số đấu chỉ để thử.
+
+Các bảng chuyển động và phần nền che chỗ người đứng do ChatGPT dựng thử bằng ImageGen theo ảnh dự án. Chưa duyệt làm chuẩn. Đặc biệt cần so tay áo Hạ Phong, băng tay Đấu, nếp áo, hướng cầm vũ khí khi quay trái và các chi tiết nhỏ. Không thay ảnh gốc hay tự quyết định thay ngoại hình. Các mốc phim trong hồ sơ chỉ phục vụ đối chiếu. Chưa xác minh quyền phát hành thương mại.

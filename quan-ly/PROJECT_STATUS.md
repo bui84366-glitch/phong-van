@@ -1,4 +1,8 @@
-# Tiến độ 0.43.51 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.52 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.52 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Bản trình duyệt có 50 người, tách nền 55 ảnh, 220 khung mới. 51–60 chờ duyệt.
 
 ## 0.43.51 · 25/12/2026
 

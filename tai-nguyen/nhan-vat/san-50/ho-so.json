@@ -1,0 +1,558 @@
+[
+  {
+    "id": 1,
+    "ten": "Hạ Phong",
+    "lang": "Theo lựa chọn",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Đấm thẳng",
+    "nguon": "tai-nguyen/nhan-vat/chot-05/ha-phong/ha-phong-B.png",
+    "thamKhao": []
+  },
+  {
+    "id": 2,
+    "ten": "Tiểu Mai",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Ném phi tiêu",
+    "nguon": "tai-nguyen/nhan-vat/chot-05/tieu-mai/tieu-mai.png",
+    "thamKhao": []
+  },
+  {
+    "id": 3,
+    "ten": "Thầy Bạch Mộc",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Lớn tuổi",
+    "dongTac": "Gõ gậy",
+    "nguon": "tai-nguyen/nhan-vat/chot-05/bach-moc/bach-moc.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_225"
+    ]
+  },
+  {
+    "id": 4,
+    "ten": "Chú Tín",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Trao thư",
+    "nguon": "tai-nguyen/nhan-vat/chot-05/chu-tin/chu-tin.png",
+    "thamKhao": []
+  },
+  {
+    "id": 5,
+    "ten": "Thanh Trúc",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Kết ấn",
+    "nguon": "tai-nguyen/nhan-vat/chot-05/thanh-truc/thanh-truc.png",
+    "thamKhao": []
+  },
+  {
+    "id": 6,
+    "ten": "Nữ kiếm khách",
+    "lang": "Theo lựa chọn",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Rút kiếm",
+    "nguon": "tai-nguyen/nhan-vat/chot-06-10/06-nu-kiem-khach/06-nu-kiem-khach.png",
+    "thamKhao": []
+  },
+  {
+    "id": 7,
+    "ten": "Lá",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Ném nhẫn cụ",
+    "nguon": "tai-nguyen/nhan-vat/chot-06-10/07-la/07-la.png",
+    "thamKhao": []
+  },
+  {
+    "id": 8,
+    "ten": "Đấu",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Đấm móc",
+    "nguon": "tai-nguyen/nhan-vat/chot-06-10/08-dau/08-dau.png",
+    "thamKhao": []
+  },
+  {
+    "id": 9,
+    "ten": "Kính",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Mở thư",
+    "nguon": "tai-nguyen/nhan-vat/chot-06-10/09-kinh/09-kinh.png",
+    "thamKhao": []
+  },
+  {
+    "id": 10,
+    "ten": "Bím",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Xoay dù",
+    "nguon": "tai-nguyen/nhan-vat/chot-06-10/10-bim/10-bim.png",
+    "thamKhao": []
+  },
+  {
+    "id": 11,
+    "ten": "Thầy khăn xanh",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Lớn tuổi",
+    "dongTac": "Rút kiếm",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/11-khan-xanh/11-khan-xanh.png",
+    "thamKhao": []
+  },
+  {
+    "id": 12,
+    "ten": "Bạn cầm cờ",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Phất cờ",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/12-co/12-co.png",
+    "thamKhao": []
+  },
+  {
+    "id": 13,
+    "ten": "Bạn cầm đèn",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Giơ đèn",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/13-den/13-den.png",
+    "thamKhao": []
+  },
+  {
+    "id": 14,
+    "ten": "Bóng Tím",
+    "lang": "Chưa xác định",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Chưa rõ",
+    "dongTac": "Vồ thấp",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/14-bong-tim/14-bong-tim.png",
+    "thamKhao": []
+  },
+  {
+    "id": 15,
+    "ten": "Cô Lam Chi",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Ném sao",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/15-lam-chi/15-lam-chi.png",
+    "thamKhao": []
+  },
+  {
+    "id": 16,
+    "ten": "Thầy Hắc Vân",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Rút cuộn thư",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/16-hac-van/16-hac-van.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_225"
+    ]
+  },
+  {
+    "id": 17,
+    "ten": "Lãnh Phong",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Đẩy tay",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/17-lanh-phong/17-lanh-phong.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_227"
+    ]
+  },
+  {
+    "id": 18,
+    "ten": "Thầy Ngân Hạc",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Khép sách",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/18-ngan-hac/18-ngan-hac.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_228"
+    ]
+  },
+  {
+    "id": 19,
+    "ten": "Nhật Minh",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Đấm bật",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/19-nhat-minh/19-nhat-minh.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_225"
+    ]
+  },
+  {
+    "id": 20,
+    "ten": "Đào Chi",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Chữa trị",
+    "nguon": "tai-nguyen/nhan-vat/chot-11-20/20-dao-chi/20-dao-chi.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_227"
+    ]
+  },
+  {
+    "id": 21,
+    "ten": "Thầy Hoàng Sa",
+    "lang": "Cát",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Lật đồng hồ cát",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/21-hoang-sa/21-hoang-sa.png",
+    "thamKhao": []
+  },
+  {
+    "id": 22,
+    "ten": "Bà Mộc Hương",
+    "lang": "Cát",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Lớn tuổi",
+    "dongTac": "Kéo chỉ",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/22-moc-huong/22-moc-huong.png",
+    "thamKhao": []
+  },
+  {
+    "id": 23,
+    "ten": "Thầy Hải Vân",
+    "lang": "Sương Mù",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Lắng nghe",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/23-hai-van/23-hai-van.png",
+    "thamKhao": []
+  },
+  {
+    "id": 24,
+    "ten": "Cô Tuyết Ngân",
+    "lang": "Sương Mù",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Gọi nước",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/24-tuyet-ngan/24-tuyet-ngan.png",
+    "thamKhao": []
+  },
+  {
+    "id": 25,
+    "ten": "Thầy Lôi Hạc",
+    "lang": "Mây",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Dẫn sét",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/25-loi-hac/25-loi-hac.png",
+    "thamKhao": []
+  },
+  {
+    "id": 26,
+    "ten": "Cô Kim Vũ",
+    "lang": "Mây",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Chém ngang",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/26-kim-vu/26-kim-vu.png",
+    "thamKhao": []
+  },
+  {
+    "id": 27,
+    "ten": "Thầy Thạch Sơn",
+    "lang": "Đá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Chặn đòn",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/27-thach-son/27-thach-son.png",
+    "thamKhao": []
+  },
+  {
+    "id": 28,
+    "ten": "Cô Hồng Ngọc",
+    "lang": "Đá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Đấm thẳng",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/28-hong-ngoc/28-hong-ngoc.png",
+    "thamKhao": []
+  },
+  {
+    "id": 29,
+    "ten": "Ông Cổ Tùng",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Lớn tuổi",
+    "dongTac": "Chống gậy",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/29-co-tung/29-co-tung.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_297"
+    ]
+  },
+  {
+    "id": 30,
+    "ten": "Hoàng Quang",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Lướt tới",
+    "nguon": "tai-nguyen/nhan-vat/mau-21-30/30-hoang-quang/30-hoang-quang.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_692"
+    ]
+  },
+  {
+    "id": 31,
+    "ten": "Bà Ngọc Liên",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Lớn tuổi",
+    "dongTac": "Đập đất",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/31-ngoc-lien/31-ngoc-lien.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_319"
+    ]
+  },
+  {
+    "id": 32,
+    "ten": "Thầy Vân Du",
+    "lang": "Đi nhiều nơi",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Lớn tuổi",
+    "dongTac": "Mở sách",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/32-van-du/32-van-du.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_320"
+    ]
+  },
+  {
+    "id": 33,
+    "ten": "Thầy Lam Yên",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Đặt quân cờ",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/33-lam-yen/33-lam-yen.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_521"
+    ]
+  },
+  {
+    "id": 34,
+    "ten": "Thầy Thanh Hổ",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Đá cao",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/34-thanh-ho/34-thanh-ho.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_274"
+    ]
+  },
+  {
+    "id": 35,
+    "ten": "Thầy Thiết Diện",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Đưa đề thi",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/35-thiet-dien/35-thiet-dien.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_249"
+    ]
+  },
+  {
+    "id": 36,
+    "ten": "Cô Xà Vũ",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Điều rắn",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/36-xa-vu/36-xa-vu.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_251"
+    ]
+  },
+  {
+    "id": 37,
+    "ten": "Tiểu Hổ",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Đá ngang",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/37-tieu-ho/37-tieu-ho.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_272"
+    ]
+  },
+  {
+    "id": 38,
+    "ten": "Hyūga Bạch Dực",
+    "lang": "Lá",
+    "ho": "Hyūga",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Đẩy chưởng",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/38-bach-duc/38-bach-duc.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_270"
+    ]
+  },
+  {
+    "id": 39,
+    "ten": "Hyūga Nguyệt Hà",
+    "lang": "Lá",
+    "ho": "Hyūga",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Thủ khép",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/39-nguyet-ha/39-nguyet-ha.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_271"
+    ]
+  },
+  {
+    "id": 40,
+    "ten": "Nara Ảnh Lộc",
+    "lang": "Lá",
+    "ho": "Nara",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Kéo bóng",
+    "nguon": "tai-nguyen/nhan-vat/mau-31-40/40-anh-loc/40-anh-loc.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_288"
+    ]
+  },
+  {
+    "id": 41,
+    "ten": "Akimichi Đại Phúc",
+    "lang": "Lá",
+    "ho": "Akimichi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Chặn vai",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/41-dai-phuc/41-dai-phuc.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_338"
+    ]
+  },
+  {
+    "id": 42,
+    "ten": "Yamanaka Lan Hương",
+    "lang": "Lá",
+    "ho": "Yamanaka",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Tung hoa",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/42-lan-huong/42-lan-huong.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_266"
+    ]
+  },
+  {
+    "id": 43,
+    "ten": "Inuzuka Dã Lang",
+    "lang": "Lá",
+    "ho": "Inuzuka",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Lao cùng chó",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/43-da-lang/43-da-lang.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_268"
+    ]
+  },
+  {
+    "id": 44,
+    "ten": "Aburame Tĩnh Lâm",
+    "lang": "Lá",
+    "ho": "Aburame",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Thả bọ",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/44-tinh-lam/44-tinh-lam.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_762"
+    ]
+  },
+  {
+    "id": 45,
+    "ten": "Mặc Họa",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Vẽ chim",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/45-mac-hoa/45-mac-hoa.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_490"
+    ]
+  },
+  {
+    "id": 46,
+    "ten": "Thầy Mộc Vân",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Gọi rễ cây",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/46-moc-van/46-moc-van.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_486"
+    ]
+  },
+  {
+    "id": 47,
+    "ten": "Nara Lộc Sơn",
+    "lang": "Lá",
+    "ho": "Nara",
+    "tuoiTheoHinh": "Trưởng thành",
+    "dongTac": "Chỉ đường",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/47-loc-son/47-loc-son.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_711"
+    ]
+  },
+  {
+    "id": 48,
+    "ten": "Tiểu Diệp",
+    "lang": "Lá",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ em",
+    "dongTac": "Bắn ná",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/48-tieu-diep/48-tieu-diep.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_226"
+    ]
+  },
+  {
+    "id": 49,
+    "ten": "Sa Lam",
+    "lang": "Cát",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Gọi cát",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/49-sa-lam/49-sa-lam.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto2/list/01_449"
+    ]
+  },
+  {
+    "id": 50,
+    "ten": "Phong Cầm",
+    "lang": "Cát",
+    "ho": "Chưa ghi",
+    "tuoiTheoHinh": "Trẻ",
+    "dongTac": "Bung quạt",
+    "nguon": "tai-nguyen/nhan-vat/mau-41-50/50-phong-cam/50-phong-cam.png",
+    "thamKhao": [
+      "https://naruto-official.com/en/anime/naruto1/list/01_349"
+    ]
+  }
+]

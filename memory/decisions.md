@@ -1,5 +1,7 @@
 # Quyết định
 
+25/12/2026 · Kiểm tra GitHub sau từng mốc rồi mới làm tiếp. Giữ nguyên mẫu chốt. Bảng chuyển động, phối đồ và nhóm mới là bản thử.
+
 **[B18 · 50 ảnh gốc và năm nhịp đánh thử](../tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
 
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.

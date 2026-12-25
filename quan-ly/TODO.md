@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.51
+# Việc tiếp theo · 0.43.52
+
+## 0.43.52 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Ghép bảng áo thử và kiểm lại vị trí dấu. Chưa ghép sân vào Godot.
 
 ## 0.43.51 · 25/12/2026
 

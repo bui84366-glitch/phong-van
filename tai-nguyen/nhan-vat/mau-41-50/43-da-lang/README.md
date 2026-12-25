@@ -1,5 +1,13 @@
 # 43 · Inuzuka Dã Lang
 
+**[Sân thử · 43](../../san-50/README.md)** · [Ảnh dùng thử nền trong](../../san-50/anh/43.png) · Lao cùng chó (thử nghiệm)
+
+Nhóm tuổi theo hình, cần đối chiếu cốt truyện · Trẻ. Làng · Lá. Họ hoặc tộc trong tên · Inuzuka.
+
+Kiba và Akamaru · [Naruto 44](https://naruto-official.com/en/anime/naruto1/list/01_268)
+
+Thế chạy đôi nổi bật. Thử khi chó đứng sau chân hoặc chạy lệch nhịp.
+
 Làng Lá · Bạn cùng lứa · Mã `da-lang`
 
 ![Dáng chính](43-da-lang.png)

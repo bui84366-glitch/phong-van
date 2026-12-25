@@ -1,0 +1,72 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Phối đồ thử</title><style>
+*{box-sizing:border-box}body{background:#102530;color:#e4f2f4;max-width:930px;padding:16px;margin:auto;font:16px/1.45 system-ui}h1{font-size:25px}b{color:#ffcb79}nav,section{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}select,button{font:bold 16px system-ui;color:inherit;background:#204552;border:1px solid #527475;border-radius:10px;min-height:44px;padding:9px;max-width:100%}section button{flex:1;min-width:86px}canvas{width:100%;display:block}button[aria-pressed=true]{border-color:#f7be60;background:#235e64}small{color:#b5d8d3}#mark{width:96px;vertical-align:middle}p{margin:8px 0}
+</style><h1><b>Phong Vân</b>　Phối đồ nam</h1>
+<nav><select id="v" aria-label="Làng"></select><select id="g" aria-label="Gia tộc"></select><select id="hair" aria-label="Kiểu tóc"><option>Tóc buộc</option><option>Tóc ngắn</option><option>Tóc búi</option></select></nav>
+<p><canvas id="mark" width="128" height="64"></canvas>　<span id="label"></span></p>
+<section><button><canvas width="256" height="330"></canvas>Áo ngắn</button><button><canvas width="256" height="330"></canvas>Choàng</button><button><canvas width="256" height="330"></canvas>Giáp</button></section>
+<b id="choice"></b><p>Chọn một bộ rồi đổi tóc. Huy hiệu ở bên trái, dấu tộc ở bên phải. Bộ thử minh họa màu, phom áo và vị trí gắn dấu. Các vị trí mắt và lưng chỉ là gợi ý.</p><small>18 gia tộc × 3 bộ × 3 kiểu tóc. Ảnh nhân vật đã chốt và dữ liệu trong game được giữ nguyên.</small>
+<script src="toc.js"></script><script>
+const $=id=>document.getElementById(id),villages=[...new Set(clans.map(a=>a[0]))]
+const [head,badge,mark]=materials.map(f=>{let i=new Image;i.src=f;return i})
+const palette=[['#28735b','#fff2b9'],['#b75532','#4bbdb2'],['#436e9c','#c9f6fa'],['#254985','#ffba48'],['#913930','#c6b59a']]
+const accent=['#c0d4ff','#84ae57','#f17840','#c34231','#f18ab8','#27614d','#dc7627','#914159','#4cbaba','#45bccb','#d2f4ff','#e88978','#66bbeb','#e4584b','#5dcaca','#eed46a','#fa7d32','#8d9da3']
+for(let v of villages)$('v').add(new Option(v))
+let active=0
+function family(n){
+ $('g').replaceChildren()
+ clans.forEach(([v,g],i)=>{if(v===$('v').value)$('g').add(new Option(g,i))})
+ if(n!=null)$('g').value=n
+}
+function icon(c,i,img,x,y,size){c.drawImage(img,i%6*64,Math.floor(i/6)*64,64,64,x-size/2,y-size/2,size,size)}
+function outfit(c,i,j,t){
+ const v=$('v').selectedIndex,[base,trim]=palette[v],ink='#211932',a=accent[i]
+ function path(color,d,w=4){
+  c.fillStyle=color;c.strokeStyle=ink;c.lineWidth=w;c.lineJoin='round'
+  let p=new Path2D(d);c.fill(p);if(w)c.stroke(p)
+ }
+ c.clearRect(0,0,256,330)
+ c.fillStyle='#1a3340';c.beginPath();c.ellipse(130,303,100,10,0,0,7);c.fill()
+ path('#3d3353','M94 208L165 208L198 269L175 297L144 269L129 245L100 277L71 290L55 268Z')
+ for(let k of [0,1]){
+  c.save();if(k){c.translate(258,0);c.scale(-1,1)}
+  path('#45313a','M60 267L95 271L89 301H34Q26 282 60 267Z')
+  path(trim,'M52 270L61 261L99 269L93 281Z')
+  path('#885b3c','M35 295H90L89 302H33Z',3);c.restore()
+ }
+ if(j===1)path(base,'M92 137Q43 138 13 270L98 256L131 224L221 271L192 151Z')
+ path(base,'M91 134Q63 133 37 192L75 209L77 227L58 258L117 252L135 226L151 254L201 244L174 205L214 186L171 138Z')
+ path(trim,'M81 150L102 132L145 184L135 196Z M149 135L167 144L106 208L91 198Z')
+ path(a,'M44 179L77 196L68 214L34 196Z M175 187L209 170L219 189L184 203Z')
+ path('#f5b27b','M38 201Q24 223 44 226Q65 231 64 213Z M188 205Q210 228 222 209L215 193Z')
+ if(j===2)for(let y of [0,16,32]){c.save();c.translate(0,y);path('#554862','M78 146L130 160L177 143L175 164L130 180L77 166Z');c.restore()}
+ if(j===1||v===1)path(a,'M66 124Q130 147 181 123L176 153L126 172L68 151Z')
+ if(v===2)path(trim,'M69 240Q75 218 95 230T111 215L119 231L101 245Z')
+ if(v===3)path(trim,'M80 132L56 138L32 168L71 177Z M164 136L187 139L209 163L185 174Z')
+ if(v===4)path('#665669','M72 217H111V247H69Z M150 215H185V241H157Z')
+ path(ink,'M76 195L175 191L180 211L74 215Z')
+ path(a,'M75 199L177 195L178 204L75 209Z',1)
+ icon(c,i,badge,128,204,28)
+ const [x,y,size]=[[6,1,158],[34,3,161],[27,0,158]][t]
+ c.drawImage(head,t*256,0,256,256,x,y,size,size)
+ const pos={'Tóc':[95,63,38],'Vai':[74,151,33],'Đai':[131,205,32],'Má':[111,118,25],'Trán':[121,86,29],'Lưng':[60,162,48],'Cổ':[127,150,36],'Mắt':[129,107,40]}[clans[i][2]]
+ icon(c,i,mark,...pos)
+}
+function draw(){
+ let i=+$('g').value,t=$('hair').selectedIndex
+ let c=$('mark').getContext('2d');c.clearRect(0,0,128,64)
+ icon(c,i,badge,32,32,62);icon(c,i,mark,96,32,60)
+ $('label').textContent=clans[i][1]+' · '+clans[i][2]
+ document.querySelectorAll('button').forEach((b,j)=>{
+  outfit(b.querySelector('canvas').getContext('2d'),i,j,t)
+  b.setAttribute('aria-pressed',active===j)
+  b.onclick=()=>{active=j;draw()}
+ })
+ $('choice').textContent='Mẫu '+String(i+1).padStart(2,'0')+'-'+(active+1)+' · '+$('hair').value+' · Phối '+(i*9+active*3+t+1)+'/162'
+}
+Promise.all([head,badge,mark].map(im=>im.decode())).then(()=>{
+ let m=location.hash.match(/^#c(\d+)-([012])$/),i=m&&+m[1]<18?+m[1]:0
+ active=m?+m[2]:0;$('v').value=clans[i][0];family(i);draw()
+ $('v').onchange=()=>{family();draw()};$('g').onchange=$('hair').onchange=draw
+})
+</script></html>

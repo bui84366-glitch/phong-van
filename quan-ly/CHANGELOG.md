@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.52 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Tách ảnh gốc và thử, thêm hồ sơ, năm người đấu thử, 45 động tác theo vai và nhóm 51–60.
+
 ## 0.43.51 · 25/12/2026
 
 [Kiểm tra](../tai-nguyen/nhan-vat/kiem-b18/README.md) · Thử hiệu ứng trên nền B18 gốc. Dùng lại dáng ngồi trong bảng nam cho ô viết. Thêm bước kiểm 56 ảnh.

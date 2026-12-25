@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.51
+# Tiếp quản Phong Vân · 0.43.52
+
+## 0.43.52 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Kiểm bản lưu trước khi tiếp tục. Xem trang sân luyện và 10 vai mới.
 
 ## 0.43.51 · 25/12/2026
 

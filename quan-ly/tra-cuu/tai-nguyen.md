@@ -1234,6 +1234,88 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [nghi.png](../../tai-nguyen/nhan-vat/mau-41-50/nghi.png) | Ảnh |
 | [xam.png](../../tai-nguyen/nhan-vat/mau-41-50/xam.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/mau-51-60
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [51-60.png](../../tai-nguyen/nhan-vat/mau-51-60/51-60.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-51-60/51-moc-khoi
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [51-moc-khoi.png](../../tai-nguyen/nhan-vat/mau-51-60/51-moc-khoi/51-moc-khoi.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/51-moc-khoi/README.md) | 51 · Mộc Khôi |
+
+## tai-nguyen/nhan-vat/mau-51-60/52-ba-xuyen
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [52-ba-xuyen.png](../../tai-nguyen/nhan-vat/mau-51-60/52-ba-xuyen/52-ba-xuyen.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/52-ba-xuyen/README.md) | 52 · Bà Xuyến |
+
+## tai-nguyen/nhan-vat/mau-51-60/53-dung-hoa
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [53-dung-hoa.png](../../tai-nguyen/nhan-vat/mau-51-60/53-dung-hoa/53-dung-hoa.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/53-dung-hoa/README.md) | 53 · Bà Dung Hoa |
+
+## tai-nguyen/nhan-vat/mau-51-60/54-song-ngu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [54-song-ngu.png](../../tai-nguyen/nhan-vat/mau-51-60/54-song-ngu/54-song-ngu.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/54-song-ngu/README.md) | 54 · Song Ngư |
+
+## tai-nguyen/nhan-vat/mau-51-60/55-vu-dao
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [55-vu-dao.png](../../tai-nguyen/nhan-vat/mau-51-60/55-vu-dao/55-vu-dao.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/55-vu-dao/README.md) | 55 · Vụ Đao |
+
+## tai-nguyen/nhan-vat/mau-51-60/56-bang-nhi
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [56-bang-nhi.png](../../tai-nguyen/nhan-vat/mau-51-60/56-bang-nhi/56-bang-nhi.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/56-bang-nhi/README.md) | 56 · Băng Nhi |
+
+## tai-nguyen/nhan-vat/mau-51-60/57-loi-dinh
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [57-loi-dinh.png](../../tai-nguyen/nhan-vat/mau-51-60/57-loi-dinh/57-loi-dinh.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/57-loi-dinh/README.md) | 57 · Ông Lôi Đình |
+
+## tai-nguyen/nhan-vat/mau-51-60/58-bat-am
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [58-bat-am.png](../../tai-nguyen/nhan-vat/mau-51-60/58-bat-am/58-bat-am.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/58-bat-am/README.md) | 58 · Bát Âm |
+
+## tai-nguyen/nhan-vat/mau-51-60/59-thach-lao
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [59-thach-lao.png](../../tai-nguyen/nhan-vat/mau-51-60/59-thach-lao/59-thach-lao.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/59-thach-lao/README.md) | 59 · Ông Thạch Lão |
+
+## tai-nguyen/nhan-vat/mau-51-60/60-cu-thach
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [60-cu-thach.png](../../tai-nguyen/nhan-vat/mau-51-60/60-cu-thach/60-cu-thach.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/60-cu-thach/README.md) | 60 · Cự Thạch |
+
+## tai-nguyen/nhan-vat/mau-51-60
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-51-60/README.md) | Nhân vật 51–60 · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/ra-soat
 
 | Mở tệp | Nội dung hoặc loại |
@@ -1244,6 +1326,352 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [Phieu-anh-goc.csv](../../tai-nguyen/nhan-vat/ra-soat/Phieu-anh-goc.csv) | Bảng dữ liệu |
 | [README.md](../../tai-nguyen/nhan-vat/ra-soat/README.md) | Phong Vân · Sổ nhân vật và kế hoạch vẽ |
 | [So-nhan-vat.pdf](../../tai-nguyen/nhan-vat/ra-soat/So-nhan-vat.pdf) | Tệp dự án |
+
+## tai-nguyen/nhan-vat/san-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [HO-SO.md](../../tai-nguyen/nhan-vat/san-50/HO-SO.md) | Tra 50 nhân vật theo ảnh gốc |
+| [PHOI.md](../../tai-nguyen/nhan-vat/san-50/PHOI.md) | Phối đồ theo làng và gia tộc |
+| [README.md](../../tai-nguyen/nhan-vat/san-50/README.md) | Sân luyện Phong Vân · 50 người |
+
+## tai-nguyen/nhan-vat/san-50/anh
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [01.png](../../tai-nguyen/nhan-vat/san-50/anh/01.png) | Ảnh |
+| [02.png](../../tai-nguyen/nhan-vat/san-50/anh/02.png) | Ảnh |
+| [03.png](../../tai-nguyen/nhan-vat/san-50/anh/03.png) | Ảnh |
+| [04.png](../../tai-nguyen/nhan-vat/san-50/anh/04.png) | Ảnh |
+| [05.png](../../tai-nguyen/nhan-vat/san-50/anh/05.png) | Ảnh |
+| [06.png](../../tai-nguyen/nhan-vat/san-50/anh/06.png) | Ảnh |
+| [07.png](../../tai-nguyen/nhan-vat/san-50/anh/07.png) | Ảnh |
+| [08.png](../../tai-nguyen/nhan-vat/san-50/anh/08.png) | Ảnh |
+| [09.png](../../tai-nguyen/nhan-vat/san-50/anh/09.png) | Ảnh |
+| [10.png](../../tai-nguyen/nhan-vat/san-50/anh/10.png) | Ảnh |
+| [11.png](../../tai-nguyen/nhan-vat/san-50/anh/11.png) | Ảnh |
+| [12.png](../../tai-nguyen/nhan-vat/san-50/anh/12.png) | Ảnh |
+| [13.png](../../tai-nguyen/nhan-vat/san-50/anh/13.png) | Ảnh |
+| [14.png](../../tai-nguyen/nhan-vat/san-50/anh/14.png) | Ảnh |
+| [15.png](../../tai-nguyen/nhan-vat/san-50/anh/15.png) | Ảnh |
+| [16.png](../../tai-nguyen/nhan-vat/san-50/anh/16.png) | Ảnh |
+| [17.png](../../tai-nguyen/nhan-vat/san-50/anh/17.png) | Ảnh |
+| [18.png](../../tai-nguyen/nhan-vat/san-50/anh/18.png) | Ảnh |
+| [19.png](../../tai-nguyen/nhan-vat/san-50/anh/19.png) | Ảnh |
+| [20.png](../../tai-nguyen/nhan-vat/san-50/anh/20.png) | Ảnh |
+| [21.png](../../tai-nguyen/nhan-vat/san-50/anh/21.png) | Ảnh |
+| [22.png](../../tai-nguyen/nhan-vat/san-50/anh/22.png) | Ảnh |
+| [23.png](../../tai-nguyen/nhan-vat/san-50/anh/23.png) | Ảnh |
+| [24.png](../../tai-nguyen/nhan-vat/san-50/anh/24.png) | Ảnh |
+| [25.png](../../tai-nguyen/nhan-vat/san-50/anh/25.png) | Ảnh |
+| [26.png](../../tai-nguyen/nhan-vat/san-50/anh/26.png) | Ảnh |
+| [27.png](../../tai-nguyen/nhan-vat/san-50/anh/27.png) | Ảnh |
+| [28.png](../../tai-nguyen/nhan-vat/san-50/anh/28.png) | Ảnh |
+| [29.png](../../tai-nguyen/nhan-vat/san-50/anh/29.png) | Ảnh |
+| [30.png](../../tai-nguyen/nhan-vat/san-50/anh/30.png) | Ảnh |
+| [31.png](../../tai-nguyen/nhan-vat/san-50/anh/31.png) | Ảnh |
+| [32.png](../../tai-nguyen/nhan-vat/san-50/anh/32.png) | Ảnh |
+| [33.png](../../tai-nguyen/nhan-vat/san-50/anh/33.png) | Ảnh |
+| [34.png](../../tai-nguyen/nhan-vat/san-50/anh/34.png) | Ảnh |
+| [35.png](../../tai-nguyen/nhan-vat/san-50/anh/35.png) | Ảnh |
+| [36.png](../../tai-nguyen/nhan-vat/san-50/anh/36.png) | Ảnh |
+| [37.png](../../tai-nguyen/nhan-vat/san-50/anh/37.png) | Ảnh |
+| [38.png](../../tai-nguyen/nhan-vat/san-50/anh/38.png) | Ảnh |
+| [39.png](../../tai-nguyen/nhan-vat/san-50/anh/39.png) | Ảnh |
+| [40.png](../../tai-nguyen/nhan-vat/san-50/anh/40.png) | Ảnh |
+| [41.png](../../tai-nguyen/nhan-vat/san-50/anh/41.png) | Ảnh |
+| [42.png](../../tai-nguyen/nhan-vat/san-50/anh/42.png) | Ảnh |
+| [43.png](../../tai-nguyen/nhan-vat/san-50/anh/43.png) | Ảnh |
+| [44.png](../../tai-nguyen/nhan-vat/san-50/anh/44.png) | Ảnh |
+| [45.png](../../tai-nguyen/nhan-vat/san-50/anh/45.png) | Ảnh |
+| [46.png](../../tai-nguyen/nhan-vat/san-50/anh/46.png) | Ảnh |
+| [47.png](../../tai-nguyen/nhan-vat/san-50/anh/47.png) | Ảnh |
+| [48.png](../../tai-nguyen/nhan-vat/san-50/anh/48.png) | Ảnh |
+| [49.png](../../tai-nguyen/nhan-vat/san-50/anh/49.png) | Ảnh |
+| [50.png](../../tai-nguyen/nhan-vat/san-50/anh/50.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/san-50/dong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [01-0.png](../../tai-nguyen/nhan-vat/san-50/dong/01-0.png) | Ảnh |
+| [01-1.png](../../tai-nguyen/nhan-vat/san-50/dong/01-1.png) | Ảnh |
+| [01-2.png](../../tai-nguyen/nhan-vat/san-50/dong/01-2.png) | Ảnh |
+| [01-3.png](../../tai-nguyen/nhan-vat/san-50/dong/01-3.png) | Ảnh |
+| [01-4.png](../../tai-nguyen/nhan-vat/san-50/dong/01-4.png) | Ảnh |
+| [01-5.png](../../tai-nguyen/nhan-vat/san-50/dong/01-5.png) | Ảnh |
+| [01-6.png](../../tai-nguyen/nhan-vat/san-50/dong/01-6.png) | Ảnh |
+| [01-7.png](../../tai-nguyen/nhan-vat/san-50/dong/01-7.png) | Ảnh |
+| [31-0.png](../../tai-nguyen/nhan-vat/san-50/dong/31-0.png) | Ảnh |
+| [31-1.png](../../tai-nguyen/nhan-vat/san-50/dong/31-1.png) | Ảnh |
+| [31-2.png](../../tai-nguyen/nhan-vat/san-50/dong/31-2.png) | Ảnh |
+| [31-3.png](../../tai-nguyen/nhan-vat/san-50/dong/31-3.png) | Ảnh |
+| [31-4.png](../../tai-nguyen/nhan-vat/san-50/dong/31-4.png) | Ảnh |
+| [31-5.png](../../tai-nguyen/nhan-vat/san-50/dong/31-5.png) | Ảnh |
+| [31-6.png](../../tai-nguyen/nhan-vat/san-50/dong/31-6.png) | Ảnh |
+| [31-7.png](../../tai-nguyen/nhan-vat/san-50/dong/31-7.png) | Ảnh |
+| [37-0.png](../../tai-nguyen/nhan-vat/san-50/dong/37-0.png) | Ảnh |
+| [37-1.png](../../tai-nguyen/nhan-vat/san-50/dong/37-1.png) | Ảnh |
+| [37-2.png](../../tai-nguyen/nhan-vat/san-50/dong/37-2.png) | Ảnh |
+| [37-3.png](../../tai-nguyen/nhan-vat/san-50/dong/37-3.png) | Ảnh |
+| [37-4.png](../../tai-nguyen/nhan-vat/san-50/dong/37-4.png) | Ảnh |
+| [37-5.png](../../tai-nguyen/nhan-vat/san-50/dong/37-5.png) | Ảnh |
+| [37-6.png](../../tai-nguyen/nhan-vat/san-50/dong/37-6.png) | Ảnh |
+| [37-7.png](../../tai-nguyen/nhan-vat/san-50/dong/37-7.png) | Ảnh |
+| [38-0.png](../../tai-nguyen/nhan-vat/san-50/dong/38-0.png) | Ảnh |
+| [38-1.png](../../tai-nguyen/nhan-vat/san-50/dong/38-1.png) | Ảnh |
+| [38-2.png](../../tai-nguyen/nhan-vat/san-50/dong/38-2.png) | Ảnh |
+| [38-3.png](../../tai-nguyen/nhan-vat/san-50/dong/38-3.png) | Ảnh |
+| [38-4.png](../../tai-nguyen/nhan-vat/san-50/dong/38-4.png) | Ảnh |
+| [38-5.png](../../tai-nguyen/nhan-vat/san-50/dong/38-5.png) | Ảnh |
+| [38-6.png](../../tai-nguyen/nhan-vat/san-50/dong/38-6.png) | Ảnh |
+| [38-7.png](../../tai-nguyen/nhan-vat/san-50/dong/38-7.png) | Ảnh |
+| [40-0.png](../../tai-nguyen/nhan-vat/san-50/dong/40-0.png) | Ảnh |
+| [40-1.png](../../tai-nguyen/nhan-vat/san-50/dong/40-1.png) | Ảnh |
+| [40-2.png](../../tai-nguyen/nhan-vat/san-50/dong/40-2.png) | Ảnh |
+| [40-3.png](../../tai-nguyen/nhan-vat/san-50/dong/40-3.png) | Ảnh |
+| [40-4.png](../../tai-nguyen/nhan-vat/san-50/dong/40-4.png) | Ảnh |
+| [40-5.png](../../tai-nguyen/nhan-vat/san-50/dong/40-5.png) | Ảnh |
+| [40-6.png](../../tai-nguyen/nhan-vat/san-50/dong/40-6.png) | Ảnh |
+| [40-7.png](../../tai-nguyen/nhan-vat/san-50/dong/40-7.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/san-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [dong.webp](../../tai-nguyen/nhan-vat/san-50/dong.webp) | Tệp dự án |
+| [du-lieu.js](../../tai-nguyen/nhan-vat/san-50/du-lieu.js) | Mã JavaScript |
+| [dung.webp](../../tai-nguyen/nhan-vat/san-50/dung.webp) | Tệp dự án |
+| [ho-so.json](../../tai-nguyen/nhan-vat/san-50/ho-so.json) | Dữ liệu |
+| [index.html](../../tai-nguyen/nhan-vat/san-50/index.html) | Trang web |
+| [khoang-san.webp](../../tai-nguyen/nhan-vat/san-50/khoang-san.webp) | Tệp dự án |
+
+## tai-nguyen/nhan-vat/san-50/nghi
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [46.png](../../tai-nguyen/nhan-vat/san-50/nghi/46.png) | Ảnh |
+| [47.png](../../tai-nguyen/nhan-vat/san-50/nghi/47.png) | Ảnh |
+| [48.png](../../tai-nguyen/nhan-vat/san-50/nghi/48.png) | Ảnh |
+| [49.png](../../tai-nguyen/nhan-vat/san-50/nghi/49.png) | Ảnh |
+| [50.png](../../tai-nguyen/nhan-vat/san-50/nghi/50.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/san-50/nguon
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [ao.png](../../tai-nguyen/nhan-vat/san-50/nguon/ao.png) | Ảnh |
+| [chay.png](../../tai-nguyen/nhan-vat/san-50/nguon/chay.png) | Ảnh |
+| [danh.png](../../tai-nguyen/nhan-vat/san-50/nguon/danh.png) | Ảnh |
+| [vai0.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai0.png) | Ảnh |
+| [vai1.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai1.png) | Ảnh |
+| [vai2.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai2.png) | Ảnh |
+| [vai3.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai3.png) | Ảnh |
+| [vai4.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai4.png) | Ảnh |
+| [vai5.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai5.png) | Ảnh |
+| [vai6.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai6.png) | Ảnh |
+| [vai7.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai7.png) | Ảnh |
+| [vai8.png](../../tai-nguyen/nhan-vat/san-50/nguon/vai8.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/san-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [phoi.html](../../tai-nguyen/nhan-vat/san-50/phoi.html) | Trang web |
+| [san.js](../../tai-nguyen/nhan-vat/san-50/san.js) | Mã JavaScript |
+| [toc.js](../../tai-nguyen/nhan-vat/san-50/toc.js) | Mã JavaScript |
+| [tong.jpg](../../tai-nguyen/nhan-vat/san-50/tong.jpg) | Ảnh |
+
+## tai-nguyen/nhan-vat/san-50/vai
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [02-0.png](../../tai-nguyen/nhan-vat/san-50/vai/02-0.png) | Ảnh |
+| [02-1.png](../../tai-nguyen/nhan-vat/san-50/vai/02-1.png) | Ảnh |
+| [02-2.png](../../tai-nguyen/nhan-vat/san-50/vai/02-2.png) | Ảnh |
+| [02-3.png](../../tai-nguyen/nhan-vat/san-50/vai/02-3.png) | Ảnh |
+| [03-0.png](../../tai-nguyen/nhan-vat/san-50/vai/03-0.png) | Ảnh |
+| [03-1.png](../../tai-nguyen/nhan-vat/san-50/vai/03-1.png) | Ảnh |
+| [03-2.png](../../tai-nguyen/nhan-vat/san-50/vai/03-2.png) | Ảnh |
+| [03-3.png](../../tai-nguyen/nhan-vat/san-50/vai/03-3.png) | Ảnh |
+| [04-0.png](../../tai-nguyen/nhan-vat/san-50/vai/04-0.png) | Ảnh |
+| [04-1.png](../../tai-nguyen/nhan-vat/san-50/vai/04-1.png) | Ảnh |
+| [04-2.png](../../tai-nguyen/nhan-vat/san-50/vai/04-2.png) | Ảnh |
+| [04-3.png](../../tai-nguyen/nhan-vat/san-50/vai/04-3.png) | Ảnh |
+| [05-0.png](../../tai-nguyen/nhan-vat/san-50/vai/05-0.png) | Ảnh |
+| [05-1.png](../../tai-nguyen/nhan-vat/san-50/vai/05-1.png) | Ảnh |
+| [05-2.png](../../tai-nguyen/nhan-vat/san-50/vai/05-2.png) | Ảnh |
+| [05-3.png](../../tai-nguyen/nhan-vat/san-50/vai/05-3.png) | Ảnh |
+| [06-0.png](../../tai-nguyen/nhan-vat/san-50/vai/06-0.png) | Ảnh |
+| [06-1.png](../../tai-nguyen/nhan-vat/san-50/vai/06-1.png) | Ảnh |
+| [06-2.png](../../tai-nguyen/nhan-vat/san-50/vai/06-2.png) | Ảnh |
+| [06-3.png](../../tai-nguyen/nhan-vat/san-50/vai/06-3.png) | Ảnh |
+| [07-0.png](../../tai-nguyen/nhan-vat/san-50/vai/07-0.png) | Ảnh |
+| [07-1.png](../../tai-nguyen/nhan-vat/san-50/vai/07-1.png) | Ảnh |
+| [07-2.png](../../tai-nguyen/nhan-vat/san-50/vai/07-2.png) | Ảnh |
+| [07-3.png](../../tai-nguyen/nhan-vat/san-50/vai/07-3.png) | Ảnh |
+| [08-0.png](../../tai-nguyen/nhan-vat/san-50/vai/08-0.png) | Ảnh |
+| [08-1.png](../../tai-nguyen/nhan-vat/san-50/vai/08-1.png) | Ảnh |
+| [08-2.png](../../tai-nguyen/nhan-vat/san-50/vai/08-2.png) | Ảnh |
+| [08-3.png](../../tai-nguyen/nhan-vat/san-50/vai/08-3.png) | Ảnh |
+| [09-0.png](../../tai-nguyen/nhan-vat/san-50/vai/09-0.png) | Ảnh |
+| [09-1.png](../../tai-nguyen/nhan-vat/san-50/vai/09-1.png) | Ảnh |
+| [09-2.png](../../tai-nguyen/nhan-vat/san-50/vai/09-2.png) | Ảnh |
+| [09-3.png](../../tai-nguyen/nhan-vat/san-50/vai/09-3.png) | Ảnh |
+| [10-0.png](../../tai-nguyen/nhan-vat/san-50/vai/10-0.png) | Ảnh |
+| [10-1.png](../../tai-nguyen/nhan-vat/san-50/vai/10-1.png) | Ảnh |
+| [10-2.png](../../tai-nguyen/nhan-vat/san-50/vai/10-2.png) | Ảnh |
+| [10-3.png](../../tai-nguyen/nhan-vat/san-50/vai/10-3.png) | Ảnh |
+| [11-0.png](../../tai-nguyen/nhan-vat/san-50/vai/11-0.png) | Ảnh |
+| [11-1.png](../../tai-nguyen/nhan-vat/san-50/vai/11-1.png) | Ảnh |
+| [11-2.png](../../tai-nguyen/nhan-vat/san-50/vai/11-2.png) | Ảnh |
+| [11-3.png](../../tai-nguyen/nhan-vat/san-50/vai/11-3.png) | Ảnh |
+| [12-0.png](../../tai-nguyen/nhan-vat/san-50/vai/12-0.png) | Ảnh |
+| [12-1.png](../../tai-nguyen/nhan-vat/san-50/vai/12-1.png) | Ảnh |
+| [12-2.png](../../tai-nguyen/nhan-vat/san-50/vai/12-2.png) | Ảnh |
+| [12-3.png](../../tai-nguyen/nhan-vat/san-50/vai/12-3.png) | Ảnh |
+| [13-0.png](../../tai-nguyen/nhan-vat/san-50/vai/13-0.png) | Ảnh |
+| [13-1.png](../../tai-nguyen/nhan-vat/san-50/vai/13-1.png) | Ảnh |
+| [13-2.png](../../tai-nguyen/nhan-vat/san-50/vai/13-2.png) | Ảnh |
+| [13-3.png](../../tai-nguyen/nhan-vat/san-50/vai/13-3.png) | Ảnh |
+| [14-0.png](../../tai-nguyen/nhan-vat/san-50/vai/14-0.png) | Ảnh |
+| [14-1.png](../../tai-nguyen/nhan-vat/san-50/vai/14-1.png) | Ảnh |
+| [14-2.png](../../tai-nguyen/nhan-vat/san-50/vai/14-2.png) | Ảnh |
+| [14-3.png](../../tai-nguyen/nhan-vat/san-50/vai/14-3.png) | Ảnh |
+| [15-0.png](../../tai-nguyen/nhan-vat/san-50/vai/15-0.png) | Ảnh |
+| [15-1.png](../../tai-nguyen/nhan-vat/san-50/vai/15-1.png) | Ảnh |
+| [15-2.png](../../tai-nguyen/nhan-vat/san-50/vai/15-2.png) | Ảnh |
+| [15-3.png](../../tai-nguyen/nhan-vat/san-50/vai/15-3.png) | Ảnh |
+| [16-0.png](../../tai-nguyen/nhan-vat/san-50/vai/16-0.png) | Ảnh |
+| [16-1.png](../../tai-nguyen/nhan-vat/san-50/vai/16-1.png) | Ảnh |
+| [16-2.png](../../tai-nguyen/nhan-vat/san-50/vai/16-2.png) | Ảnh |
+| [16-3.png](../../tai-nguyen/nhan-vat/san-50/vai/16-3.png) | Ảnh |
+| [17-0.png](../../tai-nguyen/nhan-vat/san-50/vai/17-0.png) | Ảnh |
+| [17-1.png](../../tai-nguyen/nhan-vat/san-50/vai/17-1.png) | Ảnh |
+| [17-2.png](../../tai-nguyen/nhan-vat/san-50/vai/17-2.png) | Ảnh |
+| [17-3.png](../../tai-nguyen/nhan-vat/san-50/vai/17-3.png) | Ảnh |
+| [18-0.png](../../tai-nguyen/nhan-vat/san-50/vai/18-0.png) | Ảnh |
+| [18-1.png](../../tai-nguyen/nhan-vat/san-50/vai/18-1.png) | Ảnh |
+| [18-2.png](../../tai-nguyen/nhan-vat/san-50/vai/18-2.png) | Ảnh |
+| [18-3.png](../../tai-nguyen/nhan-vat/san-50/vai/18-3.png) | Ảnh |
+| [19-0.png](../../tai-nguyen/nhan-vat/san-50/vai/19-0.png) | Ảnh |
+| [19-1.png](../../tai-nguyen/nhan-vat/san-50/vai/19-1.png) | Ảnh |
+| [19-2.png](../../tai-nguyen/nhan-vat/san-50/vai/19-2.png) | Ảnh |
+| [19-3.png](../../tai-nguyen/nhan-vat/san-50/vai/19-3.png) | Ảnh |
+| [20-0.png](../../tai-nguyen/nhan-vat/san-50/vai/20-0.png) | Ảnh |
+| [20-1.png](../../tai-nguyen/nhan-vat/san-50/vai/20-1.png) | Ảnh |
+| [20-2.png](../../tai-nguyen/nhan-vat/san-50/vai/20-2.png) | Ảnh |
+| [20-3.png](../../tai-nguyen/nhan-vat/san-50/vai/20-3.png) | Ảnh |
+| [21-0.png](../../tai-nguyen/nhan-vat/san-50/vai/21-0.png) | Ảnh |
+| [21-1.png](../../tai-nguyen/nhan-vat/san-50/vai/21-1.png) | Ảnh |
+| [21-2.png](../../tai-nguyen/nhan-vat/san-50/vai/21-2.png) | Ảnh |
+| [21-3.png](../../tai-nguyen/nhan-vat/san-50/vai/21-3.png) | Ảnh |
+| [22-0.png](../../tai-nguyen/nhan-vat/san-50/vai/22-0.png) | Ảnh |
+| [22-1.png](../../tai-nguyen/nhan-vat/san-50/vai/22-1.png) | Ảnh |
+| [22-2.png](../../tai-nguyen/nhan-vat/san-50/vai/22-2.png) | Ảnh |
+| [22-3.png](../../tai-nguyen/nhan-vat/san-50/vai/22-3.png) | Ảnh |
+| [23-0.png](../../tai-nguyen/nhan-vat/san-50/vai/23-0.png) | Ảnh |
+| [23-1.png](../../tai-nguyen/nhan-vat/san-50/vai/23-1.png) | Ảnh |
+| [23-2.png](../../tai-nguyen/nhan-vat/san-50/vai/23-2.png) | Ảnh |
+| [23-3.png](../../tai-nguyen/nhan-vat/san-50/vai/23-3.png) | Ảnh |
+| [24-0.png](../../tai-nguyen/nhan-vat/san-50/vai/24-0.png) | Ảnh |
+| [24-1.png](../../tai-nguyen/nhan-vat/san-50/vai/24-1.png) | Ảnh |
+| [24-2.png](../../tai-nguyen/nhan-vat/san-50/vai/24-2.png) | Ảnh |
+| [24-3.png](../../tai-nguyen/nhan-vat/san-50/vai/24-3.png) | Ảnh |
+| [25-0.png](../../tai-nguyen/nhan-vat/san-50/vai/25-0.png) | Ảnh |
+| [25-1.png](../../tai-nguyen/nhan-vat/san-50/vai/25-1.png) | Ảnh |
+| [25-2.png](../../tai-nguyen/nhan-vat/san-50/vai/25-2.png) | Ảnh |
+| [25-3.png](../../tai-nguyen/nhan-vat/san-50/vai/25-3.png) | Ảnh |
+| [26-0.png](../../tai-nguyen/nhan-vat/san-50/vai/26-0.png) | Ảnh |
+| [26-1.png](../../tai-nguyen/nhan-vat/san-50/vai/26-1.png) | Ảnh |
+| [26-2.png](../../tai-nguyen/nhan-vat/san-50/vai/26-2.png) | Ảnh |
+| [26-3.png](../../tai-nguyen/nhan-vat/san-50/vai/26-3.png) | Ảnh |
+| [27-0.png](../../tai-nguyen/nhan-vat/san-50/vai/27-0.png) | Ảnh |
+| [27-1.png](../../tai-nguyen/nhan-vat/san-50/vai/27-1.png) | Ảnh |
+| [27-2.png](../../tai-nguyen/nhan-vat/san-50/vai/27-2.png) | Ảnh |
+| [27-3.png](../../tai-nguyen/nhan-vat/san-50/vai/27-3.png) | Ảnh |
+| [28-0.png](../../tai-nguyen/nhan-vat/san-50/vai/28-0.png) | Ảnh |
+| [28-1.png](../../tai-nguyen/nhan-vat/san-50/vai/28-1.png) | Ảnh |
+| [28-2.png](../../tai-nguyen/nhan-vat/san-50/vai/28-2.png) | Ảnh |
+| [28-3.png](../../tai-nguyen/nhan-vat/san-50/vai/28-3.png) | Ảnh |
+| [29-0.png](../../tai-nguyen/nhan-vat/san-50/vai/29-0.png) | Ảnh |
+| [29-1.png](../../tai-nguyen/nhan-vat/san-50/vai/29-1.png) | Ảnh |
+| [29-2.png](../../tai-nguyen/nhan-vat/san-50/vai/29-2.png) | Ảnh |
+| [29-3.png](../../tai-nguyen/nhan-vat/san-50/vai/29-3.png) | Ảnh |
+| [30-0.png](../../tai-nguyen/nhan-vat/san-50/vai/30-0.png) | Ảnh |
+| [30-1.png](../../tai-nguyen/nhan-vat/san-50/vai/30-1.png) | Ảnh |
+| [30-2.png](../../tai-nguyen/nhan-vat/san-50/vai/30-2.png) | Ảnh |
+| [30-3.png](../../tai-nguyen/nhan-vat/san-50/vai/30-3.png) | Ảnh |
+| [32-0.png](../../tai-nguyen/nhan-vat/san-50/vai/32-0.png) | Ảnh |
+| [32-1.png](../../tai-nguyen/nhan-vat/san-50/vai/32-1.png) | Ảnh |
+| [32-2.png](../../tai-nguyen/nhan-vat/san-50/vai/32-2.png) | Ảnh |
+| [32-3.png](../../tai-nguyen/nhan-vat/san-50/vai/32-3.png) | Ảnh |
+| [33-0.png](../../tai-nguyen/nhan-vat/san-50/vai/33-0.png) | Ảnh |
+| [33-1.png](../../tai-nguyen/nhan-vat/san-50/vai/33-1.png) | Ảnh |
+| [33-2.png](../../tai-nguyen/nhan-vat/san-50/vai/33-2.png) | Ảnh |
+| [33-3.png](../../tai-nguyen/nhan-vat/san-50/vai/33-3.png) | Ảnh |
+| [34-0.png](../../tai-nguyen/nhan-vat/san-50/vai/34-0.png) | Ảnh |
+| [34-1.png](../../tai-nguyen/nhan-vat/san-50/vai/34-1.png) | Ảnh |
+| [34-2.png](../../tai-nguyen/nhan-vat/san-50/vai/34-2.png) | Ảnh |
+| [34-3.png](../../tai-nguyen/nhan-vat/san-50/vai/34-3.png) | Ảnh |
+| [35-0.png](../../tai-nguyen/nhan-vat/san-50/vai/35-0.png) | Ảnh |
+| [35-1.png](../../tai-nguyen/nhan-vat/san-50/vai/35-1.png) | Ảnh |
+| [35-2.png](../../tai-nguyen/nhan-vat/san-50/vai/35-2.png) | Ảnh |
+| [35-3.png](../../tai-nguyen/nhan-vat/san-50/vai/35-3.png) | Ảnh |
+| [36-0.png](../../tai-nguyen/nhan-vat/san-50/vai/36-0.png) | Ảnh |
+| [36-1.png](../../tai-nguyen/nhan-vat/san-50/vai/36-1.png) | Ảnh |
+| [36-2.png](../../tai-nguyen/nhan-vat/san-50/vai/36-2.png) | Ảnh |
+| [36-3.png](../../tai-nguyen/nhan-vat/san-50/vai/36-3.png) | Ảnh |
+| [39-0.png](../../tai-nguyen/nhan-vat/san-50/vai/39-0.png) | Ảnh |
+| [39-1.png](../../tai-nguyen/nhan-vat/san-50/vai/39-1.png) | Ảnh |
+| [39-2.png](../../tai-nguyen/nhan-vat/san-50/vai/39-2.png) | Ảnh |
+| [39-3.png](../../tai-nguyen/nhan-vat/san-50/vai/39-3.png) | Ảnh |
+| [41-0.png](../../tai-nguyen/nhan-vat/san-50/vai/41-0.png) | Ảnh |
+| [41-1.png](../../tai-nguyen/nhan-vat/san-50/vai/41-1.png) | Ảnh |
+| [41-2.png](../../tai-nguyen/nhan-vat/san-50/vai/41-2.png) | Ảnh |
+| [41-3.png](../../tai-nguyen/nhan-vat/san-50/vai/41-3.png) | Ảnh |
+| [42-0.png](../../tai-nguyen/nhan-vat/san-50/vai/42-0.png) | Ảnh |
+| [42-1.png](../../tai-nguyen/nhan-vat/san-50/vai/42-1.png) | Ảnh |
+| [42-2.png](../../tai-nguyen/nhan-vat/san-50/vai/42-2.png) | Ảnh |
+| [42-3.png](../../tai-nguyen/nhan-vat/san-50/vai/42-3.png) | Ảnh |
+| [43-0.png](../../tai-nguyen/nhan-vat/san-50/vai/43-0.png) | Ảnh |
+| [43-1.png](../../tai-nguyen/nhan-vat/san-50/vai/43-1.png) | Ảnh |
+| [43-2.png](../../tai-nguyen/nhan-vat/san-50/vai/43-2.png) | Ảnh |
+| [43-3.png](../../tai-nguyen/nhan-vat/san-50/vai/43-3.png) | Ảnh |
+| [44-0.png](../../tai-nguyen/nhan-vat/san-50/vai/44-0.png) | Ảnh |
+| [44-1.png](../../tai-nguyen/nhan-vat/san-50/vai/44-1.png) | Ảnh |
+| [44-2.png](../../tai-nguyen/nhan-vat/san-50/vai/44-2.png) | Ảnh |
+| [44-3.png](../../tai-nguyen/nhan-vat/san-50/vai/44-3.png) | Ảnh |
+| [45-0.png](../../tai-nguyen/nhan-vat/san-50/vai/45-0.png) | Ảnh |
+| [45-1.png](../../tai-nguyen/nhan-vat/san-50/vai/45-1.png) | Ảnh |
+| [45-2.png](../../tai-nguyen/nhan-vat/san-50/vai/45-2.png) | Ảnh |
+| [45-3.png](../../tai-nguyen/nhan-vat/san-50/vai/45-3.png) | Ảnh |
+| [46-0.png](../../tai-nguyen/nhan-vat/san-50/vai/46-0.png) | Ảnh |
+| [46-1.png](../../tai-nguyen/nhan-vat/san-50/vai/46-1.png) | Ảnh |
+| [46-2.png](../../tai-nguyen/nhan-vat/san-50/vai/46-2.png) | Ảnh |
+| [46-3.png](../../tai-nguyen/nhan-vat/san-50/vai/46-3.png) | Ảnh |
+| [47-0.png](../../tai-nguyen/nhan-vat/san-50/vai/47-0.png) | Ảnh |
+| [47-1.png](../../tai-nguyen/nhan-vat/san-50/vai/47-1.png) | Ảnh |
+| [47-2.png](../../tai-nguyen/nhan-vat/san-50/vai/47-2.png) | Ảnh |
+| [47-3.png](../../tai-nguyen/nhan-vat/san-50/vai/47-3.png) | Ảnh |
+| [48-0.png](../../tai-nguyen/nhan-vat/san-50/vai/48-0.png) | Ảnh |
+| [48-1.png](../../tai-nguyen/nhan-vat/san-50/vai/48-1.png) | Ảnh |
+| [48-2.png](../../tai-nguyen/nhan-vat/san-50/vai/48-2.png) | Ảnh |
+| [48-3.png](../../tai-nguyen/nhan-vat/san-50/vai/48-3.png) | Ảnh |
+| [49-0.png](../../tai-nguyen/nhan-vat/san-50/vai/49-0.png) | Ảnh |
+| [49-1.png](../../tai-nguyen/nhan-vat/san-50/vai/49-1.png) | Ảnh |
+| [49-2.png](../../tai-nguyen/nhan-vat/san-50/vai/49-2.png) | Ảnh |
+| [49-3.png](../../tai-nguyen/nhan-vat/san-50/vai/49-3.png) | Ảnh |
+| [50-0.png](../../tai-nguyen/nhan-vat/san-50/vai/50-0.png) | Ảnh |
+| [50-1.png](../../tai-nguyen/nhan-vat/san-50/vai/50-1.png) | Ảnh |
+| [50-2.png](../../tai-nguyen/nhan-vat/san-50/vai/50-2.png) | Ảnh |
+| [50-3.png](../../tai-nguyen/nhan-vat/san-50/vai/50-3.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/san-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [vai.webp](../../tai-nguyen/nhan-vat/san-50/vai.webp) | Tệp dự án |
 
 ## tai-nguyen/san-tap
 

@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+**[Sân luyện 50 người](san-50/README.md)** · [Xem hồ sơ](san-50/HO-SO.md) · [Phối đồ](san-50/PHOI.md) · [Duyệt mẫu 51–60](mau-51-60/README.md). Bản trình duyệt thử riêng. Giữ nguyên B18 và các ảnh gốc.
+
 **[B18 · 50 ảnh gốc và năm nhịp đánh thử](kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
 
 **[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.

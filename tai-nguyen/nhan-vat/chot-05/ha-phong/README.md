@@ -1,5 +1,13 @@
 # Hạ Phong · Tạo hình đã chốt
 
+**[Sân thử · 01](../../san-50/README.md)** · [Ảnh dùng thử nền trong](../../san-50/anh/01.png) · Đấm thẳng (thử nghiệm)
+
+Nhóm tuổi theo hình, cần đối chiếu cốt truyện · Trẻ. Làng · Theo lựa chọn. Họ hoặc tộc trong tên · Chưa ghi.
+
+Người chơi tự tạo
+
+Giữ Hạ Phong mẫu B. Ô viết đã tách khỏi ô đứng. Cảnh lớp chưa gọi dáng viết.
+
 ![Hạ Phong](ha-phong-B.png)
 
 **Dáng nhận diện** · Tóc đuôi ngựa cao, hai dải khăn đỏ, thế thủ chân mở

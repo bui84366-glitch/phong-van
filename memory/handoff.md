@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+**[Sân luyện 50 người](../tai-nguyen/nhan-vat/san-50/README.md)** · [Xem hồ sơ](../tai-nguyen/nhan-vat/san-50/HO-SO.md) · [Phối đồ](../tai-nguyen/nhan-vat/san-50/PHOI.md) · [Duyệt mẫu 51–60](../tai-nguyen/nhan-vat/mau-51-60/README.md). Bản trình duyệt thử riêng. Giữ nguyên B18 và các ảnh gốc.
+
 **[B18 · 50 ảnh gốc và năm nhịp đánh thử](../tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
 
 **[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](../tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.

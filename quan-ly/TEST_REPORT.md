@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.51
+# Kiểm tra bàn giao · 0.43.52
+
+## 0.43.52 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Chromium 390 và 1024 px. Thử đủ 50 vai, ba lần bấm, giữ chân và nhảy ở hai vị trí. Trang phối có 162 kết quả khác nhau. Chưa thử máy thật.
 
 ## 0.43.51 · 25/12/2026
 

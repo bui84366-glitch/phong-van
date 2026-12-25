@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Sân luyện 50 nhân vật</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:12px;background:#102530;color:#e6f2ec;font:16px/1.5 system-ui;max-width:1180px}header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0}header{justify-content:space-between}b{color:#ffce80}button,select{min-height:44px;border-radius:9px;padding:7px 10px;background:#214653;border:1px solid #416473;color:inherit;font:bold 15px system-ui;max-width:100%;touch-action:none;user-select:none;cursor:pointer}button[aria-pressed=true],button:active,#hit{color:#172731;background:#ffc779}canvas{display:block;width:100%;border-radius:10px;touch-action:none;user-select:none;background:#193844}p{margin:6px 0;color:#bdd4db}small{color:#9cbfc8}#more{margin-left:auto}#note{min-height:24px}#board:fullscreen{display:grid;background:#07151d;place-content:center}#board:fullscreen canvas{width:min(100vw,177.47vh)}#board:fullscreen nav{display:none}
+@media(max-width:650px){body{padding:5px;font-size:14px}button,select{font-size:14px;padding:6px}nav{gap:4px}header{margin:3px 0}}
+</style>
+<header><strong><b>PHONG VÂN</b>　Sân luyện B18</strong><select id="mode" aria-label="Bài thử"><option>Tập với mộc nhân</option><option>Tiểu Hổ gặp Ảnh Lộc</option><option>Thử sát mép sân</option><option>So năm người</option><option>Ảnh B18 gốc</option></select></header>
+<nav><select aria-label="Chọn nhân vật" id="who"></select><button id="reset">Làm lại</button><button id="name">Ẩn tên</button><button id="grey">Đơn sắc</button><button id="pause">Tạm dừng</button><button id="more">Toàn màn hình</button></nav>
+<div id="board"><canvas width="1670" height="941" aria-label="Sân học viện"></canvas></div>
+<nav id="keys"><button id="left">← Trái</button><button id="right">Phải →</button><button id="jump">Nhảy</button><button id="dodge">Né</button><button id="hit">Đánh</button><button id="skill">Tuyệt kỹ</button><button id="food">Cơm</button></nav>
+<b id="note" role="status">Đang tải ảnh…</b><p id="help"></p>
+<small>Bản thử riêng · Giữ ảnh gốc. Dùng cần trái để chạy, kéo lên để nhảy. Chạm dao hoặc giữ để đánh. Nút vòng đổi người khi tập. Dùng ← →, Space, J, K, L trên máy tính. Bấm Esc để thoát toàn màn hình. Xoay ngang điện thoại để dễ nhìn.</small>
+<script src="du-lieu.js"></script><script src="san.js"></script></html>
