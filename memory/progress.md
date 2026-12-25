@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · Tạm gác nhánh làm thầy. Ưu tiên [kiểm tài nguyên nhân vật](../tai-nguyen/nhan-vat/README.md), từng phần một.
+
 25/12/2026 · [Buổi học đầu và mẫu 04](../quan-ly/LO-TRINH-DE-DOC.md) đã có trong bản thử. Chờ duyệt dáng, kiểm Windows.
 
 25/12/2026 · Sân nhiều bậc đã ghép với bảng hình ở e611ea1. Mẫu bốn bạn có [cảnh so với Hạ Phong và tranh hộ tống](../godot/canh/xem_lop.tscn). Xem [phân công](../dieu-phoi/README.md).

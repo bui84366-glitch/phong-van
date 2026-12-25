@@ -1,0 +1,83 @@
+# 01 · Nhân vật Phong Vân
+
+[Trang chính](../../README.md) · [Mở từng ảnh trong 8 nhóm](DANH-SACH.md) · [Lựa chọn vòng 1](../ve-lai/chon-anh-vong-1.md) · [Đính chính vòng 2](../ve-lai/chon-anh-vong-2.md)
+
+**Kiểm ngày 25/12/2026, bản chơi ce5905f.** 96 tệp ảnh trong 8 nhóm của phiếu đầu đều mở được và có hình. Đây là số tệp của phiếu chọn, không phải số nhân vật. Bên dưới còn có các bảng mới trong Godot. Chưa thay ảnh nào.
+
+## Xem trước tiên · Nhân vật do bạn điều khiển
+
+### 1. Hạ Phong
+
+[![Dáng đứng nét mịn](../../bo-tai-nguyen/hinh/sprites/idle.png)](../../bo-tai-nguyen/hinh/sprites/idle.png)
+
+Bạn đã chọn nét mịn. [Bảng nam trong game](../../godot/hinh/hoc-vien.png) có 16 ô, mỗi ô 384 × 320. Ô đứng và ô viết bài giống nhau từng điểm ảnh. Chưa thấy cảnh gọi dáng viết bài. Có [dáng viết cũ](hoc-vien/viet-bai.png) để đối chiếu tư thế khi làm lại đúng nét.
+
+<details>
+<summary>Xem 16 ô nam · so ô đầu hàng 1 và ô đầu hàng 4</summary>
+
+![Bảng nam](../../godot/hinh/hoc-vien.png)
+
+</details>
+
+Khi đứng trong sân, Hạ Phong dùng phiên bản khăn ngắn ở ô cuối mẫu 04 bên dưới. Màn tạo nhân vật dùng ô đầu bảng nam. Khi chạy và đánh, game lại dùng bảng nam. Cần xem chuyển từ đứng sang chạy ở kích thước thật, nhất là khăn, trán và vị trí chân.
+
+### 2. Nữ kiếm khách tóc tím
+
+**Mẫu bạn đã chọn ở vòng 2**
+
+![Nữ kiếm khách tóc tím](../anh-phong-van-25-12/06-001-Linh-thu-roi-kiem-khach.png)
+
+**Hình đang dùng trong buổi học**
+
+![Bảng nữ trong game](../../godot/hinh/buoi-hoc/hoc-vien-nu.png)
+
+Mẫu đã chọn có tóc buộc cao, nơ vàng và đai vàng. Bản đang chơi có tóc búi, khăn đỏ và đai đỏ. Cả 16 ô đang dùng đều khớp [bảng nữ cũ](../toan-game/nguoi-choi/nu.png) sau khi đổi thứ tự. Chưa thấy bộ 16 dáng theo đúng mẫu đã chọn trong cảnh này. Nên thử một dáng đứng và một dáng chạy trước khi vẽ đủ.
+
+### 3. Tóc và trang phục
+
+![Ba lựa chọn nam và ba lựa chọn nữ](../../godot/hinh/buoi-hoc/toc.png)
+
+**Cần sửa trước** · Chọn kiểu tóc đã lưu vào hồ sơ. Hình xem trước và người trong sân vẫn lấy cả thân theo nam hoặc nữ. Sáu ảnh trên gồm cả mặt và tóc. Nếu ghép thẳng lên thân đã có đầu sẽ bị chồng hình.
+
+1. Dùng hai kiểu tóc khác nhau trên cùng một nhân vật để kiểm đứng và chạy. Tách phần đầu khỏi thân hoặc làm từng bộ hình khớp dáng. Giữ nguyên ảnh nguồn.
+2. Khi đổi hướng, nhảy và đánh, kiểm đầu không lệch cổ. Đóng rồi mở lại phải thấy đúng lựa chọn.
+3. Sau khi khớp, thử đủ ba kiểu mỗi giới tính với [bộ thân](../mau-2/than/bang.png). Chưa xác nhận sáu kiểu đã dùng được khi chơi.
+
+[Cách chọn tóc](../../godot/canh/khung_hoc.gd) · [Hồ sơ lưu kiểu](../../godot/luat/ho_so.gd) · [Cách lấy hình vào sân](../../godot/canh/buoi_hoc.gd) · [Cách đổi dáng](../../godot/canh/hinh_nguoi.gd)
+
+## Bốn bạn và Hạ Phong · Mẫu 04 đang thử
+
+[![Lá, Đấu, Kính, Bím và hai kiểu khăn của Hạ Phong](../../godot/mau/nam-nguoi.png)](../../godot/mau/nam-nguoi.png)
+
+Có 5 người trong 6 ô. Hai ô cuối là cùng một Hạ Phong. Bốn bạn lần lượt có nón lá sen, áo lông, cuộn thư và dù hoa. [Bảng trong Godot](../../godot/mau/nam-nguoi.png) trùng [mẫu 04](../ve-lai/ban-cung-lop/nam-nguoi-04.png). Cảnh buổi học dùng bốn ô đầu làm hình đứng. Các dáng cũ vẫn ở [danh sách gốc](DANH-SACH.md). Chưa duyệt vẽ tiếp chuyển động theo mẫu 04.
+
+[So các mẫu 01–04](../ve-lai/ban-cung-lop/README.md) · [Tranh hộ tống](../thu-nghiem/ho-tong-rung-truc.png)
+
+## Thầy Bạch Mộc và người trong sân
+
+**Sân phân thân** dùng ảnh này, trùng tệp thầy trong bộ mẫu 2.
+
+![Thầy trong sân tập](../../godot/hinh/thay-bach-moc.png)
+
+**Buổi học** lấy thầy ở ô thứ hai trong bảng dưới. Từ trái sang phải là Tiểu Mai, thầy, chú Tín, Thanh Trúc và Bóng Tím.
+
+![Năm nhân vật tách từ tranh](../../godot/hinh/buoi-hoc/nguoi-trong-tranh.png)
+
+Hai cảnh dùng hai nguồn tạo hình. Nên đối chiếu màu áo, tóc, gậy và tỉ lệ trước khi làm thêm dáng chỉ tay hoặc trao băng. Hai bạn cầm cờ và đèn thuộc danh sách cần vẽ lại, không thay bốn bạn trong lớp.
+
+## Những nhóm còn lại
+
+| Nhóm | Đã kiểm và việc còn lại |
+|---|---|
+| Thầy tóc bạc, khăn xanh | Giữ cả bộ rời và bảng gốc dùng chung với Bạch Mộc. Vòng 1 yêu cầu vẽ lại. |
+| Dân làng | Bốn tệp ở phiếu đầu còn đủ. Đối chiếu thêm [các bảng người trong làng](../toan-game/dan/) trước khi chọn từng vai. |
+| Nhân vật gia tộc | Bốn tệp ở phiếu đầu còn đủ, đang chờ vẽ lại. [Danh sách nghiên cứu](../../tai-lieu/NHAN-VAT-101.csv) không xác nhận đã có đủ hình chơi được. |
+| Tóc, áo, giày | Giữ các mảnh cũ và [phụ kiện](../toan-game/nguoi-choi/phu-kien.png). Kiểm điểm ghép trên từng dáng trước khi dùng. |
+
+## Thứ tự xử lý đề xuất
+
+1. Làm khớp mẫu đứng, chạy và kiểu tóc của người chơi. Đối chiếu dáng viết bài của nam.
+2. Duyệt bốn bạn trong sân rồi mới vẽ thêm động tác. Đối chiếu thầy ở hai cảnh.
+3. Kiểm từng vai dân làng và gia tộc. Quái, thú gọi, bản đồ và âm thanh để lượt riêng.
+
+[Kiểm tra lại](../../kiem-thu/kiem-nhan-vat.py) bằng Python 3 có Pillow, chạy từ gốc kho với lệnh `python3 kiem-thu/kiem-nhan-vat.py`. Tùy chọn `--ghi` chỉ lập lại bảng liên kết. Kiểm tự động phát hiện ảnh trống, kích thước sai và các ô trùng đã nêu. Vẫn cần xem trực tiếp khi nhân vật di chuyển.

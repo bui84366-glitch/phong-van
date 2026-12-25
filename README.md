@@ -1,5 +1,7 @@
 # Phong Vân
 
+**Đang kiểm tài nguyên · [01. Xem nhân vật và những điểm cần sửa](tai-nguyen/nhan-vat/README.md)** · [Mở từng ảnh trong 8 nhóm](tai-nguyen/nhan-vat/DANH-SACH.md)
+
 [Nhánh mới · Trở thành thầy](game/LAM-THAY.md) · Đang thiết kế
 
 [Hành trang, nhiệm vụ và bản đồ theo hướng NRO](tai-lieu/YEU-CAU.md#giao-diện-và-vật-phẩm-sẽ-dùng-thế-nào) · [Ba nhiệm vụ cũ còn ở đâu?](tai-lieu/YEU-CAU.md#6-ba-nhiệm-vụ-cũ-còn-ở-đâu)

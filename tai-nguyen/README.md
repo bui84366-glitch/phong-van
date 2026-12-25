@@ -1,5 +1,7 @@
 # Tài nguyên hình · đợt 1
 
+**[01 · Nhân vật trong game và mẫu đã chọn](nhan-vat/README.md)** · [96 tệp vòng đầu](nhan-vat/DANH-SACH.md)
+
 [Hạ Phong và Bạch Mộc theo ảnh chủ dự án](mau-2/README.md)
 
 [Ảnh toàn game theo mẫu 2](toan-game/README.md)

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.20 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.21 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.21 · 25/12/2026
+
+Đã rà 8 nhóm ảnh vòng đầu và đối chiếu nhân vật trong Godot. [Bảng ảnh](../tai-nguyen/nhan-vat/DANH-SACH.md) gồm 96 tệp, 97 lượt dẫn.
 
 ## 0.43.20 · 25/12/2026
 

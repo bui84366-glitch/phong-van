@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.20
+# Việc tiếp theo · 0.43.21
+
+## 0.43.21 · 25/12/2026
+
+Ưu tiên nhân vật người chơi. Kiểm tóc khi đứng và chạy, nữ kiếm khách tóc tím và dáng viết bài nam. Sau đó mới đến bạn cùng lớp, thầy và dân làng. Các việc thầy trò trước đây tạm gác.
 
 ## 0.43.20 · 25/12/2026
 

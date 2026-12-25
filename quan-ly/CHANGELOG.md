@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.21 · 25/12/2026
+
+Bổ sung trang xem nhân vật, bảng 96 ảnh, công cụ kiểm và đường dẫn từ trang chính. Ghi nguyên văn TH-16 và tạm gác nhánh thầy trò.
+
 ## 0.43.20 · 25/12/2026
 
 Lưu phương án 5 tại TH-15, cập nhật người giao nhiệm vụ cuối và giữ nguyên hai điều kiện trưởng thành.

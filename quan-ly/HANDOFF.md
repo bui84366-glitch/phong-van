@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.20
+# Tiếp quản Phong Vân · 0.43.21
+
+## 0.43.21 · 25/12/2026
+
+Tạm gác thầy trò. Đọc [kiểm nhân vật](../tai-nguyen/nhan-vat/README.md) và hai vòng chọn hình trước khi làm tiếp. Chưa thay tranh.
 
 ## 0.43.20 · 25/12/2026
 

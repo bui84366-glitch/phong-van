@@ -1,5 +1,7 @@
 # Trở thành thầy
 
+**Tạm gác theo yêu cầu ngày 25/12/2026** · Đã lưu [TH-16](../tai-lieu/NHAT-KY-CAU-HOI.md). Chưa phát triển thêm phần thưởng hay cơ chế. Ưu tiên [tài nguyên nhân vật](../tai-nguyen/nhan-vat/README.md).
+
 **Đã chốt · TH-02 · 25/12/2026** · Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy.
 
 | Tiến độ | Có thể nhận trò? |

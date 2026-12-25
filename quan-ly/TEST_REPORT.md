@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.20
+# Kiểm tra bàn giao · 0.43.21
+
+## 0.43.21 · 25/12/2026
+
+Linux, Python 3 với Pillow. [Công cụ kiểm ảnh](../kiem-thu/kiem-nhan-vat.py) đọc đủ 96 tệp riêng từ 8 nhóm. Có hình ở 16 ô nam, 16 ô nữ, 6 ô mẫu 04, 6 ô tóc, 5 ô người trong tranh. Ô nam 1 và 13 trùng nhau. Kiểm trực quan bảng ảnh gốc, chưa xem trực tiếp chuyển động. Godot 4.7.2 trên bản sao riêng, nhập có lỗi mở cổng trong môi trường hạn chế. Chạy không cửa sổ thu/xem_lop.gd đạt 13, thu/buoi.gd đạt 29, thu/man.gd đạt 21. Bài chọn tóc chỉ kiểm giá trị đã lưu.
 
 ## 0.43.20 · 25/12/2026
 

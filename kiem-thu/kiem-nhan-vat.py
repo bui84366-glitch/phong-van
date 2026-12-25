@@ -1,0 +1,93 @@
+"""Kiểm ảnh nhân vật bằng Python 3 và Pillow. Không ghi vào ảnh hoặc hồ sơ."""
+import hashlib
+import json
+from collections import defaultdict
+from pathlib import Path
+from urllib.parse import quote
+import argparse
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGE = ROOT / 'tai-nguyen/nhan-vat/DANH-SACH.md'
+VOTE = ROOT / 'tai-nguyen/ve-lai/trang-chon-anh/lua-chon-lan-1.json'
+
+
+def read(path):
+    with Image.open(ROOT / path) as im:
+        im.load()
+        return im.convert('RGBA')
+
+
+def frames(path, cols, rows, w, h):
+    im = read(path)
+    if im.size != (cols*w, rows*h):
+        raise ValueError(f'{path} sai kích thước {im.size}')
+    result = []
+    for y in range(rows):
+        for x in range(cols):
+            cell = im.crop((x*w, y*h, (x+1)*w, (y+1)*h))
+            if not cell.getchannel('A').getbbox():
+                raise ValueError(f'{path} trống ô {len(result)+1}')
+            result.append(hashlib.sha256(cell.tobytes()).digest())
+    print(path, len(result), 'ô có hình,', len(set(result)), 'hình khác nhau')
+    return result
+
+
+def inventory():
+    groups = json.loads(VOTE.read_text(encoding='utf-8'))['loai'][:8]
+    entries = defaultdict(list)
+    lines = []
+    for i, group in enumerate(groups, 1):
+        lines.extend(['', f"## {i}. {group['ten']}", '', '| Bộ ảnh | Vòng 1 | Mở từng ảnh gốc |', '|---|---|---|'])
+        for key, decision in [('dung', 'Dùng'), ('khongDung', 'Vẽ lại')]:
+            for item in group[key]:
+                links = []
+                for f in item['tep']:
+                    p = (ROOT / f).resolve()
+                    if ROOT not in p.parents:
+                        raise ValueError(f)
+                    im = read(f)
+                    if not im.getchannel('A').getbbox():
+                        raise ValueError(f'Ảnh trống {f}')
+                    entries[f].append(group['ten'] + ' · ' + item['ten'])
+                    links.append(f'[{p.stem}](../../{quote(f)})')
+                lines.append(f"| {item['ten']} | {decision} | {' · '.join(links)} |")
+    header = ['# Tám nhóm ảnh nhân vật trong lần chọn đầu', '',
+              '[Kết quả kiểm và ảnh trong game](README.md) · [Lựa chọn vòng 2](../ve-lai/chon-anh-vong-2.md)', '',
+              f'{len(entries)} tệp riêng, {sum(map(len, entries.values()))} lượt tham chiếu. Bảng giữ nguyên lựa chọn vòng 1. Khi có thay đổi, đọc thêm vòng 2 và báo cáo kiểm.']
+    for f, uses in entries.items():
+        if len(uses) > 1:
+            header.extend(['', f'Ảnh [{Path(f).name}](../../{quote(f)}) nằm ở các mục ' + ' và '.join(uses) + '.'])
+    return '\n'.join(header + lines) + '\n'
+
+
+def check():
+    male = frames('godot/hinh/hoc-vien.png', 4, 4, 384, 320)
+    if male[0] == male[12]:
+        print('LƯU Ý · ô viết bài nam trùng ô đứng')
+    female = frames('godot/hinh/buoi-hoc/hoc-vien-nu.png', 4, 4, 384, 320)
+    source = frames('tai-nguyen/toan-game/nguoi-choi/nu.png', 4, 4, 384, 320)
+    if female == [source[i] for i in (0,1,2,3,4,5,6,7,8,9,13,10,14,12,15,11)]:
+        print('Nữ trùng bộ 16 dáng cũ sau khi đổi thứ tự')
+    frames('godot/mau/nam-nguoi.png', 6, 1, 380, 300)
+    frames('godot/hinh/buoi-hoc/toc.png', 3, 2, 256, 256)
+    frames('godot/hinh/buoi-hoc/nguoi-trong-tranh.png', 5, 1, 340, 350)
+    for a,b in [('mau/nam-nguoi','ve-lai/ban-cung-lop/nam-nguoi-04'),
+                ('mau/bon-ban','ve-lai/ban-cung-lop/mau-dung-01'),
+                ('mau/ho-tong','thu-nghiem/ho-tong-rung-truc'),
+                ('hinh/thay-bach-moc','mau-2/thay')]:
+        if (ROOT / f'godot/{a}.png').read_bytes() != (ROOT / f'tai-nguyen/{b}.png').read_bytes():
+            print('Cần đối chiếu lại', a, b)
+    return inventory()
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--ghi', action='store_true', help='Cập nhật bảng liên kết, không sửa ảnh')
+    args = parser.parse_args()
+    page = check()
+    if args.ghi:
+        PAGE.write_text(page, encoding='utf-8')
+    elif not PAGE.exists() or PAGE.read_text(encoding='utf-8') != page:
+        raise SystemExit('Cần lập lại bảng bằng --ghi')
+    print(page.splitlines()[4])

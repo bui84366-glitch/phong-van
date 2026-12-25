@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.20
+# Lỗi và trở ngại · 0.43.21
+
+## 0.43.21 · 25/12/2026
+
+NV-01 · Chọn tóc khi tạo nhân vật. Hồ sơ nhớ lựa chọn, phần vẽ người trong sân chưa đọc kiểu tóc. NV-02 · Bảng nữ là bộ cũ. NV-03 · Ô viết bài nam trùng ô đứng. [Xem bằng chứng và hướng xử lý](../tai-nguyen/nhan-vat/README.md). Chưa thay hình hoặc mã game.
 
 ## 0.43.20 · 25/12/2026
 

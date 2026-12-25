@@ -451,3 +451,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 5. Nếu thầy không đăng nhập đủ 7 ngày liên tiếp và trò chưa nhận nhiệm vụ cuối, trò có thể tiếp tục chờ thầy hoặc nhận nhiệm vụ từ trưởng làng.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Trưởng làng chỉ thay thầy giao bài. Giữ quan hệ thầy trò và [điều kiện trưởng thành](../game/LAM-THAY.md#nhiệm-vụ-cuối-của-học-trò).
+
+## 30 · TH-16 · Một thầy · 25/12/2026
+
+**Câu hỏi** — Một học trò được phép có bao nhiêu người thầy trong suốt hành trình?
+
+1. Chỉ duy nhất một thầy suốt đời.
+2. Một thầy chính thức và nhiều người hướng dẫn kỹ năng.
+3. Được nhận thêm thầy mới sau khi trưởng thành, vẫn giữ quan hệ với thầy cũ.
+4. Theo cách xây dựng trong Naruto và Naruto Shippuden, tùy từng giai đoạn và kỹ năng.
+
+**Trả lời** — “1 người thầy này làm xong nhiệm vụ chỉ tặng thưởng còn cơ chế game thì khác”
+
+**Trạng thái** — Ghi nhận một thầy. Tạm gác phần này. Chưa suy ra người nhận thưởng, loại thưởng hay thay đổi luật khác.
+
+**Căn cứ** — [Lời mới nhất](../input/CHAT-2026-12-23.md) chuyển sang kiểm tài nguyên nhân vật.

@@ -742,6 +742,13 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [trung-don.png](../../tai-nguyen/mau-2/trung-don.png) | Ảnh |
 
+## tai-nguyen/nhan-vat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [DANH-SACH.md](../../tai-nguyen/nhan-vat/DANH-SACH.md) | Tám nhóm ảnh nhân vật trong lần chọn đầu |
+| [README.md](../../tai-nguyen/nhan-vat/README.md) | 01 · Nhân vật Phong Vân |
+
 ## tai-nguyen/nhan-vat/hoc-vien
 
 | Mở tệp | Nội dung hoặc loại |
