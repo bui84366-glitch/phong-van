@@ -18,6 +18,8 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **TH-04 và TH-05 · Cập nhật ngày 25/12/2026** · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Người dự thi được tính riêng theo cách hiểu hiện tại. Không dùng nhân vật máy thay học viên. Con số này chỉ áp dụng trong buổi thi, không giới hạn số trò sau khi đỗ.
 
+**Ai được đăng ký làm học viên? · TH-08 · 25/12/2026** · Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Hạ nhẫn và các cấp cao hơn không được đăng ký vào 10 suất này. Ví dụ, nếu có 9 học viên chưa tốt nghiệp và 1 Hạ nhẫn đăng ký, lớp vẫn thiếu 1 học viên. Thượng nhẫn dự thi được tính riêng.
+
 **Trước giờ thi** · Nếu mới có 9 học viên hoặc một người rời đi khiến lớp còn 9, tiếp tục chờ. Khi đủ 10 học viên thật, lớp đạt điều kiện về số người.
 
 **Trong giờ thi · TH-06 · 25/12/2026** · Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Ví dụ, nếu 2 trong 10 học viên rời đi, 8 học viên còn lại tiếp tục cùng người dự thi.

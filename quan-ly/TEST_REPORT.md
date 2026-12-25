@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.12
+# Kiểm tra bàn giao · 0.43.13
+
+## 0.43.13 · 25/12/2026
+
+Đối chiếu TH-08 với TH-02, TH-04 và TH-05 trong tài liệu. Chưa thử đăng ký trong game.
 
 ## 0.43.12 · 25/12/2026
 

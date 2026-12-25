@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.12
+# Việc tiếp theo · 0.43.13
+
+## 0.43.13 · 25/12/2026
+
+Khi thử đăng ký, kiểm tra học viên chưa tốt nghiệp được tham gia và Hạ nhẫn không thể chiếm suất học viên.
 
 ## 0.43.12 · 25/12/2026
 

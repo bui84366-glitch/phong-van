@@ -1,4 +1,8 @@
-# Tiến độ 0.43.12 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.13 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.13 · 25/12/2026
+
+Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Đây là quy định thiết kế, chưa triển khai.
 
 ## 0.43.12 · 25/12/2026
 

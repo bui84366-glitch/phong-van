@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.12
+# Lỗi và trở ngại · 0.43.13
+
+## 0.43.13 · 25/12/2026
+
+Cần kiểm riêng vai trò đăng ký để tránh áp điều kiện chưa tốt nghiệp cho Thượng nhẫn dự thi.
 
 ## 0.43.12 · 25/12/2026
 

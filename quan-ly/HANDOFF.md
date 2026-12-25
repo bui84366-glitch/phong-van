@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.12
+# Tiếp quản Phong Vân · 0.43.13
+
+## 0.43.13 · 25/12/2026
+
+[TH-08](../game/LAM-THAY.md) quy định ai được đăng ký vào 10 suất học viên. TH-02 vẫn áp dụng cho người dự thi.
 
 ## 0.43.12 · 25/12/2026
 

@@ -328,3 +328,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 5. Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Chỉ áp dụng cho học viên trong [kỳ sát hạch làm thầy](../game/LAM-THAY.md). Các nhiệm vụ khác giữ nguyên quy định thưởng.
+
+## 22 · TH-08 · Điều kiện đăng ký học viên · 25/12/2026
+
+**Câu hỏi** — Ai được phép đăng ký làm học viên trong kỳ sát hạch làm thầy?
+
+1. Chỉ học viên chưa tốt nghiệp học viện.
+2. Học viên và Hạ nhẫn.
+3. Từ học viên đến Trung nhẫn.
+4. Mọi cấp bậc đều được tham gia.
+
+**Trả lời** — “1”
+
+**Trạng thái** — Đã chốt phương án 1. Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). TH-08 áp dụng cho 10 học viên. Người dự thi vẫn theo [TH-02](../game/LAM-THAY.md).
