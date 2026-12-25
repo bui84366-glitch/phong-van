@@ -12,6 +12,27 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 [Trang chính](../README.md) · [Hành trình](HANH-TRINH.md) · [Lời của chủ dự án](../tai-lieu/NHAT-KY-CAU-HOI.md)
 
+## Kỳ sát hạch làm thầy
+
+**TH-03 · Chọn E ngày 25/12/2026** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Số vòng, nội dung từng bài và cách chấm còn mở.
+
+### Đề xuất · Qua cầu trong sương
+
+Bạn dự thi trong vai người thầy. Hai học viên cần đưa một túi thuốc qua cầu. Một em nhìn được tín hiệu giữa màn sương, em kia biết cách giữ dây cầu. Nếu bạn tự mang thuốc chạy tới đích, giám khảo chưa thấy học trò phối hợp ra sao.
+
+Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây để cả tổ đi qua. Ở đoạn cầu cuối, thử để hai em tự ra hiệu cho nhau. Nếu học viên gặp nguy hiểm, bạn vẫn có thể cứu rồi cho các em thử lại.
+
+**Cách chấm đề xuất** · Cả tổ sang bờ an toàn, thuốc đến nơi và hai học viên tự phối hợp được ít nhất một lần. Nếu thiếu bước cuối, giám khảo chỉ rõ điều cần tập lại. Cần thử xem người chơi có nhận ra lúc nên hướng dẫn và lúc nên để trò tự làm hay không.
+
+### Vì sao chọn tình huống này?
+
+- [Naruto tập 4](https://naruto-official.com/en/anime/naruto1/list/01_228) và [tập 5](https://naruto-official.com/en/anime/naruto1/list/01_229) gợi ý cách thầy giao thử thách để các thành viên học phối hợp.
+- [Naruto Shippuden tập 3](https://naruto-official.com/en/anime/naruto2/list/01_447) và [tập 5](https://naruto-official.com/en/anime/naruto2/list/01_449) cho thấy học trò tiến bộ và được thầy nhìn nhận như đồng đội. Từ đó có thể đánh giá cách người thầy trao quyền cho trò.
+
+[Bảng đối chiếu tập phim](../tai-lieu/DOI-CHIEU-720.csv) ghi nhận các tình tiết trên từ tóm tắt. Trong phim người thầy thử học trò. Phong Vân đổi góc nhìn để đánh giá người thầy. Cây cầu, túi thuốc và cách chấm là ý tưởng riêng đang chờ duyệt. [Đối chiếu NRO](../tai-lieu/NRO.md) không quy định cách thi này.
+
+## Sau khi được làm thầy
+
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 
 ## Ví dụ về một buổi học

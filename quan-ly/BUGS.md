@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.7
+# Lỗi và trở ngại · 0.43.8
+
+## 0.43.8 · 25/12/2026
+
+Chữ D trong TH-02 chỉ áp dụng cho điều kiện mở nhánh. TH-03 chọn E riêng.
 
 ## 0.43.7 · 25/12/2026
 

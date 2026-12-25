@@ -1,4 +1,8 @@
-# Tiến độ 0.43.7 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.8 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.8 · 25/12/2026
+
+Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Đang thiết kế, chưa có bài thi trong game.
 
 ## 0.43.7 · 25/12/2026
 

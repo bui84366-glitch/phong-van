@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.7
+# Tiếp quản Phong Vân · 0.43.8
+
+## 0.43.8 · 25/12/2026
+
+TH-02 chốt điều kiện mở. TH-03 chốt hướng ra đề. Đọc [nhánh làm thầy](../game/LAM-THAY.md).
 
 ## 0.43.7 · 25/12/2026
 

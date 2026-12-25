@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.8 · 25/12/2026
+
+Ghi TH-03, bổ sung ví dụ Qua cầu trong sương và nguồn đối chiếu.
+
 ## 0.43.7 · 25/12/2026
 
 Lưu lựa chọn D tại TH-02 và đồng bộ thiết kế, yêu cầu, bộ nhớ.

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.7
+# Kiểm tra bàn giao · 0.43.8
+
+## 0.43.8 · 25/12/2026
+
+Đối chiếu dòng 5, 6, 224, 226 trong DOI-CHIEU-720.csv với thiết kế. Dùng tóm tắt trong kho, chưa xem trọn tập. Chỉ thay tài liệu.
 
 ## 0.43.7 · 25/12/2026
 

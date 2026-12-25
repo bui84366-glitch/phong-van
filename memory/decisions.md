@@ -1,5 +1,7 @@
 # Quyết định
 
+TH-03 · E · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Qua cầu trong sương](../game/LAM-THAY.md) là ví dụ chờ duyệt. Chưa chốt ba vòng.
+
 TH-02 · D · Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. [Chi tiết](../game/LAM-THAY.md).
 
 TH-01 · [Nhánh làm thầy](../game/LAM-THAY.md) là hướng mới. Giữ quan hệ danh nghĩa. Không mặc định chọn cả phương án B hoặc áp dụng năm trận.

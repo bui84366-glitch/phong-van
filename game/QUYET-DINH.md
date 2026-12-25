@@ -1,5 +1,7 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
+**TH-03 · E** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Xem ví dụ đang đề xuất](LAM-THAY.md).
+
 **25/12/2026** · [Trở thành thầy](LAM-THAY.md) là nhánh riêng. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Giữ quan hệ thầy trò ở mức danh nghĩa.
 
 Ghi lại câu trả lời trong đoạn chat làm game, để không hỏi lại. [Nguyên văn 106 câu đã hỏi và lời đáp](../input/CHAT-2026-12-24-LAM-GAME.md). Các câu 01–11 nằm ở [nhật ký câu hỏi](../tai-lieu/NHAT-KY-CAU-HOI.md). Khi hai chỗ nói khác nhau, lấy câu trả lời mới hơn.

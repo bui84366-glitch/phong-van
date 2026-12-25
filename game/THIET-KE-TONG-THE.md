@@ -1,5 +1,7 @@
 # Phong Vân · Từ học viên đến người dẫn đường
 
+**TH-03 · E** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Xem ví dụ đang đề xuất](LAM-THAY.md).
+
 **25/12/2026** · [Trở thành thầy](LAM-THAY.md) là nhánh riêng. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Giữ quan hệ thầy trò ở mức danh nghĩa.
 
 **Game nhập vai ninja 2D màn hình ngang, chơi trong thế giới chung.** Truyện theo Naruto và Naruto Shippuden, cách chơi theo Ngọc Rồng Online (NRO). Làm bản trình duyệt trước, chơi được cả máy tính và điện thoại, sau đó đóng gói cho Android, iPhone và Windows. [Bản web cũ](../ban-thu/) chỉ có chơi đơn.

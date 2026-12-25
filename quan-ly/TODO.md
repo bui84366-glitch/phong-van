@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.7
+# Việc tiếp theo · 0.43.8
+
+## 0.43.8 · 25/12/2026
+
+Chờ duyệt tình huống và tiêu chí chấm. Không tự ấn định ba vòng hoặc năm trận.
 
 ## 0.43.7 · 25/12/2026
 

@@ -251,3 +251,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Nội dung thi còn mở.
 
 **Căn cứ** — [Lựa chọn của chủ dự án](../input/CHAT-2026-12-23.md). Cập nhật phần còn mở ở TH-01 trong [nhánh làm thầy](../game/LAM-THAY.md).
+
+## 17 · TH-03 · Hướng thiết kế sát hạch · 25/12/2026
+
+**Câu hỏi** — Kỳ sát hạch làm thầy nên gồm những nội dung nào?
+
+- A. Kiểm tra sức mạnh và kỹ năng chiến đấu.
+- B. Kiểm tra khả năng bảo vệ học trò.
+- C. Kiểm tra chiến thuật, chỉ huy và phối hợp đồng đội.
+- D. Kết hợp cả ba, chia thành ba vòng sát hạch.
+- E. Thiết kế theo tình huống trong phim Naruto và Naruto Shippuden.
+
+**Trả lời** — “E”
+
+**Trạng thái** — Đã chốt hướng. Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Chưa chọn số vòng, bài thi hay tiêu chí đạt.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Giữ TH-02 về điều kiện mở nhánh. Xem [đối chiếu và ví dụ](../game/LAM-THAY.md).
