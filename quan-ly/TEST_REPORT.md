@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.11
+# Kiểm tra bàn giao · 0.43.12
+
+## 0.43.12 · 25/12/2026
+
+Đối chiếu TH-07 với lựa chọn 5 và phạm vi của kỳ sát hạch. Chỉ kiểm tài liệu, chưa thử tính năng trong game.
 
 ## 0.43.11 · 25/12/2026
 

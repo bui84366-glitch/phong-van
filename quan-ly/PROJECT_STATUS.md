@@ -1,4 +1,8 @@
-# Tiến độ 0.43.11 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.12 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.12 · 25/12/2026
+
+Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng. Đã cập nhật thiết kế, chưa triển khai.
 
 ## 0.43.11 · 25/12/2026
 

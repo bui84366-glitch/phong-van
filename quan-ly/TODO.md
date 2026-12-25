@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.11
+# Việc tiếp theo · 0.43.12
+
+## 0.43.12 · 25/12/2026
+
+Khi có bản chơi mạng, kiểm tra học viên không nhận thưởng từ buổi sát hạch và vẫn nhận đúng thưởng từ nhiệm vụ khác.
 
 ## 0.43.11 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.12 · 25/12/2026
+
+Ghi lựa chọn 5 tại TH-07 và đồng bộ tài liệu về quyền lợi học viên.
+
 ## 0.43.11 · 25/12/2026
 
 Ghi lựa chọn 3 tại TH-06 và đồng bộ quy định sát hạch.

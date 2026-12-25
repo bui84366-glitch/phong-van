@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.11
+# Lỗi và trở ngại · 0.43.12
+
+## 0.43.12 · 25/12/2026
+
+Cần tránh áp nhầm quy định TH-07 cho các bài học thông thường. Chưa ghi nhận lỗi trong bản chơi.
 
 ## 0.43.11 · 25/12/2026
 

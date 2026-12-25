@@ -22,6 +22,8 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **Trong giờ thi · TH-06 · 25/12/2026** · Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Ví dụ, nếu 2 trong 10 học viên rời đi, 8 học viên còn lại tiếp tục cùng người dự thi.
 
+**Quyền lợi học viên · TH-07 · 25/12/2026** · Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng. Buổi thi không cấp điểm kinh nghiệm, tiền, vật phẩm, nguyên liệu hay điểm danh vọng cho học viên. Phần thưởng của các nhiệm vụ khác vẫn giữ nguyên.
+
 **Còn mở** · Thời gian chờ ghép lớp trước buổi thi và cách xử lý khi không còn học viên nào. Khi thử chơi mạng, cần đo thời gian ghép lớp và kiểm trường hợp một học viên mất kết nối giữa bài.
 
 ### Đề xuất · Qua cầu trong sương

@@ -312,3 +312,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 3. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). TH-05 áp dụng trước khi bắt đầu. [TH-06](../game/LAM-THAY.md) áp dụng sau khi bắt đầu.
+
+## 21 · TH-07 · Học viên tham gia sát hạch · 25/12/2026
+
+**Câu hỏi** — Học viên tham gia kỳ sát hạch làm thầy sẽ nhận được gì?
+
+1. Kinh nghiệm và tiền trong game.
+2. Vật phẩm và nguyên liệu.
+3. Điểm danh vọng và kinh nghiệm.
+4. Kết hợp cả ba.
+5. Không nhận thưởng, chỉ tham gia học tập.
+
+**Trả lời** — “5”
+
+**Trạng thái** — Đã chốt phương án 5. Học viên tham gia kỳ sát hạch làm thầy chỉ để học tập và không nhận thưởng.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Chỉ áp dụng cho học viên trong [kỳ sát hạch làm thầy](../game/LAM-THAY.md). Các nhiệm vụ khác giữ nguyên quy định thưởng.

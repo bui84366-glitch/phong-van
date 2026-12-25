@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.11
+# Tiếp quản Phong Vân · 0.43.12
+
+## 0.43.12 · 25/12/2026
+
+Áp dụng [TH-07](../game/LAM-THAY.md) riêng cho học viên tham gia sát hạch làm thầy.
 
 ## 0.43.11 · 25/12/2026
 
