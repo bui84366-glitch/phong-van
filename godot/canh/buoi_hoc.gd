@@ -62,7 +62,7 @@ func _ready() -> void:
 	bong_tim = get_child(-1)
 	var i := 0
 	for b in BAN:  # thứ tự la, dau, kinh, bim = Nhom 0..3
-		_dat_nguoi(Nhom.lay(i), BAN[b][0], -Nhom.chan(i), 110.0 / Nhom.O[i].size.y)
+		_dat_nguoi(Nhom.lay(i), BAN[b][0], -Nhom.chan(i), 129.0 / Nhom.O[i].size.y)
 		i += 1
 	for x in MOC:
 		var h := HinhQuai.new()

@@ -1,4 +1,4 @@
-# Phong Van · 1829 files
+# Phong Van · 1830 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -769,14 +769,14 @@ eae858d59ec16bd554b92ff8429656b6e1fca6ef98394c96e58d4e18a48f31ed  godot/am/xoay.
 ddcb97b2cdd4cb1c8e9d0ebadafe5c4b0f0b614dc43dbfd858086b4f639ff3a1  godot/am/xoay.wav.import
 d8af05e6b6bdd928241f69468655eeee2c421f4674bd677852baaf5b3a14bd49  godot/canh/bac_go.gd
 561d03400d3f72a7ac3c1daf01cd6adc6638f9354264cb80d505420c981f627c  godot/canh/bac_go.gd.uid
-6641ad78b0c4b1ab356aa0b2cd99d3342b603b67154987055c48e3ca7d30ea93  godot/canh/buoi_hoc.gd
+aba8d826545ef2ab8133811636f46e1b682c0abf91f1f84524bed9a029cce49e  godot/canh/buoi_hoc.gd
 fa3bce659d6e7d1caa60942b50d08c6567021d08a9593dca23e1bfc635ba9817  godot/canh/buoi_hoc.gd.uid
 7b367384fb6fb76270af4c28fbc3ae49f6eb2adf766f8a6970056ac14a2ee8e5  godot/canh/buoi_hoc.tscn
 6befaf9e89f515b6e335f776a58908839356ebf51f2d4ea38c55c18d9496cd55  godot/canh/dong_san.gd
 33ac2b5659572a586b27faad534a2f295b7e6414983eb8241b74c44ab74b7ca4  godot/canh/dong_san.gd.uid
 b9343364c8e3a71231670f4b5aea52f770dafa8411a1ee692ed67fc745038b6e  godot/canh/hieu_ung.gd
 5c7d3773df7418ded4f0d5ba8bf0ac3c847af4259fddd9897c7d6414b9f39ac3  godot/canh/hieu_ung.gd.uid
-e258658fefac708d53226cfbd1a0537402f3ecd9971b517ef5743b6ccbd08534  godot/canh/hinh_nguoi.gd
+b42e1ffa5a88b7f573cdd3c1b52301f73105a071844811eb2c5a1e0550d9f0e2  godot/canh/hinh_nguoi.gd
 b296c86a2f8dc0fa132269eb25ca938f9fc7b2289769bbfbb24d9c3376ae0524  godot/canh/hinh_nguoi.gd.uid
 1f6a6b118d832ac70f175efb0ffa6331c9eb9faf281922f9d1fa67cf40196ec3  godot/canh/hinh_quai.gd
 406f4eff49e1822c1d8690b91372493c1d373b1d7de8f4e7400f6eb7dd1c81be  godot/canh/hinh_quai.gd.uid
@@ -784,7 +784,7 @@ fdba3e7f46bfe3ef8406492d2f26c722756a848957cbda3ba22a289f49d19f19  godot/canh/hud
 cc4f9558a21307d9c19b804eb0ccb392bd5d3cbb6470c5f3d998e61e6dff4537  godot/canh/hud.gd.uid
 abdf1c4e4ca704ae3a416ac0a1af46cf69403e41ff06b7de283d6d625a8b3547  godot/canh/khung_hoc.gd
 bb9b3c80494349f8fe7dd6e357515396c9b22065ecfebe2840b644d9dbab168b  godot/canh/khung_hoc.gd.uid
-4c60800429af91065ae15e64ea6656b2ad16b60e29653e5d2ed257de641dbb02  godot/canh/nhom.gd
+241dd147f45f767673bada5339bba9fa9a75e7366b8842d68ffad631d1db3de0  godot/canh/nhom.gd
 5b0e1cb1bec2f09ac099c809ac38016746683ec2110a0c8ad6be9e1d37ee7dbd  godot/canh/nhom.gd.uid
 9ca897172bc3efeecc0a418a493e95426e24dce898d7c9c023d55500a82d9a7b  godot/canh/san_am.gd
 a460c344a14101b61732344ae35dc9744219b27878f848a6ae9a44ac82c36c2d  godot/canh/san_am.gd.uid
@@ -792,7 +792,7 @@ ec671a7ffcbb8f0c6a9db58a04262c239fb0cb9ae97d6d703052cd10848fbe79  godot/canh/san
 bd76948404028652784036a4409e558a903a1c61a449ff4a6ae5d92425ea5ed8  godot/canh/san_thu.gd
 8210a41bd939b6037fc31140bc27465fe54fd4742b173a3412a0d56196b95119  godot/canh/san_thu.gd.uid
 fd509a7b14a80395f4079bc673b3afca8c63f23b7d222f2467e89eedc31a6e64  godot/canh/san_thu.tscn
-6141bf7606a7d9c4fdb6a62b27f6f2d3d0521b3851d99df7c2b1b368b9ec8180  godot/canh/xem_lop.gd
+bf0d5c959fc2883243116e09a21d22e98a499daf785ee446b432324219d22cdf  godot/canh/xem_lop.gd
 081593f52074dba5b19c34bf2e3efb6af7e288a3d09855cadd4a5f65b7e2e455  godot/canh/xem_lop.gd.uid
 eb466ae9727346f089569f3bc94a2a9aa64dbf54cd5be6445dd2893ec3749de7  godot/canh/xem_lop.tscn
 116124d76142998ec6b49b76b0024314d5f0ef910e8898fa75a5dc38f6f03c6a  godot/chu/Bold.ttf
@@ -803,8 +803,8 @@ cbf437bf71c8536a7aaed632dce2583ea5ec97c07efffc625c31991d1027ba3b  godot/chu/Medi
 5cb4804e60dcd08718491d8ccb5fe6f68c0d2907d23cb14c7a3e72709d312b23  godot/cong-cu/lay_hinh.py
 e4ee774aed4d33eed8efb597c89d1e36a99b9d1319588e971f4b42fcf72401c5  godot/cong-cu/lay_hinh_buoi_hoc.py
 2b109312c58d25caa0a736f1203687d9073bbd92549eefbc22dfd2ebec6c7531  godot/cong-cu/tach_ho_tong.py
-51614460f875dabe1244e7c9aa69586c08cc2c6cdc3946cb1c37b4c9605c4538  godot/cong-cu/tach_nam_nguoi.py
-13a2342fdf9381d4af81747713cc5dfdc916a759a7af6f974448ea586b8dff84  godot/cong-cu/ve_nam_ban.py
+3586be2b8a36c27f6519ae7727dfe41a7e6d6099e161cb808a8e336b2a19627d  godot/cong-cu/ve_dang_rieng.py
+1b32949338e8e4ae961cd12b0855c53bae851f7d31b6f7ce9801fbc1ed228e7d  godot/cong-cu/ve_nam_ban.py
 29d1656a81b9e16258467a6d73069b5b54fed6eadd733adf450d43f7a08a75ad  godot/cong-cu/xuat_bang.js
 7018fe180dbb6656183e4db7bb1ff3f98336f43dda80db64ede4c2ee66877962  godot/cong-cu/xuat_lang.js
 2fb4efbdacc8f8845a1c2e62e873ac6f4bc38d52b27d1b23330e6794b87ec3bb  godot/du-lieu/bang.json
@@ -941,7 +941,7 @@ d4a4732ee149ca6745eddd0c9e12cc3186bedafc47ef842a5f682ef463fba861  godot/mau/bon-
 c236de15c3b1015862e5e39fecd5a12387bf0950652c222d38d14a06e8897cda  godot/mau/bon-ban.png.import
 30a70425ecad9e55969e68860852300a9b3bde4facf57f28be4b37563f6d89f9  godot/mau/ho-tong.png
 6ffb3f9adae9f623e83c0e3f213902061bb283087824cd414ff4325319c1122e  godot/mau/ho-tong.png.import
-04a46ebca0cfc6d724f0918c89a25acc02914f59bbef5b2e18a004d80d2074f7  godot/mau/nam-nguoi.png
+348e286f9acdbd7c8aae30d57468331841899630028e915e49844fa658469d89  godot/mau/nam-nguoi.png
 97ed5065e8847cea3883e8f353cbb2eb25f4f2c48f412b5cd38a9e04b8d2b147  godot/mau/nam-nguoi.png.import
 90442a45e65766c2a602202c119cfcf0b37d394e91187c017257bbd57117a311  godot/project.godot
 478d5d333e26b9da42d63c7727e724a3564503755fb6da1f525a027b88be74be  godot/thu/am_song.gd
@@ -973,7 +973,7 @@ a4125ca180e16b3332106ab54eeaccda899f9d81f05ae690b1e93abae248bb70  godot/thu/thu_
 5e36a1cc0ac18a1260ef5ffc8b2c3cabc97a83ac32eae53c3da07c340833e4ad  godot/thu/thu_nhom.gd.uid
 f91453ceb216876218c71be5a562ebb5c7afb844a80d7f6955a8f1b778e0d4c0  godot/thu/thu_phan_than.gd
 e691a94b209f76db995a45c476a6fd7555ce9dc25f3246d1c436a5d94b7f37aa  godot/thu/thu_phan_than.gd.uid
-5468bfd8a90693772bf59faff11933663aa69b9d2c825e1b02421a198bdd7133  godot/thu/xem_lop.gd
+d83633efb5ba5913c41dc43a70cabaca4e9be0d797ffbe86b3c9a9f2a1ab642a  godot/thu/xem_lop.gd
 7dcc0500627148bc7b4021737b229ac434d2bcfbfec5d1dfb1c5d446cc56e6d1  godot/thu/xem_lop.gd.uid
 aad03a67bebaa1e88eb71e589f2e223515b229b90bdf63768ff4176ca3e55845  input/CHAT-2026-12-23-DOAN-CU.md
 55439899d8a02fc52fb8e99e7aada2687a7ae9e3af7c1a0f1129ca1b210803ac  input/CHAT-2026-12-23.md
@@ -1798,10 +1798,11 @@ f0702a784c6c3664bbf1ce20944fb9312a1cdadf5cdab276acbab42ab481228e  tai-nguyen/tra
 e05509692717f05842bc91816034732c6543c55da3b8c4d2811865d31b952972  tai-nguyen/tram-gio-23-12/nhan-vat.png
 e8a009ac2594187ea5c9698d2a103dc586d3f79e065b08d2afa3ca6b149e0388  tai-nguyen/ve-lai/README.md
 e2ba9e6ce5d152a7ba6b3df7fdc1742bb356818a06186d8051e7ef0eb2cd96c8  tai-nguyen/ve-lai/THEO-DOI.md
-e78925215e501b7d1c1ccef596a2ca374f6c3624c9ef091a41e8fea430cc2b9e  tai-nguyen/ve-lai/ban-cung-lop/README.md
+4a63e7219e4dd2db4f293bc1cd321d06d453e0a07ca406ce33115a1fa41ca0f4  tai-nguyen/ve-lai/ban-cung-lop/README.md
 d4a4732ee149ca6745eddd0c9e12cc3186bedafc47ef842a5f682ef463fba861  tai-nguyen/ve-lai/ban-cung-lop/mau-dung-01.png
 b7aa00d7b0eb8c1b0e4c7496f2682df45462e08daee1b77a98b7c946d66491d3  tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-02.png
 51c37226252d4006d955b9f239d3ae627197ce014116d51d0c66044d89ae50cf  tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-03.png
+348e286f9acdbd7c8aae30d57468331841899630028e915e49844fa658469d89  tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png
 bd0761318e41027d0442da34f7885e0da3a3ba7d4c02223ff778a767029fd484  tai-nguyen/ve-lai/bao-moc-ec2ac52.md
 febfc97060b1aac603c53c25feb5517b8ea6c80dbd2e13c1d496d3506b5f7cdc  tai-nguyen/ve-lai/chon-anh-vong-1.md
 8762199bd458799d555877978825aa1ffd5b14e3157b782a8b8601e87a5ff9b7  tai-nguyen/ve-lai/chon-anh-vong-2.md

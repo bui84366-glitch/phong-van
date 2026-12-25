@@ -7,7 +7,7 @@ extends Node2D
 
 const MAN := Vector2(1366, 768)
 const Y_SAN := 585.0
-const CAO_NGUOI := 110.0  ## cao một ô người trong sân (px), ô lấy từ Nhom.O
+const CAO_NGUOI := 129.0  ## cao một ô người trong sân (px), ô lấy từ Nhom.O
 const ZOOM := 2.2
 const SO_LECH := [0.0, -12.0, 8.0, -10.0, 5.0]
 const Y_GAN := 580.0

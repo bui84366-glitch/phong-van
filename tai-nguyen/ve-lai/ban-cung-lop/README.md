@@ -11,3 +11,7 @@ Theo [HA-01](../../../tai-lieu/NHAT-KY-CAU-HOI.md), so với [tranh nhóm đi nh
 ## Mẫu 03 · Claude vẽ lại quần áo
 
 [nam-nguoi-03.png](nam-nguoi-03.png) giữ mặt, tóc và dáng của [mẫu 02](nam-nguoi-02.png), vẽ thêm bằng mã `godot/cong-cu/ve_nam_ban.py`: hoa văn thêu, phụ kiện, màu quần giày riêng từng người, nét điểm ảnh sắc hơn. Chờ chủ dự án duyệt.
+
+## Mẫu 04 · Mỗi người một bóng dáng
+
+Chủ dự án nói mẫu 03 chưa có ấn tượng riêng. [nam-nguoi-04.png](nam-nguoi-04.png) dựng tiếp từ mẫu 03 bằng `godot/cong-cu/ve_dang_rieng.py`: Lá đội nón lá sen có ếch, Đấu to vai khoác lông thú, Kính áo dài và cuộn thư bay, Bím cầm dù giấy hoa, Hạ Phong khăn dài. Chờ chủ dự án duyệt.

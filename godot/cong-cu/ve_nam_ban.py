@@ -1,5 +1,5 @@
 """Vẽ lại năm học viên cho cùng độ đẹp với tranh rừng trúc: hoa văn thêu, phụ kiện, màu quần giày riêng, hạt điểm ảnh sắc.
-Đầu vào nam-nguoi-02.png, đầu ra nam-nguoi-03.png (cùng khung). Sau đó chạy tach_nam_nguoi.py."""
+Đầu vào nam-nguoi-02.png, đầu ra nam-nguoi-03.png (cùng khung)."""
 from math import cos, pi, sin
 from pathlib import Path
 import numpy as np

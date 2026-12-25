@@ -5,7 +5,7 @@ extends Sprite2D
 enum Dang {DUNG, CHAY_A, CHAY_QUA, CHAY_B, NHAY, DAM, DA, NE, NEM, KET_AN, THIEN, DAU, VIET, CHAO, MUNG, GUC}
 const CHAY := [Dang.CHAY_A, Dang.CHAY_QUA, Dang.CHAY_B, Dang.CHAY_QUA]
 const CO := .4
-const CAO_MOI := 110.0  ## cao hiển thị của tư thế sẵn sàng mới (px, ở tỉ lệ CO)
+const CAO_MOI := 129.0  ## cao hiển thị của tư thế sẵn sàng mới (px, ở tỉ lệ CO)
 
 var co_bong := true     ## ảo ảnh không có bóng dưới chân
 var dau := false        ## dấu nhỏ trên đầu người thật, chỉ người điều khiển thấy
@@ -37,8 +37,8 @@ func _ready() -> void:
 	_tren.draw.connect(_ve_dau)
 	_sp = Sprite2D.new()
 	_sp.centered = false
-	_sp.texture = Nhom.lay(Nhom.HA_PHONG)
-	_sp.scale = Vector2.ONE * (CAO_MOI / Nhom.O[Nhom.HA_PHONG].size.y / CO)
+	_sp.texture = Nhom.lay(Nhom.HA_PHONG_CHOI)
+	_sp.scale = Vector2.ONE * (CAO_MOI / Nhom.O[Nhom.HA_PHONG_CHOI].size.y / CO)
 	_sp.visible = false
 	add_child(_nen)
 	add_child(_sp)
@@ -94,8 +94,8 @@ func _dung_moi() -> void:
 	_sp.visible = moi
 	if not moi:
 		return
-	var c := Nhom.chan(Nhom.HA_PHONG)
-	var r: Rect2 = Nhom.O[Nhom.HA_PHONG]
+	var c := Nhom.chan(Nhom.HA_PHONG_CHOI)
+	var r: Rect2 = Nhom.O[Nhom.HA_PHONG_CHOI]
 	_sp.flip_h = flip_h
 	_sp.offset = Vector2(-(r.size.x - c.x) if flip_h else -c.x, -c.y)
 

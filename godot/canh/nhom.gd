@@ -2,18 +2,20 @@ class_name Nhom
 extends RefCounted
 ## Năm người hộ tống vẽ chung một ảnh: bốn bạn (0..3) và Hạ Phong (4).
 ## O: vùng nguyên pixel của từng người, có lề trong suốt. TAM: x chân tính từ mép trái ô.
-## Chân sát đáy ô. Ảnh do cong-cu/tach_nam_nguoi.py xếp lại từ nam-nguoi-03.png trong tai-nguyen/ve-lai/ban-cung-lop.
+## Chân sát đáy ô. Ảnh do cong-cu/ve_dang_rieng.py vẽ.
 
 const HINH := preload("res://mau/nam-nguoi.png")
 const HA_PHONG := 4
+const HA_PHONG_CHOI := 5   ## khăn ngắn, khớp các dáng chạy và đánh
 const O := [
-	Rect2(0, 0, 280, 256),
-	Rect2(280, 0, 280, 256),
-	Rect2(560, 0, 280, 256),
-	Rect2(840, 0, 280, 256),
-	Rect2(1120, 0, 280, 256),
+	Rect2(0, 0, 380, 300),
+	Rect2(380, 0, 380, 300),
+	Rect2(760, 0, 380, 300),
+	Rect2(1140, 0, 380, 300),
+	Rect2(1520, 0, 380, 300),
+	Rect2(1900, 0, 380, 300),
 ]
-const TAM := [140.0, 140.0, 140.0, 140.0, 140.0]
+const TAM := [190.0, 190.0, 190.0, 190.0, 190.0, 190.0]
 
 static var _kq := {}
 
