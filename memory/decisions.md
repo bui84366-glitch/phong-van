@@ -1,5 +1,7 @@
 # Quyết định
 
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+
 [Đối chiếu NRO và Naruto · 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
 
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](../game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.

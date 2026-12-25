@@ -1,5 +1,7 @@
 # Tiến độ
 
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+
 **[Nhóm 31–40 · Xem hai bảng và từng nhân vật](../tai-nguyen/nhan-vat/mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
 
 **[Xem mẫu 21–30 và ảnh riêng từng người](../tai-nguyen/nhan-vat/mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.

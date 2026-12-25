@@ -9,6 +9,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [CAN-HINH.md](../../game/CAN-HINH.md) | Hình cần cho màn học viện |
+| [CHIEN-DAU-TUNG-NHAN-VAT.md](../../game/CHIEN-DAU-TUNG-NHAN-VAT.md) | Nhận ra nhân vật qua cách đánh |
 | [COT-TRUYEN.md](../../game/COT-TRUYEN.md) | Chương mở đầu · Học viện |
 | [DIEU-KHIEN-B18.md](../../game/DIEU-KHIEN-B18.md) | Phong Vân · Điều khiển điện thoại B18 |
 | [GIAO-DIEN-CHUC-NANG.md](../../game/GIAO-DIEN-CHUC-NANG.md) | Giao diện chức năng và phần cần bổ sung cho Phong Vân |

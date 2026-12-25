@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.48
+# Lỗi và trở ngại · 0.43.49
+
+## 0.43.49 · 25/12/2026
+
+[Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Chưa kiểm tra chuyển từ bấm sang giữ hoặc né giữa chuỗi trong bản chơi.
 
 ## 0.43.48 · 25/12/2026
 

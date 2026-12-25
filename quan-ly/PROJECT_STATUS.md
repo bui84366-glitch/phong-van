@@ -1,4 +1,8 @@
-# Tiến độ 0.43.48 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.49 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.49 · 25/12/2026
+
+[Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Đã duyệt hướng chiến đấu cho nhóm 31–40. Chưa triển khai.
 
 ## 0.43.48 · 25/12/2026
 

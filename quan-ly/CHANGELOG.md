@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.49 · 25/12/2026
+
+[Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Lưu mười lối đánh, năm chuỗi ba đòn, trận minh họa và ước lượng công vẽ.
+
 ## 0.43.48 · 25/12/2026
 
 [So sánh 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Thêm bảng so sánh và nguồn tham khảo cho mười vai.

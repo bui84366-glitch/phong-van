@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.48
+# Kiểm tra bàn giao · 0.43.49
+
+## 0.43.49 · 25/12/2026
+
+[Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Đã kiểm tra tổng số khung hình và liên kết tài liệu. Chưa thử chiến đấu.
 
 ## 0.43.48 · 25/12/2026
 

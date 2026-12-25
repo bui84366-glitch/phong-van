@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.48
+# Việc tiếp theo · 0.43.49
+
+## 0.43.49 · 25/12/2026
+
+[Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Thử Hạ Phong, Tiểu Hổ, Ngọc Liên, Bạch Dực và Ảnh Lộc trên B18 trước khi vẽ đủ bộ.
 
 ## 0.43.48 · 25/12/2026
 

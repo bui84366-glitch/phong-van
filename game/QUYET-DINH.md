@@ -1,5 +1,7 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
 
 **NV-05 · 25/12/2026** · Mỗi gia tộc có 3 bộ ngoại hình nam riêng. Người chơi chọn một bộ rồi đổi kiểu tóc trong bộ đó. [Xem hai bảng hình mới](../tai-nguyen/nhan-vat/NGOAI-HINH.md).

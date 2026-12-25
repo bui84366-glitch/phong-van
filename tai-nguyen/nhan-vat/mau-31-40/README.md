@@ -1,5 +1,7 @@
 # Nhân vật 31–40
 
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../../../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+
 **[So sánh nhóm 31–40 trước và sau khi sửa](doi-chieu/README.md)** · Có ảnh cỡ nhỏ và vai Naruto tương ứng. Bản sửa đang chờ duyệt.
 
 [Chuẩn 01–05](../chot-05/README.md) · [Hướng D](../../../game/PHONG-CACH-D.md) · [Nhóm 21–30](../mau-21-30/README.md) · [Tất cả nhân vật](../README.md)

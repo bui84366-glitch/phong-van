@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.48
+# Tiếp quản Phong Vân · 0.43.49
+
+## 0.43.49 · 25/12/2026
+
+[Thiết kế chiến đấu](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) · Giữ đánh liên tục, tự né và thử chuỗi ba lần bấm.
 
 ## 0.43.48 · 25/12/2026
 

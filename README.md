@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+
 **[So sánh nhóm 31–40 trước và sau khi sửa](tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md)** · Có ảnh cỡ nhỏ và vai Naruto tương ứng. Bản sửa đang chờ duyệt.
 
 **[Nhóm 31–40 · Xem hai bảng và từng nhân vật](tai-nguyen/nhan-vat/mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
