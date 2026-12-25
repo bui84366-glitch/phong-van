@@ -1,0 +1,47 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Phong Vân · Chọn ảnh</title><meta name="viewport" content="width=device-width">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#18222f;color:#f3efe4;font:17px/1.45 "Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:5;background:#101824;border-bottom:2px solid #c98b35;padding:12px 24px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+h1{font-size:22px;margin:0 12px 0 0}header p{margin:0;flex-basis:100%;color:#cdd6e0}
+button{font:inherit;color:inherit;background:#2a3a4e;border:1px solid #48607c;border-radius:8px;padding:7px 14px;cursor:pointer}
+button:hover{background:#354a63}button:focus-visible{outline:3px solid #ffd36b;outline-offset:2px}nav button.dang{background:#c98b35;border-color:#c98b35;color:#1b1308;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:8px}#dem{margin-left:auto;font-weight:600}#dem.loi{color:#ff9d8a}
+main{padding:12px 24px 80px}section{padding:18px 0 26px;border-bottom:1px solid #2d3e52}
+h2{font-size:21px;margin:0;display:inline-block;margin-right:14px}.tren{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}.xong h2:after{content:" ✓";color:#79dd8c}
+.hang{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}.hieu .hang{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.ban{padding:0;text-align:left;overflow:hidden;border:4px solid transparent;border-radius:12px;background:#22303f;display:flex;flex-direction:column;position:relative}
+.ban .khung{height:250px;background:#4a6886;display:grid;place-items:center;padding:10px;width:100%}.hieu .khung{height:200px}.ban img{max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain}
+.ban .chu{padding:10px 14px;display:block}.ban b{display:block}.ban small{color:#ffd36b;font-size:15px}
+.ban.co{border-color:#55d376}.ban.co:after{content:"DÙNG";position:absolute;top:10px;right:10px;background:#55d376;color:#08260f;font-weight:700;border-radius:6px;padding:3px 12px}
+.ban.khong{opacity:.42}.ban.khong:hover{opacity:.8}
+.le{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.le .ban .khung{height:130px;padding:6px}.le .chu{font-size:13px;overflow-wrap:anywhere;padding:6px 8px}
+.le .ban.bo{border-color:#e4614d;opacity:.55}.le .ban.bo:after{content:"BỎ";position:absolute;top:6px;right:6px;background:#e4614d;color:#2a0703;font-weight:700;border-radius:6px;padding:1px 9px}
+.le.lon{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}.le.lon .khung{height:230px}
+</style>
+<header><h1>Chọn ảnh cho Phong Vân</h1><nav></nav><span id="dem" role="status"></span><p id="cach"></p></header><main></main>
+<script src="loai.js"></script><script>
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+let chon={loai:{},bo:[]},dang='Nhân vật',hen
+const nhom=[...new Set(LOAI.map(l=>l.nhom)),'Ảnh còn lại'],nav=document.querySelector('nav'),main=document.querySelector('main'),dem=document.querySelector('#dem')
+function luu(){dem.textContent='Đang lưu…';clearTimeout(hen);hen=setTimeout(async()=>{
+ const kq={loai:LOAI.map(l=>{const c=chon.loai[l.ten];return{ten:l.ten,daChon:!!c,dung:l.ban.filter((b,i)=>c?.includes(i)).map(b=>({ten:b.ten,tep:b.tep})),khongDung:c?l.ban.filter((b,i)=>!c.includes(i)).map(b=>({ten:b.ten,tep:b.tep})):[]}}),bo:chon.bo,tho:chon}
+ try{const r=await fetch('luu',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(kq)});if(!r.ok)throw 0;tinh()}catch{dem.textContent='Chưa lưu được';dem.className='loi'}},250)}
+function tinh(){dem.className='';dem.textContent=`Đã chọn ${Object.keys(chon.loai).length}/${LOAI.length} loại · đã lưu`}
+function the(src,ten,ghi){const b=$('button','ban'),k=$('span','khung'),i=$('img');i.loading='lazy';i.alt='';i.src=src;k.append(i);const c=$('span','chu');c.append($('b','',ten));if(ghi)c.append($('small','',ghi));b.append(k,c);return b}
+function veLoai(l,so){const s=$('section',l.nhom=='Hiệu ứng'?'hieu':''),t=$('div','tren'),h=$('div','hang');t.append($('h2','',`${so}. ${l.ten}`))
+ const bs=l.ban.map((b,i)=>{const e=the(b.xem,`${i+1}. ${b.ten}`,b.ghi);e.onclick=()=>{const c=new Set(chon.loai[l.ten]||[]);c.has(i)?c.delete(i):c.add(i);c.size?chon.loai[l.ten]=[...c]:delete chon.loai[l.ten];to();luu()};h.append(e);return e})
+ const n=(x,v)=>{const b=$('button','',x);b.onclick=()=>{v?chon.loai[l.ten]=v:delete chon.loai[l.ten];to();luu()};t.append(b)}
+ n('Dùng hết',l.ban.map((_,i)=>i));n('Không dùng cái nào',[]);n('Chọn lại',null)
+ function to(){const c=chon.loai[l.ten];s.classList.toggle('xong',!!c);bs.forEach((e,i)=>{const co=!!c?.includes(i);e.classList.toggle('co',co);e.classList.toggle('khong',!!c&&!co);e.setAttribute('aria-pressed',co)})}
+ to();s.append(t,h);return s}
+function veCon([ten,ds]){const s=$('section'),t=$('div','tren'),h=$('div',ds.some(f=>TO[f])||ten=='Bảng nhân vật khác'?'le lon':'le');t.append($('h2','',`${ten} · ${ds.length} ảnh`));const bs=[]
+ const n=(x,bo)=>{const b=$('button','',x);b.onclick=()=>{const c=new Set(chon.bo);ds.forEach(f=>bo?c.add(f):c.delete(f));chon.bo=[...c];bs.forEach(f=>f());luu()};t.append(b)}
+ n('Bỏ cả nhóm',true);n('Giữ cả nhóm',false)
+ for(const f of ds){const p=f.split('/'),e=the(TO[f]||'kho/'+f.split('/').map(encodeURIComponent).join('/'),p.slice(-2).join('/'));const to=()=>{const b=chon.bo.includes(f);e.classList.toggle('bo',b);e.setAttribute('aria-pressed',b)};bs.push(to)
+  e.onclick=()=>{const c=new Set(chon.bo);c.has(f)?c.delete(f):c.add(f);chon.bo=[...c];to();luu()};to();h.append(e)}
+ s.append(t,h);return s}
+function ve(){nav.replaceChildren(...nhom.map(n=>{const b=$('button',n==dang?'dang':'',n);b.onclick=()=>{dang=n;ve();scrollTo(0,0)};return b}))
+ const con=dang=='Ảnh còn lại';document.querySelector('#cach').textContent=con?'Các ảnh này đang được giữ. Bấm vào ảnh bạn muốn bỏ.':'Bấm vào hình bạn muốn dùng, chọn được nhiều hình. Những hình không bấm trong cùng loại sẽ không dùng.'
+ main.replaceChildren(...(con?CON.map(veCon):LOAI.map((l,i)=>l.nhom==dang&&veLoai(l,i+1)).filter(Boolean)))}
+fetch('lua-chon.json').then(r=>r.ok?r.json():null).then(d=>{if(d?.tho)chon=d.tho}).catch(()=>{}).finally(()=>{ve();tinh()})
+</script></html>

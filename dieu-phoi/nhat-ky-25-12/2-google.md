@@ -1,0 +1,2 @@
+Đọc D:\PhongVan\nhat-ky\2-chung.md và làm đúng theo đó. Vai của bạn: Google AI, nghiên cứu, phản biện và kiểm thử độc lập.
+Đọc thêm phần riêng của bạn: tai-lieu/PHIM-VA-NGOAI-TRUYEN.md, tai-lieu/KIEM-CHUNG-PHIM.md, tai-lieu/NGHIEN-CUU-TV.md, tai-lieu/NRO.md, tai-lieu/NGOC-RONG-ONLINE.md, tai-lieu/NGUON-CHUYEN-THE.md, tai-lieu/LUONG-CHOI.md, input/DOI-CHIEU-NRO-23-12.md, input/CHAT-2026-12-23.md, tai-nguyen/README.md, godot/luat/di_chuyen.gd.

@@ -1,0 +1,1673 @@
+{
+ "loai": [
+  {
+   "ten": "Hạ Phong · nhân vật chính",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Bộ trưa nay, theo mẫu 2",
+     "tep": [
+      "tai-nguyen/mau-2/chay-a.png",
+      "tai-nguyen/mau-2/da.png",
+      "tai-nguyen/mau-2/dam.png",
+      "tai-nguyen/mau-2/dung.png",
+      "tai-nguyen/mau-2/ha-phong/bang.png",
+      "tai-nguyen/mau-2/ket-an.png",
+      "tai-nguyen/mau-2/nem.png",
+      "tai-nguyen/mau-2/nhay.png"
+     ]
+    },
+    {
+     "ten": "Bộ nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/down.png",
+      "bo-tai-nguyen/hinh/sprites/idle.png",
+      "bo-tai-nguyen/hinh/sprites/jump.png",
+      "bo-tai-nguyen/hinh/sprites/run-a.png",
+      "bo-tai-nguyen/hinh/sprites/run-b.png",
+      "bo-tai-nguyen/hinh/sprites/seal.png",
+      "bo-tai-nguyen/hinh/sprites/strike.png"
+     ]
+    },
+    {
+     "ten": "Bộ nét mịn 16 dáng",
+     "tep": [
+      "bo-tai-nguyen/atlas/src/art/trainee.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bộ học viên 16 dáng",
+     "tep": [
+      "tai-nguyen/nhan-vat/hoc-vien/chay-a.png",
+      "tai-nguyen/nhan-vat/hoc-vien/da.png",
+      "tai-nguyen/nhan-vat/hoc-vien/dam.png",
+      "tai-nguyen/nhan-vat/hoc-vien/dung.png",
+      "tai-nguyen/nhan-vat/hoc-vien/ket-an.png",
+      "tai-nguyen/nhan-vat/hoc-vien/nem.png",
+      "tai-nguyen/nhan-vat/hoc-vien/nhay.png",
+      "tai-nguyen/nhan-vat/hoc-vien/viet-bai.png"
+     ]
+    },
+    {
+     "ten": "Kiểu tranh phẳng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-007-Linh-thu-roi-hoc-vien-a.png"
+     ]
+    },
+    {
+     "ten": "Bản chơi thử đầu tiên",
+     "tep": [
+      "ban-thu/assets/hero.png"
+     ]
+    },
+    {
+     "ten": "Kiểu nét đậm, băng cam",
+     "tep": [
+      "tai-nguyen/tram-gio-23-12/ghep-thu-nam.png",
+      "tai-nguyen/tram-gio-23-12/nhan-vat.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nhân vật nữ",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Nữ kiếm khách tóc tím",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-001-Linh-thu-roi-kiem-khach.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Nữ 16 dáng",
+     "tep": [
+      "tai-nguyen/toan-game/nguoi-choi/nu.png"
+     ]
+    },
+    {
+     "ten": "Nữ tranh phẳng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-008-Linh-thu-roi-hoc-vien-b.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Thầy Bạch Mộc",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Bộ trưa nay, áo xanh ngọc",
+     "tep": [
+      "tai-nguyen/mau-2/bach-moc/bang.png",
+      "tai-nguyen/mau-2/thay.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bộ 8 dáng, áo xanh sẫm",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/04-017-Hoc-vien-bach-moc-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/04-018-Hoc-vien-bach-moc-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-019-Hoc-vien-bach-moc-khen.png",
+      "tai-nguyen/anh-phong-van-25-12/04-020-Hoc-vien-bach-moc-chi-tay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-021-Hoc-vien-bach-moc-cho.png",
+      "tai-nguyen/anh-phong-van-25-12/04-022-Hoc-vien-bach-moc-goi-gio.png",
+      "tai-nguyen/anh-phong-van-25-12/04-023-Hoc-vien-bach-moc-ket-an.png",
+      "tai-nguyen/anh-phong-van-25-12/04-024-Hoc-vien-bach-moc-trao-bang.png"
+     ]
+    },
+    {
+     "ten": "Bảng gốc 8 dáng",
+     "tep": [
+      "tai-nguyen/bang-goc/hai-thay.png"
+     ]
+    },
+    {
+     "ten": "Nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/teacher.png"
+     ]
+    },
+    {
+     "ten": "Chỉ tay",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-016-Linh-thu-roi-thay-goi.png"
+     ]
+    },
+    {
+     "ten": "Tranh phẳng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-009-Linh-thu-roi-thay-gia.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Thầy tóc bạc, khăn xanh",
+   "daChon": true,
+   "dung": [],
+   "khongDung": [
+    {
+     "ten": "Bộ 8 dáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/04-025-Hoc-vien-thuong-nhan-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/04-026-Hoc-vien-thuong-nhan-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-027-Hoc-vien-thuong-nhan-luot.png",
+      "tai-nguyen/anh-phong-van-25-12/04-028-Hoc-vien-thuong-nhan-thu.png",
+      "tai-nguyen/anh-phong-van-25-12/04-029-Hoc-vien-thuong-nhan-kiem.png",
+      "tai-nguyen/anh-phong-van-25-12/04-030-Hoc-vien-thuong-nhan-phong.png",
+      "tai-nguyen/anh-phong-van-25-12/04-031-Hoc-vien-thuong-nhan-ket-an.png",
+      "tai-nguyen/anh-phong-van-25-12/04-032-Hoc-vien-thuong-nhan-quy.png"
+     ]
+    },
+    {
+     "ten": "Bảng gốc 8 dáng",
+     "tep": [
+      "tai-nguyen/bang-goc/hai-thay.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Bạn cùng lớp",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Hai bạn cầm cờ, cầm đèn",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-013-Linh-thu-roi-doi-hieu.png",
+      "tai-nguyen/anh-phong-van-25-12/06-014-Linh-thu-roi-ra-hieu.png",
+      "tai-nguyen/anh-phong-van-25-12/06-015-Linh-thu-roi-san-sang.png",
+      "tai-nguyen/anh-phong-van-25-12/06-017-Linh-thu-roi-ban-den-a.png",
+      "tai-nguyen/anh-phong-van-25-12/06-018-Linh-thu-roi-ban-den-b.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bốn bạn, 20 dáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/04-033-Hoc-vien-ban-la-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/04-034-Hoc-vien-ban-la-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-035-Hoc-vien-ban-la-dam.png",
+      "tai-nguyen/anh-phong-van-25-12/04-036-Hoc-vien-ban-la-ket-an.png",
+      "tai-nguyen/anh-phong-van-25-12/04-037-Hoc-vien-ban-dau-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/04-038-Hoc-vien-ban-dau-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-039-Hoc-vien-ban-dau-dam.png",
+      "tai-nguyen/anh-phong-van-25-12/04-040-Hoc-vien-ban-dau-ket-an.png",
+      "tai-nguyen/anh-phong-van-25-12/04-041-Hoc-vien-ban-kinh-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/04-042-Hoc-vien-ban-kinh-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-043-Hoc-vien-ban-kinh-dam.png",
+      "tai-nguyen/anh-phong-van-25-12/04-044-Hoc-vien-ban-kinh-ket-an.png",
+      "tai-nguyen/anh-phong-van-25-12/04-045-Hoc-vien-ban-bim-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/04-046-Hoc-vien-ban-bim-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/04-047-Hoc-vien-ban-bim-dam.png",
+      "tai-nguyen/anh-phong-van-25-12/04-048-Hoc-vien-ban-bim-ket-an.png",
+      "tai-nguyen/anh-phong-van-25-12/04-049-Hoc-vien-ban-dau-ne.png",
+      "tai-nguyen/anh-phong-van-25-12/04-050-Hoc-vien-ban-dau-trung-don.png",
+      "tai-nguyen/anh-phong-van-25-12/04-051-Hoc-vien-ban-dau-nga.png",
+      "tai-nguyen/anh-phong-van-25-12/04-052-Hoc-vien-ban-dau-chao.png"
+     ]
+    },
+    {
+     "ten": "Bảng gốc 16 dáng",
+     "tep": [
+      "tai-nguyen/bang-goc/ban-cung-lop.png"
+     ]
+    },
+    {
+     "ten": "Bốn bạn tranh phẳng",
+     "tep": [
+      "tai-nguyen/gemini-24-12/nhan-vat-bon-ban.png"
+     ]
+    },
+    {
+     "ten": "Bộ nhỏ toàn game",
+     "tep": [
+      "tai-nguyen/toan-game/dan/ban.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Dân làng",
+   "daChon": true,
+   "dung": [],
+   "khongDung": [
+    {
+     "ten": "Mười sáu người làng",
+     "tep": [
+      "tai-nguyen/bang-goc/dan-lang.png"
+     ]
+    },
+    {
+     "ten": "Cô bán quả",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/vendor.png"
+     ]
+    },
+    {
+     "ten": "Người làng cỡ nhỏ",
+     "tep": [
+      "tai-nguyen/toan-game/dan/giup-do.png",
+      "tai-nguyen/toan-game/dan/truong-lang.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nhân vật gia tộc",
+   "daChon": true,
+   "dung": [],
+   "khongDung": [
+    {
+     "ten": "Bảng bốn gia tộc",
+     "tep": [
+      "tai-nguyen/bang-goc/gia-toc-1.png"
+     ]
+    },
+    {
+     "ten": "Cô gái lồng đèn, báo bóng",
+     "tep": [
+      "tai-nguyen/chatgpt-24-12/moon-lantern-girl-and-shadow-tiger.png"
+     ]
+    },
+    {
+     "ten": "Gậy tre lồng đèn",
+     "tep": [
+      "tai-nguyen/chatgpt-24-12/bamboo-staff-moon-lantern-sprites.png"
+     ]
+    },
+    {
+     "ten": "Cậu bé và chim hạc",
+     "tep": [
+      "tai-nguyen/chatgpt-24-12/four-pixel-poses-boy-and-crane.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Mảnh ghép tóc, áo, giày",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Bộ trưa nay: sáu kiểu tóc, sáu áo",
+     "tep": [
+      "tai-nguyen/mau-2/than/bang.png",
+      "tai-nguyen/mau-2/toc/bang.png"
+     ]
+    },
+    {
+     "ten": "Bộ bốn đầu, bốn áo",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/07-001-Trang-bi-nguon-ghep.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Tóc và phụ kiện nhỏ",
+     "tep": [
+      "tai-nguyen/toan-game/dan/dau-toc.png",
+      "tai-nguyen/toan-game/nguoi-choi/phu-kien.png"
+     ]
+    },
+    {
+     "ten": "Mảnh nét đậm",
+     "tep": [
+      "tai-nguyen/tram-gio-23-12/bo-phan-nam.png",
+      "tai-nguyen/tram-gio-23-12/bo-phan-nu.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Mộc nhân",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/dummy.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bản trưa nay, theo mẫu 2",
+     "tep": [
+      "tai-nguyen/mau-2/moc.png"
+     ]
+    },
+    {
+     "ten": "Bốn dáng: đứng, lắc, vỡ",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-025-Dau-tap-moc-nhan-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-026-Dau-tap-moc-nhan-rung-phai.png",
+      "tai-nguyen/anh-phong-van-25-12/05-027-Dau-tap-moc-nhan-rung-trai.png",
+      "tai-nguyen/anh-phong-van-25-12/05-028-Dau-tap-moc-nhan-vo.png"
+     ]
+    },
+    {
+     "ten": "Mộc nhân xoay",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-041-Dau-tap-moc-xoay-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-042-Dau-tap-moc-xoay-bao-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-043-Dau-tap-moc-xoay-xoay-a.png",
+      "tai-nguyen/anh-phong-van-25-12/05-044-Dau-tap-moc-xoay-xoay-b.png"
+     ]
+    },
+    {
+     "ten": "Nét mịn, nơ sau",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-028-Linh-thu-roi-moc-nhan.png"
+     ]
+    },
+    {
+     "ten": "Bảng gốc",
+     "tep": [
+      "tai-nguyen/bang-goc/do-tap.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Cáo",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Nét mịn, ngồi",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/fox.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bốn dáng, lông cam sẫm",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-013-Dau-tap-cao-rung-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-014-Dau-tap-cao-rung-bao-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-015-Dau-tap-cao-rung-danh.png",
+      "tai-nguyen/anh-phong-van-25-12/05-016-Dau-tap-cao-rung-trung-don.png"
+     ]
+    },
+    {
+     "ten": "Bảng gốc, đuôi lửa",
+     "tep": [
+      "tai-nguyen/bang-goc/bon-ke-dich.png"
+     ]
+    },
+    {
+     "ten": "Quàng khăn đỏ",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-002-Linh-thu-roi-cao.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Lợn rừng",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Lợn nâu bốn dáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-009-Dau-tap-lon-rung-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-010-Dau-tap-lon-rung-bao-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-011-Dau-tap-lon-rung-danh.png",
+      "tai-nguyen/anh-phong-van-25-12/05-012-Dau-tap-lon-rung-trung-don.png"
+     ]
+    },
+    {
+     "ten": "Lợn nanh tím bốn dáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-017-Dau-tap-lon-nanh-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-018-Dau-tap-lon-nanh-bao-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-019-Dau-tap-lon-nanh-danh.png",
+      "tai-nguyen/anh-phong-van-25-12/05-020-Dau-tap-lon-nanh-trung-don.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Lợn đeo khuyên",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-003-Linh-thu-roi-heo-rung.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Kẻ xấu che mặt, áo choàng",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Trùm mũ nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/rogue.png"
+     ]
+    },
+    {
+     "ten": "Áo choàng lửa tím",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-006-Linh-thu-roi-ao-choang.png"
+     ]
+    },
+    {
+     "ten": "Mặt nạ cú",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-022-Linh-thu-roi-cu-doi.png",
+      "tai-nguyen/anh-phong-van-25-12/06-023-Linh-thu-roi-cu-goi.png",
+      "tai-nguyen/anh-phong-van-25-12/06-024-Linh-thu-roi-cu-thua.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Trùm mũ tím bốn dáng",
+     "tep": [
+      "tai-nguyen/bang-goc/bon-ke-dich.png"
+     ]
+    },
+    {
+     "ten": "Hắc Vân tám dáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-001-Dau-tap-hac-van-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-002-Dau-tap-hac-van-chay.png",
+      "tai-nguyen/anh-phong-van-25-12/05-003-Dau-tap-hac-van-bao-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-004-Dau-tap-hac-van-dam.png",
+      "tai-nguyen/anh-phong-van-25-12/05-005-Dau-tap-hac-van-nem.png",
+      "tai-nguyen/anh-phong-van-25-12/05-006-Dau-tap-hac-van-trung-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-007-Dau-tap-hac-van-nga.png",
+      "tai-nguyen/anh-phong-van-25-12/05-008-Dau-tap-hac-van-bien-hinh.png"
+     ]
+    },
+    {
+     "ten": "Mặt nạ côn trùng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-010-Linh-thu-roi-mat-na.png",
+      "tai-nguyen/anh-phong-van-25-12/06-011-Linh-thu-roi-mat-na-don.png",
+      "tai-nguyen/anh-phong-van-25-12/06-012-Linh-thu-roi-mat-na-danh.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Trùm to mặc giáp",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Quỷ nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/oni.png"
+     ]
+    },
+    {
+     "ten": "Giáp đá có lõi sáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-019-Linh-thu-roi-giap-thu.png",
+      "tai-nguyen/anh-phong-van-25-12/06-020-Linh-thu-roi-giap-danh.png",
+      "tai-nguyen/anh-phong-van-25-12/06-021-Linh-thu-roi-giap-vo.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Quỷ giáp đỏ bốn dáng",
+     "tep": [
+      "tai-nguyen/bang-goc/bon-ke-dich.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Quái bay",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Ma trơi nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/sprites/wisp.png"
+     ]
+    },
+    {
+     "ten": "Quạ lửa tím",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-005-Linh-thu-roi-chim-lua.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Ma trơi bốn dáng",
+     "tep": [
+      "tai-nguyen/bang-goc/bon-ke-dich.png"
+     ]
+    },
+    {
+     "ten": "Dơi đêm bốn dáng",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-021-Dau-tap-doi-dem-dung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-022-Dau-tap-doi-dem-bao-don.png",
+      "tai-nguyen/anh-phong-van-25-12/05-023-Dau-tap-doi-dem-danh.png",
+      "tai-nguyen/anh-phong-van-25-12/05-024-Dau-tap-doi-dem-trung-don.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Thú triệu hồi",
+   "daChon": false,
+   "dung": [],
+   "khongDung": []
+  },
+  {
+   "ten": "Sân học viện",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Sân nhìn ngang có cầu",
+     "tep": [
+      "tai-nguyen/canh/san-hoc-vien.png"
+     ]
+    },
+    {
+     "ten": "Sân buổi lễ",
+     "tep": [
+      "tai-nguyen/canh/san-le.png"
+     ]
+    },
+    {
+     "ten": "Sân tập trên núi",
+     "tep": [
+      "tai-nguyen/gemini-24-12/canh-san-tap-nui.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Sân đang dùng",
+     "tep": [
+      "bo-tai-nguyen/hinh/scenes/academy.png"
+     ]
+    },
+    {
+     "ten": "Sân gió",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/01-001-Lang-canh-san-gio.jpg"
+     ]
+    },
+    {
+     "ten": "Sân nhiều bậc",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/02-005-Canh-thu-san-bac.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Phòng học",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Phòng gỗ sáng",
+     "tep": [
+      "tai-nguyen/gemini-24-12/canh-lop-hoc.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Phòng tường đỏ",
+     "tep": [
+      "tai-nguyen/canh/phong-hoc.png"
+     ]
+    },
+    {
+     "ten": "Phòng tường đỏ, sàn vàng",
+     "tep": [
+      "tai-nguyen/chatgpt-24-12/phong-van-academy-golden-walkway.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Làng",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Làng hoa anh đào, nét mới",
+     "tep": [
+      "bo-tai-nguyen/hinh/scenes/village.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Làng bản đầu",
+     "tep": [
+      "ban-thu/assets/village.png"
+     ]
+    },
+    {
+     "ten": "Làng cổng đỏ",
+     "tep": [
+      "tai-nguyen/thu-nghiem/lang-hoa-anh-dao.png"
+     ]
+    },
+    {
+     "ten": "Làng trên cây",
+     "tep": [
+      "tai-nguyen/tram-gio-23-12/canh-lang.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Rừng và thác",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Rừng tre, thác nước",
+     "tep": [
+      "bo-tai-nguyen/hinh/scenes/forest.png"
+     ]
+    },
+    {
+     "ten": "Rừng tre có người",
+     "tep": [
+      "tai-nguyen/thu-nghiem/ho-tong-rung-truc.png"
+     ]
+    },
+    {
+     "ten": "Rừng tre bản đầu",
+     "tep": [
+      "ban-thu/assets/land.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Sân tập ven sông",
+     "tep": [
+      "tai-nguyen/canh/san-tap-song.png"
+     ]
+    },
+    {
+     "ten": "Rừng nhiều bậc",
+     "tep": [
+      "tai-nguyen/gemini-24-12/canh-rung-nhieu-bac.png"
+     ]
+    },
+    {
+     "ten": "Sân tập trong rừng",
+     "tep": [
+      "tai-nguyen/gemini-24-12/canh-san-tap-rung.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Cảnh đêm",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Cổng đỏ, trăng vàng",
+     "tep": [
+      "bo-tai-nguyen/hinh/scenes/moon.png"
+     ]
+    },
+    {
+     "ten": "Thành trăng đỏ",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/01-006-Lang-thu-thanh-do.jpg"
+     ]
+    },
+    {
+     "ten": "Đêm bản đầu",
+     "tep": [
+      "ban-thu/assets/moon.png"
+     ]
+    },
+    {
+     "ten": "Trăng đỏ bản đầu",
+     "tep": [
+      "ban-thu/assets/moon.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Rừng đêm xanh",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/02-006-Canh-thu-rung-dem.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Làng sa mạc",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Làng có đường đá",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/01-002-Lang-canh-cat.jpg"
+     ]
+    },
+    {
+     "ten": "Hẻm bão cát",
+     "tep": [
+      "tai-nguyen/mau-2/ban-do/hem-bao-cat.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Làng cối xay",
+     "tep": [
+      "tai-nguyen/canh/lang-sa-mac.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Vùng nước và sương",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Bến dựng cầu",
+     "tep": [
+      "tai-nguyen/mau-2/ban-do/cau-suong.png"
+     ]
+    },
+    {
+     "ten": "Làng trong sương",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/01-003-Lang-canh-suong.jpg"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Thành phố mưa",
+     "tep": [
+      "tai-nguyen/canh/thanh-pho-mua.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nút và khung trên màn hình",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Kiểu mẫu 2, bản trưa",
+     "tep": [
+      "game/san-thu/xem.png"
+     ]
+    },
+    {
+     "ten": "Giao diện bản đầu",
+     "tep": [
+      "tai-nguyen/anh-chup/game.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bộ nút ô tối",
+     "tep": [
+      "tai-nguyen/san-tap/giao-dien.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Biểu tượng thuật và đồ",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Mười sáu biểu tượng nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/icons/clone.png",
+      "bo-tai-nguyen/hinh/icons/dash.png",
+      "bo-tai-nguyen/hinh/icons/fire.png",
+      "bo-tai-nguyen/hinh/icons/kunai.png",
+      "bo-tai-nguyen/hinh/icons/scroll.png",
+      "bo-tai-nguyen/hinh/icons/secret.png",
+      "bo-tai-nguyen/hinh/icons/star.png",
+      "bo-tai-nguyen/hinh/icons/sword.png"
+     ]
+    },
+    {
+     "ten": "Biểu tượng của 128 thuật",
+     "tep": [
+      "tai-nguyen/toan-game/bieu-tuong/thuat.png"
+     ]
+    },
+    {
+     "ten": "Bộ thêm: ngọc, giày, sóng",
+     "tep": [
+      "bo-tai-nguyen/atlas/src/art/items.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Nút thuật viền xanh",
+     "tep": [
+      "tai-nguyen/san-tap/png/bien-than-thuong.png",
+      "tai-nguyen/san-tap/png/doi-cho-thuong.png",
+      "tai-nguyen/san-tap/png/hop-kich-thuong.png",
+      "tai-nguyen/san-tap/png/la-thuong.png",
+      "tai-nguyen/san-tap/png/phan-than-bong-thuong.png",
+      "tai-nguyen/san-tap/png/phan-than-thuong.png",
+      "tai-nguyen/san-tap/png/phi-tieu-thuong.png",
+      "tai-nguyen/san-tap/png/the-than-thuong.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Bia tập",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Bốn bia",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-029-Dau-tap-bia-sach.png",
+      "tai-nguyen/anh-phong-van-25-12/05-030-Dau-tap-bia-trung.png",
+      "tai-nguyen/anh-phong-van-25-12/05-031-Dau-tap-bia-kunai.png",
+      "tai-nguyen/anh-phong-van-25-12/05-032-Dau-tap-bia-treo.png"
+     ]
+    },
+    {
+     "ten": "Bia đổ",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-047-Dau-tap-vat-bia-do.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Bia nét mịn",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/06-026-Linh-thu-roi-bia.png",
+      "tai-nguyen/anh-phong-van-25-12/06-027-Linh-thu-roi-bia-trung.png"
+     ]
+    },
+    {
+     "ten": "Bảng gốc",
+     "tep": [
+      "tai-nguyen/bang-goc/do-tap.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Kunai và phi tiêu",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Biểu tượng nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hinh/icons/kunai.png",
+      "bo-tai-nguyen/hinh/icons/star.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Kunai nhỏ",
+     "tep": [
+      "tai-nguyen/anh-phong-van-25-12/05-045-Dau-tap-vat-kunai.png"
+     ]
+    },
+    {
+     "ten": "Phi tiêu nhỏ",
+     "tep": [
+      "tai-nguyen/nhan-vat/hoc-vien/phi-tieu.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Giấy thử hệ và đồ học viện",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Bảng 16 món",
+     "tep": [
+      "tai-nguyen/bang-goc/bieu-tuong-hoc-vien.png"
+     ]
+    },
+    {
+     "ten": "Bảng 9 món",
+     "tep": [
+      "tai-nguyen/gemini-24-12/giay-thu-phi-tieu-bang-vai.png"
+     ]
+    },
+    {
+     "ten": "Giấy hệ Thủy và nhóm bạn",
+     "tep": [
+      "tai-nguyen/ban-sua/giay-thuy-va-nhom-tap.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Hiện phân thân",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Khói trắng",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/hien-bong.png"
+     ]
+    },
+    {
+     "ten": "Bóng xanh",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/hien-ao.png"
+     ]
+    },
+    {
+     "ten": "Vệt xanh",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/phan-than.png"
+     ]
+    },
+    {
+     "ten": "Vệt tím",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/clone.png"
+     ]
+    },
+    {
+     "ten": "Bóng người",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/r-phan-than-bong.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Tan trong khói",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Vòng khói",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/tan-bong.png"
+     ]
+    },
+    {
+     "ten": "Khói gục",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/khoi-guc.png"
+     ]
+    },
+    {
+     "ten": "Vòng xanh nhạt",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/tan-ao.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Thế thân, đổi chỗ",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Khói và khúc gỗ",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/the-than.png"
+     ]
+    },
+    {
+     "ten": "Khúc gỗ nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/substitute.png"
+     ]
+    },
+    {
+     "ten": "Hai mũi tên xoay",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/doi-cho.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Biến thân",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Khói biến thân",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/bien-than.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Khói nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/transform.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Cầu lửa",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Cầu lửa nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/fire.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Hỏa cầu",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/hoa-cau.png"
+     ]
+    },
+    {
+     "ten": "Cầu lửa thuật",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/r-cau-lua.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Lao tới",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Vệt cam",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/lao.png"
+     ]
+    },
+    {
+     "ten": "Vệt lao",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/vet-lao.png"
+     ]
+    },
+    {
+     "ten": "Gió xanh",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/dash.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Trúng đòn",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Tia đấm",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/dam.png"
+     ]
+    },
+    {
+     "ten": "Tia đá",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/da.png"
+     ]
+    },
+    {
+     "ten": "Va đập",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/va-dap.png"
+     ]
+    },
+    {
+     "ten": "Nổ cam",
+     "tep": [
+      "tai-nguyen/san-tap/phan-than/cham-cuoi.png"
+     ]
+    },
+    {
+     "ten": "Nổ nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/burst.png"
+     ]
+    },
+    {
+     "ten": "Đốm sáng",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/hit.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Hồi máu",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Vòng xanh nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/heal.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Dấu cộng xanh",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/hoi.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tụ chakra",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Vòng xanh",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/charge.png"
+     ]
+    },
+    {
+     "ten": "Kết ấn",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/ket-an.png"
+     ]
+    },
+    {
+     "ten": "Tụ tay",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/tu-tay.png"
+     ]
+    },
+    {
+     "ten": "Toả quanh thân",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/toa-than.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Phi tiêu và kunai bay",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Kunai nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/kunai.png"
+     ]
+    },
+    {
+     "ten": "Phi tiêu nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/star.png"
+     ]
+    }
+   ],
+   "khongDung": [
+    {
+     "ten": "Kunai",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/r-kunai.png"
+     ]
+    },
+    {
+     "ten": "Phi tiêu",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/r-phi-tieu.png"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nước",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Sóng nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/water.png"
+     ]
+    },
+    {
+     "ten": "Thủy cầu",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/thuy-cau.png"
+     ]
+    },
+    {
+     "ten": "Sóng dài",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/thuy-duong.png"
+     ]
+    },
+    {
+     "ten": "Vùng nước",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/thuy-vung.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Gió",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Gió nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/wind.png"
+     ]
+    },
+    {
+     "ten": "Phong cầu",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/phong-cau.png"
+     ]
+    },
+    {
+     "ten": "Gió dài",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/phong-duong.png"
+     ]
+    },
+    {
+     "ten": "Vùng gió",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/phong-vung.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Đất",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Đất nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/earth.png"
+     ]
+    },
+    {
+     "ten": "Thổ cầu",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/tho-cau.png"
+     ]
+    },
+    {
+     "ten": "Đất dài",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/tho-duong.png"
+     ]
+    },
+    {
+     "ten": "Vùng đất",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/tho-vung.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  },
+  {
+   "ten": "Sét",
+   "daChon": true,
+   "dung": [
+    {
+     "ten": "Sét nét mịn",
+     "tep": [
+      "bo-tai-nguyen/hieu-ung/sheets/bolt.png"
+     ]
+    },
+    {
+     "ten": "Lôi cầu",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/loi-cau.png"
+     ]
+    },
+    {
+     "ten": "Sét dài",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/loi-duong.png"
+     ]
+    },
+    {
+     "ten": "Vùng sét",
+     "tep": [
+      "tai-nguyen/hieu-ung/sheets/loi-vung.png"
+     ]
+    }
+   ],
+   "khongDung": []
+  }
+ ],
+ "bo": [
+  "tai-nguyen/toan-game/doi-thu/quai-P01.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P02.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P03.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P04.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P05.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P10.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P11.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P12.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P13.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P15.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P17.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P19.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P21.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P22.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P24.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P25.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P27.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P28.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P30.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P33.png",
+  "tai-nguyen/toan-game/doi-thu/quai-P34.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P01.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P02.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P03.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P04.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P05.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P10.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P11.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P12.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P13.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P15.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P17.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P19.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P21.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P22.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P24.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P25.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P27.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P28.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P30.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P33.png",
+  "tai-nguyen/toan-game/doi-thu/trum-P34.png",
+  "tai-nguyen/bang-goc/hoc-vien-16.png",
+  "tai-nguyen/chatgpt-24-12/16-pose-pixel-fighter-sheet.png",
+  "tai-nguyen/chatgpt-24-12/chunky-pixel-art-16-sprite-atlas.png",
+  "tai-nguyen/chatgpt-24-12/four-by-four-fantasy-attack-sprite-sheet.png",
+  "tai-nguyen/chatgpt-24-12/four-chibi-heroes-sixteen-pixel-actions.png",
+  "tai-nguyen/chatgpt-24-12/four-enemy-pixel-art-sheet.png",
+  "tai-nguyen/chatgpt-24-12/phong-van-village-sprite-atlas.png",
+  "tai-nguyen/thu-nghiem/nhan-vat-chibi.png",
+  "tai-nguyen/toan-game/dan/dich.png",
+  "tai-nguyen/toan-game/dan/huy-hieu.png",
+  "tai-nguyen/toan-game/dan/nghe.png",
+  "tai-nguyen/toan-game/dan/thay-cao.png",
+  "tai-nguyen/toan-game/dan/thay.png",
+  "tai-nguyen/toan-game/nguoi-choi/bang-nam.png",
+  "tai-nguyen/toan-game/nguoi-choi/bang-nu.png",
+  "tai-nguyen/san-tap/png/bien-than-cho.png",
+  "tai-nguyen/san-tap/png/bien-than-nhan.png",
+  "tai-nguyen/san-tap/png/can.png"
+ ],
+ "tho": {
+  "loai": {
+   "Hạ Phong · nhân vật chính": [
+    0,
+    3,
+    2
+   ],
+   "Nhân vật nữ": [
+    1
+   ],
+   "Thầy Bạch Mộc": [
+    0
+   ],
+   "Thầy tóc bạc, khăn xanh": [],
+   "Bạn cùng lớp": [
+    2
+   ],
+   "Dân làng": [],
+   "Nhân vật gia tộc": [],
+   "Mảnh ghép tóc, áo, giày": [
+    0,
+    1
+   ],
+   "Mộc nhân": [
+    3
+   ],
+   "Cáo": [
+    2
+   ],
+   "Lợn rừng": [
+    1,
+    0
+   ],
+   "Kẻ xấu che mặt, áo choàng": [
+    1,
+    3,
+    5
+   ],
+   "Trùm to mặc giáp": [
+    1,
+    2
+   ],
+   "Quái bay": [
+    3,
+    1
+   ],
+   "Sân học viện": [
+    1,
+    2,
+    5
+   ],
+   "Phòng học": [
+    1
+   ],
+   "Làng": [
+    0
+   ],
+   "Rừng và thác": [
+    0,
+    4,
+    5
+   ],
+   "Cảnh đêm": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "Làng sa mạc": [
+    0,
+    2
+   ],
+   "Vùng nước và sương": [
+    0,
+    1
+   ],
+   "Nút và khung trên màn hình": [
+    0,
+    2
+   ],
+   "Biểu tượng thuật và đồ": [
+    1,
+    0,
+    3
+   ],
+   "Bia tập": [
+    0,
+    2
+   ],
+   "Kunai và phi tiêu": [
+    0
+   ],
+   "Giấy thử hệ và đồ học viện": [
+    1,
+    0,
+    2
+   ],
+   "Hiện phân thân": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "Tan trong khói": [
+    0,
+    2,
+    1
+   ],
+   "Thế thân, đổi chỗ": [
+    0,
+    1,
+    2
+   ],
+   "Biến thân": [
+    0
+   ],
+   "Cầu lửa": [
+    0
+   ],
+   "Lao tới": [
+    0,
+    1,
+    2
+   ],
+   "Trúng đòn": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "Hồi máu": [
+    1
+   ],
+   "Tụ chakra": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Phi tiêu và kunai bay": [
+    1,
+    0
+   ],
+   "Nước": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Gió": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Đất": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sét": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "bo": [
+   "tai-nguyen/toan-game/doi-thu/quai-P01.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P02.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P03.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P04.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P05.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P10.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P11.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P12.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P13.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P15.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P17.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P19.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P21.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P22.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P24.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P25.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P27.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P28.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P30.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P33.png",
+   "tai-nguyen/toan-game/doi-thu/quai-P34.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P01.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P02.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P03.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P04.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P05.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P10.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P11.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P12.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P13.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P15.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P17.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P19.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P21.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P22.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P24.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P25.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P27.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P28.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P30.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P33.png",
+   "tai-nguyen/toan-game/doi-thu/trum-P34.png",
+   "tai-nguyen/bang-goc/hoc-vien-16.png",
+   "tai-nguyen/chatgpt-24-12/16-pose-pixel-fighter-sheet.png",
+   "tai-nguyen/chatgpt-24-12/chunky-pixel-art-16-sprite-atlas.png",
+   "tai-nguyen/chatgpt-24-12/four-by-four-fantasy-attack-sprite-sheet.png",
+   "tai-nguyen/chatgpt-24-12/four-chibi-heroes-sixteen-pixel-actions.png",
+   "tai-nguyen/chatgpt-24-12/four-enemy-pixel-art-sheet.png",
+   "tai-nguyen/chatgpt-24-12/phong-van-village-sprite-atlas.png",
+   "tai-nguyen/thu-nghiem/nhan-vat-chibi.png",
+   "tai-nguyen/toan-game/dan/dich.png",
+   "tai-nguyen/toan-game/dan/huy-hieu.png",
+   "tai-nguyen/toan-game/dan/nghe.png",
+   "tai-nguyen/toan-game/dan/thay-cao.png",
+   "tai-nguyen/toan-game/dan/thay.png",
+   "tai-nguyen/toan-game/nguoi-choi/bang-nam.png",
+   "tai-nguyen/toan-game/nguoi-choi/bang-nu.png",
+   "tai-nguyen/san-tap/png/bien-than-cho.png",
+   "tai-nguyen/san-tap/png/bien-than-nhan.png",
+   "tai-nguyen/san-tap/png/can.png"
+  ]
+ }
+}

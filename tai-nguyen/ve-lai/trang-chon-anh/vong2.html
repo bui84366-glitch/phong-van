@@ -1,0 +1,34 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Phong Vân · Vòng 2</title><meta name="viewport" content="width=device-width">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#18222f;color:#f3efe4;font:18px/1.45 "Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:5;background:#101824;border-bottom:2px solid #c98b35;padding:12px 24px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+h1{font-size:22px;margin:0 12px 0 0}button,textarea{font:inherit;color:inherit;background:#2a3a4e;border:1px solid #48607c;border-radius:8px;padding:7px 14px}button{cursor:pointer}
+button:hover{background:#354a63}:focus-visible{outline:3px solid #ffd36b;outline-offset:2px}nav{display:flex;flex-wrap:wrap;gap:8px}nav .dang{background:#c98b35;border-color:#c98b35;color:#1b1308;font-weight:600}
+#dem{margin-left:auto;font-weight:600}#dem.loi{color:#ff9d8a}main{padding:8px 24px 80px;max-width:1700px;margin:auto}section{padding:22px 0 28px;border-bottom:1px solid #2d3e52}
+h2{font-size:23px;margin:0 0 4px}.xong h2:after{content:" ✓";color:#79dd8c}section>p{margin:0 0 14px;max-width:75ch;color:#cdd6e0}
+.hang{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}.o{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.the{padding:0;text-align:left;overflow:hidden;border:4px solid transparent;border-radius:12px;background:#22303f;display:flex;flex-direction:column;position:relative;max-width:640px;width:100%}
+.khung{height:290px;background:#4a6886;display:flex;gap:10px;align-items:center;justify-content:center;padding:10px;width:100%}.khung img{flex:0 1 auto;max-width:100%;max-height:100%;min-width:0;object-fit:contain}.khung img:nth-last-child(2),.khung img:nth-child(2){max-width:calc(50% - 5px)}
+.o .khung{height:180px}.chu{display:block;padding:12px 16px}.chu b,.chu span{display:block}.chu i{font-style:normal;color:#ffd36b;font-size:16px}.o .chu{font-size:16px;padding:8px 12px}.o .chu span{color:#cdd6e0}
+.co{border-color:#55d376}.co:after{content:"CHỌN";position:absolute;top:10px;right:10px;background:#55d376;color:#08260f;font-weight:700;border-radius:6px;padding:3px 12px}.mo{opacity:.5}
+button.the{color:inherit}.lai{border-color:#f0a13a}.lai:after{content:"VẼ LẠI";position:absolute;top:8px;right:8px;background:#f0a13a;color:#2b1700;font-weight:700;border-radius:6px;padding:2px 10px}
+
+.moc{margin:26px 0 0;color:#ffd36b;font-size:20px;font-weight:600}label{display:block;margin-top:14px}textarea{display:block;width:100%;max-width:75ch;margin-top:4px;min-height:44px;background:#121b27}
+</style><header><h1>Phong Vân · Vòng 2</h1><nav></nav><span id="dem" role="status"></span></header><main></main>
+<script src="vong2.js"></script><script src="khac.js"></script><script>
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+let tl={},hen,dang=0;const nav=document.querySelector('nav'),main=document.querySelector('main'),dem=document.querySelector('#dem')
+const khung=ds=>{const k=$('span','khung');for(const x of ds){const i=$('img');i.src='xem/'+x+'.webp';i.alt='';i.loading='lazy';k.append(i)}return k}
+function tinh(){dem.className='';dem.textContent=`Đã trả lời ${HOI.filter(h=>tl[h[0]]?.chon||tl[h[0]]?.y).length}/${HOI.length} câu · đã lưu`}
+function luu(){dem.textContent='Đang lưu…';clearTimeout(hen);hen=setTimeout(async()=>{try{const r=await fetch('luu2',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(tl)});if(!r.ok)throw 0;tinh()}catch{dem.textContent='Chưa lưu được';dem.className='loi'}},300)}
+function hoi([ma,ten,vi,ds],so){const s=$('section'),h=$('div','hang');s.append($('h2','',`${so+1}. ${ten}`),$('p','',vi))
+ const bs=ds.map(([t,g,a,goi])=>{const b=$('button','the'),c=$('span','chu');c.append($('b','',t),$('span','',g));if(goi)c.append($('i','','Claude khuyên chọn'));b.append(khung(a),c);b.onclick=()=>{tl[ma]={...tl[ma],chon:tl[ma]?.chon==t?undefined:t};to();luu()};h.append(b);return[b,t]})
+ const l=$('label','','Ý khác của bạn'),y=$('textarea');y.rows=1;y.value=tl[ma]?.y||'';y.oninput=()=>{tl[ma]={...tl[ma],y:y.value};to();luu()};l.append(y)
+ function to(){const c=tl[ma]?.chon;s.classList.toggle('xong',!!(c||tl[ma]?.y));bs.forEach(([b,t])=>{b.classList.toggle('co',c==t);b.classList.toggle('mo',!!c&&c!=t);b.setAttribute('aria-pressed',c==t)})}
+ to();s.append(h,l);return s}
+function bang(ds,dau,bam){const p=$('section');p.append($('p','',dau));return[p,...ds.map(([t,x])=>{const s=$('section'),o=$('div','o');s.append($('h2','',`${t} · ${x.length}`));for(const[a,b,c]of x){const e=$(bam?'button':'div','the'),k=$('span','chu');k.append($('b','',a),$('span','',c));e.append(khung([b]),k);o.append(e)
+ if(bam){const to=()=>{const v=!!tl.lai?.[b];e.classList.toggle('lai',v);e.setAttribute('aria-pressed',v)};e.onclick=()=>{tl.lai={...tl.lai};tl.lai[b]?delete tl.lai[b]:tl.lai[b]=a;to();luu()};to()}}s.append(o);return s})]}
+const trang=[['Câu hỏi',()=>{const m=x=>{const p=$('p','moc',x);return p};return[m('Ba câu cần trước, để dựng bản chơi thử'),...HOI.slice(0,3).map(hoi),m('Năm câu này trả lời lúc nào cũng được'),...HOI.slice(3).map((h,i)=>hoi(h,i+3))]}],['Đã xếp chỗ',()=>bang(XEP,'Đây là các hình bạn đã chọn và chỗ mình định dùng. Bấm vào hình nào chưa ưng để đánh dấu VẼ LẠI.',1)],['Ảnh khác đã phân loại',()=>bang(KHAC,'Các ảnh này không trùng nhau và đang được dùng. Bấm vào hình nào chưa ưng để đánh dấu VẼ LẠI.',1)],['Sẽ vẽ lại',()=>bang([...VE,['Nhân vật và dấu khác',VETHEM]],'Đây là hình cũ. Mình sẽ cho vẽ lại hoặc sửa theo nét bạn chọn. Hình cũ vẫn được giữ.')]]
+function ve(){nav.replaceChildren(...trang.map(([t],i)=>{const b=$('button',i==dang?'dang':'',t);b.onclick=()=>{dang=i;ve();scrollTo(0,0)};return b}));main.replaceChildren(...trang[dang][1]())}
+fetch('tra-loi.json').then(r=>r.ok?r.json():null).then(d=>{if(d)tl=d}).catch(()=>{}).finally(()=>{ve();tinh()})
+</script></html>

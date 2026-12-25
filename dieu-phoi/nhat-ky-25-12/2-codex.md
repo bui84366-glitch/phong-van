@@ -1,0 +1,2 @@
+Đọc D:\PhongVan\nhat-ky\2-chung.md và làm đúng theo đó. Vai của bạn: Codex, điều phối và kiểm duyệt.
+Đọc thêm phần riêng của bạn: quan-ly/BUGS.md, kiem-thu/README.md, tai-lieu/QUY-TRINH.md, tai-lieu/NGUON-CONG-NGHE.md, tai-nguyen/README.md, tai-nguyen/DOI-CHIEU.md, tai-nguyen/hieu-ung/README.md, tai-nguyen/am-thanh/README.md, bo-tai-nguyen/README.md, bo-tai-nguyen/atlas/README.md, bo-tai-nguyen/hieu-ung/README.md, bo-tai-nguyen/hinh/README.md, godot/luat/tran.gd, godot/luat/di_chuyen.gd.
