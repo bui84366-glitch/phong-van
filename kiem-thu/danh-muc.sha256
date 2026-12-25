@@ -1,4 +1,4 @@
-# Phong Van · 1187 files
+# Phong Van · 1190 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -980,12 +980,12 @@ d3b245fd198b9fb9497d5825457330b39fa7a583c3476d47448fd284b9fca529  tai-nguyen/cha
 0f05548525b6b5dc4f116117715ce983fb639abd1edd72ddea264b3209087792  tai-nguyen/gemini-24-12/giay-thu-phi-tieu-bang-vai.png
 01c278ac031058ed58ea75dcd21c02dcda795999a756e4735ede909cac2eaaff  tai-nguyen/gemini-24-12/nhan-vat-bon-ban.png
 2257de470d7657baf2a235bf5fb6036594629f22836101b2f7327ed5ef0d6f24  tai-nguyen/hieu-ung/NGUON.md
-31a9c43f4a6b49b3397e90ae062ae321cbc381edb272b60b66d56e438b442853  tai-nguyen/hieu-ung/README.md
+41907051d2aae08d6b49ea3d96f59a407014511894a8158f7333273c35fc9ccd  tai-nguyen/hieu-ung/README.md
 620aac994d96af9f8600e741bb8dfb7ce34528fb3d7d54c770b7318fa87598d0  tai-nguyen/hieu-ung/dung.cjs
-d622979385aad03f04058abfa9ca7ef2867e1afe759ffb409ea84ead6c785f8d  tai-nguyen/hieu-ung/hanh-trinh.cjs
+8d805bb0dd1ca16f3b3dde443d57f3995e667592697f7d9e3f1a5c209b5221cb  tai-nguyen/hieu-ung/hanh-trinh.cjs
 b1d59fd193829a90ce6ad6de22c8bb8a02e0590f08c6b3ab43363aaacd5522e4  tai-nguyen/hieu-ung/index.html
 77dcec1e742da0f8e1107b9497846c7aafd6d9ca0f5d948e75ebaf09eb3ec532  tai-nguyen/hieu-ung/kiem.cjs
-0ca564a1378770dde3630426edb156c12c21b0ec0134914798e94665abea2c46  tai-nguyen/hieu-ung/manifest.js
+b5a961f804be2d4fb99b2831c40dccf506e22ecad3f9511f609f6755d0fa1c05  tai-nguyen/hieu-ung/manifest.js
 9855d41e1af4d5a74188ebbe9b60e2c685d062d43fd7f00285cf5b751132f04a  tai-nguyen/hieu-ung/sheets/an-vo.png
 a3cb97c677234d9767a76641bd773513129f28374eb40d7489c2f0b9f45a67e6  tai-nguyen/hieu-ung/sheets/ao-set.png
 6e83afe2059cccdb5ede1b763eacf241af81dd2343b9d6513994c2baab4a4b36  tai-nguyen/hieu-ung/sheets/bao-chem.png
@@ -1004,7 +1004,10 @@ e07f5591ba49a94e530373c4970c004a64911ac74fa3eba5d583df52ea2cc9f6  tai-nguyen/hie
 75b08ee11475f51285a172d386e625fc842a097b3976cc41746d5dab4c6ac22e  tai-nguyen/hieu-ung/sheets/da.png
 f5b33c6470c0087e2e77f69485904daa2a37f7cdde43de8b7fdbf0671c712458  tai-nguyen/hieu-ung/sheets/dam.png
 ddbef14c56e8cff62211d7baffea0d72d6d22c733f2bcc4a49c5dd62f65d6863  tai-nguyen/hieu-ung/sheets/dau-me.png
+98a10533c98b597edaa442227aa1a5db589ca28325dbc6e51c15dd428b6d7e58  tai-nguyen/hieu-ung/sheets/den-cam.png
+5968e046af88aefe6dc9cfbd3f48d4873233697c6a01c7b8b718e88b312c814d  tai-nguyen/hieu-ung/sheets/den-gio-tat.png
 7b7f749209e48fb4658d9e453d35d6fdf3e56cc472848271b747cf4a89a4927e  tai-nguyen/hieu-ung/sheets/den-gio.png
+9e60558ff39b6203b53584517737caf3cbe025ce672f1e402fe14d704634b05b  tai-nguyen/hieu-ung/sheets/den-tat.png
 46637af2b8bfa830af5cf369be5a2c33864b80fa9afb1f7b4ddf72ec8aa72fd5  tai-nguyen/hieu-ung/sheets/doc.png
 14b490b1ef859880538d2e15214136f4ec56890e314f688a2e6c9fd5548c53eb  tai-nguyen/hieu-ung/sheets/don-chan.png
 1409a86401684f4dd81e10c87669789807013e624ba5b9417fa4c116b0c606ae  tai-nguyen/hieu-ung/sheets/giai-phong.png
