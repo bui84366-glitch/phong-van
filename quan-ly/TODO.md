@@ -1,4 +1,10 @@
-# Việc tiếp theo · 0.42.19
+# Việc tiếp theo · 0.43.0
+
+## 0.43.0 · 25/12/2026
+
+1. Codex kiểm hai bậc tập do Claude làm riêng, đo lại tám bóng với tám quái và thử đóng cửa sổ thật. Tách bản chơi từ mã đã đối chiếu GitHub.
+2. Claude giữ mẫu năm hiệu ứng riêng. Đối chiếu mẫu bốn bạn học theo nét đã chọn trước khi xin duyệt. Không đổi luật theo đề nghị chưa chốt.
+3. Tiếp tục tìm bốn tệp hình gốc còn thiếu. Chưa duyệt hình hàng loạt.
 
 ## 0.42.19 · 25/12/2026
 

@@ -1,5 +1,16 @@
 # Kỹ năng phân thân · luật, kế hoạch, kết quả
 
+## Chơi trên máy Văn Anh · 25/12/2026
+
+Mở [Mo-Godot.cmd](Mo-Godot.cmd) để vào cảnh [sân tập](canh/san_thu.tscn) trong Godot, nhấn F5 để chơi. [Choi.cmd](Choi.cmd) vào thẳng trận. Hai tệp ưu tiên GODOT_EXE nếu đã đặt, sau đó tìm Godot 4.8 của máy và bản dự phòng 4.7.2. Có thể nhập [project.godot](project.godot) từ trình quản lý dự án. Giữ thư mục chơi tách khỏi thư mục phát triển.
+
+- A/D di chuyển, giữ Space nhảy cao, S đứng yên nạp chakra, J đánh, H ăn cơm nắm. Bấm vào địch hoặc Tab để chọn. Chọn mộc nhân có thanh máu, ba hình nhỏ phía sau là phông nền.
+- 1 gọi ảo ảnh. 2 gọi bóng. Bấm lại 2 để hợp kích khi có địch trong tầm 700. Bấm J trong một giây tiếp theo để lao theo. Nếu đích gục thì bóng đang lao còn lại tan, kể cả khi đã chọn địch khác. Ảo ảnh đứng riêng không bị xóa.
+- K né. Nếu sắp trúng trong 0,4 giây và có bóng an toàn thì đổi chỗ. Dấu nhỏ theo người thật. C tăng cấp và đặt lại sân, R chơi lại. Có thể tắt chờ hồi để thử nhanh. Không có tiến độ online.
+- Luật mục 2 vẫn là căn cứ. Giữ thời gian hồi, tầm hợp kích 700, chọn bóng an toàn gần mục tiêu và ảo ảnh tan khi bị đạn xuyên. Các đề nghị đổi số chưa được duyệt.
+
+Xem [cách mở của Godot](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html) và [xử lý đóng cửa sổ](https://docs.godotengine.org/en/stable/tutorials/inputs/handling_quit_requests.html).
+
 Bản chơi thử đầu tiên bằng Godot 4.7.2. Tệp này là nguồn chính của luật phân thân. Phần phân thân trong [tran.js](../game/luat/tran.js) là bản cũ, chỉ giữ để tra.
 
 ## 1. Chủ dự án đã chốt ngày 25/12/2026

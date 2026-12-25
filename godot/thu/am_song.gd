@@ -26,7 +26,7 @@ func dinh() -> float:
 func chay() -> void:
 	thu.buffer_length = 1.0
 	AudioServer.add_bus_effect(0,thu)
-	san = load("res://canh/san_thu.tscn").instantiate()
+	san = load("res://canh/san_am.tscn").instantiate()
 	root.add_child(san)
 	san.set_physics_process(false)
 	var a = san.am
@@ -112,7 +112,9 @@ func chay() -> void:
 	buoc(53,{o=1})
 	kiem(ds.count("hien-bong")==1,"8 bóng")
 	await create_timer(.25).timeout
-	buoc(90,{o=1})
+	for i in 6:      # theo giờ thật, để kênh tiếng kịp trống như lúc chơi
+		buoc(15,{o=1} if i == 0 else {})
+		await create_timer(.25).timeout
 	kiem(ds.has("lao") and ds.has("tan-bong") and ds.count("cham-cuoi")==1,"hợp kích "+str(ds))
 	san.mo(0)
 	ds.clear()
