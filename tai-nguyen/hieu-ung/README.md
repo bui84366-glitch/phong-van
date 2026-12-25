@@ -1,6 +1,6 @@
 # Phong Vân · Hiệu ứng hình
 
-**82 hiệu ứng mới và 22 hiệu ứng cũ · 1.248 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
+**85 hiệu ứng mới và 22 hiệu ứng cũ · 1.284 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
 
 **[Mở trình xem](index.html)** sau khi tải và giải nén. Giữ nguyên cấu trúc của cả tai-nguyen và bo-tai-nguyen để so đủ hai bộ. Chọn nhóm Đối chiếu hoặc Giấy thử để xem bản cũ. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
 
@@ -101,9 +101,13 @@ Trong [trình xem](index.html), lọc nhóm **Hành trình**. [Bảng 38 chặng
 
 | Tệp | Dùng ở đâu | Giới hạn |
 |---|---|---|
-| [Hai ngọn đèn](sheets/den-gio.png) | P01B và P38 | Một cặp trên giá, chỉ lúc cả hai sáng. Còn cần tách lúc cầm riêng và khi đèn tắt. |
+| [Hai ngọn đèn](sheets/den-gio.png) | P01B và P38 | Một cặp trên giá, chỉ lúc cả hai sáng. Khi cầm riêng dùng các bảng bên dưới. |
 | [Nhặt cuộn](sheets/cuon-viec.png) | P06 | Phản hồi nhận đồ sau xác nhận, không tự cộng thêm cuộn. |
 | [Đánh vào mai](sheets/mai-da.png) | P09 | Biểu diễn bật đòn, không tính phá giáp. |
 | [Lột xác](sheets/lot-xac.png) | P11 | Vỏ tách ra. Không hiện gỗ, trạng thái gục hoặc thưởng sớm. |
 | [Vòng che](sheets/vong-che.png) | P30 | Dấu thu vào từ bốn hướng. Bán kính thật do trận quyết định. |
 | [Băng vỡ](sheets/manh-bang.png) | P33 | Mảnh rơi lệch nhau, không dùng thay gương quanh đối thủ. |
+
+### Đèn cầm tay · P01B và P38
+
+Mỗi đèn dùng một đối tượng riêng, neo (64, 19) vào tay. [Đèn sáng](sheets/den-cam.png) và [đèn tắt](sheets/den-tat.png) lặp 1.440 ms. Khi trận xác nhận đèn bị thổi tắt, phát [gió thổi tắt](sheets/den-gio-tat.png) một lần trong 720 ms rồi chuyển sang đèn tắt. Nếu vào cảnh sau sự kiện, dùng thẳng đèn tắt. Ngôi sao đổi thành vạch ngang để phân biệt khi mất màu. Không hiện đồng thời giá hai đèn và đèn rời cho cùng vật.

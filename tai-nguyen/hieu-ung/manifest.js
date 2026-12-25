@@ -1072,6 +1072,45 @@ window.PVFX = {
       ],
       "at": "Điểm va trên mai",
       "note": "Vảy lục giác liền mạch. Dùng khi đòn bật ra, không có sát thương."
+    },
+    "den-cam": {
+      "label": "Đèn cầm tay",
+      "group": "Hành trình",
+      "src": "sheets/den-cam.png",
+      "durationMs": 1440,
+      "loop": true,
+      "anchor": [
+        64,
+        19
+      ],
+      "at": "Tay cầm",
+      "note": "Một đèn còn sáng."
+    },
+    "den-tat": {
+      "label": "Đèn đã tắt",
+      "group": "Hành trình",
+      "src": "sheets/den-tat.png",
+      "durationMs": 1440,
+      "loop": true,
+      "anchor": [
+        64,
+        19
+      ],
+      "at": "Tay cầm",
+      "note": "Mất sao sáng, còn vạch ngang trên giấy."
+    },
+    "den-gio-tat": {
+      "label": "Gió thổi tắt đèn",
+      "group": "Hành trình",
+      "src": "sheets/den-gio-tat.png",
+      "durationMs": 720,
+      "loop": false,
+      "anchor": [
+        64,
+        19
+      ],
+      "at": "Tay cầm",
+      "note": "Chỉ phát khi xác nhận tắt, sau đó chuyển sang den-tat."
     }
   }
 };
