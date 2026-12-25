@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.8
+# Tiếp quản Phong Vân · 0.43.9
+
+## 0.43.9 · 25/12/2026
+
+Áp dụng [TH-04](../game/LAM-THAY.md) cho buổi thi. Không ghép học viên máy.
 
 ## 0.43.8 · 25/12/2026
 

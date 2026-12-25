@@ -1,4 +1,8 @@
-# Tiến độ 0.43.8 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.9 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.9 · 25/12/2026
+
+Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. Đang ở bước thiết kế, chưa thử mạng.
 
 ## 0.43.8 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.8
+# Kiểm tra bàn giao · 0.43.9
+
+## 0.43.9 · 25/12/2026
+
+Đối chiếu TH-04 với quy định tổ ba người và TH-02, TH-03. Chỉ kiểm tài liệu, chưa thử ghép lớp thật.
 
 ## 0.43.8 · 25/12/2026
 

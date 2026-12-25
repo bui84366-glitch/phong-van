@@ -267,3 +267,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt hướng. Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Chưa chọn số vòng, bài thi hay tiêu chí đạt.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Giữ TH-02 về điều kiện mở nhánh. Xem [đối chiếu và ví dụ](../game/LAM-THAY.md).
+
+## 18 · TH-04 · Học viên trong kỳ sát hạch · 25/12/2026
+
+**Câu hỏi** — Khi người chơi tham gia kỳ sát hạch làm thầy, học trò trong bài thi sẽ là ai?
+
+- A. Nhân vật do game điều khiển.
+- B. Người chơi thật.
+- C. Kết hợp cả hai.
+- D. Thi với nhân vật do game điều khiển, sau khi đỗ mới được nhận học trò là người chơi thật.
+
+**Trả lời** — “B phải tầm 10 người”
+
+**Trạng thái** — Chốt B. Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. Tạm tính người dự thi riêng vì câu hỏi nói về học trò. Chưa chốt số tối thiểu để bắt đầu.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Chỉ áp dụng cho [sát hạch làm thầy](../game/LAM-THAY.md), giữ quy định tổ ba người ở phần chơi khác.

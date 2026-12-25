@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.9 · 25/12/2026
+
+Lưu lựa chọn B của TH-04 và bổ sung ví dụ chia cặp cho buổi thi.
+
 ## 0.43.8 · 25/12/2026
 
 Ghi TH-03, bổ sung ví dụ Qua cầu trong sương và nguồn đối chiếu.

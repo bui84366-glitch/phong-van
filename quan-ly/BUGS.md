@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.8
+# Lỗi và trở ngại · 0.43.9
+
+## 0.43.9 · 25/12/2026
+
+Ví dụ hai học viên trước đây mô tả một cặp. Đã làm rõ quy mô cả lớp và tách quy định tổ ba người.
 
 ## 0.43.8 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.8
+# Việc tiếp theo · 0.43.9
+
+## 0.43.9 · 25/12/2026
+
+Chốt ngưỡng bắt đầu và cách xử lý thiếu người. Giữ quy mô khoảng 10 học viên thật.
 
 ## 0.43.8 · 25/12/2026
 

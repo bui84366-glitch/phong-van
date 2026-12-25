@@ -1,5 +1,7 @@
 # Phong Vân · Từ học viên đến người dẫn đường
 
+**TH-04 · B** · Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. [Quy định riêng cho buổi thi](LAM-THAY.md). Không ghép bạn máy vào chỗ trống.
+
 **TH-03 · E** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Xem ví dụ đang đề xuất](LAM-THAY.md).
 
 **25/12/2026** · [Trở thành thầy](LAM-THAY.md) là nhánh riêng. Người chơi phải đạt Thượng nhẫn và vượt qua kỳ sát hạch làm thầy. Giữ quan hệ thầy trò ở mức danh nghĩa.

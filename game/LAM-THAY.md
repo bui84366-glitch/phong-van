@@ -16,13 +16,21 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **TH-03 · Chọn E ngày 25/12/2026** · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. Số vòng, nội dung từng bài và cách chấm còn mở.
 
+**TH-04 · Chọn B ngày 25/12/2026** · Mỗi buổi sát hạch làm thầy có khoảng 10 học viên, tất cả đều là người chơi thật. Người dự thi được tính riêng theo cách hiểu hiện tại. Không dùng nhân vật máy thay học viên. Con số này chỉ áp dụng trong buổi thi, không giới hạn số trò sau khi đỗ.
+
+**Còn mở** · Số học viên tối thiểu để bắt đầu, thời gian chờ và cách xử lý khi có người rời buổi thi. Khi thử chơi mạng, cần đo thời gian ghép lớp và kiểm trường hợp một học viên mất kết nối giữa bài.
+
 ### Đề xuất · Qua cầu trong sương
+
+Ví dụ với 10 học viên, người dự thi có thể chia thành 5 cặp cùng vượt cầu. Mỗi cặp mang một túi thuốc. Khi một cặp bị kẹt, người dự thi phải hướng dẫn họ mà vẫn theo dõi các cặp còn lại. Cách chia cặp và chấm điểm dưới đây mới là đề xuất.
+
+**Trong từng cặp**
 
 Bạn dự thi trong vai người thầy. Hai học viên cần đưa một túi thuốc qua cầu. Một em nhìn được tín hiệu giữa màn sương, em kia biết cách giữ dây cầu. Nếu bạn tự mang thuốc chạy tới đích, giám khảo chưa thấy học trò phối hợp ra sao.
 
 Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây để cả tổ đi qua. Ở đoạn cầu cuối, thử để hai em tự ra hiệu cho nhau. Nếu học viên gặp nguy hiểm, bạn vẫn có thể cứu rồi cho các em thử lại.
 
-**Cách chấm đề xuất** · Cả tổ sang bờ an toàn, thuốc đến nơi và hai học viên tự phối hợp được ít nhất một lần. Nếu thiếu bước cuối, giám khảo chỉ rõ điều cần tập lại. Cần thử xem người chơi có nhận ra lúc nên hướng dẫn và lúc nên để trò tự làm hay không.
+**Cách chấm đề xuất cho từng cặp** · Cả cặp sang bờ an toàn, thuốc đến nơi và hai học viên tự phối hợp được ít nhất một lần. Nếu thiếu bước cuối, giám khảo chỉ rõ điều cần tập lại. Cần thử xem người chơi có nhận ra lúc nên hướng dẫn và lúc nên để trò tự làm hay không.
 
 ### Vì sao chọn tình huống này?
 
