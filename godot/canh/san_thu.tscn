@@ -1,0 +1,110 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://canh/san_thu.gd" id="1"]
+[ext_resource type="Texture2D" path="res://hinh/nen-hoc-vien.png" id="2"]
+[ext_resource type="Texture2D" path="res://hinh/hoc-vien.png" id="3"]
+[ext_resource type="Script" path="res://canh/hinh_nguoi.gd" id="4"]
+[ext_resource type="Script" path="res://canh/hinh_quai.gd" id="5"]
+[ext_resource type="Script" path="res://canh/hieu_ung.gd" id="6"]
+[ext_resource type="Script" path="res://canh/tieng.gd" id="7"]
+[ext_resource type="Script" path="res://canh/hud.gd" id="8"]
+[ext_resource type="Texture2D" path="res://hinh/thay-bach-moc.png" id="9"]
+
+[node name="SanThu" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Nen" type="Node2D" parent="."]
+
+[node name="Trai" type="Sprite2D" parent="Nen"]
+scale = Vector2(0.8135, 0.8135)
+texture = ExtResource("2")
+centered = false
+
+[node name="Phai" type="Sprite2D" parent="Nen"]
+position = Vector2(1366, 0)
+scale = Vector2(0.8135, 0.8135)
+texture = ExtResource("2")
+centered = false
+flip_h = true
+
+[node name="ThayBachMoc" type="Sprite2D" parent="."]
+position = Vector2(250, 577)
+texture = ExtResource("9")
+centered = false
+offset = Vector2(-80, -132)
+
+[node name="Quai" type="Node2D" parent="."]
+
+[node name="MocNhan1" type="Node2D" parent="Quai"]
+position = Vector2(860, 585)
+script = ExtResource("5")
+
+[node name="MocNhan2" type="Node2D" parent="Quai"]
+position = Vector2(1060, 585)
+script = ExtResource("5")
+
+[node name="Cao1" type="Node2D" parent="Quai"]
+position = Vector2(1500, 585)
+script = ExtResource("5")
+loai = "cao"
+
+[node name="Cao2" type="Node2D" parent="Quai"]
+position = Vector2(1680, 585)
+script = ExtResource("5")
+loai = "cao"
+
+[node name="MaTroi" type="Node2D" parent="Quai"]
+position = Vector2(1860, 585)
+script = ExtResource("5")
+loai = "ma"
+
+[node name="AoChoang" type="Node2D" parent="Quai"]
+position = Vector2(2080, 585)
+script = ExtResource("5")
+loai = "bong"
+
+[node name="MaTroi2" type="Node2D" parent="Quai"]
+position = Vector2(2200, 585)
+script = ExtResource("5")
+loai = "ma"
+
+[node name="TuongGiapDo" type="Node2D" parent="Quai"]
+position = Vector2(2480, 585)
+script = ExtResource("5")
+loai = "quy"
+
+[node name="Bong" type="Node2D" parent="."]
+
+[node name="NhanVat" type="Sprite2D" parent="."]
+position = Vector2(640, 585)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3")
+centered = false
+offset = Vector2(-192, -304)
+hframes = 4
+vframes = 4
+script = ExtResource("4")
+
+[node name="HieuUng" type="Node2D" parent="."]
+script = ExtResource("6")
+
+[node name="May" type="Camera2D" parent="."]
+process_callback = 0
+position = Vector2(683, 384)
+limit_left = 0
+limit_top = 0
+limit_right = 2732
+limit_bottom = 768
+
+[node name="Tieng" type="Node" parent="."]
+script = ExtResource("7")
+
+[node name="Man" type="CanvasLayer" parent="."]
+
+[node name="Hud" type="Control" parent="Man"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("8")

@@ -37,6 +37,8 @@ class NguoiChoi extends DiChuyen.Nguoi:
 	var nhip := 0.0
 	var nap := false
 	var ngat := 0.0
+	var lao := 0.0          ## còn bao lâu bấm Đánh thì lao theo đòn chung
+	var dang_lao := false
 
 class QuaiTran extends DiChuyen.Quai:
 	var ma := ""
@@ -483,7 +485,7 @@ func _ra_thuat(id: String, e: QuaiTran) -> void:
 			p.tang = id
 
 func _buoc_nguoi(i: Dictionary) -> void:
-	for k in ["bat", "an", "the", "cuong", "danh", "nhip", "cho", "ngat", "com_cd", "nhe_nhang"]:
+	for k in ["bat", "an", "the", "cuong", "danh", "nhip", "cho", "ngat", "com_cd", "nhe_nhang", "lao"]:
 		p.set(k, So.giam(p.get(k)))
 	for id in p.hoi:
 		p.hoi[id] = So.giam(p.hoi[id])
@@ -496,6 +498,13 @@ func _buoc_nguoi(i: Dictionary) -> void:
 		i = i.merged({ne = false}, true)
 		p.lenh = null
 	_lua_chon(i)
+	var lao: bool = p.lao > 0 and p.den != null and p.lenh != null and p.lenh.id == "" and absf(p.y - p.den.y) < 60
+	if lao:
+		p.nhanh *= PhanThan.LAO_NHANH
+		p.vx = So.dau(p.den.x - p.x) * DiChuyen.CHAY * p.nhanh
+	elif p.dang_lao:
+		p.vx = 0
+	p.dang_lao = lao
 	var di := DiChuyen.tu_di(p, san) if p.den != null else i
 	if p.lenh != null and p.dg != null and p.dg.t > 2:
 		p.lenh = null
@@ -611,6 +620,14 @@ func _buoc_quai(e: QuaiTran) -> void:
 	e.khang = So.giam(e.khang)
 	e.nhip = _trang_thai(e)
 	if not e.hp or (e.vao_san and e.tt == "tuan"):
+		return
+	# Mộc nhân tập đánh: chịu đòn, không đánh lại, không bị hất đi.
+	if e.goc.get("lanh", false):
+		e.vx = 0
+		e.vy = 0
+		e.ts = So.giam(maxf(0, e.ts))
+		if not e.ts or not ["choang", "dau"].has(e.tt):
+			e.tt = "tuan"
 		return
 	var muc := _dich_cua(e)
 	# Khi mất dấu giữa lúc sắp sà xuống vẫn giữ điểm đáp đã báo.
