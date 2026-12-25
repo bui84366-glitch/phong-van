@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.2
+# Kiểm tra bàn giao · 0.41.3
+
+## 0.41.3 · 25/12/2026
+
+ZIP 0.41.2 đạt 974 mã, 1.127 liên kết. Debian 13, Python kiểm 84 ô riêng biệt, có hình và không chạm biên. Lần đầu Godot báo lỗi mã tài nguyên. Sau sửa, nhập lại vào dự án trống bằng Godot 4.7.2 và chạy kiem_godot.gd. Đạt 54 ảnh, 7 hoạt ảnh, 84 vùng, đúng thời lượng và không lặp, nhật ký sạch. Chưa thử sân có người chơi.
 
 ## 0.41.2 · 25/12/2026
 

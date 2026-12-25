@@ -1,0 +1,551 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="hien-ao.png" id="hien_ao"]
+[ext_resource type="Texture2D" path="tan-ao.png" id="tan_ao"]
+[ext_resource type="Texture2D" path="hien-bong.png" id="hien_bong"]
+[ext_resource type="Texture2D" path="tan-bong.png" id="tan_bong"]
+[ext_resource type="Texture2D" path="doi-cho.png" id="doi_cho"]
+[ext_resource type="Texture2D" path="lao.png" id="lao"]
+[ext_resource type="Texture2D" path="cham-cuoi.png" id="cham_cuoi"]
+
+[sub_resource type="AtlasTexture" id="hien_ao_0"]
+atlas = ExtResource("hien_ao")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_1"]
+atlas = ExtResource("hien_ao")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_2"]
+atlas = ExtResource("hien_ao")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_3"]
+atlas = ExtResource("hien_ao")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_4"]
+atlas = ExtResource("hien_ao")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_5"]
+atlas = ExtResource("hien_ao")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_6"]
+atlas = ExtResource("hien_ao")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_7"]
+atlas = ExtResource("hien_ao")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_8"]
+atlas = ExtResource("hien_ao")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_9"]
+atlas = ExtResource("hien_ao")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_10"]
+atlas = ExtResource("hien_ao")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_ao_11"]
+atlas = ExtResource("hien_ao")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_0"]
+atlas = ExtResource("tan_ao")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_1"]
+atlas = ExtResource("tan_ao")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_2"]
+atlas = ExtResource("tan_ao")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_3"]
+atlas = ExtResource("tan_ao")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_4"]
+atlas = ExtResource("tan_ao")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_5"]
+atlas = ExtResource("tan_ao")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_6"]
+atlas = ExtResource("tan_ao")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_7"]
+atlas = ExtResource("tan_ao")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_8"]
+atlas = ExtResource("tan_ao")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_9"]
+atlas = ExtResource("tan_ao")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_10"]
+atlas = ExtResource("tan_ao")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_ao_11"]
+atlas = ExtResource("tan_ao")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_0"]
+atlas = ExtResource("hien_bong")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_1"]
+atlas = ExtResource("hien_bong")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_2"]
+atlas = ExtResource("hien_bong")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_3"]
+atlas = ExtResource("hien_bong")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_4"]
+atlas = ExtResource("hien_bong")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_5"]
+atlas = ExtResource("hien_bong")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_6"]
+atlas = ExtResource("hien_bong")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_7"]
+atlas = ExtResource("hien_bong")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_8"]
+atlas = ExtResource("hien_bong")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_9"]
+atlas = ExtResource("hien_bong")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_10"]
+atlas = ExtResource("hien_bong")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="hien_bong_11"]
+atlas = ExtResource("hien_bong")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_0"]
+atlas = ExtResource("tan_bong")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_1"]
+atlas = ExtResource("tan_bong")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_2"]
+atlas = ExtResource("tan_bong")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_3"]
+atlas = ExtResource("tan_bong")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_4"]
+atlas = ExtResource("tan_bong")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_5"]
+atlas = ExtResource("tan_bong")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_6"]
+atlas = ExtResource("tan_bong")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_7"]
+atlas = ExtResource("tan_bong")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_8"]
+atlas = ExtResource("tan_bong")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_9"]
+atlas = ExtResource("tan_bong")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_10"]
+atlas = ExtResource("tan_bong")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="tan_bong_11"]
+atlas = ExtResource("tan_bong")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_0"]
+atlas = ExtResource("doi_cho")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_1"]
+atlas = ExtResource("doi_cho")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_2"]
+atlas = ExtResource("doi_cho")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_3"]
+atlas = ExtResource("doi_cho")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_4"]
+atlas = ExtResource("doi_cho")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_5"]
+atlas = ExtResource("doi_cho")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_6"]
+atlas = ExtResource("doi_cho")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_7"]
+atlas = ExtResource("doi_cho")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_8"]
+atlas = ExtResource("doi_cho")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_9"]
+atlas = ExtResource("doi_cho")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_10"]
+atlas = ExtResource("doi_cho")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="doi_cho_11"]
+atlas = ExtResource("doi_cho")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_0"]
+atlas = ExtResource("lao")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_1"]
+atlas = ExtResource("lao")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_2"]
+atlas = ExtResource("lao")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_3"]
+atlas = ExtResource("lao")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_4"]
+atlas = ExtResource("lao")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_5"]
+atlas = ExtResource("lao")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_6"]
+atlas = ExtResource("lao")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_7"]
+atlas = ExtResource("lao")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_8"]
+atlas = ExtResource("lao")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_9"]
+atlas = ExtResource("lao")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_10"]
+atlas = ExtResource("lao")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="lao_11"]
+atlas = ExtResource("lao")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_0"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(0, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_1"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(128, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_2"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(256, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_3"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(384, 0, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_4"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(0, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_5"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(128, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_6"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(256, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_7"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(384, 128, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_8"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(0, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_9"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(128, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_10"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(256, 256, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cham_cuoi_11"]
+atlas = ExtResource("cham_cuoi")
+region = Rect2(384, 256, 128, 128)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [
+{"duration": 1.0, "texture": SubResource("hien_ao_0")},
+{"duration": 1.0, "texture": SubResource("hien_ao_1")},
+{"duration": 1.0, "texture": SubResource("hien_ao_2")},
+{"duration": 1.0, "texture": SubResource("hien_ao_3")},
+{"duration": 1.0, "texture": SubResource("hien_ao_4")},
+{"duration": 1.0, "texture": SubResource("hien_ao_5")},
+{"duration": 1.0, "texture": SubResource("hien_ao_6")},
+{"duration": 1.0, "texture": SubResource("hien_ao_7")},
+{"duration": 1.0, "texture": SubResource("hien_ao_8")},
+{"duration": 1.0, "texture": SubResource("hien_ao_9")},
+{"duration": 1.0, "texture": SubResource("hien_ao_10")},
+{"duration": 1.0, "texture": SubResource("hien_ao_11")}],
+"loop": false,
+"name": &"hien-ao",
+"speed": 40.0
+}, {
+"frames": [
+{"duration": 1.0, "texture": SubResource("tan_ao_0")},
+{"duration": 1.0, "texture": SubResource("tan_ao_1")},
+{"duration": 1.0, "texture": SubResource("tan_ao_2")},
+{"duration": 1.0, "texture": SubResource("tan_ao_3")},
+{"duration": 1.0, "texture": SubResource("tan_ao_4")},
+{"duration": 1.0, "texture": SubResource("tan_ao_5")},
+{"duration": 1.0, "texture": SubResource("tan_ao_6")},
+{"duration": 1.0, "texture": SubResource("tan_ao_7")},
+{"duration": 1.0, "texture": SubResource("tan_ao_8")},
+{"duration": 1.0, "texture": SubResource("tan_ao_9")},
+{"duration": 1.0, "texture": SubResource("tan_ao_10")},
+{"duration": 1.0, "texture": SubResource("tan_ao_11")}],
+"loop": false,
+"name": &"tan-ao",
+"speed": 34.285714285714285
+}, {
+"frames": [
+{"duration": 1.0, "texture": SubResource("hien_bong_0")},
+{"duration": 1.0, "texture": SubResource("hien_bong_1")},
+{"duration": 1.0, "texture": SubResource("hien_bong_2")},
+{"duration": 1.0, "texture": SubResource("hien_bong_3")},
+{"duration": 1.0, "texture": SubResource("hien_bong_4")},
+{"duration": 1.0, "texture": SubResource("hien_bong_5")},
+{"duration": 1.0, "texture": SubResource("hien_bong_6")},
+{"duration": 1.0, "texture": SubResource("hien_bong_7")},
+{"duration": 1.0, "texture": SubResource("hien_bong_8")},
+{"duration": 1.0, "texture": SubResource("hien_bong_9")},
+{"duration": 1.0, "texture": SubResource("hien_bong_10")},
+{"duration": 1.0, "texture": SubResource("hien_bong_11")}],
+"loop": false,
+"name": &"hien-bong",
+"speed": 40.0
+}, {
+"frames": [
+{"duration": 1.0, "texture": SubResource("tan_bong_0")},
+{"duration": 1.0, "texture": SubResource("tan_bong_1")},
+{"duration": 1.0, "texture": SubResource("tan_bong_2")},
+{"duration": 1.0, "texture": SubResource("tan_bong_3")},
+{"duration": 1.0, "texture": SubResource("tan_bong_4")},
+{"duration": 1.0, "texture": SubResource("tan_bong_5")},
+{"duration": 1.0, "texture": SubResource("tan_bong_6")},
+{"duration": 1.0, "texture": SubResource("tan_bong_7")},
+{"duration": 1.0, "texture": SubResource("tan_bong_8")},
+{"duration": 1.0, "texture": SubResource("tan_bong_9")},
+{"duration": 1.0, "texture": SubResource("tan_bong_10")},
+{"duration": 1.0, "texture": SubResource("tan_bong_11")}],
+"loop": false,
+"name": &"tan-bong",
+"speed": 30.0
+}, {
+"frames": [
+{"duration": 1.0, "texture": SubResource("doi_cho_0")},
+{"duration": 1.0, "texture": SubResource("doi_cho_1")},
+{"duration": 1.0, "texture": SubResource("doi_cho_2")},
+{"duration": 1.0, "texture": SubResource("doi_cho_3")},
+{"duration": 1.0, "texture": SubResource("doi_cho_4")},
+{"duration": 1.0, "texture": SubResource("doi_cho_5")},
+{"duration": 1.0, "texture": SubResource("doi_cho_6")},
+{"duration": 1.0, "texture": SubResource("doi_cho_7")},
+{"duration": 1.0, "texture": SubResource("doi_cho_8")},
+{"duration": 1.0, "texture": SubResource("doi_cho_9")},
+{"duration": 1.0, "texture": SubResource("doi_cho_10")},
+{"duration": 1.0, "texture": SubResource("doi_cho_11")}],
+"loop": false,
+"name": &"doi-cho",
+"speed": 48.0
+}, {
+"frames": [
+{"duration": 1.0, "texture": SubResource("lao_0")},
+{"duration": 1.0, "texture": SubResource("lao_1")},
+{"duration": 1.0, "texture": SubResource("lao_2")},
+{"duration": 1.0, "texture": SubResource("lao_3")},
+{"duration": 1.0, "texture": SubResource("lao_4")},
+{"duration": 1.0, "texture": SubResource("lao_5")},
+{"duration": 1.0, "texture": SubResource("lao_6")},
+{"duration": 1.0, "texture": SubResource("lao_7")},
+{"duration": 1.0, "texture": SubResource("lao_8")},
+{"duration": 1.0, "texture": SubResource("lao_9")},
+{"duration": 1.0, "texture": SubResource("lao_10")},
+{"duration": 1.0, "texture": SubResource("lao_11")}],
+"loop": false,
+"name": &"lao",
+"speed": 60.0
+}, {
+"frames": [
+{"duration": 1.0, "texture": SubResource("cham_cuoi_0")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_1")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_2")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_3")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_4")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_5")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_6")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_7")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_8")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_9")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_10")},
+{"duration": 1.0, "texture": SubResource("cham_cuoi_11")}],
+"loop": false,
+"name": &"cham-cuoi",
+"speed": 40.0
+}]

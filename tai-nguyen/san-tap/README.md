@@ -16,3 +16,32 @@ Bản thử độc lập cho sân học viện màn ngang. [Danh sách ảnh](gi
 Codex vẽ mới bằng hình học ngày 25/12/2026 theo mẫu 2 và quyết định PT-01, PT-02 trong kho. Không trích ảnh từ mẫu. Tài nguyên thử trong dự án, chưa duyệt phát hành, chưa gắn vào trận. Mã SHA-256 từng tệp nằm trong `kiem-thu/danh-muc.sha256` của kho.
 
 Chạy `python ve.py` để dựng lại từ nguồn trong thư mục này với Python 3, Pillow, Playwright, Chromium và phông DejaVu Sans Bold. Chạy `python kiem.py` với Pillow để kiểm ảnh. Dùng Python ở chế độ thường, không tắt assert.
+
+## Phân thân · 0.41.3
+
+![Bảy hiệu ứng chạy chậm](phan-than.gif)
+
+Bản xem chạy chậm bốn lần, lấy mẫu 100 ms. [Bảng chỉ dẫn](phan-than/hieu-ung.json) chứa thời lượng thật và cách kích hoạt. [Nguồn dựng](phan_than.py) dùng chung công cụ với giao diện. Chạy `python phan_than.py` để xuất lại. Mỗi bảng là PNG 512 × 384, gồm 12 ô 128 × 128 từ trái qua phải, từ trên xuống. Điểm đặt ở giữa ô (64, 64). Hiệu ứng chỉ phát một lần.
+
+| Hoạt ảnh | Điểm đặt | Khi nào dùng |
+|---|---|---|
+| [hien-ao](phan-than/hien-ao.png), [tan-ao](phan-than/tan-ao.png) | Giữa thân ảo ảnh | Khi gọi thành công và khi thu hồi hoặc hết hạn. Đòn xuyên qua không tạo va đập. |
+| [hien-bong](phan-than/hien-bong.png), [tan-bong](phan-than/tan-bong.png) | Giữa thân bóng | Khi tạo và mất từng bóng. Khói tách ngang, không tô đổi màu bóng sau khi hiện. |
+| [doi-cho](phan-than/doi-cho.png) | Hai vị trí trao đổi | Chỉ phát khi đổi chỗ thành công. Lật ngang ở đầu kia. Dấu cá nhân theo người thật ngay. |
+| [lao](phan-than/lao.png) | Sau lưng người đang lao | Vẽ hướng phải, lật khi đi trái. Dừng nếu đã chạm hoặc hủy. Không tự phát cho người thật khi chỉ bấm gọi lần hai. |
+| [cham-cuoi](phan-than/cham-cuoi.png) | Điểm tiếp xúc | Chỉ phát một lần khi xác nhận cú cuối trúng. Không vẽ khi hụt. |
+
+Giữ thời điểm va chạm, xuất hiện và miễn đòn theo luật trận. Điều chỉnh tốc độ phát khói theo thời gian thật của từng bóng, không chờ hết hình mới cho di chuyển. Nếu đông, bỏ bớt vệt lao trước, giữ dấu mục tiêu, dấu cá nhân và báo nguy hiểm. Tránh phát trùng với hình gọi chung trong thư viện cũ.
+
+### Dùng trong Godot 4.7.2
+
+Chép nguyên thư mục [phan-than](phan-than/) vào dự án. Gán [phan-than.tres](phan-than/phan-than.tres) vào Sprite Frames của AnimatedSprite2D, bật Centered và chọn tên ở bảng trên. Ẩn hoặc giải phóng nút khi nhận animation_finished để không giữ khung cuối. Giữ các PNG cạnh tệp tres.
+
+Để kiểm riêng, tạo một dự án Godot trống, chép cả thư mục san-tap vào cạnh project.godot. Từ gốc dự án trống chạy lần lượt hai lệnh sau và đọc cả nhật ký lỗi.
+
+```sh
+godot --headless --import
+godot --headless -s res://san-tap/kiem_godot.gd
+```
+
+Bài kiểm đọc 54 ảnh giao diện, tên, số khung, thời lượng, chế độ lặp và vùng ảnh của bảy hoạt ảnh. Chưa kiểm va chạm, phím bấm hoặc hiệu năng sân thật.

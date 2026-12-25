@@ -1,4 +1,8 @@
-# Tiến độ 0.41.2 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.41.3 · Giai đoạn 01 · 25/12/2026
+
+## 0.41.3 · 25/12/2026
+
+Đã so 5a2b27c với main và kiểm ZIP mốc giao diện. Bổ sung hình phân thân rời cho sân, đã nạp được vào dự án Godot trống. Chưa thay cảnh, luật và âm thanh.
 
 ## 0.41.2 · 25/12/2026
 

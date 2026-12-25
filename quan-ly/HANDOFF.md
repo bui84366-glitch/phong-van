@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.2
+# Tiếp quản Phong Vân · 0.41.3
+
+## 0.41.3 · 25/12/2026
+
+Xem [bảy hiệu ứng](../tai-nguyen/san-tap/phan-than.gif) và [cách nhập SpriteFrames](../tai-nguyen/san-tap/README.md). Tệp tres dùng đường dẫn tương đối. Giữ các PNG cạnh tệp.
 
 ## 0.41.2 · 25/12/2026
 

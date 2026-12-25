@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.2
+# Lỗi và trở ngại · 0.41.3
+
+## 0.41.3 · 25/12/2026
+
+Godot vẫn đọc được ảnh nhưng báo lỗi khi mã nội bộ trong SpriteFrames chứa dấu gạch nối. Đổi mã nội bộ sang gạch dưới trong nguồn dựng, giữ nguyên tên hoạt ảnh. Thử lại trên dự án trống không còn lỗi này.
 
 ## 0.41.2 · 25/12/2026
 

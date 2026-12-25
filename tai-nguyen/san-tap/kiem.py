@@ -31,5 +31,27 @@ def check_ui():
     print(f'Đạt {len(files)} PNG giao diện, đủ 3 trạng thái, không trùng ảnh.')
 
 
+def check_fx():
+    directory = ROOT/'phan-than'
+    effects = json.loads((directory/'hieu-ung.json').read_text(encoding='utf8'))
+    assert len(effects) == 7
+    frames = set()
+    for name, data in effects.items():
+        assert data['anchor'] == [64,64] and not data['loop']
+        assert (data['columns'],data['rows'],data['frames']) == (4,3,12)
+        img = Image.open(directory/data['src'])
+        assert img.mode == 'RGBA' and img.size == (512,384)
+        for i in range(data['frames']):
+            x,y = i%4*128,i//4*128
+            cell = img.crop((x,y,x+128,y+128))
+            assert cell.getbbox(), (name,i)
+            a,b,c,d = cell.getbbox()
+            assert min(a,b,128-c,128-d) > 0, (name,i,'sát biên')
+            assert cell.tobytes() not in frames, (name,i)
+            frames.add(cell.tobytes())
+    print(f'Đạt {len(frames)} khung hiệu ứng, không rỗng, không trùng, không chạm biên.')
+
+
 if __name__ == '__main__':
     check_ui()
+    check_fx()

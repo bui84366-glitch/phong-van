@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.2
+# Việc tiếp theo · 0.41.3
+
+## 0.41.3 · 25/12/2026
+
+Người giữ cảnh thử trên nền sáng và tối với 2 và 8 bóng. Kiểm ngắt ấn, hủy lao, đổi chỗ thất bại, cú cuối hụt và dấu cá nhân sau khi đổi. Đợi sự kiện thật để ghép.
 
 ## 0.41.2 · 25/12/2026
 

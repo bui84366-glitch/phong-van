@@ -1,6 +1,6 @@
 # Phong Vân
 
-**[Bộ sân tập · Giao diện và phân thân](tai-nguyen/san-tap/README.md)** · [Xem nút và thanh trạng thái](tai-nguyen/san-tap/giao-dien.png)
+**[Bộ sân tập · Giao diện và phân thân](tai-nguyen/san-tap/README.md)** · [Xem nút và thanh trạng thái](tai-nguyen/san-tap/giao-dien.png) · [Xem 7 hiệu ứng](tai-nguyen/san-tap/phan-than.gif)
 
 [Xem thử 12 thuật có tiếng](tai-nguyen/am-thanh/minh-hoa.mp4) · **[Thư viện âm thanh](tai-nguyen/am-thanh/README.md)** · [Phòng nghe 128 thuật sau khi tải](tai-nguyen/am-thanh/index.html)
 

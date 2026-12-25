@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.41.3 · 25/12/2026
+
+Thêm bảy bảng PNG, tệp SpriteFrames, thời lượng và vị trí trong JSON, GIF xem chậm, nguồn dựng và kiểm Godot. Mở rộng kiểm ảnh của bộ sân tập.
+
 ## 0.41.2 · 25/12/2026
 
 Thêm tai-nguyen/san-tap gồm 14 nút × 3 trạng thái và 12 thành phần rời, tờ duyệt, bảng JSON, nguồn dựng và kiểm ảnh. Ghi yêu cầu mới và lối vào thư viện.
