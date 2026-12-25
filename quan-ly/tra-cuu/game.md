@@ -11,6 +11,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [CAN-HINH.md](../../game/CAN-HINH.md) | Hình cần cho màn học viện |
 | [COT-TRUYEN.md](../../game/COT-TRUYEN.md) | Chương mở đầu · Học viện |
 | [DIEU-KHIEN-B18.md](../../game/DIEU-KHIEN-B18.md) | Phong Vân · Điều khiển điện thoại B18 |
+| [GIAO-DIEN-CHUC-NANG.md](../../game/GIAO-DIEN-CHUC-NANG.md) | Giao diện chức năng và phần cần bổ sung cho Phong Vân |
 | [HANH-TRINH.md](../../game/HANH-TRINH.md) | Phong Vân · 38 chặng từ học viện đến ngày làm hòa |
 | [KE-HOACH.md](../../game/KE-HOACH.md) | Kế hoạch làm game Phong Vân |
 | [LAM-THAY.md](../../game/LAM-THAY.md) | Trở thành thầy |

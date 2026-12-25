@@ -1,5 +1,7 @@
 # Tiến độ
 
+[Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md) · B18 đã chốt, chưa triển khai giao diện mới trong Godot.
+
 25/12/2026 · ĐK-18 · Chủ dự án duyệt [B18](../game/DIEU-KHIEN-B18.md), yêu cầu làm nét và gỡ các mẫu sân thừa. Đây là mẫu hình duy nhất. Chưa thay đổi mã game.
 
 25/12/2026 · Đã lưu thiết kế [B18](../game/DIEU-KHIEN-B18.md) và đối chiếu mã sân. Chưa sửa Godot.

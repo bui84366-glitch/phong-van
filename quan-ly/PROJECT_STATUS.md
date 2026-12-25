@@ -1,4 +1,8 @@
-# Tiến độ 0.43.36 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.37 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.37 · 25/12/2026
+
+Đã chốt ảnh B18 tăng 5% và tổng hợp nghiên cứu. Bốn thẻ là đề xuất, chưa tích hợp Godot.
 
 ## 0.43.36 · 25/12/2026
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.37 · 25/12/2026
+
+Chốt ảnh 4eef5d5, cập nhật mã SHA-256, nguồn đối chiếu và danh sách chức năng. [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
+
 ## 0.43.36 · 25/12/2026
 
 Gỡ mẫu 2, sân 0.28 và ảnh xem sân web cũ. Chỉ dùng B18 ở mục chọn giao diện.

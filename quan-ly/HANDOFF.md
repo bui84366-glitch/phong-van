@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.36
+# Tiếp quản Phong Vân · 0.43.37
+
+## 0.43.37 · 25/12/2026
+
+25/12/2026 · ĐK-18 · Chốt duy nhất [B18](../game/anh-mau/san-nam-nguoi-b18.png) tại `4eef5d5`. Năm nhân vật tăng 5% so với bản gốc. Các lựa chọn cũ chỉ còn giá trị lịch sử. [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
 
 ## 0.43.36 · 25/12/2026
 

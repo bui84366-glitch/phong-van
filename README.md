@@ -1,6 +1,6 @@
 # Phong Vân
 
-**[Sân học viện B18](game/DIEU-KHIEN-B18.md)** · Mẫu giao diện đã duyệt. Bản Godot hiện tại chưa tích hợp bố cục này.
+**[Sân học viện B18](game/DIEU-KHIEN-B18.md)** · Bản chốt với 5 nhân vật tăng 5%. [Giao diện chức năng và thứ tự triển khai](game/GIAO-DIEN-CHUC-NANG.md). Bản Godot hiện tại chưa tích hợp bố cục này.
 
 [![Sân học viện B18 · Mẫu duy nhất đã duyệt](game/anh-mau/san-nam-nguoi-b18.png)](game/anh-mau/san-nam-nguoi-b18.png)
 

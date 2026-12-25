@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.36
+# Lỗi và trở ngại · 0.43.37
+
+## 0.43.37 · 25/12/2026
+
+Đã sửa mã kiểm tra ảnh lỗi thời. B18 chưa có vị trí Né, cần thử để giữ được thao tác này.
 
 ## 0.43.36 · 25/12/2026
 

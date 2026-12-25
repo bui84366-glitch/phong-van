@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
+
 05 · [B18](../game/DIEU-KHIEN-B18.md) · Cần trái, nhảy, đổi mục tiêu, cơm, hồi chiêu và phép thử cảm ứng.
 
 [Trang chính](../README.md) · [Tất cả tệp](tra-cuu/README.md) · [Thứ tự làm game](LO-TRINH-DE-DOC.md) · [Mẫu giao việc](GIAO-VIEC.md)

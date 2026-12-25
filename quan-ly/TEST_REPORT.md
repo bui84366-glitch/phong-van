@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.36
+# Kiểm tra bàn giao · 0.43.37
+
+## 0.43.37 · 25/12/2026
+
+Đối chiếu mã ảnh với 4eef5d5 và rà tệp trên main theo mã đối tượng Git của các mẫu sân cũ. Chỉ còn một ảnh trong game/anh-mau. Chưa thử cảm ứng trên máy thật.
 
 ## 0.43.36 · 25/12/2026
 

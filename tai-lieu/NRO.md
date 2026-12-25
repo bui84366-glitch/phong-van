@@ -1,5 +1,7 @@
 # Ngọc Rồng Online · Cách đưa thế giới truyện vào trò chơi
 
+[Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
+
 ## Di chuyển, chọn địch và ra chiêu · 25/12/2026
 
 **Kết luận cho sân tập.** Phải tách ba trạng thái để kiểm thử riêng. Ai đang bị nhắm tới? Chiêu nào đang được chọn? Nhân vật đã thực hiện đòn nào? Viền xanh của một ô không chứng minh đòn đã trúng.

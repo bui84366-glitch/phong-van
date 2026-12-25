@@ -1,5 +1,7 @@
 # Phong Vân · Điều khiển điện thoại B18
 
+[Bốn thẻ, luồng chơi và chức năng cần thêm](GIAO-DIEN-CHUC-NANG.md) · Mẫu chốt tại `4eef5d5`, năm nhân vật bằng 105% kích thước gốc.
+
 **25/12/2026 · Đã duyệt B18 làm mẫu duy nhất cho sân học viện.** Bản Godot chưa tích hợp giao diện này. Giá trị 3s và số cơm 3 là ví dụ, khi chạy lấy dữ liệu trận.
 
 ![Sân học viện B18 · Mẫu duy nhất đã duyệt](anh-mau/san-nam-nguoi-b18.png)

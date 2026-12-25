@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.36
+# Việc tiếp theo · 0.43.37
+
+## 0.43.37 · 25/12/2026
+
+Khi triển khai, thử kéo lên nhảy, đổi mục tiêu và vị trí Né trên hai tỉ lệ màn hình trước. [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
 
 ## 0.43.36 · 25/12/2026
 
