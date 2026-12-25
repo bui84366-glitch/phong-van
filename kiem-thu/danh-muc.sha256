@@ -1,4 +1,4 @@
-# Phong Van · 1824 files
+# Phong Van · 1827 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -769,7 +769,7 @@ eae858d59ec16bd554b92ff8429656b6e1fca6ef98394c96e58d4e18a48f31ed  godot/am/xoay.
 ddcb97b2cdd4cb1c8e9d0ebadafe5c4b0f0b614dc43dbfd858086b4f639ff3a1  godot/am/xoay.wav.import
 d8af05e6b6bdd928241f69468655eeee2c421f4674bd677852baaf5b3a14bd49  godot/canh/bac_go.gd
 561d03400d3f72a7ac3c1daf01cd6adc6638f9354264cb80d505420c981f627c  godot/canh/bac_go.gd.uid
-6cf06c721e99adcaac540619dc6fedc35e71c908c53ca01eb5e282c37cae62a2  godot/canh/buoi_hoc.gd
+6641ad78b0c4b1ab356aa0b2cd99d3342b603b67154987055c48e3ca7d30ea93  godot/canh/buoi_hoc.gd
 fa3bce659d6e7d1caa60942b50d08c6567021d08a9593dca23e1bfc635ba9817  godot/canh/buoi_hoc.gd.uid
 7b367384fb6fb76270af4c28fbc3ae49f6eb2adf766f8a6970056ac14a2ee8e5  godot/canh/buoi_hoc.tscn
 6befaf9e89f515b6e335f776a58908839356ebf51f2d4ea38c55c18d9496cd55  godot/canh/dong_san.gd
@@ -802,6 +802,7 @@ cbf437bf71c8536a7aaed632dce2583ea5ec97c07efffc625c31991d1027ba3b  godot/chu/Medi
 6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85  godot/chu/OFL.txt
 5cb4804e60dcd08718491d8ccb5fe6f68c0d2907d23cb14c7a3e72709d312b23  godot/cong-cu/lay_hinh.py
 e4ee774aed4d33eed8efb597c89d1e36a99b9d1319588e971f4b42fcf72401c5  godot/cong-cu/lay_hinh_buoi_hoc.py
+2b109312c58d25caa0a736f1203687d9073bbd92549eefbc22dfd2ebec6c7531  godot/cong-cu/tach_ho_tong.py
 d25dc1ca88da0378f2725aa47eb2c3287b0d379fb01eda95963c686b7d9f2207  godot/cong-cu/tach_nam_nguoi.py
 29d1656a81b9e16258467a6d73069b5b54fed6eadd733adf450d43f7a08a75ad  godot/cong-cu/xuat_bang.js
 7018fe180dbb6656183e4db7bb1ff3f98336f43dda80db64ede4c2ee66877962  godot/cong-cu/xuat_lang.js
@@ -817,6 +818,8 @@ db1798b575c567d8fe97d65947f71fa7134a36cb04d1225cdcea398fe9fc25f8  godot/hinh/buo
 eb40c199ad6af25bbd5f9e0aae9b8068b980f6bde359d9262d3f525846da460e  godot/hinh/buoi-hoc/ban-la.png.import
 bf5721a79c244404ab1cbc3d9c0e02532055dbf9f547e62e6f23582b0da6fb90  godot/hinh/buoi-hoc/hoc-vien-nu.png
 52594ea3e345c1cffbcd69f1b923ef86f1a3a8bab990fa1a863d6eb6ee323b08  godot/hinh/buoi-hoc/hoc-vien-nu.png.import
+9d897a1850571e92bf9c352ba69982393d93fe55e767d6bfcee78f56fb8cacd4  godot/hinh/buoi-hoc/nguoi-trong-tranh.png
+88f6a0919495b1701fe5f33b25280fecfb4a7763f34e265cd3674eda6c8eeb4b  godot/hinh/buoi-hoc/nguoi-trong-tranh.png.import
 11a01a63f9dbd3a569847083d09fbdb2b3affe094fa6c0fc2c80a01254dd8241  godot/hinh/buoi-hoc/toc.png
 8af62614bb3fc31cb937d0ad2ea4871ba86ba52e17f20138fcd242a309526905  godot/hinh/buoi-hoc/toc.png.import
 6e83afe2059cccdb5ede1b763eacf241af81dd2343b9d6513994c2baab4a4b36  godot/hinh/hieu-ung/bao-chem.png
@@ -945,7 +948,7 @@ db6c48f20ccf280cba2273a23764df5f4c759ee216bf2f813800d57c6aa2d056  godot/mau/nam-
 bf8867857d5c72370938850c4ba54d615057f6c06941a6d9779ddf21118d6127  godot/thu/bai.gd
 25216cf5be07042344f91d3c27cf72874082ce8cafc24edc69059904974e9b18  godot/thu/bai.gd.uid
 b24e2da1ca1f3a9cba66807f0ffbec7d6e137d9c875f7656840d4d822ce107cb  godot/thu/bang-ghi.json
-ab9a958c1fbc7f953e2c89a993afc991b9407196d4071be02659b9c50e9ebc94  godot/thu/buoi.gd
+b458d2437f86432e5a52c1d53de143c6d6c04322142cb6843479e2a7ae87d621  godot/thu/buoi.gd
 971911f64cac7a5b2de3772d010bc6e26e5e1f259a50ff0fb91e477dfa5f6a6c  godot/thu/buoi.gd.uid
 96f86b002cba02560d886f6eb767b89a620e35d8406bfd6d1eb1f050ad33219f  godot/thu/chay.gd
 0950f14794825e34fdc7499cb30ab105dcaee323cff0eb4278c95c3278272b63  godot/thu/chay.gd.uid
@@ -965,7 +968,7 @@ bdebd33c90e9b135cb53a99984a246cc62b400a3e5ad6f9535b9d53898c1798b  godot/thu/thu_
 154cc3692352aba205c764e811d6d1a6f74aa06b3e258a1a39cef2ce2575d0d7  godot/thu/thu_hop_den.gd.uid
 a2513eace28f462b97f8faff500030cc2464ce212fe7a38a6f93a4aac91dc31a  godot/thu/thu_khoi_phuc.gd
 6f0bcf09aca7d21f95a24208d3f0eded2e231f11ec1f41462081e339e2196dd2  godot/thu/thu_khoi_phuc.gd.uid
-ab54c1f18fe32e4d0625a51423500efc298a515047e362089f3876e66adaae57  godot/thu/thu_nhom.gd
+a4125ca180e16b3332106ab54eeaccda899f9d81f05ae690b1e93abae248bb70  godot/thu/thu_nhom.gd
 5e36a1cc0ac18a1260ef5ffc8b2c3cabc97a83ac32eae53c3da07c340833e4ad  godot/thu/thu_nhom.gd.uid
 f91453ceb216876218c71be5a562ebb5c7afb844a80d7f6955a8f1b778e0d4c0  godot/thu/thu_phan_than.gd
 e691a94b209f76db995a45c476a6fd7555ce9dc25f3246d1c436a5d94b7f37aa  godot/thu/thu_phan_than.gd.uid

@@ -7,6 +7,9 @@ const BAC := [{a = 300.0, b = 530.0, y = 515.0}, {a = 530.0, b = 770.0, y = 450.
 const SAN := {rong = 2732.0, cao = 768.0, vach = [], cay = [], nuoc = [], bac = [{a = 0.0, b = 2732.0, y = DAT, day = true}, BAC[0], BAC[1]]}
 const THAY := 960.0
 const BAN := {"la": [1160.0, "Lá"], "dau": [1310.0, "Đấu"], "kinh": [1460.0, "Kính"], "bim": [1610.0, "Bím"]}
+## Người trong tranh hộ tống rừng trúc, nói chuyện thêm cho vui, không tính vào bài. Số cuối là ô trong tờ hình.
+const KHACH := {"tin": [225.0, "Chú Tín", 2], "mai": [1755.0, "Tiểu Mai", 0], "truc": [2290.0, "Thanh Trúc", 3], "tim": [2500.0, "Bóng Tím", 4]}
+const CO_TRANH := .365       ## người trong tranh cao gần bằng Hạ Phong trong sân
 const MOC := [1900.0, 2120.0]
 const TAM_NOI := 95.0
 const PHIM := {trai = [KEY_LEFT, KEY_A], phai = [KEY_RIGHT, KEY_D], len = [KEY_UP, KEY_W], xuong = [KEY_DOWN, KEY_S], nhay = [KEY_SPACE], danh = [KEY_J, KEY_ENTER], ne = [KEY_K, KEY_SHIFT], noi = [KEY_E]}
@@ -15,6 +18,10 @@ const LOI_BAN := {
 	"dau": ["Tớ là Đấu. Sáng nào tớ cũng tập trước khi mặt trời mọc.", "Hôm nào đấu tập với tớ một trận, %s!"],
 	"kinh": ["Mình là Kính. Mình ghi lại mọi điều thầy dặn, quên thì hỏi mình.", "Mộc nhân ở cuối sân nặng lắm, đứng sát vào mới đánh tới."],
 	"bim": ["Tớ là Bím! Tớ ném phi tiêu trúng đích từ năm bảy tuổi đấy.", "Nhưng thầy bảo tớ hay hấp tấp, hì."],
+	"tin": ["Ôi, cháu làm chú giật cả mình! Chú là Tín, đưa thư của làng.", "Lá thư này gửi tận tay thầy cháu. Sân tập ở phía trước, qua hai bậc gỗ là tới."],
+	"mai": ["Tớ là Tiểu Mai, học trên cậu một lớp. Phi tiêu phải cầm lỏng tay thì mới bay thẳng.", "Đánh mộc nhân thì cứ đứng sát vào, đừng sợ nó, %s!"],
+	"truc": ["Suỵt... tớ là Thanh Trúc, đang tập kết ấn. Sai một ngón là phải làm lại từ đầu.", "Học hết bài chiếc lá rồi cậu cũng sẽ được học kết ấn."],
+	"tim": ["Hề hề, sợ chưa? Ta là Bóng Tím, trợ giảng đóng vai kẻ địch cho các trò tập né.", "Hôm nay cứ đánh mộc nhân đã. Tới buổi đấu tập, ta sẽ không nương tay đâu."],
 }
 
 var noi_luu := HoSo.NOI
@@ -30,6 +37,7 @@ var dang_noi := ""
 var qua_bac := false
 var nhap := 0.0
 var nguoi: HinhNguoi
+var bong_tim: Sprite2D
 var may := Camera2D.new()
 var hu: HieuUng = HieuUng.new()
 var chi := Node2D.new()      ## mũi tên chỉ việc, tên người, vạch đứng
@@ -48,7 +56,10 @@ func _ready() -> void:
 	var go := Node2D.new()
 	go.draw.connect(_ve_bac.bind(go))
 	add_child(go)
-	_dat_nguoi(load("res://hinh/thay-bach-moc.png"), THAY, Vector2(-80, -132), 1.0, -8)
+	_dat_nguoi(_trong_tranh(1), THAY, Vector2(-170, -350), CO_TRANH)
+	for k in KHACH:
+		_dat_nguoi(_trong_tranh(KHACH[k][2]), KHACH[k][0], Vector2(-170, -350), CO_TRANH)
+	bong_tim = get_child(-1)
 	var i := 0
 	for b in BAN:  # thứ tự la, dau, kinh, bim = Nhom 0..3
 		_dat_nguoi(Nhom.lay(i), BAN[b][0], -Nhom.chan(i), 110.0 / Nhom.O[i].size.y)
@@ -79,6 +90,13 @@ func _ready() -> void:
 	am.doi_nhac("san-nang")
 	am.dat_nen(true)
 	mo()
+
+func _trong_tranh(o: int) -> AtlasTexture:
+	var t := AtlasTexture.new()
+	t.atlas = load("res://hinh/buoi-hoc/nguoi-trong-tranh.png")
+	t.region = Rect2(o * 340, 0, 340, 350)
+	t.filter_clip = true
+	return t
 
 func _dat_nguoi(h: Texture2D, x: float, neo: Vector2, co: float, lech := 0.0) -> void:
 	var s := Sprite2D.new()
@@ -169,11 +187,14 @@ func _ten_thay() -> String:
 	return HoSo.bang.lang[hs.lang].thay
 
 func _cho(ai: String) -> float:
-	return THAY if ai == "thay" else BAN[ai][0]
+	return THAY if ai == "thay" else (KHACH[ai] if ai in KHACH else BAN[ai])[0]
+
+func _ten(ai: String) -> String:
+	return _ten_thay() if ai == "thay" else (KHACH[ai] if ai in KHACH else BAN[ai])[1]
 
 func gan_ai() -> String:
 	var ra := ""
-	for a in ["thay"] + BAN.keys():
+	for a in ["thay"] + BAN.keys() + KHACH.keys():
 		if absf(_cho(a) - w.p.x) < TAM_NOI and (ra == "" or absf(_cho(a) - w.p.x) < absf(_cho(ra) - w.p.x)):
 			ra = a
 	return ra
@@ -184,7 +205,7 @@ func noi(ai: String) -> void:
 	dang_noi = ai
 	dich_x = null
 	w.p.h = 1 if _cho(ai) > w.p.x else -1
-	var t: String = _ten_thay() if ai == "thay" else BAN[ai][1]
+	var t: String = _ten(ai)
 	var cau: Array = LOI_BAN[ai] if ai != "thay" else {
 		"gap-thay": ["Con là %s phải không? Chào mừng tới học viện." % hs.ten, "Bốn bạn đứng bên kia học cùng lớp con. Tới chào các bạn rồi quay lại đây."],
 		"lam-quen": ["Còn bạn con chưa chào đấy. Cứ tới gần rồi bấm nút nói chuyện."],
@@ -198,7 +219,7 @@ func noi(ai: String) -> void:
 func het_thoai() -> void:
 	var ai := dang_noi
 	dang_noi = ""
-	if ai == "":
+	if ai == "" or ai in KHACH:
 		return
 	var tn := hs.tn
 	var so_quen := hs.quen.size()
@@ -237,7 +258,7 @@ func cham(man: Vector2) -> void:
 		return
 	var cho := get_canvas_transform().affine_inverse() * man
 	toi_noi = ""
-	for a in ["thay"] + BAN.keys():
+	for a in ["thay"] + BAN.keys() + KHACH.keys():
 		if Rect2(_cho(a) - 48, DAT - 165, 96, 175).has_point(cho):
 			toi_noi = a
 			dich_x = _cho(a) - 62 * signf(_cho(a) - w.p.x)
@@ -273,6 +294,7 @@ func giu(ten: String) -> bool:
 
 func _physics_process(giay: float) -> void:
 	nhap += giay
+	bong_tim.position.y = DAT - 46 * absf(sin(nhap * 2.2))      # nhún nhảy tại chỗ
 	var i := nhan
 	nhan = {}
 	i.x = 0
@@ -355,8 +377,8 @@ func _ve_bac(n: Node2D) -> void:
 func _ve_chi() -> void:
 	if hud.man == "tao" or hud.man == "chan":
 		return
-	for a in ["thay"] + BAN.keys():
-		var t: String = _ten_thay() if a == "thay" else BAN[a][1]
+	for a in ["thay"] + BAN.keys() + KHACH.keys():
+		var t: String = _ten(a)
 		var cho := Vector2(_cho(a) - 90, DAT - 144)
 		chi.draw_string_outline(Hud.CHU, cho, t, HORIZONTAL_ALIGNMENT_CENTER, 180, 17, 6, Color("17101f"))
 		chi.draw_string(Hud.CHU, cho, t, HORIZONTAL_ALIGNMENT_CENTER, 180, 17, Color("a9ec94") if a in hs.quen else Color("ffe9b8"))

@@ -140,6 +140,23 @@ func chay() -> void:
 	kiem(san.hs.buoc == "xong" and san.hs.cong.hp == 1 and san.w.p.hp_max == 110, "mở lại vẫn giữ điểm đã cộng")
 	await chup("8-xong")
 
+	# Năm người trong tranh rừng trúc: tới nói chuyện được, không làm đổi bài hay thưởng
+	var truoc: Dictionary = san.hs.ra()
+	for k in ["mai", "truc", "tim", "tin"]:
+		san.w.p.x = maxf(60, san.KHACH[k][0] - 260)
+		san.nguoi.position.x = san.w.p.x
+		san.may.position.x = san.KHACH[k][0]
+		await nhip(30)
+		var cho: Vector2 = san.get_canvas_transform() * Vector2(san.KHACH[k][0], san.DAT - 50)
+		cham(cho)
+		await process_frame
+		await nhip(2)
+		cham(cho, false)
+		kiem(await cho_toi(func(): return not hud.thoai.is_empty(), 200) and hud.thoai[0][0] == san.KHACH[k][1], "chạm vào %s thì tới nói chuyện" % san.KHACH[k][1])
+		await chup("k-" + k)
+		await het_loi()
+	kiem(san.hs.ra() == truoc, "nói chuyện thêm không đổi bài và thưởng")
+
 	await bam("lai")
 	await bam("thoi")
 	kiem(hud.man == "choi" and san.hs.ten == "Tiểu Mai", "đổi ý không làm lại thì nhân vật còn nguyên")
