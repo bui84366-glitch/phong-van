@@ -1,5 +1,7 @@
 # Thiết kế màn Học viện ninja
 
+[B6](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. Giảm vệt phản sáng trên các nút và thanh trạng thái.
+
 [B5](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. B3 và B4 dùng để so sánh.
 
 [Sân học viện B4](SO-SANH-SAN.md) giữ nguyên năm nhân vật B2. Ưu tiên giao diện dễ đọc theo phong cách NRO. B3 giữ để đối chiếu.

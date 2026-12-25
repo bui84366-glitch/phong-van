@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.27
+# Tiếp quản Phong Vân · 0.43.28
+
+## 0.43.28 · 25/12/2026
+
+[B6](../game/SO-SANH-SAN.md) giảm độ bóng của B5, chờ duyệt.
 
 ## 0.43.27 · 25/12/2026
 

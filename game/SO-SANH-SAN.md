@@ -1,5 +1,13 @@
 # So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
 
+## B6 · Giảm độ bóng
+
+[![Sân học viện B6](anh-mau/san-nam-nguoi-b6.png)](anh-mau/san-nam-nguoi-b6.png)
+
+So với [B5](anh-mau/san-nam-nguoi-b5.png), thanh máu, nút đánh và cần di chuyển đã bỏ vệt sáng trắng. Năm ô kỹ năng bớt phát sáng, vẫn giữ số và màu riêng. Giữ nguyên năm nhân vật.
+
+25/12/2026 · ChatGPT dùng ImageGen chỉnh B5 và ImageMagick giữ vùng nhân vật. PNG 1670 × 941, chỉ duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `d857a5303b77cf7ef70cc92d2e41b4265833df17a9862935b41abf69cdd72602`.
+
 ## B5 · Cân bằng hai bản B3 và B4
 
 [![Sân học viện B5](anh-mau/san-nam-nguoi-b5.png)](anh-mau/san-nam-nguoi-b5.png)

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.27
+# Lỗi và trở ngại · 0.43.28
+
+## 0.43.28 · 25/12/2026
+
+B6 chưa phân biệt ô đang chọn bằng viền xanh như B5.
 
 ## 0.43.27 · 25/12/2026
 

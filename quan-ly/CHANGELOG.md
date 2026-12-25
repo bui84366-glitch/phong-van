@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.28 · 25/12/2026
+
+Giảm độ bóng ở thanh trạng thái và nút điều khiển B6. Giữ các mẫu trước.
+
 ## 0.43.27 · 25/12/2026
 
 B5 kết hợp cảnh chi tiết và khung tên xanh. Giữ các mẫu trước.

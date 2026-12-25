@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.27
+# Việc tiếp theo · 0.43.28
+
+## 0.43.28 · 25/12/2026
+
+Kiểm tra độ rõ của kỹ năng đang chọn trên điện thoại.
 
 ## 0.43.27 · 25/12/2026
 
