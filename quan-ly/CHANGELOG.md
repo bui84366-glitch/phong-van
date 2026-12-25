@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.39 · 25/12/2026
+
+[Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Thêm 5 bảng ảnh, PDF, hai danh mục và kế hoạch vẽ theo vai.
+
 ## 0.43.38 · 25/12/2026
 
 Thêm game/giao-dien với 10 ảnh và trang xem chung. Giữ các mã ảnh để tra cứu.

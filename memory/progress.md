@@ -1,5 +1,7 @@
 # Tiến độ
 
+[Sổ nhân vật · 19 trang và kế hoạch vẽ](../tai-nguyen/nhan-vat/ra-soat/README.md) · 25/12/2026
+
 25/12/2026 · Lưu [10 ảnh giao diện](../game/giao-dien/README.md) để xem lại. Không thay sân B18.
 
 [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md) · B18 đã chốt, chưa triển khai giao diện mới trong Godot.

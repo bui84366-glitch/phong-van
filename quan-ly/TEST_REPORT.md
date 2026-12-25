@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.38
+# Kiểm tra bàn giao · 0.43.39
+
+## 0.43.39 · 25/12/2026
+
+[Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Đối chiếu 97 lượt dẫn tới 96 ảnh. Bảng nam có 15 hình khác nhau trên 16 ô. Đã kiểm bố cục 19 trang, chưa thử chuyển động.
 
 ## 0.43.38 · 25/12/2026
 

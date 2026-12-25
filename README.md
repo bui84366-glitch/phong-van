@@ -1,5 +1,7 @@
 # Phong Vân
 
+[Sổ nhân vật · 19 trang và kế hoạch vẽ](tai-nguyen/nhan-vat/ra-soat/README.md) · 25/12/2026
+
 **[Xem 10 ảnh giao diện mới nhất](game/giao-dien/README.md)** · Nhiệm vụ, Hành trang, Kỹ năng và Chức năng.
 
 **[Sân học viện B18](game/DIEU-KHIEN-B18.md)** · Bản chốt với 5 nhân vật tăng 5%. [Giao diện chức năng và thứ tự triển khai](game/GIAO-DIEN-CHUC-NANG.md). Bản Godot hiện tại chưa tích hợp bố cục này.

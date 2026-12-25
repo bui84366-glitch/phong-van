@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[Sổ nhân vật · 19 trang và kế hoạch vẽ](../tai-nguyen/nhan-vat/ra-soat/README.md) · 25/12/2026
+
 [10 ảnh giao diện](../game/giao-dien/README.md) · Xem theo mã 01–09, gồm các trạng thái 03A–B và 05A–C.
 
 [Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)

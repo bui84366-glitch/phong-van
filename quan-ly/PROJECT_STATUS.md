@@ -1,4 +1,8 @@
-# Tiến độ 0.43.38 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.39 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.39 · 25/12/2026
+
+[Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Đã phân loại ảnh theo bốn đợt. Chưa thay hình trong game.
 
 ## 0.43.38 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.38
+# Lỗi và trở ngại · 0.43.39
+
+## 0.43.39 · 25/12/2026
+
+[Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Ô 13 nam trùng ô đứng. Nữ dùng mẫu cũ. Bạch Mộc khác tạo hình giữa hai cảnh.
 
 ## 0.43.38 · 25/12/2026
 

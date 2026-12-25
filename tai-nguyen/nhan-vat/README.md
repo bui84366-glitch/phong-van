@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+[Sổ nhân vật · 19 trang và kế hoạch vẽ](ra-soat/README.md) · 25/12/2026
+
 [Bản 02 · Huy hiệu, dấu gia tộc và cách chọn 3 bộ nam](NGOAI-HINH.md)
 
 **[Chọn ngoại hình theo gia tộc · Xem mẫu tóc nam và 18 dấu](NGOAI-HINH.md)**

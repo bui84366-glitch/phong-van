@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.38
+# Tiếp quản Phong Vân · 0.43.39
+
+## 0.43.39 · 25/12/2026
+
+[Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Xem các cặp 01–04 trước khi vẽ. Giữ sân B18 và ảnh gốc.
 
 ## 0.43.38 · 25/12/2026
 

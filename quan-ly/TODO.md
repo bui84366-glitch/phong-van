@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.38
+# Việc tiếp theo · 0.43.39
+
+## 0.43.39 · 25/12/2026
+
+[Sổ nhân vật](../tai-nguyen/nhan-vat/ra-soat/README.md) · Duyệt nữ kiếm khách đứng và chạy, Hạ Phong viết bài, thầy Bạch Mộc ở hai cảnh.
 
 ## 0.43.38 · 25/12/2026
 

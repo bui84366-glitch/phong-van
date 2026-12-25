@@ -781,6 +781,20 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [trung-don.png](../../tai-nguyen/nhan-vat/hoc-vien/trung-don.png) | Ảnh |
 | [viet-bai.png](../../tai-nguyen/nhan-vat/hoc-vien/viet-bai.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/ra-soat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [01.jpg](../../tai-nguyen/nhan-vat/ra-soat/01.jpg) | Ảnh |
+| [02.jpg](../../tai-nguyen/nhan-vat/ra-soat/02.jpg) | Ảnh |
+| [03.jpg](../../tai-nguyen/nhan-vat/ra-soat/03.jpg) | Ảnh |
+| [04.jpg](../../tai-nguyen/nhan-vat/ra-soat/04.jpg) | Ảnh |
+| [05.jpg](../../tai-nguyen/nhan-vat/ra-soat/05.jpg) | Ảnh |
+| [Danh-muc.csv](../../tai-nguyen/nhan-vat/ra-soat/Danh-muc.csv) | Bảng dữ liệu |
+| [Phieu-anh-goc.csv](../../tai-nguyen/nhan-vat/ra-soat/Phieu-anh-goc.csv) | Bảng dữ liệu |
+| [README.md](../../tai-nguyen/nhan-vat/ra-soat/README.md) | Phong Vân · Sổ nhân vật và kế hoạch vẽ |
+| [So-nhan-vat.pdf](../../tai-nguyen/nhan-vat/ra-soat/So-nhan-vat.pdf) | Tệp dự án |
+
 ## tai-nguyen/san-tap
 
 | Mở tệp | Nội dung hoặc loại |
