@@ -2,7 +2,8 @@ extends Node2D
 ## Sân thử phân thân. Đọc phím và chuột đưa vào Tran, rồi vẽ lại theo Tran. Luật nằm hết trong thư mục luat.
 
 const DAT := 585.0
-const SAN := {rong = 2732.0, cao = 768.0, vach = [], cay = [], nuoc = [], bac = [{a = 0.0, b = 2732.0, y = DAT, day = true}]}
+const BacGo := preload("res://canh/bac_go.gd")
+const SAN := {rong = 2732.0, cao = 768.0, vach = [], cay = [], nuoc = [], bac = [{a = 0.0, b = 2732.0, y = DAT, day = true}, BacGo.BAC[0], BacGo.BAC[1]]}
 const SUC := 110e3
 const O := ["phan-than", "phan-than-bong", "the-than", "cau-lua", "loc-la"]
 const PHIM := {

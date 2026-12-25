@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.1 · 25/12/2026
+
+Thêm hai bậc gỗ do Claude vẽ bằng mã trong bac_go.gd, dùng chung tọa độ vẽ và chỗ đứng. Gắn vào san_thu.tscn và thêm tám bài kiểm. Giữ nguyên mẫu hình từ 59cad1f. Mốc trước có thể mở riêng là 227d341.
+
 ## 0.43.0 · 25/12/2026
 
 Ghép luật, bài kiểm và cảnh của Claude ec2ac52. Giữ cảnh nghe ở san_am.tscn. Thêm DongSan, kiểm mở đóng, bài kiểm độc lập và hai lối mở trên Windows. Hình lấy từ kho qua [công cụ của Claude](../godot/cong-cu/lay_hinh.py), phông chữ kèm [giấy phép](../godot/chu/OFL.txt). Mã từng tệp nằm trong danh mục SHA-256. Dùng nội bộ. Khôi phục nền cũ bằng bản sao riêng của 6ca4d87.

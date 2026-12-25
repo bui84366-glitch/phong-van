@@ -1,4 +1,9 @@
-# Việc tiếp theo · 0.43.0
+# Việc tiếp theo · 0.43.1
+
+## 0.43.1 · 25/12/2026
+
+1. Codex mở bản chơi riêng bằng Godot 4.8 từ mã đã tải về, kiểm trên cửa sổ thật.
+2. Kiểm mẫu bốn bạn cùng lớp và mười mẫu hiệu ứng. Chỉ triển khai hàng loạt khi chủ dự án duyệt. Bốn hình mẫu gốc thiếu từ đầu vẫn cần đối chiếu riêng.
 
 ## 0.43.0 · 25/12/2026
 

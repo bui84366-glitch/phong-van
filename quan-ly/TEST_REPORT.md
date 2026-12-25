@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.0
+# Kiểm tra bàn giao · 0.43.1
+
+## 0.43.1 · 25/12/2026
+
+Godot 4.8 trên Windows 11, GTX 1660 SUPER. Lần đầu 7/8 bài bậc đạt, sửa cách kiểm độ cao rồi đạt đủ 8. Toàn bộ 62/62 bài Godot đạt. Chạy thu/man.gd có hình đạt 22/22, gồm giữ và thả S, đánh, hợp kích, đổi chỗ rồi mở trợ giúp. Kiểm âm thu/am_song.gd đạt 24/24. Không có lỗi giữ tài nguyên trong ba lượt này.
+
+Khi tắt đồng bộ khung hình, bài bấm thử đếm 1.065 khung đủ 8 bóng và 8 quái có trùm, trung bình 234 hình/giây, tự bổ sung bóng và máu lúc đo. Phép đo riêng ở 1366 × 768 với tám địch ở chế độ bia đạt trung bình 240 hình/giây trong 5 giây. Đủ 8 bóng, 8 địch và dấu người thật ở cả 1.202 khung. Đây là đo trong sân thử. Ảnh kiểm tách khỏi mã.
 
 ## 0.43.0 · 25/12/2026
 

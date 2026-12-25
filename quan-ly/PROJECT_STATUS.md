@@ -1,4 +1,8 @@
-# Tiến độ 0.43.0 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.1 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.1 · 25/12/2026
+
+Sân Godot 4.8 có hai bậc gỗ giữa mộc nhân và trùm. Tám bóng có thể xuất hiện trên bậc. Có mười mẫu hiệu ứng ở thư mục tài nguyên, chưa thay hiệu ứng đang chạy. Đã xác minh GitHub riêng tư và ZIP mốc 227d341 gồm 1.711 tệp trong danh mục. Đã nhận mốc 59cad1f của Claude.
 
 ## 0.43.0 · 25/12/2026
 

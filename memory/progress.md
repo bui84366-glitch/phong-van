@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · [Sân nhiều bậc](../godot/PHAN-THAN.md) đã qua kiểm Godot 4.8. Mẫu hình ở 59cad1f đang đợi duyệt. Mốc trước 227d341 đã kiểm sau giải nén, có .agents, không có .git.
+
 25/12/2026 · Đã ghép sân phân thân của Claude từ ec2ac52, thêm đóng cửa sổ và hai cách mở Godot. Xem [mốc kiểm mới nhất](../quan-ly/TEST_REPORT.md).
 
 Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [việc tiếp](../quan-ly/TODO.md), [kiểm thử](../quan-ly/TEST_REPORT.md), [lỗi](../quan-ly/BUGS.md) và [lịch sử](../quan-ly/CHANGELOG.md). Mỗi lần tiếp quản so mã Git thực với bản bàn giao.

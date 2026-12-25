@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3]
+[gd_scene load_steps=11 format=3]
 
 [ext_resource type="Script" path="res://canh/san_thu.gd" id="1"]
 [ext_resource type="Texture2D" path="res://hinh/nen-hoc-vien.png" id="2"]
@@ -9,6 +9,7 @@
 [ext_resource type="Script" path="res://canh/hud.gd" id="8"]
 [ext_resource type="Texture2D" path="res://hinh/thay-bach-moc.png" id="9"]
 [ext_resource type="Script" path="res://canh/dong_san.gd" id="10"]
+[ext_resource type="Script" path="res://canh/bac_go.gd" id="11"]
 
 [node name="SanThu" type="Node2D"]
 script = ExtResource("1")
@@ -29,6 +30,9 @@ scale = Vector2(0.8135, 0.8135)
 texture = ExtResource("2")
 centered = false
 flip_h = true
+
+[node name="BacGo" type="Node2D" parent="."]
+script = ExtResource("11")
 
 [node name="ThayBachMoc" type="Sprite2D" parent="."]
 position = Vector2(250, 577)

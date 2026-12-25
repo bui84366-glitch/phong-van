@@ -1,5 +1,7 @@
 # Kỹ năng phân thân · luật, kế hoạch, kết quả
 
+Bên phải hai mộc nhân có hai bậc gỗ. Chạy sang phải và giữ Space để lên từng bậc. Bấm xuống để trở về nền. Có thể thử gọi tám bóng sát mép bậc.
+
 ## Chơi trên máy Văn Anh · 25/12/2026
 
 Mở [Mo-Godot.cmd](Mo-Godot.cmd) để vào cảnh [sân tập](canh/san_thu.tscn) trong Godot, nhấn F5 để chơi. [Choi.cmd](Choi.cmd) vào thẳng trận. Hai tệp ưu tiên GODOT_EXE nếu đã đặt, sau đó tìm Godot 4.8 của máy và bản dự phòng 4.7.2. Có thể nhập [project.godot](project.godot) từ trình quản lý dự án. Giữ thư mục chơi tách khỏi thư mục phát triển.

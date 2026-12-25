@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.0
+# Lỗi và trở ngại · 0.43.1
+
+## 0.43.1 · 25/12/2026
+
+Bài thử nhảy thẳng ban đầu đòi cao hơn khả năng bật của nhân vật. Đã kiểm trực tiếp hướng đi qua sàn, rơi và đứng trên bậc, giữ vật lý cũ. Khi tám bóng cùng ép sát trùm có thể che nhau. Dấu nhận ra người thật vẫn hiện. Chưa kiểm điện thoại hay mạng.
 
 ## 0.43.0 · 25/12/2026
 

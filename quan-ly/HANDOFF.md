@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.0
+# Tiếp quản Phong Vân · 0.43.1
+
+## 0.43.1 · 25/12/2026
+
+Đọc [hướng dẫn chơi](../godot/PHAN-THAN.md) và [bảng mẫu](../tai-nguyen/ve-lai/THEO-DOI.md). Đã nhận 59cad1f từ GitHub, giữ sân và hai lối mở của 227d341. Nhật ký trao đổi chỉ dùng tham khảo. Codex kiểm và đẩy từng mốc, báo mã cho các bên trước khi ghép tiếp.
 
 ## 0.43.0 · 25/12/2026
 
