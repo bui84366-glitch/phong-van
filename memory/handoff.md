@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+Tra [bản đồ công việc](../quan-ly/BAN-DO.md) để tìm tài liệu, phần thực hiện và phép thử tương ứng. Khi đổi cấu trúc, cập nhật [mục lục](../kiem-thu/README.md).
+
 1. Đọc [quy tắc chung](../AGENTS.md), [bàn giao hiện hành](../quan-ly/HANDOFF.md) và làm theo thứ tự ở đó.
 2. Đọc [yêu cầu](requirements.md), [quyết định](decisions.md), [tiến độ](progress.md), [kinh nghiệm](lessons-learned.md). Kiểm lại đầu main, quyền kho riêng tư và thay đổi chưa lưu trong từng thư mục. Đừng coi bản đang chạy trong trình sửa là bản trên GitHub.
 3. Theo [phân công](../dieu-phoi/README.md). Mỗi tệp có một người ghi. Nếu phiên hết lượt, giữ phần dở và ghi rõ người nhận, đường dẫn tương đối, phép thử còn thiếu và mốc có thể phục hồi vào [TODO](../quan-ly/TODO.md).

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.4 · 25/12/2026 · Tra cứu
+
+Thêm [bản đồ](BAN-DO.md), [mẫu giao việc](GIAO-VIEC.md), [các trang tra cứu](tra-cuu/README.md) và [công cụ lập mục lục](../kiem-thu/muc-luc.py). Bổ sung lối vào ở trang chính, bộ nhớ và quy trình kiểm.
+
 ## 0.43.3 · 25/12/2026
 
 Từ bc00712, thêm [lộ trình dễ đọc](LO-TRINH-DE-DOC.md), cập nhật README, bảng theo dõi hình, báo cáo và bộ nhớ. Giữ nguyên mã chơi, hình, âm và dữ liệu. Các mục cũ là lịch sử.

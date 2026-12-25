@@ -1,5 +1,23 @@
 # Kiểm tra bản thử cũ tại máy
 
+## Cập nhật mục lục GitHub trước khi lập danh mục bảo toàn
+
+Từ gốc kho, đưa đúng các tệp mới và thay đổi đã rà vào Git bằng git add. Chạy lần lượt các lệnh sau. Dừng nếu có lỗi.
+
+```sh
+python3 kiem-thu/muc-luc.py --ghi
+git add quan-ly/tra-cuu
+python3 kiem-thu/muc-luc.py
+python3 kiem-thu/kiem-tra-ban-giao.py --lap-danh-muc
+git add kiem-thu/danh-muc.sha256
+git diff --cached --check
+python3 kiem-thu/kiem-tra-ban-giao.py
+```
+
+Trên ZIP đã giải nén, chỉ chạy hai lệnh Python không có tùy chọn. Mục lục đọc tên từ Git hoặc danh mục SHA-256 trong ZIP. Tiêu đề và chú thích đầu tệp giúp tra cứu, không xác nhận tính năng đã chạy. Khi đổi liên hệ giữa các phần, cập nhật [bản đồ](../quan-ly/BAN-DO.md) bằng tay.
+
+## Kiểm bản web cũ
+
 [Lưu từng mốc và khôi phục](LUU-GIT.md) · [Kết quả theo phiên bản](../quan-ly/TEST_REPORT.md)
 
 Chạy từ gốc dự án. Các lệnh mô phỏng đã được thử với Node.js 24.22.3. Không cần tải thư viện npm.

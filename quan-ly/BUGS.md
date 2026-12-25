@@ -1,5 +1,9 @@
 # Lỗi và trở ngại · 0.43.3
 
+## 0.43.4 · 25/12/2026 · Tra cứu
+
+Mục lục thủ công dễ bỏ sót tệp ẩn hoặc tệp mới. Đã thêm công cụ đối chiếu với Git. Quan hệ giữa các chức năng vẫn cần người sửa rà lại. Các lỗi game trước đây giữ nguyên trạng thái.
+
 ## 0.43.3 · 25/12/2026
 
 Trang chính từng dẫn tới mẫu 01 và bản web cũ, mô tả sai quyền xem. Đã sửa liên kết, hướng dẫn và bảng việc. Godot khi nhập trong môi trường hạn chế báo lỗi mở cổng. Khi ép 60 khung hình/giây, hai bài giao diện báo còn tài nguyên lúc thoát. Cần kiểm lại trên máy chơi trước khi kết luận nguyên nhân.

@@ -1,0 +1,36 @@
+# Công cụ kiểm tra và danh mục bảo toàn
+
+[Tất cả nhóm](README.md) · [Theo công việc](../BAN-DO.md)
+
+Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại mục lục.
+
+## kiem-thu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [LUU-GIT.md](../../kiem-thu/LUU-GIT.md) | Lưu từng mốc mà vẫn khôi phục được |
+| [README.md](../../kiem-thu/README.md) | Kiểm tra bản thử cũ tại máy |
+| [check-enemies.js](../../kiem-thu/check-enemies.js) | Mã JavaScript |
+| [danh-muc.sha256](../../kiem-thu/danh-muc.sha256) | Mã đối chiếu |
+| [game-test-record.schema.json](../../kiem-thu/game-test-record.schema.json) | Dữ liệu |
+| [icons.py](../../kiem-thu/icons.py) | Công cụ Python |
+| [ket-qua-0.12.json](../../kiem-thu/ket-qua-0.12.json) | Dữ liệu |
+| [kiem-tra-ban-giao.py](../../kiem-thu/kiem-tra-ban-giao.py) | Công cụ Python |
+
+## kiem-thu/luu-tru
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [enemy-preview.js](../../kiem-thu/luu-tru/enemy-preview.js) | Mã JavaScript |
+| [run.py](../../kiem-thu/luu-tru/run.py) | Công cụ Python |
+
+## kiem-thu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [muc-luc.py](../../kiem-thu/muc-luc.py) | Công cụ Python |
+| [test-assets.py](../../kiem-thu/test-assets.py) | Công cụ Python |
+| [test-battle-edges.js](../../kiem-thu/test-battle-edges.js) | Mã JavaScript |
+| [test-battle.js](../../kiem-thu/test-battle.js) | Mã JavaScript |
+| [test-buoi-dau.py](../../kiem-thu/test-buoi-dau.py) | Công cụ Python |
+| [test_audio.py](../../kiem-thu/test_audio.py) | Công cụ Python |

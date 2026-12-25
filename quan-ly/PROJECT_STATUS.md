@@ -1,5 +1,9 @@
 # Tiến độ 0.43.3 · Giai đoạn 01 · 25/12/2026
 
+## 0.43.4 · 25/12/2026 · Tra cứu
+
+Từ 31987c5 đã bổ sung [mục lục](tra-cuu/README.md) và đường tra theo 10 nhóm việc. Chỉ cập nhật tài liệu và công cụ quản lý. Mẫu 04 và hiệu ứng vẫn chờ duyệt.
+
 ## 0.43.3 · 25/12/2026
 
 Có [buổi học](../godot/Buoi-hoc.cmd), sân phân thân và cảnh xem lớp riêng. Mẫu 04 trùng tệp dùng trong Godot, chưa duyệt. [Thứ tự phát triển](LO-TRINH-DE-DOC.md). Kho riêng tư, main tại bc00712 trước lượt cập nhật tài liệu.

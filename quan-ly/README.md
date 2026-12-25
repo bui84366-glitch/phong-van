@@ -1,5 +1,7 @@
 # Theo dõi dự án
 
+[Bản đồ 10 nhóm việc](BAN-DO.md) · [Mẫu giao việc](GIAO-VIEC.md) · [Tra từng tệp](tra-cuu/README.md)
+
 **[Xem việc trước, việc sau và các lựa chọn của bạn](LO-TRINH-DE-DOC.md)**
 
 [Về trang chính](../README.md)

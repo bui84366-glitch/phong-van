@@ -1,5 +1,9 @@
 # Việc tiếp theo · 0.43.3
 
+## 0.43.4 · 25/12/2026 · Tra cứu
+
+Việc tiếp theo vẫn là kiểm buổi học trên Windows và lấy ý kiến về mẫu 04. Khi thêm tệp, người tổng hợp kiểm [mục lục](../kiem-thu/README.md). Khi thay đổi cách các phần liên kết, cập nhật cả [bản đồ](BAN-DO.md).
+
 ## 0.43.3 · 25/12/2026
 
 1. Codex kiểm buổi học trên Windows theo [ba bước](LO-TRINH-DE-DOC.md), ghi lỗi hiển thị và kiểm lưu. Cảnh đã có, bỏ qua chỉ dẫn viết mới bên dưới.

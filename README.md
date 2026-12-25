@@ -1,5 +1,9 @@
 # Phong Vân
 
+**Tra nhanh trên điện thoại** · [Tìm theo việc cần sửa](quan-ly/BAN-DO.md) · [Mẫu nhờ AI làm tiếp](quan-ly/GIAO-VIEC.md) · [Mục lục tất cả tệp](quan-ly/tra-cuu/README.md)
+
+Ví dụ, nếu đóng game rồi mất bài đang học, mở **Tìm theo việc cần sửa**, xem dòng **04**. Bạn chỉ cần kể đã làm gì và thấy gì.
+
 **25/12/2026 · Bản thử chơi đơn** · [Lộ trình và việc cần bạn duyệt](quan-ly/LO-TRINH-DE-DOC.md) · [Xem 10 hiệu ứng](tai-nguyen/ve-lai/hieu-ung/xem.png)
 
 ### Bắt đầu ở đây

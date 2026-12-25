@@ -1,5 +1,9 @@
 # Tiếp quản Phong Vân · 0.43.3
 
+## 0.43.4 · 25/12/2026 · Tra cứu
+
+Bắt đầu tại [bản đồ](BAN-DO.md) và [mẫu giao việc](GIAO-VIEC.md). Chọn đúng nhóm, kiểm phần liên quan và ghi thay đổi vào báo cáo tương ứng. Trạng thái game giữ như 0.43.3.
+
 ## 0.43.3 · 25/12/2026
 
 Đọc [bảng dành cho chủ dự án](LO-TRINH-DE-DOC.md) trước. Từ bc00712 đã có Buoi-hoc.cmd và mẫu 04. Giữ F5 vào sân thử. Xem kết quả Linux trước khi kiểm Windows.

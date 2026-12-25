@@ -1,5 +1,7 @@
 # Quy tắc làm việc của Phong Vân
 
+**Bổ sung 25/12/2026 · Tra cứu và bảo toàn.** Dùng [bản đồ](quan-ly/BAN-DO.md) và [mục lục](quan-ly/tra-cuu/README.md) khi rà toàn kho. Đọc kỹ phần đang làm, nguồn liên quan và các điểm phụ thuộc. Không cần chép lại cả kho vào câu trả lời. Bổ sung đường dẫn cho chức năng mới. [Lập và kiểm mục lục](kiem-thu/README.md) trước khi lập danh mục mã tệp. Giữ nguyên tư liệu và lịch sử.
+
 Trước mỗi lượt, cả ba AI đọc [bộ nhớ chung](memory/handoff.md) cùng bản bàn giao. ChatGPT Codex giữ quyền ghép, lưu và tổng hợp tài liệu. Claude Code triển khai trong thư mục riêng. [Google AI](GEMINI.md) kiểm độc lập. Chỉ một người sửa mỗi tệp. Không đẩy từ thư mục phụ.
 
 Áp dụng cho toàn kho. Bắt đầu từ [HANDOFF.md](quan-ly/HANDOFF.md). Làm việc bằng tiếng Việt dễ hiểu trên nhánh `main`, nhánh duy nhất trên GitHub theo yêu cầu của chủ dự án ngày 24/12/2026. Từ 25/12/2026 ChatGPT là tổng chỉ huy, mỗi AI làm ở thư mục riêng trên máy rồi mới ghép vào `main`, xem [điều phối ba AI](dieu-phoi/README.md). Đọc [hướng dẫn Claude](CLAUDE.md). Lần gộp trước đã có trong lịch sử. Trạng thái hiện tại nằm trong bàn giao, không suy ra từ các báo cáo cũ.

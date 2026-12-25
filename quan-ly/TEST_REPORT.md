@@ -1,5 +1,11 @@
 # Kiểm tra bàn giao · 0.43.3
 
+## 0.43.4 · 25/12/2026 · Tra cứu
+
+Bản nền 31987c5 đạt kiểm bàn giao với 1.831 mã và 1.410 liên kết. Phạm vi lượt này là tài liệu và mục lục. Kiểm số đường dẫn duy nhất so với Git, nội dung cũ, lỗi liên kết và bản giải nén. Không chạy lại game.
+
+Kết quả tại kho · 1.850 đường dẫn khớp từng tệp Git, gồm đủ 1.832 đường dẫn cũ. Các dòng tài liệu trước còn đủ và đúng thứ tự. Kiểm bàn giao đạt 3.406 liên kết và 1.849 mã (danh mục không tự ghi mã của chính nó).
+
 ## 0.43.3 · 25/12/2026
 
 Linux, Godot 4.7.2, bản sao riêng của bc00712. Nhập bằng --headless --import có lỗi mở cổng trong môi trường hạn chế. Chạy --headless -s lần lượt với thu/chay.gd (82), thu/buoi.gd (29), thu/xem_lop.gd (13), thu/man.gd (21). Cả bốn thoát thành công. Nhớ bạn, số đòn và thưởng sau khi mở lại đúng mong đợi. Chạy thêm --fixed-fps 60 vẫn đạt 29 và 21 nhưng còn 3 và 9 tài nguyên lúc thoát. Chưa kiểm bằng mắt, Windows, điện thoại hay mạng. Danh mục gốc khớp 1.830 mã và 1.376 liên kết nội bộ.
