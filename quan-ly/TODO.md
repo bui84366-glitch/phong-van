@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.34
+# Việc tiếp theo · 0.43.35
+
+## 0.43.35 · 25/12/2026
+
+Giữ nguyên nhân vật sân B8 khi chỉnh giao diện. Dùng nút B18.
 
 ## 0.43.34 · 25/12/2026
 

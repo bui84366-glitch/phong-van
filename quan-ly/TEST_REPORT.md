@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.34
+# Kiểm tra bàn giao · 0.43.35
+
+## 0.43.35 · 25/12/2026
+
+ImageMagick so với B8 tại commit 2acf941. Toàn dải 1670 × 400 từ (0, 260) có 0 điểm ảnh thay đổi. Sai khác lớn nhất ngoài mặt nạ giao diện bằng 0.
 
 ## 0.43.34 · 25/12/2026
 

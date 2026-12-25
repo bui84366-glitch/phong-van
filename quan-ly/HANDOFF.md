@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.34
+# Tiếp quản Phong Vân · 0.43.35
+
+## 0.43.35 · 25/12/2026
+
+Chỉ dùng [mẫu B18](../game/SO-SANH-SAN.md) với nhân vật sân B8. B17 và B19 sai mẫu nhân vật.
 
 ## 0.43.34 · 25/12/2026
 

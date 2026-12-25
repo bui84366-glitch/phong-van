@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.34
+# Lỗi và trở ngại · 0.43.35
+
+## 0.43.35 · 25/12/2026
+
+Khắc phục sai mẫu nhân vật bằng vùng ảnh gốc sân B8 trong lịch sử Git.
 
 ## 0.43.34 · 25/12/2026
 

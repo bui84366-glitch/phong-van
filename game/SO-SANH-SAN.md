@@ -4,10 +4,10 @@
 
 [Xem bố trí và cách điều khiển](DIEU-KHIEN-B18.md)
 
-25/12/2026 · B18 ghép bằng ImageMagick trên nền B17. Giữ năm nhân vật và khung phía trên, thay vùng cần trái cũ và mới, năm ô thuật, nút đổi địch, cơm và Kunai bằng các vùng tương ứng của B18. PNG 1670 × 942 dùng nội bộ, chưa xác minh quyền phát hành.
+25/12/2026 · Mẫu B18 dùng nguyên cảnh và năm nhân vật của sân B8. Đã đối chiếu [tranh hộ tống rừng trúc](../tai-nguyen/thu-nghiem/ho-tong-rung-truc.png). Chỉ ghép vùng giao diện bằng ImageMagick. Không vẽ lại nhân vật. Mẫu nội bộ, chưa xác minh quyền phát hành.
 
-- Nền B17 từ commit `2acf941`, tệp `game/anh-mau/san-nam-nguoi-b17.png`.
-- Điều khiển B18 từ commit `d90b7b5`, tệp `game/anh-mau/san-nam-nguoi-b18.png`.
-- SHA-256 ảnh ghép `8c9783b21a3739bb25c5c50fcfb1c5f693f1336052777b723d935967be59496c`.
+- Nền và nhân vật từ commit `2acf941`, tệp `game/anh-mau/san-nam-nguoi-b8.png`.
+- Khung và nút B18 từ commit `d90b7b5`, tệp `game/anh-mau/san-nam-nguoi-b18.png`. Cắt hàng cuối để khớp chiều cao B8.
+- PNG 1670 × 941, SHA-256 `10c87868ac1ed8a2a40ea9e3b2c4284ca307bed502689166df96e5d1254f249b`.
 
 Các ảnh sân cũ có thể khôi phục từ commit `2acf941`. Tệp man-hinh-2.png chỉ còn phục vụ công cụ dựng tài nguyên cũ.

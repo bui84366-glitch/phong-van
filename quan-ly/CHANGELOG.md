@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.35 · 25/12/2026
+
+Ghép khung và nút B18 trên ảnh sân B8 thay cho nền B17.
+
 ## 0.43.34 · 25/12/2026
 
 Thay ảnh sân hiện hành bằng bản ghép. Không thêm mẫu vào kho.
