@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.16
+# Kiểm tra bàn giao · 0.43.17
+
+## 0.43.17 · 25/12/2026
+
+Đối chiếu TH-10 đến TH-12 bằng ví dụ 3 trò đang học, 1 trưởng thành, 1 được nhận thêm. Chưa thử trong game.
 
 ## 0.43.16 · 25/12/2026
 

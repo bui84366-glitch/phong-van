@@ -388,3 +388,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 2. Học viên chủ động gửi đơn xin học. Thầy xét duyệt từng đơn. Chỉ khi thầy chấp nhận, học viên mới trở thành học trò chính thức.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Áp dụng cùng [giới hạn 3 học trò của TH-10](../game/LAM-THAY.md#sau-khi-được-làm-thầy).
+
+## 26 · TH-12 · Học trò trưởng thành · 25/12/2026
+
+**Câu hỏi** — Khi học trò trưởng thành, quan hệ thầy trò sẽ như thế nào?
+
+1. Kết thúc khi học trò đạt Trung nhẫn.
+2. Kết thúc khi học trò đạt Thượng nhẫn.
+3. Giữ quan hệ thầy trò vĩnh viễn, khi học trò trưởng thành thì thầy được nhận thêm người mới.
+4. Chỉ kết thúc khi một trong hai chủ động hủy quan hệ.
+
+**Trả lời** — “3”
+
+**Trạng thái** — Đã chốt phương án 3. Quan hệ thầy trò được giữ vĩnh viễn. Khi một học trò trưởng thành, người đó không còn chiếm suất hướng dẫn và thầy có thể nhận thêm một trò mới. Chưa chốt mốc trưởng thành.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Áp dụng cùng [TH-10 và TH-11](../game/LAM-THAY.md#sau-khi-được-làm-thầy).

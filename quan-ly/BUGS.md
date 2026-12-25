@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.16
+# Lỗi và trở ngại · 0.43.17
+
+## 0.43.17 · 25/12/2026
+
+Đã làm rõ giới hạn 3 người học cùng lúc để tránh xóa quan hệ cũ hoặc khóa chỗ nhận trò mới.
 
 ## 0.43.16 · 25/12/2026
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.16
+# Tiếp quản Phong Vân · 0.43.17
+
+## 0.43.17 · 25/12/2026
+
+Đọc [TH-12](../game/LAM-THAY.md#sau-khi-được-làm-thầy) cùng TH-10 và TH-11. Chỉ đếm trò đang học vào 3 suất.
 
 ## 0.43.16 · 25/12/2026
 

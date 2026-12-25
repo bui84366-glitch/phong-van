@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.16
+# Việc tiếp theo · 0.43.17
+
+## 0.43.17 · 25/12/2026
+
+Chốt mốc trưởng thành. Khi thử, kiểm mỗi trò trưởng thành chỉ giải phóng một suất kể cả sau khi đăng nhập lại.
 
 ## 0.43.16 · 25/12/2026
 

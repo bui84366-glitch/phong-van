@@ -51,9 +51,15 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 
 ## Sau khi được làm thầy
 
-**TH-10 · 25/12/2026** · Sau khi đỗ sát hạch, mỗi thầy được nhận tối đa 3 học trò chính thức. Thầy có thể nhận ít hơn 3 trò. Nếu đã có 2 trò thì còn 1 chỗ. Khi đã đủ 3 trò, thầy không thể nhận thêm người thứ tư.
+**TH-10 · 25/12/2026** · Sau khi đỗ sát hạch, mỗi thầy được hướng dẫn tối đa 3 học trò chính thức cùng lúc. Thầy có thể nhận ít hơn 3 trò. Nếu đã có 2 trò thì còn 1 chỗ. Khi cả 3 suất đều đang có người học, thầy cần chờ có chỗ trống mới được nhận thêm trò.
 
 **TH-11 · 25/12/2026** · Học viên chủ động gửi đơn xin học. Thầy xét duyệt từng đơn. Chỉ khi thầy chấp nhận, học viên mới trở thành học trò chính thức. Đơn chờ duyệt hoặc bị từ chối không tính vào 3 suất. Việc tham gia buổi sát hạch không tự động tạo quan hệ thầy trò.
+
+**TH-12 · 25/12/2026** · Quan hệ thầy trò được giữ vĩnh viễn. Khi một học trò trưởng thành, người đó không còn chiếm suất hướng dẫn và thầy có thể nhận thêm một trò mới. Thầy vẫn xét duyệt đơn mới theo TH-11.
+
+**Ví dụ** · Thầy đang hướng dẫn 3 trò. Khi 1 trò trưởng thành, thầy còn 2 trò đang học và 1 chỗ trống. Sau khi nhận thêm 1 trò, thầy có 3 trò đang học và vẫn được ghi nhận là thầy của trò đã trưởng thành.
+
+**Chưa chốt** · Mốc nào được tính là trưởng thành?
 
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 

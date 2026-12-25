@@ -1,4 +1,8 @@
-# Tiến độ 0.43.16 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.17 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.17 · 25/12/2026
+
+Quan hệ thầy trò được giữ vĩnh viễn. Khi một học trò trưởng thành, người đó không còn chiếm suất hướng dẫn và thầy có thể nhận thêm một trò mới. Đã cập nhật thiết kế, chưa triển khai.
 
 ## 0.43.16 · 25/12/2026
 

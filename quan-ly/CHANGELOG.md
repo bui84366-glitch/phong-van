@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.17 · 25/12/2026
+
+Ghi lựa chọn 3 tại TH-12, giữ lịch sử TH-10 và quy trình duyệt đơn TH-11.
+
 ## 0.43.16 · 25/12/2026
 
 Ghi phương án 2 của TH-11 và cập nhật cách nhận trò sau sát hạch.
