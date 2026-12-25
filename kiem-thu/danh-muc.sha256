@@ -1,4 +1,4 @@
-# Phong Van · 1470 files
+# Phong Van · 1473 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -716,15 +716,15 @@ b0c380057f69993d8d2dc9980d4f74c1878d3fec5f2815b740123b6f3af25dca  kiem-thu/test_
 f064a8e06deda7ef24b572ca007842cbd43501a5e973dbdd0f7ebd3963f74b8e  memory/decisions.md
 1fe63b845e7f2654ef65b920d5fd14d51a2f5e3b44979d664724a20dabc406eb  memory/handoff.md
 5a235bffaae0473c1b952da156dafeef48813f205eaa35875de1931f8e456e8f  memory/lessons-learned.md
-46508255770f7c43f2784193f47f49ddea7fd512f5060ea928b19b17cda72594  memory/progress.md
+86a8f7756992a07573f740fdd80f486ea4675d9b50f0ecf3461e08801bd76c7b  memory/progress.md
 f58160164f9de4eab24c8f8e91ffe1d8221d6e5ff783ff11c52fb8ddf4831417  memory/requirements.md
-0f946e0a2d9bc596e3c87667739be16a577a30eacf47a5f69a30693f5943483c  quan-ly/BUGS.md
-f6e82462a35a059e7008b52b0766821e0b0b8f681b348778d9b06a6abf594cdc  quan-ly/CHANGELOG.md
-bcbdc2638b88201a099aa0a37fe8e97adb139c3e55d56e1a48efbd28a125ec71  quan-ly/HANDOFF.md
-bb1d5a7721f63995375d034f01238d24e018e96c925fdc40cfa1d34bad74b69f  quan-ly/PROJECT_STATUS.md
+57b3e4e1b57da2b05a28197e1ce4250ccdf1b813ccc3df0a9a064d4b19b57d9a  quan-ly/BUGS.md
+2023af4b552596f0e208715ba41ae9d2ab1bad0a630c5c2461334c4c4454cc19  quan-ly/CHANGELOG.md
+f052d3de856366cb52de46ec0bae254a87a3951c4e3e109f7b4a369665681a23  quan-ly/HANDOFF.md
+3534690c595c75cb1d4d5c7057e497cf476f5f4f236c8dc7830be6c45a38b014  quan-ly/PROJECT_STATUS.md
 74f4c8524dc107ba548360378c1cf9bf27c040a2868cd0fe232641f88253fa21  quan-ly/README.md
-141d9109a733b63da17207ce10906b1f9b5d87e0e70c72aaa6e3efc2e80b9b6b  quan-ly/TEST_REPORT.md
-85ef3533b734358301329a42fb11ad783f6389132da4057c6a8dbfb39d91c757  quan-ly/TODO.md
+7ad4bb71f02acf9aa76948dd3cda57c2c757673b4971bd607ed17a6d1632a552  quan-ly/TEST_REPORT.md
+8674dd233db2d1230c513454efc598aee361efa9fa862ab7f46edbec9ee3fb83  quan-ly/TODO.md
 1f08048f757601a682fe967c1f36e05530a40c1b5bea9131c02a28142707a90d  tai-lieu/BO-KY-NANG.md
 a247f8077b8c088247ff6ea3ebda59c14cf2da81990c7a854ff94884a7b7d376  tai-lieu/DOI-CHIEU-720.csv
 0749a4903461b46c3453d180f15575ea436d8410a04a606ad5a86fd337223746  tai-lieu/DOI-CHIEU.md
@@ -1396,7 +1396,10 @@ aa9bc042712ef1e8e68782d8ff46607b29058a981f9f5745892bc332c4f3a7fe  tai-nguyen/san
 30a70425ecad9e55969e68860852300a9b3bde4facf57f28be4b37563f6d89f9  tai-nguyen/thu-nghiem/ho-tong-rung-truc.png
 b1d12fbfd4775bdde914b79ac93e7d7fe108da5651fc26e79ec7db00537ad732  tai-nguyen/thu-nghiem/lang-hoa-anh-dao.png
 b789d273c660bb539f4c2440502f552eb2a6b41663bfbf9d861652f03b3c400e  tai-nguyen/thu-nghiem/nhan-vat-chibi.png
-c146befa340646f546ee6dc2f2887ed73f35b13e32fe6f3f3504d567287d4857  tai-nguyen/toan-game/README.md
+1b29ed85720515f72480151d5b65c504b44684e1a6534286d7a4f3a46f8d37f2  tai-nguyen/toan-game/README.md
+dc2ac81177fabe192f38ffb8b4f02a151b2ae6a5b04524ee8e54ac6d3b5f0b34  tai-nguyen/toan-game/bieu-tuong/muc.json
+b386629c9a1b3b9cf9967f8b131e0a5bdc5e889fda02e3e8f7821dfc14fd389c  tai-nguyen/toan-game/bieu-tuong/tao.cjs
+1240919c66daa3c597163f386383111656abaca7757b9e4d0044417372783845  tai-nguyen/toan-game/bieu-tuong/thuat.png
 baf16478c0320d501a96cfa275634da33ce605c5425019550c8b807766fbfa59  tai-nguyen/toan-game/dan/ban.png
 a5741bdece54b7552b4fe81ec57713f12097e7ba6d81e59623acd436ca14afe7  tai-nguyen/toan-game/dan/dau-toc.png
 59efb2c235e7e19252a5799ae42d253766104c5b9342f6c4e4203fe00137d400  tai-nguyen/toan-game/dan/dich.png
@@ -1453,7 +1456,7 @@ b1a0cdb594dcd2bd78094f2180c7317df9711c76fdb9db31b004808db1640ea3  tai-nguyen/toa
 4a0cd3779412452851999bee1e63e633b0e00df473a1c143acdd9fa4e8cc10bf  tai-nguyen/toan-game/doi-thu/trum-P30.png
 13666cc15b4b4d8c80dc18171fa3250c0e60d8e956de2e07270f3256f5002542  tai-nguyen/toan-game/doi-thu/trum-P33.png
 ce5058a8460a7a0d365fa095df7c8382190467ec9e3e6c7937e07936f8dd01dd  tai-nguyen/toan-game/doi-thu/trum-P34.png
-e937a0e0f246d3c423c3d1f0a9bd45953c9472cef53c5c8a172c8d139c5a2be2  tai-nguyen/toan-game/kiem.cjs
+665eccbf3b922fed647ff00ef614abffbdc29a8e0f20adf3c25e75446f56e3b4  tai-nguyen/toan-game/kiem.cjs
 f35549fca4d8c4aca42e21a93e72bed8ceed2c53ed10fabbe7ed186453d56f4c  tai-nguyen/toan-game/nguoi-choi/bang-nam.png
 23531586561e3d21f972a93ad2c96f3ef85aee3a81ca2879a8a2c06abf3d5b14  tai-nguyen/toan-game/nguoi-choi/bang-nu.png
 a085dd57da94ac3b4f3debee06d3472fcb82655673ce50563932e6e875a1112b  tai-nguyen/toan-game/nguoi-choi/ghep.cjs

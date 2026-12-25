@@ -23,4 +23,5 @@ check('nguoi-choi/phu-kien',32,32)
 for(let [k,v] of Object.entries(require("./dan/muc.json").dan))check("dan/"+k,96,96,v.ids)
 check("dan/huy-hieu",64,64)
 check("dan/dau-toc",64,64)
+check("bieu-tuong/thuat",64,64)
 console.log({total,errors});process.exitCode=errors?1:0

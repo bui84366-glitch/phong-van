@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.6 · 25/12/2026
+
+Trích khung hiệu ứng và dùng sáu biểu tượng sẵn có.
+
 ## 0.42.5 · 25/12/2026
 
 Thu gọn HUD, sáng sân học viện, chạm đôi cần né, giữ thanh chakra nạp.

@@ -19,3 +19,5 @@ Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [vi�
 Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 
 0.42.5 · Trả sân thử về bố cục mẫu 2 và thu gọn nút điều khiển.
+
+0.42.6 · Bổ sung bảng biểu tượng cho 128 thuật theo mã luật.

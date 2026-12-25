@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.5
+# Việc tiếp theo · 0.42.6
+
+## 0.42.6 · 25/12/2026
+
+Gắn vào Godot và so kích thước khi thu nhỏ.
 
 ## 0.42.5 · 25/12/2026
 

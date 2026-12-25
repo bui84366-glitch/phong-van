@@ -23,3 +23,7 @@ Bảng nữ mốc 0.42.1 đã được đóng gói lại ở 0.42.2 để loại
 [Danh mục theo mã](dan/muc.json). 82 nhân vật × 4 dáng, mỗi hàng một người, các cột đứng, hai bước, chào. Ô 96 × 96 neo (48,88). Bạch Mộc dùng 04-017 đến 024 cũ. Các tên mô tả như ban-la trong bộ 04 chưa có đối chiếu chắc chắn với tên riêng. [Nhóm nghề](dan/nghe.png) · [Thầy cô](dan/thay.png).
 
 [18 huy hiệu](dan/huy-hieu.png) và [18 mảnh nhận diện](dan/dau-toc.png) cùng thứ tự huyHieu, 6 cột × 3 hàng, ô 64 × 64. [Vị trí gợi ý](dan/neo.json) cần chỉnh theo gương mặt và trang bị. Mảnh lưng vẽ trước thân. Mỗi gia tộc mới có dấu chính, chưa đủ mọi đặc điểm phụ. Nguồn dan/tao.cjs.
+
+## 04 · Ô thuật
+
+[128 ô thử](bieu-tuong/thuat.png) · [Tra theo mã thuật](bieu-tuong/muc.json). Mỗi ô 64 × 64 tính từ góc trên trái (x, y). Chạy `node bieu-tuong/tao.cjs` rồi `node kiem.cjs`. Sáu hình dùng biểu tượng trong [bộ có sẵn](../../bo-tai-nguyen/hinh/icons/). Các ô còn lại lấy khung rõ từ [hiệu ứng riêng](../hieu-ung/thuat.json). Các nét mảnh cần duyệt ở cỡ chạm thật. Giữ riêng ô đang chọn và số hồi chiêu để vẽ lúc chạy.

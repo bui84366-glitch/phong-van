@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.5
+# Kiểm tra bàn giao · 0.42.6
+
+## 0.42.6 · 25/12/2026
+
+Đọc đủ 128 mã. node kiem.cjs kiểm 1.353 ô, không trùng, rỗng hay chạm biên.
 
 ## 0.42.5 · 25/12/2026
 

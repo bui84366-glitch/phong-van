@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.42.5
+# Tiếp quản Phong Vân · 0.42.6
+
+## 0.42.6 · 25/12/2026
+
+Xem [bảng thuật](../tai-nguyen/toan-game/bieu-tuong/thuat.png).
 
 ## 0.42.5 · 25/12/2026
 
