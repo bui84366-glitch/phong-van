@@ -19,7 +19,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [NHAT-KY.md](../../game/NHAT-KY.md) | Nhật ký làm game |
 | [QUYET-DINH.md](../../game/QUYET-DINH.md) | Điều chủ dự án đã chọn cho cách chơi |
 | [README.md](../../game/README.md) | Thư mục game |
-| [SO-SANH-SAN.md](../../game/SO-SANH-SAN.md) | So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại |
+| [SO-SANH-SAN.md](../../game/SO-SANH-SAN.md) | Sân học viện B18 · Mẫu duy nhất đã duyệt |
 | [THIET-KE-TONG-THE.md](../../game/THIET-KE-TONG-THE.md) | Phong Vân · Từ học viên đến người dẫn đường |
 | [THIET-KE.md](../../game/THIET-KE.md) | Thiết kế màn Học viện ninja |
 
@@ -28,15 +28,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [man-hinh-2.png](../../game/anh-mau/man-hinh-2.png) | Ảnh |
-| [san-nam-nguoi-b17.png](../../game/anh-mau/san-nam-nguoi-b17.png) | Ảnh |
-| [san-nam-nguoi-b2.png](../../game/anh-mau/san-nam-nguoi-b2.png) | Ảnh |
-| [san-nam-nguoi-b3.png](../../game/anh-mau/san-nam-nguoi-b3.png) | Ảnh |
-| [san-nam-nguoi-b4.png](../../game/anh-mau/san-nam-nguoi-b4.png) | Ảnh |
-| [san-nam-nguoi-b5.png](../../game/anh-mau/san-nam-nguoi-b5.png) | Ảnh |
-| [san-nam-nguoi-b6.png](../../game/anh-mau/san-nam-nguoi-b6.png) | Ảnh |
-| [san-nam-nguoi-b7.png](../../game/anh-mau/san-nam-nguoi-b7.png) | Ảnh |
-| [san-nam-nguoi-b8.png](../../game/anh-mau/san-nam-nguoi-b8.png) | Ảnh |
-| [san-nam-nguoi.png](../../game/anh-mau/san-nam-nguoi.png) | Ảnh |
+| [san-nam-nguoi-b18.png](../../game/anh-mau/san-nam-nguoi-b18.png) | Ảnh |
 
 ## game/he-thong
 

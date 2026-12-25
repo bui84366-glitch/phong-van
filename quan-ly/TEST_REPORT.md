@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.31
+# Kiểm tra bàn giao · 0.43.32
+
+## 0.43.32 · 25/12/2026
+
+Đã xem PNG B18 1672 × 941, kiểm chữ, năm ô thuật, số cơm, thời gian hồi và nút đổi mục tiêu. Chưa thử trên thiết bị.
 
 ## 0.43.31 · 25/12/2026
 

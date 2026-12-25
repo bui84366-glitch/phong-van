@@ -1,18 +1,8 @@
 # Phong Vân
 
-**[Điều khiển B18 và ảnh B17](game/DIEU-KHIEN-B18.md)** · Kéo cần lên để nhảy, hạ cần, thêm đổi mục tiêu. Đang thiết kế.
+**[Sân học viện B18](game/DIEU-KHIEN-B18.md)** · Mẫu giao diện đã duyệt. Bản Godot hiện tại chưa tích hợp bố cục này.
 
-**[Xem sân học viện B8 · Nút đánh với đường kiếm cong](game/SO-SANH-SAN.md)**
-
-**[Xem sân học viện B6 · Giao diện bớt bóng](game/SO-SANH-SAN.md)**
-
-**[Xem sân học viện B5](game/SO-SANH-SAN.md)** · Cân bằng cảnh chi tiết của B3 và giao diện dễ đọc của B4.
-
-**[Xem sân học viện B4 và so sánh với B3, B2](game/SO-SANH-SAN.md)** · Giao diện theo phong cách NRO, giữ nguyên năm nhân vật.
-
-**[Sân học viện B2 · Xem ảnh mới và đối chiếu với bản B](game/SO-SANH-SAN.md)**
-
-**[Xem mẫu sân năm người và so sánh ba ảnh](game/SO-SANH-SAN.md)** · Bản minh họa đang chờ duyệt.
+[![Sân học viện B18 · Mẫu duy nhất đã duyệt](game/anh-mau/san-nam-nguoi-b18.png)](game/anh-mau/san-nam-nguoi-b18.png)
 
 **[Xem 18 huy hiệu và 18 dấu gia tộc mới · Bản 02](tai-nguyen/nhan-vat/NGOAI-HINH.md)**
 
@@ -65,9 +55,7 @@ Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần t
 
 > Đang ở giai đoạn 01 (phân tích). Phần online chưa làm. Bản web hiện có chỉ chơi đơn.
 
-[![Sân học viện · Phong cách đã chọn](game/anh-mau/man-hinh-2.png)](game/THIET-KE.md)
-
-**Đã chọn phong cách của mẫu 2.** Đây là ảnh minh họa. [Xem ghi chú thiết kế](game/THIET-KE.md) · [So với các bản thử](tai-nguyen/ban-sua/README.md) · [Xem bản web đang chạy được](tai-nguyen/anh-chup/game.png) · [Bốn hình dựng theo mẫu](tai-lieu/anh-dung-lai/README.md)
+**Dùng B18 cho sân học viện.** Đây là ảnh minh họa. [Xem ghi chú thiết kế](game/THIET-KE.md) · [So với các bản thử](tai-nguyen/ban-sua/README.md) · [Xem bản web đang chạy được](tai-nguyen/anh-chup/game.png) · [Bốn hình dựng theo mẫu](tai-lieu/anh-dung-lai/README.md)
 
 **[Đọc thiết kế toàn game](game/THIET-KE-TONG-THE.md)** · [Chín bài mở đầu](game/COT-TRUYEN.md) · [38 chặng](game/HANH-TRINH.md) · [Điện ảnh và ngoại truyện](game/NGOAI-TRUYEN.md)
 

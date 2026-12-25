@@ -35,7 +35,7 @@ Tôi muốn làm game nhập vai ninja 2D màn hình ngang. Tôi thích cách Ng
 
 ### Giao diện và vật phẩm sẽ dùng thế nào?
 
-**Hướng thiết kế theo NRO.** Giữ phong cách sân học viện mẫu 2. Các thao tác dưới đây là đề xuất cho Phong Vân, chưa phải danh sách tính năng đã chơi được.
+**Hướng thiết kế theo NRO.** Dùng mẫu sân học viện B18. Các thao tác dưới đây là đề xuất cho Phong Vân, chưa phải danh sách tính năng đã chơi được.
 
 - **Hành trang** · Phía trên là trang bị đang dùng, bên dưới là túi đồ. Mỗi món có biểu tượng, tên và số lượng. Chạm hoặc nhấp vào áo mới để so với áo đang mặc. Chọn **Mặc** thì áo cũ về túi. Chọn **Tháo** để cất áo. Với cơm nắm, nút hiện **Dùng** kèm tác dụng.
 - **Nhiệm vụ** · Sổ nhiệm vụ ghi tên bài, người giao, việc tiếp theo và tiến độ. Ví dụ, khi đã đánh trúng 6 lần, màn hình ghi “Đánh mộc nhân 6/10”. Đủ 10 lần thì đổi thành “Về gặp thầy trả bài”.
@@ -126,7 +126,7 @@ Bạn cùng tập đến chưa tự động ngắt lượt. Khi thầy gọi, h�
 
 ## 3. Mẫu đã chọn và bốn ảnh tham khảo
 
-Chủ dự án chọn [Sân học viện 2](../game/anh-mau/man-hinh-2.png). Khi có khác biệt, dùng nét vẽ và bố cục của mẫu này. Giữ luật tốt nghiệp, trang phục và điều kiện dùng thuật theo các quyết định riêng. Học thêm cách xây dựng nhiệm vụ và phối hợp từ [các game Naruto](NGUON-WEB.md). Chưa chọn một tựa duy nhất.
+Dùng duy nhất [B18](../game/DIEU-KHIEN-B18.md) làm chuẩn giao diện sân học viện. Các mẫu trước chỉ có giá trị lịch sử.
 
 Dùng [bảng nhận diện](../input/anh-mau/README.md) để đối chiếu mẫu chủ dự án. Khi cần minh họa, dùng [bốn ảnh dựng và giới hạn sử dụng](anh-dung-lai/README.md). Sự xuất hiện của một vật trong ảnh chưa đủ để coi cơ chế sử dụng vật đó là chức năng đã duyệt. Cần đối chiếu với ảnh gốc khi thiết kế.
 

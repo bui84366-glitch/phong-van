@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.32 · 25/12/2026
+
+Thay bộ ảnh sân năm người bằng B18. Chuyển các tài liệu thiết kế sang cùng một mẫu. Khôi phục bản cũ từ 2acf941 nếu cần.
+
 ## 0.43.31 · 25/12/2026
 
 Bổ sung căn cứ điều khiển, cách thử đánh thường và dùng chiêu vào tai-lieu/NRO.md.

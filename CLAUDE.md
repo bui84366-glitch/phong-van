@@ -2,9 +2,9 @@
 
 Đọc [AGENTS](AGENTS.md) và [bộ nhớ chung](memory/handoff.md). Làm theo phạm vi tệp Codex giao trong thư mục riêng. Bàn giao thay đổi, ca lỗi và kết quả để Codex thực hiện bước lưu và đẩy bên dưới. Không tự đồng bộ main từ thư mục phụ.
 
-**Quyết định 0.29 · Đã chốt phong cách [Sân học viện, mẫu 2](game/anh-mau/man-hinh-2.png).** Giữ nét chibi nhỏ gọn, cảnh sáng nhiều lớp, bảng tên xanh, nền nhiệm vụ mờ, nút tròn và các ô chiêu nhỏ. Dùng mẫu này khi hình 0.28 khác về nét vẽ hoặc giao diện. Đừng hỏi lại chủ dự án chọn mẫu nào.
+**Dùng duy nhất [sân B18](game/DIEU-KHIEN-B18.md) làm chuẩn giao diện.**
 
-[![Mẫu 2 đã chọn](game/anh-mau/man-hinh-2.png)](game/THIET-KE.md)
+![Sân học viện B18 · Mẫu duy nhất đã duyệt](game/anh-mau/san-nam-nguoi-b18.png)
 
 Tham khảo [cách game Naruto tổ chức nhiệm vụ và phối hợp](tai-lieu/NGUON-WEB.md). Chủ dự án chưa chỉ định phiên bản game cụ thể. Giữ luật học viện đã duyệt và thế giới chung của Phong Vân. Đọc [câu 11](tai-lieu/NHAT-KY-CAU-HOI.md) trước khi thiết kế thời điểm chuyển bài.
 
@@ -37,7 +37,7 @@ Người chơi tự lớn lên từ học viên trong một thế giới ninja c
 
 Bốn liên kết trên là **bản dựng đối chiếu**. [Mô tả mẫu của chủ dự án](input/anh-mau/README.md) ưu tiên khi có sai khác. Nhớ đối chiếu theo nội dung vì hai lần gửi có thứ tự khác nhau. Không ghi nhãn “ảnh gốc” lên ảnh dựng.
 
-Giữ phong cách mẫu 2. Dùng bản 0.28 để đối chiếu chi tiết học viên chưa nhận băng trán và bài thể thuật đánh tay. Khi thu nhỏ nhân vật, ưu tiên nét gọn, mảng màu rõ, nhân vật dễ nhìn và đường đi có bậc khi phù hợp. Thử ít mẫu trước, tránh vẽ hàng loạt. Giữ ảnh đã đạt, tạo bản sửa cạnh bản cũ và chỉ rõ cần duyệt gì. Không đưa hình thử vào game trước khi kiểm.
+Giữ phong cách B18. Dùng bản 0.28 để đối chiếu chi tiết học viên chưa nhận băng trán và bài thể thuật đánh tay. Khi thu nhỏ nhân vật, ưu tiên nét gọn, mảng màu rõ, nhân vật dễ nhìn và đường đi có bậc khi phù hợp. Thử ít mẫu trước, tránh vẽ hàng loạt. Giữ ảnh đã đạt, tạo bản sửa cạnh bản cũ và chỉ rõ cần duyệt gì. Không đưa hình thử vào game trước khi kiểm.
 
 ## Những gì đã quyết và đang chờ
 

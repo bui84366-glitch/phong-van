@@ -12,7 +12,7 @@
 
 **Game nhập vai ninja 2D màn hình ngang, chơi trong thế giới chung.** Truyện theo Naruto và Naruto Shippuden, cách chơi theo Ngọc Rồng Online (NRO). Làm bản trình duyệt trước, chơi được cả máy tính và điện thoại, sau đó đóng gói cho Android, iPhone và Windows. [Bản web cũ](../ban-thu/) chỉ có chơi đơn.
 
-![Sân học viện, mẫu 2 đã chọn cho phong cách và bố cục](anh-mau/man-hinh-2.png)
+![Sân học viện B18 · Mẫu duy nhất đã duyệt](anh-mau/san-nam-nguoi-b18.png)
 
 Mọi lựa chọn của chủ dự án nằm ở [quyết định của game](QUYET-DINH.md). Trang này chỉ tóm ý chung. Nếu lệch nhau thì theo bảng quyết định.
 

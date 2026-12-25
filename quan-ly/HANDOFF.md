@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.31
+# Tiếp quản Phong Vân · 0.43.32
+
+## 0.43.32 · 25/12/2026
+
+Chỉ dùng [B18](../game/DIEU-KHIEN-B18.md) cho sân. Ảnh đã duyệt thay các bản trước. Mẫu 2 còn phụ thuộc công cụ cũ.
 
 ## 0.43.31 · 25/12/2026
 

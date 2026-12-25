@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.31
+# Việc tiếp theo · 0.43.32
+
+## 0.43.32 · 25/12/2026
+
+Codex · Khi triển khai, thử vùng chạm theo [B18](../game/DIEU-KHIEN-B18.md) trên điện thoại. Không cần chọn lại mẫu.
 
 ## 0.43.31 · 25/12/2026
 

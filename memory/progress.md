@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · ĐK-18 · Chủ dự án duyệt [B18](../game/DIEU-KHIEN-B18.md), yêu cầu làm nét và gỡ các mẫu sân thừa. Đây là mẫu hình duy nhất. Chưa thay đổi mã game.
+
 25/12/2026 · Đã lưu thiết kế [B18](../game/DIEU-KHIEN-B18.md) và đối chiếu mã sân. Chưa sửa Godot.
 
 25/12/2026 · Tạm gác nhánh làm thầy. Ưu tiên [kiểm tài nguyên nhân vật](../tai-nguyen/nhan-vat/README.md), từng phần một.

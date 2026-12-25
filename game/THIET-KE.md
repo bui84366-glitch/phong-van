@@ -1,20 +1,10 @@
 # Thiết kế màn Học viện ninja
 
-[B8](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. Nút đánh dùng kiếm cong và vệt chém. Giữ nguyên năm nhân vật.
-
-[B6](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. Giảm vệt phản sáng trên các nút và thanh trạng thái.
-
-[B5](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. B3 và B4 dùng để so sánh.
-
-[Sân học viện B4](SO-SANH-SAN.md) giữ nguyên năm nhân vật B2. Ưu tiên giao diện dễ đọc theo phong cách NRO. B3 giữ để đối chiếu.
-
-[B2 · Sân học viện với tháp chuông](SO-SANH-SAN.md) giữ góc nhìn B mà chủ dự án thích. Ảnh mới chờ duyệt.
-
-[Đối chiếu mới · Nét nhân vật nhóm hộ tống và cách đọc giao diện](SO-SANH-SAN.md). Bản B là phương án thử. Giữ mẫu 2 để đối chiếu.
+[B18](DIEU-KHIEN-B18.md) là mẫu sân duy nhất đã duyệt.
 
 [Toàn game](THIET-KE-TONG-THE.md) · [Chín bài và một đêm](COT-TRUYEN.md) · [Mọi điều chủ dự án đã chọn](QUYET-DINH.md)
 
-**Soát lại 25/12/2026.** Phong cách hình theo mẫu 2 bên dưới. Cách chơi theo [quyết định của game](QUYET-DINH.md), mọi điều trước đây ghi là tạm tính đã có câu trả lời ở đó. Màn này chưa dựng. [Bản chơi đơn cũ](../ban-thu/) giữ nguyên.
+**Soát lại 25/12/2026.** Phong cách hình theo B18 bên dưới. Cách chơi theo [quyết định của game](QUYET-DINH.md), mọi điều trước đây ghi là tạm tính đã có câu trả lời ở đó. Màn này chưa dựng. [Bản chơi đơn cũ](../ban-thu/) giữ nguyên.
 
 ## Luồng chơi
 
@@ -36,9 +26,9 @@ Tự lưu sau mỗi việc, có nút chơi lại từ đầu. Dùng được bà
 
 ## Phong cách hình đã chốt
 
-![Mẫu 2 · Chuẩn phong cách đã chọn](anh-mau/man-hinh-2.png)
+![Sân học viện B18 · Mẫu duy nhất đã duyệt](anh-mau/san-nam-nguoi-b18.png)
 
-Chủ dự án chọn mẫu này ngày 24/12/2026: “ok nhân vật và phong cách hình ảnh giống nro hơn”. [Sân học viện 0.28](../tai-nguyen/ban-sua/README.md) chỉ để đối chiếu chi tiết học viên chưa có băng trán và đánh bằng tay.
+25/12/2026 · Giữ năm nhân vật, Kunai, cơm nắm, nút đổi mục tiêu và cần kéo lên để nhảy theo B18.
 
 ### Dấu hiệu nhận đúng mẫu
 

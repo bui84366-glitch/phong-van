@@ -80,7 +80,7 @@
 | 05. Tổ ba Hạ nhẫn và một thầy, thiếu thì bù bạn máy | Ghi trong hành trình | Luật và màn chơi |
 | 06. Nhiệm vụ nội bộ và liên làng | Nguyên tắc | Luật nhận việc |
 | 09–11. Tự luyện khi chờ, thầy gọi thì vào bài ngay | Nguyên tắc | Cần phần mạng |
-| Hình theo [mẫu 2](anh-mau/man-hinh-2.png) | Có hình tạm, chủ dự án chưa ưng | Theo bước 6 và 7 |
+| Hình theo [B18](DIEU-KHIEN-B18.md) | Có hình tạm, chủ dự án chưa ưng | Theo bước 6 và 7 |
 | Mỗi thuật có dấu hiệu hình và tiếng riêng | Thư viện hình và bảng ghép tiếng cùng 128 mã, giữ 6 âm thanh cũ | Hình riêng của từng thuật, âm thanh còn lại và thử trong trận |
 | Không dùng Boruto, không chép hình, nhạc, lời của phim và NRO | Đang giữ | Rà quyền trước khi phát hành |
 

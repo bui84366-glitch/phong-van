@@ -1,5 +1,7 @@
 # Nhật ký câu hỏi của Phong Vân
 
+25/12/2026 · ĐK-18 · Chủ dự án duyệt [B18](../game/DIEU-KHIEN-B18.md), yêu cầu làm nét và gỡ các mẫu sân thừa. Đây là mẫu hình duy nhất. Chưa thay đổi mã game.
+
 **ĐK-18 · 25/12/2026** · Sau câu hỏi “Bạn thấy tỷ lệ này ổn chưa?”, chủ dự án yêu cầu thu gọn hai nút, sau đó bỏ nút nhảy và hạ cần. Đã đồng ý lưu [B18](../game/DIEU-KHIEN-B18.md) làm căn cứ phát triển. Chưa duyệt cảm giác điều khiển trên máy thật.
 
 **Cập nhật 0.29 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
