@@ -1,5 +1,18 @@
 # Ngọc Rồng Online · Cách đưa thế giới truyện vào trò chơi
 
+## Giao diện điện thoại · Đối chiếu 25/12/2026
+
+[Thiết kế Phong Vân B18](../game/DIEU-KHIEN-B18.md) ghi cách áp dụng và điều kiện thử. Đã đọc lại [Gomobi](https://gomobi.vn/home/game/Chu-Be-Rong-6.html) và sáu ảnh [TeaMobi trên Google Play](https://play.google.com/store/apps/details?id=com.bluedragonss.boysss&hl=vi). Chưa chơi thử NRO. Trang ngocrongonline.com chặn truy cập.
+
+| Nguồn và mức chắc chắn | Quan sát | Ứng dụng cho Phong Vân |
+|---|---|---|
+| Google Play, ảnh 2/6, thấy rõ | Bốn thẻ Nhiệm vụ, Hành trang, Kỹ năng, Chức năng. Bảng Kỹ năng ghi điểm tiềm năng, HP, KI, sức đánh, giáp, chí mạng, chi phí tăng và cấp chiêu. | Dùng khung tên mở bốn thẻ. Nhiệm vụ xem tiến độ. Hành trang xem, mặc và dùng đồ. Kỹ năng xem điều kiện học, chi phí và gán ô. Chức năng đặt âm thanh và trợ giúp. Dùng chakra, không tự thêm hệ điểm mới. |
+| Google Play, ảnh 6/6, thấy rõ | Bản đồ hiển thị nơi hiện tại Rừng thông Xayda và địa điểm nhiệm vụ Tháp Karin. | Mở từ nhiệm vụ, đánh dấu riêng vị trí người chơi và đích, cho biết gặp ai để trả bài. |
+| Google Play, ảnh 4/6 và mô tả Gomobi | Chọn nhân vật và đặt tên. Gomobi mô tả luyện tập, phối hợp chiến đấu và tranh tài. | Giữ luồng tạo người riêng. Chưa suy ra quy tắc ghép đội hay thi đấu từ ảnh. |
+| Ảnh 596 × 335 chủ dự án gửi, có dấu GameHub.Pro, chỉ tham khảo bố cục | Góc trái có tên, số và hai thanh màu. Phía dưới có biểu tượng kèm thời gian. Bên phải có bong bóng chat, nút mũi tên vòng, vật phẩm kèm số và nắm đấm. Giữa dưới có bảy ô, một số hiện giây. | Khi có hiệu ứng, hiển thị thời gian còn lại dưới thanh trạng thái. Giữ năm ô thuật của Phong Vân, hiện hồi chiêu trên ô. Dùng Kunai, cơm nắm và đổi mục tiêu theo luật sân. |
+
+Ảnh người chơi chỉ có trong chat, chưa có tệp gốc hay quyền phân phối. Không đưa ảnh đó vào kho. Ảnh tĩnh chưa xác nhận cử chỉ nhảy, chức năng chính xác của nút vòng, cách mở menu hay công dụng đậu thần trên từng bản NRO. Kéo lên để nhảy là yêu cầu của chủ dự án. Không đưa cơ chế bay hay hồi KI vào Phong Vân theo suy đoán. Trong sân thử, cơm hồi 35% HP tối đa làm tròn lên, giới hạn ở HP tối đa, chờ 8 giây.
+
 **Ngày tra cứu 23/12/2026.** Tài liệu nghiên cứu phục vụ [yêu cầu Phong Vân](YEU-CAU.md). Đã đọc giới thiệu, xem ảnh giao diện và đối chiếu thông báo của nhà phát hành. Chưa đăng nhập chơi hoặc đo máy chủ.
 
 **Điểm đáng học nhất** là cách biến một chi tiết quen thuộc của truyện thành việc người chơi tự làm. Chẳng hạn, người chơi đi tìm ngọc để thực hiện điều ước. Sự kiện tháng 12 còn ghi rõ việc thu thập bảy viên ngọc băng để triệu hồi rồng. Với Phong Vân, một ví dụ tương ứng đã được duyệt là tự truyền chakra vào giấy, quan sát giấy biến đổi rồi mới biết thiên hướng. Chính thao tác đó giúp người chơi hiểu luật của thế giới.

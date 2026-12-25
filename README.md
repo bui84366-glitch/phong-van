@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Điều khiển B18 và ảnh B17](game/DIEU-KHIEN-B18.md)** · Kéo cần lên để nhảy, hạ cần, thêm đổi mục tiêu. Đang thiết kế.
+
 **[Xem sân học viện B8 · Nút đánh với đường kiếm cong](game/SO-SANH-SAN.md)**
 
 **[Xem sân học viện B6 · Giao diện bớt bóng](game/SO-SANH-SAN.md)**

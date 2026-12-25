@@ -1,4 +1,8 @@
-# Tiến độ 0.43.29 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.30 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.30 · 25/12/2026
+
+Lưu ảnh B17, hướng điều khiển B18 và chức năng tham khảo. Sân Godot vẫn có nút nhảy riêng.
 
 ## 0.43.29 · 25/12/2026
 

@@ -1,5 +1,7 @@
 # Nhật ký câu hỏi của Phong Vân
 
+**ĐK-18 · 25/12/2026** · Sau câu hỏi “Bạn thấy tỷ lệ này ổn chưa?”, chủ dự án yêu cầu thu gọn hai nút, sau đó bỏ nút nhảy và hạ cần. Đã đồng ý lưu [B18](../game/DIEU-KHIEN-B18.md) làm căn cứ phát triển. Chưa duyệt cảm giác điều khiển trên máy thật.
+
 **Cập nhật 0.29 · 24/12/2026.** Đọc cùng [yêu cầu hiện hành](YEU-CAU.md) và [kết quả đối chiếu](DOI-CHIEU.md). Số ở đây là số quyết định sản phẩm, độc lập với 24 bước làm việc và 32 vai trò.
 
 **Phạm vi** · Câu 01–11 đã chốt theo mức ghi dưới từng mục. Vào bài chung ngay khi thầy gọi. Hai yêu cầu dọn thư mục ở [mục 8 của cuộc trao đổi](../input/CHAT-2026-12-23.md) không quyết định cách chuyển bài. Xem [hướng dẫn cập nhật](../AGENTS.md) và [các chỉ đạo trước đây](../input/TRO-CHUYEN.md).

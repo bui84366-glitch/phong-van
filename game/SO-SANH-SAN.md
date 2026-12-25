@@ -1,5 +1,11 @@
 # So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
 
+## B17 · Bỏ nút nhảy riêng
+
+[![B17](anh-mau/san-nam-nguoi-b17.png)](anh-mau/san-nam-nguoi-b17.png)
+
+25/12/2026 · ChatGPT ImageGen dựng từ B16, PNG 1670 × 942. Ảnh duyệt nội bộ, chưa xác minh quyền phát hành. SHA-256 `5cdd5cf1b399dd673b3e279335b870d86b5e4747a8c12849a6def1975e0810f8`. Cần trái còn cao. Khi lập trình dùng [bố trí B18](DIEU-KHIEN-B18.md).
+
 ## B8 · Nút đánh với đường kiếm cong
 
 [![Sân học viện B8](anh-mau/san-nam-nguoi-b8.png)](anh-mau/san-nam-nguoi-b8.png)

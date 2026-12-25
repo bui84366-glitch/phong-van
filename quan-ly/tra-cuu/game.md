@@ -10,6 +10,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [CAN-HINH.md](../../game/CAN-HINH.md) | Hình cần cho màn học viện |
 | [COT-TRUYEN.md](../../game/COT-TRUYEN.md) | Chương mở đầu · Học viện |
+| [DIEU-KHIEN-B18.md](../../game/DIEU-KHIEN-B18.md) | Phong Vân · Điều khiển điện thoại B18 |
 | [HANH-TRINH.md](../../game/HANH-TRINH.md) | Phong Vân · 38 chặng từ học viện đến ngày làm hòa |
 | [KE-HOACH.md](../../game/KE-HOACH.md) | Kế hoạch làm game Phong Vân |
 | [LAM-THAY.md](../../game/LAM-THAY.md) | Trở thành thầy |
@@ -27,6 +28,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [man-hinh-2.png](../../game/anh-mau/man-hinh-2.png) | Ảnh |
+| [san-nam-nguoi-b17.png](../../game/anh-mau/san-nam-nguoi-b17.png) | Ảnh |
 | [san-nam-nguoi-b2.png](../../game/anh-mau/san-nam-nguoi-b2.png) | Ảnh |
 | [san-nam-nguoi-b3.png](../../game/anh-mau/san-nam-nguoi-b3.png) | Ảnh |
 | [san-nam-nguoi-b4.png](../../game/anh-mau/san-nam-nguoi-b4.png) | Ảnh |

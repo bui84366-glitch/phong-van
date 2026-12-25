@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.29
+# Kiểm tra bàn giao · 0.43.30
+
+## 0.43.30 · 25/12/2026
+
+Đã xem ảnh B17, đo gần đúng theo ảnh NRO và đối chiếu hud.gd, san_thu.gd, di_chuyen.gd, tran.gd. Kéo lên đang gửi len, nhảy cần nhay. Tab có lệnh doi. Chưa thử cảm ứng, chưa chạy Godot.
 
 ## 0.43.29 · 25/12/2026
 

@@ -1,5 +1,7 @@
 # Quyết định
 
+25/12/2026 · [B18](../game/DIEU-KHIEN-B18.md) thay nút nhảy cảm ứng bằng kéo cần lên. B17 để đối chiếu, cần hạ xuống khi làm game.
+
 [Hướng hình ảnh](../game/SO-SANH-SAN.md) · Giữ nét năm người trong tranh hộ tống, ưu tiên độ dễ nhìn như NRO. Chưa chốt tỷ lệ.
 
 **NV-05 · 25/12/2026** · Mỗi gia tộc có 3 bộ ngoại hình nam riêng. Người chơi chọn một bộ rồi đổi kiểu tóc trong bộ đó. [Xem hai bảng hình mới](../tai-nguyen/nhan-vat/NGOAI-HINH.md).

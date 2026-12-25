@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · Đã lưu thiết kế [B18](../game/DIEU-KHIEN-B18.md) và đối chiếu mã sân. Chưa sửa Godot.
+
 25/12/2026 · Tạm gác nhánh làm thầy. Ưu tiên [kiểm tài nguyên nhân vật](../tai-nguyen/nhan-vat/README.md), từng phần một.
 
 25/12/2026 · [Buổi học đầu và mẫu 04](../quan-ly/LO-TRINH-DE-DOC.md) đã có trong bản thử. Chờ duyệt dáng, kiểm Windows.

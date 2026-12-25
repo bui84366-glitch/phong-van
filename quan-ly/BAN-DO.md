@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+05 · [B18](../game/DIEU-KHIEN-B18.md) · Cần trái, nhảy, đổi mục tiêu, cơm, hồi chiêu và phép thử cảm ứng.
+
 [Trang chính](../README.md) · [Tất cả tệp](tra-cuu/README.md) · [Thứ tự làm game](LO-TRINH-DE-DOC.md) · [Mẫu giao việc](GIAO-VIEC.md)
 
 **Bạn chỉ cần đọc phần đầu.** Chọn dòng giống việc bạn đang gặp. Nếu cần nhờ AI sửa, gửi tên dòng cùng điều bạn nhìn thấy. Các số dưới đây dùng để tìm việc, không phải thứ tự phát triển.

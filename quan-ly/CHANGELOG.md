@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.30 · 25/12/2026
+
+Thêm ảnh B17 và [B18](../game/DIEU-KHIEN-B18.md), bổ sung nguồn giao diện NRO, nhật ký và chỉ dẫn bàn giao. Không sửa mã chạy.
+
 ## 0.43.29 · 25/12/2026
 
 Tăng nhẹ độ nổi của các nút và đổi biểu tượng đánh thành kiếm cong. Giữ các mẫu trước.

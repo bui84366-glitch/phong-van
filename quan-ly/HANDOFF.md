@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.29
+# Tiếp quản Phong Vân · 0.43.30
+
+## 0.43.30 · 25/12/2026
+
+Đọc [B18](../game/DIEU-KHIEN-B18.md) và [nghiên cứu NRO](../tai-lieu/NRO.md) trước khi sửa HUD. B17 là mốc hình, vị trí cần đã được đính chính.
 
 ## 0.43.29 · 25/12/2026
 

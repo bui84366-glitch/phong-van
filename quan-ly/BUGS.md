@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.29
+# Lỗi và trở ngại · 0.43.30
+
+## 0.43.30 · 25/12/2026
+
+Mẫu B17 đặt cần quá cao so với hàng thuật. Hạ tâm xuống 81% chiều cao ở bản thử sau. Bỏ nút nhảy ngay sẽ mất lệnh nhảy cảm ứng.
 
 ## 0.43.29 · 25/12/2026
 

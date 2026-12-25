@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.29
+# Việc tiếp theo · 0.43.30
+
+## 0.43.30 · 25/12/2026
+
+Codex · Khi làm điều khiển, thử kéo lên một lần, đổi mục tiêu và hai ngón theo [B18](../game/DIEU-KHIEN-B18.md). Kiểm vị trí Né và ánh xạ năm ô trước khi duyệt.
 
 ## 0.43.29 · 25/12/2026
 
