@@ -1,5 +1,13 @@
 # So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
 
+## B5 · Cân bằng hai bản B3 và B4
+
+[![Sân học viện B5](anh-mau/san-nam-nguoi-b5.png)](anh-mau/san-nam-nguoi-b5.png)
+
+Giữ cảnh núi, thác nước, hoa và độ nổi của nút từ [B3](anh-mau/san-nam-nguoi-b3.png). Lấy khung tên xanh, chữ lớn và số 1–5 từ [B4](anh-mau/san-nam-nguoi-b4.png). Viền nút mảnh hơn để biểu tượng dễ nhìn. Năm nhân vật giữ nguyên từ B2. Đây là phương án đang chờ bạn xem.
+
+25/12/2026 · ChatGPT dùng ImageGen kết hợp B3 và B4, dùng ImageMagick giữ vùng nhân vật B2. PNG 1672 × 941, chỉ duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `121595834e875afa328b28c6e60befb6b60301d59bdd1a5822ac7064169f07f2`.
+
 ## B4 · Giao diện gọn theo phong cách NRO
 
 Giữ nguyên năm nhân vật B2. Khung tên xanh sáng, thanh máu đỏ, năng lượng xanh và năm ô kỹ năng đánh số giúp dễ nhìn trên điện thoại. Cảnh vẫn có tháp chuông, thác nước và hoa anh đào.

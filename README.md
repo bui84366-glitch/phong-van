@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Xem sân học viện B5](game/SO-SANH-SAN.md)** · Cân bằng cảnh chi tiết của B3 và giao diện dễ đọc của B4.
+
 **[Xem sân học viện B4 và so sánh với B3, B2](game/SO-SANH-SAN.md)** · Giao diện theo phong cách NRO, giữ nguyên năm nhân vật.
 
 **[Sân học viện B2 · Xem ảnh mới và đối chiếu với bản B](game/SO-SANH-SAN.md)**

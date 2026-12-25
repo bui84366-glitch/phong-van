@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.27 · 25/12/2026
+
+B5 kết hợp cảnh chi tiết và khung tên xanh. Giữ các mẫu trước.
+
 ## 0.43.26 · 25/12/2026
 
 Thêm sân B3 viền vàng và B4 theo phong cách NRO. Giữ toàn bộ ảnh trước.

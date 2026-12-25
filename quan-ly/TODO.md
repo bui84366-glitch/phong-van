@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.26
+# Việc tiếp theo · 0.43.27
+
+## 0.43.27 · 25/12/2026
+
+Xem độ rõ của các biểu tượng B5 trên điện thoại.
 
 ## 0.43.26 · 25/12/2026
 

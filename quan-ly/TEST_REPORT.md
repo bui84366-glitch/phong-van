@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.26
+# Kiểm tra bàn giao · 0.43.27
+
+## 0.43.27 · 25/12/2026
+
+ImageMagick so vùng 820 × 166 từ (334, 494) của B5 với B2. Không điểm ảnh nào thay đổi trong vùng năm nhân vật.
 
 ## 0.43.26 · 25/12/2026
 

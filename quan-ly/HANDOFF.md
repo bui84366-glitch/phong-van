@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.26
+# Tiếp quản Phong Vân · 0.43.27
+
+## 0.43.27 · 25/12/2026
+
+[B5](../game/SO-SANH-SAN.md) cân bằng hai bản trước, chờ duyệt.
 
 ## 0.43.26 · 25/12/2026
 

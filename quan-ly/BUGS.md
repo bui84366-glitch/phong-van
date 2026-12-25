@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.26
+# Lỗi và trở ngại · 0.43.27
+
+## 0.43.27 · 25/12/2026
+
+Chưa thể kiểm tra vùng chạm bằng ảnh tĩnh B5.
 
 ## 0.43.26 · 25/12/2026
 

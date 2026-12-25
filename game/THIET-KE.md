@@ -1,5 +1,7 @@
 # Thiết kế màn Học viện ninja
 
+[B5](SO-SANH-SAN.md) là mẫu mới nhất để duyệt. B3 và B4 dùng để so sánh.
+
 [Sân học viện B4](SO-SANH-SAN.md) giữ nguyên năm nhân vật B2. Ưu tiên giao diện dễ đọc theo phong cách NRO. B3 giữ để đối chiếu.
 
 [B2 · Sân học viện với tháp chuông](SO-SANH-SAN.md) giữ góc nhìn B mà chủ dự án thích. Ảnh mới chờ duyệt.
