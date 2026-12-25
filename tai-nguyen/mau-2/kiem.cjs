@@ -13,6 +13,9 @@ for(const dir of fs.readdirSync(root)){
  assert.equal(cot*hang,ten.length)
  let w=a.width/cot,h=a.height/hang
  assert(Number.isInteger(w)&&Number.isInteger(h))
+ const {rong,cao,neo}=JSON.parse(fs.readFileSync(base+"muc.json"))
+ assert.equal(rong,w);assert.equal(cao,h);assert.equal(neo.length,ten.length)
+ assert(neo.every(([x,y])=>x>=0&&x<w&&y>=0&&y<h))
  for(const [i,id] of ten.entries()){
   const raw=Buffer.alloc(w*h*4)
   let n=0,l=w,t=h,r=0,b=0
@@ -36,3 +39,12 @@ for(const d of ['tai-nguyen','bo-tai-nguyen','game','godot','ban-thu','tai-lieu'
  }
 }
 console.log(sheets.size,'bảng,',ids.size,'ô đạt')
+const ds=['hanh-trinh-a','hanh-trinh-b'].flatMap(d=>require('./'+d+'/muc.json').ten)
+const truyen=Array.from(fs.readFileSync('game/HANH-TRINH.md','utf8').matchAll(/^(?:### |\| )(P\d{2}) /gm),m=>m[1]).sort()
+assert.equal(truyen.length,38)
+assert.deepEqual(ds,['HV',...truyen,'so'])
+const thu=Object.keys(require('../../game/luat/thu.js').THU)
+for(const [dir,cot] of [['trieu-hoi',['di','danh']],['bao-ve',['do','trung']]]){
+ assert.deepEqual(require('./'+dir+'/muc.json').ten,cot.flatMap(d=>thu.map(k=>k+'-'+d)))
+}
+console.log('Khớp 38 chặng và 8 thú × 4 động tác')

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.11
+# Kiểm tra bàn giao · 0.42.12
+
+## 0.42.12 · 25/12/2026
+
+Kiểm 78 ô, tọa độ neo, 38 mã khớp HANH-TRINH.md và 8 mã thú × 4 động tác. Kiểm riêng đường phân chia pháo và trạm.
 
 ## 0.42.11 · 25/12/2026
 

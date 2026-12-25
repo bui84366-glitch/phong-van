@@ -37,3 +37,7 @@ Từ 0.42.8 chỉ bổ sung tài nguyên. Mỗi bảng do ImageGen tạo cho Pho
 ## 0.42.11 · Biểu tượng học viện và chặng P01 đến P19
 
 [Bảng PNG](hanh-trinh-a/bang.png) · [Tọa độ và thứ tự](hanh-trinh-a/muc.json). Hai mươi biểu tượng dùng trong sổ hành trình, neo tâm. HV là học viện, P01 là nhiệm vụ đầu tiên. Tách biểu tượng khỏi tranh nền và hiệu ứng chiến đấu.
+
+## 0.42.12 · Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ
+
+[Bảng PNG](hanh-trinh-b/bang.png) · [Tọa độ và thứ tự](hanh-trinh-b/muc.json). Đủ 38 biểu tượng theo thứ tự truyện, thêm HV và bìa sổ. Hai bảng cùng cỡ ô 320 × 320. Biểu tượng sổ hành trình chưa thay cho phông cảnh từng chặng.

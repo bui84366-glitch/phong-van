@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.11
+# Việc tiếp theo · 0.42.12
+
+## 0.42.12 · 25/12/2026
+
+Biểu tượng sổ hành trình chưa thay cho phông cảnh từng chặng.
 
 ## 0.42.11 · 25/12/2026
 

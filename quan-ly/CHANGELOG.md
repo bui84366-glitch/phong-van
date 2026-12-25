@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.12 · 25/12/2026
+
+Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ. Giữ nguyên mã game.
+
 ## 0.42.11 · 25/12/2026
 
 Biểu tượng học viện và chặng P01 đến P19. Giữ nguyên mã game.
