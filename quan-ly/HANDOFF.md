@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.10
+# Tiếp quản Phong Vân · 0.43.11
+
+## 0.43.11 · 25/12/2026
+
+[TH-06](../game/LAM-THAY.md) áp dụng sau khi mở bài. Trước đó vẫn cần đủ 10 học viên thật.
 
 ## 0.43.10 · 25/12/2026
 

@@ -20,7 +20,9 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **Trước giờ thi** · Nếu mới có 9 học viên hoặc một người rời đi khiến lớp còn 9, tiếp tục chờ. Khi đủ 10 học viên thật, lớp đạt điều kiện về số người.
 
-**Còn mở** · Thời gian chờ và cách xử lý khi có người rời buổi thi. Khi thử chơi mạng, cần đo thời gian ghép lớp và kiểm trường hợp một học viên mất kết nối giữa bài.
+**Trong giờ thi · TH-06 · 25/12/2026** · Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Ví dụ, nếu 2 trong 10 học viên rời đi, 8 học viên còn lại tiếp tục cùng người dự thi.
+
+**Còn mở** · Thời gian chờ ghép lớp trước buổi thi và cách xử lý khi không còn học viên nào. Khi thử chơi mạng, cần đo thời gian ghép lớp và kiểm trường hợp một học viên mất kết nối giữa bài.
 
 ### Đề xuất · Qua cầu trong sương
 

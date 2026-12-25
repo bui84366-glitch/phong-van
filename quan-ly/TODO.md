@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.10
+# Việc tiếp theo · 0.43.11
+
+## 0.43.11 · 25/12/2026
+
+Khi thử mạng, kiểm trường hợp 9 người trước giờ thi, 10 người bắt đầu và 8 người còn lại sau khi 2 người thoát.
 
 ## 0.43.10 · 25/12/2026
 

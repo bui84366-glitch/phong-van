@@ -1,4 +1,8 @@
-# Tiến độ 0.43.10 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.11 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.11 · 25/12/2026
+
+Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Đây là quy định thiết kế, chưa thử qua mạng.
 
 ## 0.43.10 · 25/12/2026
 

@@ -1,6 +1,6 @@
 # Quyết định
 
-TH-04 và TH-05 · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. [Điều kiện bắt đầu](../game/LAM-THAY.md).
+TH-04 và TH-05 · Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. [Điều kiện bắt đầu](../game/LAM-THAY.md).
 
 TH-03 · E · Thiết kế kỳ sát hạch làm thầy theo tình huống trong Naruto và Naruto Shippuden. [Qua cầu trong sương](../game/LAM-THAY.md) là ví dụ chờ duyệt. Chưa chốt ba vòng.
 

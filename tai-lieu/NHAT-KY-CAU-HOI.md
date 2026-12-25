@@ -297,3 +297,18 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Hiểu là phương án đầu tiên (A). Buổi sát hạch làm thầy chỉ được bắt đầu khi đủ 10 học viên là người chơi thật.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md) bổ sung ngưỡng còn mở ở TH-04. Giữ cách tính riêng người dự thi. [Xem các trường hợp](../game/LAM-THAY.md).
+
+## 20 · TH-06 · Học viên rời giữa bài · 25/12/2026
+
+**Câu hỏi** — Nếu học viên mất kết nối hoặc cố tình thoát giữa kỳ thi thì xử lý thế nào?
+
+1. Tạm dừng, chờ học viên quay lại.
+2. Tìm người chơi khác thay thế.
+3. Tiếp tục thi với số người còn lại.
+4. Chờ kết nối lại trong 3 phút, sau đó tìm người thay thế.
+
+**Trả lời** — “3”
+
+**Trạng thái** — Đã chốt phương án 3. Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). TH-05 áp dụng trước khi bắt đầu. [TH-06](../game/LAM-THAY.md) áp dụng sau khi bắt đầu.

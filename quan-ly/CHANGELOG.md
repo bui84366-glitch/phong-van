@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.11 · 25/12/2026
+
+Ghi lựa chọn 3 tại TH-06 và đồng bộ quy định sát hạch.
+
 ## 0.43.10 · 25/12/2026
 
 Ghi TH-05, đồng bộ điều kiện bắt đầu và giữ lời gốc TH-04.

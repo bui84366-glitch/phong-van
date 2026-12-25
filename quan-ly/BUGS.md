@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.10
+# Lỗi và trở ngại · 0.43.11
+
+## 0.43.11 · 25/12/2026
+
+Không áp lại ngưỡng mở lớp giữa bài vì sẽ làm gián đoạn kỳ thi.
 
 ## 0.43.10 · 25/12/2026
 

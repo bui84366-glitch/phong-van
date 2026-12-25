@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.10
+# Kiểm tra bàn giao · 0.43.11
+
+## 0.43.11 · 25/12/2026
+
+Đối chiếu TH-05 với TH-06 trong tài liệu. Chưa chạy thử mất kết nối trong game.
 
 ## 0.43.10 · 25/12/2026
 
