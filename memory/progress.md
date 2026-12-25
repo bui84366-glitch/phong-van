@@ -45,3 +45,5 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.42.17 · Ba bộ trang phục ghép được với sáu mẫu đầu.
 
 0.42.18 · Bến dựng cầu trong sương.
+
+0.42.19 · Hẻm bão cát lúc chiều tà.

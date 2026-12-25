@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.42.19 · 25/12/2026
+
+Hẻm bão cát lúc chiều tà. Không sửa mã game.
+
 ## 0.42.18 · 25/12/2026
 
 Bến dựng cầu trong sương. Không sửa mã game.

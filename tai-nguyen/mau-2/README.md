@@ -86,3 +86,9 @@ Trong tra-cuu.json, duong là hai mép trên và dưới của lối đi, chan l
 [Xem phông](ban-do/cau-suong.png). Phông bến gỗ có cần cẩu và cầu đá đang xây cho nhiệm vụ hộ tống.
 
 Khi ghép cảnh, dùng đường chân y = 604 px trên ảnh gốc.
+
+## 0.42.19 · Hẻm bão cát lúc chiều tà
+
+[Xem phông](ban-do/hem-bao-cat.png). Nền thử thách giữ nước ở Làng Cát. Chừa đường giữa mái bạt và cổng đá.
+
+Khi ghép cảnh, dùng đường chân y = 643 px trên ảnh gốc.

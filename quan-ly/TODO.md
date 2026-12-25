@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.42.18
+# Việc tiếp theo · 0.42.19
+
+## 0.42.19 · 25/12/2026
+
+Khi ghép cảnh, dùng đường chân y = 643 px trên ảnh gốc.
 
 ## 0.42.18 · 25/12/2026
 
