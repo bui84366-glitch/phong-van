@@ -343,3 +343,17 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 1. Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). TH-08 áp dụng cho 10 học viên. Người dự thi vẫn theo [TH-02](../game/LAM-THAY.md).
+
+## 23 · TH-09 · Làng của học viên dự sát hạch · 25/12/2026
+
+**Câu hỏi** — Học viên tham gia sát hạch có bắt buộc cùng làng với Thượng nhẫn dự thi không?
+
+1. Bắt buộc cùng làng.
+2. Cho phép học viên thuộc cả năm làng.
+3. Ưu tiên cùng làng, thiếu người mới ghép làng khác.
+
+**Trả lời** — “1”
+
+**Trạng thái** — Đã chốt phương án 1. Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Áp dụng cùng TH-05 và TH-08 khi ghép lớp [sát hạch làm thầy](../game/LAM-THAY.md). TH-06 giữ nguyên khi đã vào thi.

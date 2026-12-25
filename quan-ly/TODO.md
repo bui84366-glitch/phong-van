@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.13
+# Việc tiếp theo · 0.43.14
+
+## 0.43.14 · 25/12/2026
+
+Khi thử ghép lớp, kiểm trường hợp 9 học viên cùng làng và 1 khác làng. Đo thời gian chờ riêng từng làng.
 
 ## 0.43.13 · 25/12/2026
 

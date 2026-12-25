@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.13
+# Tiếp quản Phong Vân · 0.43.14
+
+## 0.43.14 · 25/12/2026
+
+[TH-09](../game/LAM-THAY.md) yêu cầu đối chiếu làng của từng học viên với làng của Thượng nhẫn dự thi.
 
 ## 0.43.13 · 25/12/2026
 

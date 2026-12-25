@@ -1,4 +1,8 @@
-# Tiến độ 0.43.13 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.14 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.14 · 25/12/2026
+
+Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác. Đã cập nhật thiết kế, chưa triển khai.
 
 ## 0.43.13 · 25/12/2026
 

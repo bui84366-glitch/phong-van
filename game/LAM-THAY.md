@@ -20,6 +20,8 @@ Không cần hoàn thành toàn bộ cốt truyện chính. Đây là điều ki
 
 **Ai được đăng ký làm học viên? · TH-08 · 25/12/2026** · Chỉ người chơi chưa tốt nghiệp học viện mới được đăng ký làm học viên trong kỳ sát hạch làm thầy. Hạ nhẫn và các cấp cao hơn không được đăng ký vào 10 suất này. Ví dụ, nếu có 9 học viên chưa tốt nghiệp và 1 Hạ nhẫn đăng ký, lớp vẫn thiếu 1 học viên. Thượng nhẫn dự thi được tính riêng.
 
+**Cùng làng · TH-09 · 25/12/2026** · Cả 10 học viên phải cùng làng với Thượng nhẫn dự thi. Khi thiếu người, không ghép học viên từ làng khác. Ví dụ, Thượng nhẫn Làng Cát có 9 học viên Làng Cát và 1 học viên Làng Lá đăng ký thì lớp vẫn chỉ đạt 9/10. Cần thêm 1 học viên chưa tốt nghiệp của Làng Cát để bắt đầu.
+
 **Trước giờ thi** · Nếu mới có 9 học viên hoặc một người rời đi khiến lớp còn 9, tiếp tục chờ. Khi đủ 10 học viên thật, lớp đạt điều kiện về số người.
 
 **Trong giờ thi · TH-06 · 25/12/2026** · Nếu học viên mất kết nối hoặc chủ động thoát giữa bài, kỳ thi tiếp tục với những người còn lại, không dừng chờ hay tìm người thay thế. Ví dụ, nếu 2 trong 10 học viên rời đi, 8 học viên còn lại tiếp tục cùng người dự thi.

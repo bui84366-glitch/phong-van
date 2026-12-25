@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.13
+# Kiểm tra bàn giao · 0.43.14
+
+## 0.43.14 · 25/12/2026
+
+Đối chiếu TH-09 với TH-05, TH-06 và TH-08 trong tài liệu. Chưa thử ghép người chơi qua mạng.
 
 ## 0.43.13 · 25/12/2026
 

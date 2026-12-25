@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.14 · 25/12/2026
+
+Lưu phương án 1 tại TH-09 và thêm ví dụ ghép lớp Làng Cát.
+
 ## 0.43.13 · 25/12/2026
 
 Lưu phương án 1 tại TH-08 và bổ sung ví dụ lớp thiếu một học viên.

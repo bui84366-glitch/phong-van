@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.13
+# Lỗi và trở ngại · 0.43.14
+
+## 0.43.14 · 25/12/2026
+
+Cần tránh tính nhầm học viên làng khác vào 10 suất khi ghép lớp.
 
 ## 0.43.13 · 25/12/2026
 
