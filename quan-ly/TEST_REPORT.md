@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.32
+# Kiểm tra bàn giao · 0.43.33
+
+## 0.43.33 · 25/12/2026
+
+So sánh vùng năm nhân vật và kiểm tra chữ trên ảnh đã lọc. Kích thước gốc và kết quả đều 1670 × 942. Sai khác tuyệt đối trung bình chuẩn hóa 0,00613. Chưa thử trên điện thoại.
 
 ## 0.43.32 · 25/12/2026
 

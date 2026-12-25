@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.32
+# Việc tiếp theo · 0.43.33
+
+## 0.43.33 · 25/12/2026
+
+Dùng mẫu 1670 × 942 khi thử giao diện trên điện thoại.
 
 ## 0.43.32 · 25/12/2026
 

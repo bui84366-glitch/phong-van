@@ -10,7 +10,7 @@
 
 | Thành phần | Tâm hoặc vị trí thử | Hành vi |
 |---|---|---|
-| Cần trái | 8,5% ngang, 86% dọc, khoảng (142, 808) trên 1672 × 941 | Thử vòng nền mờ đường kính 150 px, núm cam có dấu gió. Trái và phải để chạy, kéo lên để nhảy, kéo chéo để nhảy có hướng. Không thêm nút nhảy riêng. |
+| Cần trái | 8,5% ngang, 86% dọc, khoảng (142, 808) trên 1670 × 942 | Thử vòng nền mờ đường kính 150 px, núm cam có dấu gió. Trái và phải để chạy, kéo lên để nhảy, kéo chéo để nhảy có hướng. Không thêm nút nhảy riêng. |
 | Năm ô thuật | Giữa màn hình, y ≈ 87% | Giữ hàng ngang, không ghi số trên điện thoại. Viền xanh cho ô chọn. Khi hồi, phủ tối và hiện giây còn lại. Phân biệt thiếu chakra với đang hồi. |
 | Kunai | 91%, 89% | Đánh theo lệnh hiện có, giữ để đánh liên tục theo nhịp luật trận. Biểu tượng không mặc định là đòn ném. |
 | Đổi mục tiêu | 91%, 76%, ngay trên Kunai | Dùng biểu tượng hai mũi tên vòng. Duyệt mục tiêu hợp lệ, chuyển dấu chỉ và thanh máu. Không có địch thì bỏ chọn. |

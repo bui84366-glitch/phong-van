@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.32
+# Tiếp quản Phong Vân · 0.43.33
+
+## 0.43.33 · 25/12/2026
+
+Dùng [B18](../game/SO-SANH-SAN.md) đã khôi phục. Khi chỉnh độ nét, giữ nguyên nét gốc của nhân vật.
 
 ## 0.43.32 · 25/12/2026
 

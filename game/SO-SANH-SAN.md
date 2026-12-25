@@ -4,8 +4,10 @@
 
 [Xem bố trí và cách điều khiển](DIEU-KHIEN-B18.md)
 
-25/12/2026 · Chủ dự án chọn B18. ChatGPT ImageGen làm nét từ ảnh B18 đã duyệt. PNG 1672 × 941, dùng làm mẫu nội bộ, chưa xác minh quyền phát hành. Các chi tiết nhỏ có thể khác bản trước khi làm nét. Dựng giao diện thành lớp riêng trong Godot.
+25/12/2026 · Dùng B18 gốc đã duyệt, tăng nét nhẹ trên kênh độ sáng bằng ImageMagick. Giữ kích thước 1670 × 942 và bố cục. Không dùng bản vẽ lại ở 168f56f. Ảnh dùng làm mẫu nội bộ, chưa xác minh quyền phát hành.
 
-SHA-256 `f420d0d5be93b11c753b7450d9901a9677b827bec766cbf689a598fd88c31498`.
+- B18 gốc từ ImageGen, SHA-256 `3a533cfea9bff4164868be10f3eb6e6facb7bf550e61aae955eb4c54cfc16918`.
+- Bộ lọc áp dụng một lần trên ảnh gốc với `-colorspace YCbCr -channel R -unsharp 0x0.8+0.42+0.012 +channel -colorspace sRGB -depth 8`.
+- PNG hiện hành, SHA-256 `e7d688aa20f47e9ddbdc1ab2d7915932100ed6cddf0515d5a8ec39ad116dda94`.
 
 Các ảnh sân cũ có thể khôi phục từ commit `2acf941`. Tệp man-hinh-2.png chỉ còn phục vụ công cụ dựng tài nguyên cũ.

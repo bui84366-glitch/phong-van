@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.32
+# Lỗi và trở ngại · 0.43.33
+
+## 0.43.33 · 25/12/2026
+
+Bản 168f56f làm thay đổi khuôn mặt và màu sắc khi vẽ lại. Đã thay bằng B18 gốc qua bộ lọc độ sáng.
 
 ## 0.43.32 · 25/12/2026
 
