@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.52
+# Kiểm tra bàn giao · 0.43.53
+
+## 0.43.53 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Chromium kiểm 162 ảnh kết quả khác nhau. Màn hình 390 px không tràn. Chưa thử trên điện thoại thật.
 
 ## 0.43.52 · 25/12/2026
 

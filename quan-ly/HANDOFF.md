@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.52
+# Tiếp quản Phong Vân · 0.43.53
+
+## 0.43.53 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Có bản tải riêng để thử đổi bộ và tóc.
 
 ## 0.43.52 · 25/12/2026
 

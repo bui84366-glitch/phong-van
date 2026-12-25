@@ -1390,6 +1390,12 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [49.png](../../tai-nguyen/nhan-vat/san-50/anh/49.png) | Ảnh |
 | [50.png](../../tai-nguyen/nhan-vat/san-50/anh/50.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/san-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [ao.webp](../../tai-nguyen/nhan-vat/san-50/ao.webp) | Tệp dự án |
+
 ## tai-nguyen/nhan-vat/san-50/dong
 
 | Mở tệp | Nội dung hoặc loại |
@@ -1445,6 +1451,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [ho-so.json](../../tai-nguyen/nhan-vat/san-50/ho-so.json) | Dữ liệu |
 | [index.html](../../tai-nguyen/nhan-vat/san-50/index.html) | Trang web |
 | [khoang-san.webp](../../tai-nguyen/nhan-vat/san-50/khoang-san.webp) | Tệp dự án |
+| [nam-lang.jpg](../../tai-nguyen/nhan-vat/san-50/nam-lang.jpg) | Ảnh |
 
 ## tai-nguyen/nhan-vat/san-50/nghi
 
@@ -1479,6 +1486,18 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [phoi.html](../../tai-nguyen/nhan-vat/san-50/phoi.html) | Trang web |
 | [san.js](../../tai-nguyen/nhan-vat/san-50/san.js) | Mã JavaScript |
+
+## tai-nguyen/nhan-vat/san-50/tai-ve
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [Phoi-do-Phong-Van.html](../../tai-nguyen/nhan-vat/san-50/tai-ve/Phoi-do-Phong-Van.html) | Trang web |
+
+## tai-nguyen/nhan-vat/san-50
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [thu-do.jpg](../../tai-nguyen/nhan-vat/san-50/thu-do.jpg) | Ảnh |
 | [toc.js](../../tai-nguyen/nhan-vat/san-50/toc.js) | Mã JavaScript |
 | [tong.jpg](../../tai-nguyen/nhan-vat/san-50/tong.jpg) | Ảnh |
 

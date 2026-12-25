@@ -14,7 +14,7 @@ Tải ZIP từ GitHub, giải nén rồi mở **tai-nguyen → nhan-vat → san-
 
 ## Phần có thể kiểm tra ngay
 
-[Ảnh nền trong](anh) · [Năm dáng nghỉ](nghi) · [40 khung của năm người](dong) · [180 khung của 45 vai khác](vai) · [Bảng nguồn thử](nguon) · [Mẫu áo đang chuẩn bị](nguon/ao.png)
+[Ảnh nền trong](anh) · [Năm dáng nghỉ](nghi) · [40 khung của năm người](dong) · [180 khung của 45 vai khác](vai) · [Bảng nguồn thử](nguon) · [Mẫu áo năm làng](nguon/ao.png)
 
 Mỗi ô 256 × 192, đặt đường chân ở hàng 180. Chiều cao tùy nhóm. Các ảnh đứng là bản tách nền từ nguồn đã lưu. Cần kiểm riêng bóng, bọ, sợi chỉ, ngón tay và vị trí thực của bàn chân khi nhấc chân. Mép tệp có khoảng trống không bảo đảm khôi phục được chi tiết đã mất ở bản gốc.
 

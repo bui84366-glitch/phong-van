@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.52
+# Lỗi và trở ngại · 0.43.53
+
+## 0.43.53 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Dấu trên mặt dùng vị trí thử, có thể chồng mắt. Chưa dựng mặt sau.
 
 ## 0.43.52 · 25/12/2026
 

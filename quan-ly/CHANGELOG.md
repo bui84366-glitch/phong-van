@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.53 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Thay mẫu minh họa đơn giản bằng bảng áo năm làng, thêm ảnh xem ngay.
+
 ## 0.43.52 · 25/12/2026
 
 [Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Tách ảnh gốc và thử, thêm hồ sơ, năm người đấu thử, 45 động tác theo vai và nhóm 51–60.

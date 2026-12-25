@@ -90,4 +90,4 @@ const clans=[
   "Vai"
  ]
 ]
-const materials=["../../../godot/hinh/buoi-hoc/toc.png", "../gia-toc-02/huy-hieu-64.png", "../gia-toc-02/dau-toc-64.png"]
+const materials=["../../../godot/hinh/buoi-hoc/toc.png", "../gia-toc-02/huy-hieu-64.png", "../gia-toc-02/dau-toc-64.png", "ao.webp"]

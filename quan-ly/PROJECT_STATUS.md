@@ -1,4 +1,8 @@
-# Tiến độ 0.43.52 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.53 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.53 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · 15 phom áo × các biến thể theo tộc thành 54 bộ phối.
 
 ## 0.43.52 · 25/12/2026
 

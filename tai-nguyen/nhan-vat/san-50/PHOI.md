@@ -1,5 +1,13 @@
 # Phối đồ theo làng và gia tộc
 
+**[Bản tải về một tệp](tai-ve/Phoi-do-Phong-Van.html)** · Mở liên kết trên GitHub rồi bấm nút tải tệp gốc (Download raw file). Mở tệp vừa tải bằng trình duyệt.
+
+Ảnh theo thứ tự Lá, Cát, Sương Mù, Mây và Đá. Mỗi hàng minh họa một tộc.
+
+![Ba bộ của từng làng](nam-lang.jpg)
+
+[Bảng 15 phom áo](nguon/ao.png) dựng thử bằng ImageGen theo nét năm mẫu đầu. Mỗi tộc dùng ba phom của làng, thay màu đai, huy hiệu và dấu theo tộc. Như vậy có 54 bộ phối từ 15 phom, chưa có 54 phom vẽ độc lập. Ba kiểu đầu lấy từ bảng tóc đã lưu. [Ảnh trang chọn](thu-do.jpg).
+
 [Mở trang phối thử](phoi.html) · [Vị trí dấu theo bảng gốc](../NGOAI-HINH.md)
 
 Đề xuất dùng cho người chơi mới. Giữ nguyên 50 nhân vật đang có. Mỗi làng dùng một bảng màu và kiểu cổ, vai hoặc vạt riêng. Mỗi tộc có màu phụ, huy hiệu và dấu. Ba kiểu áo thử gồm áo ngắn đi đường, áo choàng hành sự và giáp tập luyện. Mỗi bộ thử được tóc buộc, ngắn và búi. Đây là bản phối minh họa bằng hình vẽ trên trình duyệt. Cần duyệt trước khi dựng trang phục có đủ các tư thế trong game.

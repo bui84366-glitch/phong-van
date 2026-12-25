@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.52
+# Việc tiếp theo · 0.43.53
+
+## 0.43.53 · 25/12/2026
+
+[Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Kiểm lại vị trí mắt, lưng và hướng cầm đồ trước khi tích hợp.
 
 ## 0.43.52 · 25/12/2026
 

@@ -1,5 +1,7 @@
 # Chọn ngoại hình · Nhân vật nam trước
 
+**[Xem bộ phối thử năm làng, 18 tộc](san-50/PHOI.md)** · 15 phom, 54 bộ phối và 162 lựa chọn kể cả tóc. Đây là trang thử riêng, chưa đổi nhân vật trong game.
+
 [Kiểm nhân vật](README.md) · [Quyết định tạo nhân vật](../../game/QUYET-DINH.md) · [Ảnh gốc](DANH-SACH.md)
 
 **Đã chọn 1 và 3** · Người chơi chọn mẫu ngoại hình có sẵn theo cách của NRO. Mỗi gia tộc có nét riêng và chỉ cho chỉnh một số bộ phận.
