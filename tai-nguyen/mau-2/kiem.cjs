@@ -32,13 +32,17 @@ for(const dir of fs.readdirSync(root)){
   frames.add(key);ids.add(dir+'/'+id)
  }
 }
+for(const f of fs.readdirSync(root+"ban-do")){
+ const path=root+"ban-do/"+f,key=hash(fs.readFileSync(path))
+ assert(!sheets.has(key),path);sheets.set(key,path)
+}
 for(const d of ['tai-nguyen','bo-tai-nguyen','game','godot','ban-thu','tai-lieu']){
  for(const f of fs.readdirSync(d,{recursive:true}).filter(s=>s.endsWith('.png'))){
   const path=d+'/'+f,match=sheets.get(hash(fs.readFileSync(path)))
   if(match)assert.equal(path,match)
  }
 }
-console.log(sheets.size,'bảng,',ids.size,'ô đạt')
+console.log(sheets.size-fs.readdirSync(root+'ban-do').length,'bảng,',ids.size,'ô đạt')
 const ds=['hanh-trinh-a','hanh-trinh-b'].flatMap(d=>require('./'+d+'/muc.json').ten)
 const truyen=Array.from(fs.readFileSync('game/HANH-TRINH.md','utf8').matchAll(/^(?:### |\| )(P\d{2}) /gm),m=>m[1]).sort()
 assert.equal(truyen.length,38)
@@ -84,3 +88,14 @@ for(const [i,k] of than.ten.entries()){
  assert(x>=0&&x<than.rong&&y>=0&&y<than.neo[i][1],k)
  assert.equal(toc.ten.filter(t=>t.split('-')[0]===k.split('-')[0]).length,3)
 }
+const {LANG}=require('../../game/luat/lang.js')
+const phong=Object.values(index).filter(m=>m.tep.startsWith(root+'ban-do/'))
+for(const {tep,lang,rong,cao,duong,chan} of phong){
+ assert(LANG[lang],lang)
+ const a=PNG.sync.read(fs.readFileSync(tep))
+ assert.equal(a.width,rong);assert.equal(a.height,cao)
+ assert(rong>=1672&&Math.abs(rong/cao-16/9)<.02,tep)
+ assert(0<duong[0]&&duong[0]<chan&&chan<duong[1]&&duong[1]<cao,tep)
+ for(let i=3;i<a.data.length;i+=4)if(a.data[i]<255)assert.fail(tep)
+}
+console.log(phong.length,'phông nguyên khung')

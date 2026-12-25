@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.42.17
+# Kiểm tra bàn giao · 0.42.18
+
+## 0.42.18 · 25/12/2026
+
+So hai mép lối đi và kiểm kích thước, độ phủ, mã làng, tệp trùng trên bản sao sạch.
 
 ## 0.42.17 · 25/12/2026
 

@@ -76,3 +76,13 @@ Chỉ ghép đầu với thân đã tách. Tránh đè lên đầu vẽ liền c
 [Bảng thân](than/bang.png) · [Điểm chân và cổ](than/muc.json) · [18 cách phối](than/so-dang.png). Học viện, Thanh Trúc và Xích Giáp có thân riêng cho nam và nữ. Hai tên sau là tên tạm cho bộ hình. Vẽ thân theo điểm chân neo và tỉ lệ 0,18. Đặt neo của đầu vào điểm co của thân với tỉ lệ đầu 0,16.
 
 Dành cho dáng đứng. Các tư thế khác vẫn dùng hình liền thân.
+
+## Phông nhiệm vụ
+
+Trong tra-cuu.json, duong là hai mép trên và dưới của lối đi, chan là tung độ đặt chân đo từ đỉnh ảnh. Nhân các số với cùng hệ số thu phóng ảnh. Khi đổi khung nhìn, cộng thêm độ lệch đỉnh ảnh sau khi căn. Phông tĩnh chưa có va chạm, điểm xuất hiện hay lớp chuyển động riêng. Tạo bằng ImageGen dựa trên [cảnh gốc](../anh-phong-van-25-12/01-003-Lang-canh-suong.jpg) và tuyến nhiệm vụ trong [luật làng](../../game/luat/lang.js).
+
+## 0.42.18 · Bến dựng cầu trong sương
+
+[Xem phông](ban-do/cau-suong.png). Phông bến gỗ có cần cẩu và cầu đá đang xây cho nhiệm vụ hộ tống.
+
+Khi ghép cảnh, dùng đường chân y = 604 px trên ảnh gốc.
