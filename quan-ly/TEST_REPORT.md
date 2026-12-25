@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.3
+# Kiểm tra bàn giao · 0.41.4
+
+## 0.41.4 · 25/12/2026
+
+Godot 4.7.2 Linux nhập sáu bộ địch học viện trong dự án trống và đọc 30 hoạt ảnh từ 24 PNG 384 × 320. Chưa thử Windows.
 
 ## 0.41.3 · 25/12/2026
 

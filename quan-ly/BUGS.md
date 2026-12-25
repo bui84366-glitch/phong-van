@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.3
+# Lỗi và trở ngại · 0.41.4
+
+## 0.41.4 · 25/12/2026
+
+Chưa xác minh vùng va chạm của sáu bộ địch học viện trong cảnh. Không suy ra vùng đánh từ viền ảnh.
 
 ## 0.41.3 · 25/12/2026
 

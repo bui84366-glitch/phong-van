@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.41.4 · 25/12/2026
+
+Thêm sáu bộ địch học viện, mỗi loại một SpriteFrames dùng lại bốn ảnh.
+
 ## 0.41.3 · 25/12/2026
 
 Thêm bảy bảng PNG, tệp SpriteFrames, thời lượng và vị trí trong JSON, GIF xem chậm, nguồn dựng và kiểm Godot. Mở rộng kiểm ảnh của bộ sân tập.

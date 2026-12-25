@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.3
+# Việc tiếp theo · 0.41.4
+
+## 0.41.4 · 25/12/2026
+
+Người giữ cảnh thử sáu bộ địch học viện trên sân ở cỡ thật, đồng bộ chuyển động với luật.
 
 ## 0.41.3 · 25/12/2026
 

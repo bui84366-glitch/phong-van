@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.3
+# Tiếp quản Phong Vân · 0.41.4
+
+## 0.41.4 · 25/12/2026
+
+Xem [địch sân học viện](../tai-nguyen/san-tap/hoc-vien/README.md). Giữ đường dẫn tương đối đến bộ ảnh 25/12.
 
 ## 0.41.3 · 25/12/2026
 

@@ -5,3 +5,5 @@ Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [vi�
 Điểm xuất phát 09e6cdf có luật nền đối chiếu 28 băng ghi. Không dùng mốc đó để chơi vì thiếu cảnh sân. Mốc làm tiếp là phân thân Godot trên máy Windows.
 
 [Bộ tài nguyên sân tập](../tai-nguyen/san-tap/README.md) nằm ngoài godot. Kiểm tra trên bản sao trước khi ghép vào cảnh. Không suy ra trạng thái chơi được từ tờ xem nhanh.
+
+0.41.4 · Có sáu bộ địch học viện trong tai-nguyen/san-tap/hoc-vien, tách khỏi cảnh Godot.
