@@ -59,7 +59,15 @@ Bạn có thể hướng dẫn một em báo lúc gió lặng, em kia giữ dây
 
 **Ví dụ** · Thầy đang hướng dẫn 3 trò. Khi 1 trò trưởng thành, thầy còn 2 trò đang học và 1 chỗ trống. Sau khi nhận thêm 1 trò, thầy có 3 trò đang học và vẫn được ghi nhận là thầy của trò đã trưởng thành.
 
-**Chưa chốt** · Mốc nào được tính là trưởng thành?
+**TH-13 · 25/12/2026** · Học trò được công nhận trưởng thành khi đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng do thầy giao.
+
+| Tình trạng của trò | Thầy có thêm chỗ nhận trò mới? |
+|---|---|
+| Chưa đạt Trung nhẫn | Chưa |
+| Đã đạt Trung nhẫn nhưng chưa hoàn thành nhiệm vụ cuối | Chưa |
+| Đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối | Có, thêm đúng 1 chỗ. Quan hệ thầy trò vẫn giữ vĩnh viễn. |
+
+**Còn mở** · Nội dung nhiệm vụ cuối và cách giao nhiệm vụ nếu thầy vắng mặt lâu ngày.
 
 **Hướng thiết kế ngày 25/12/2026** · “Mình nghĩ thành thầy sẽ là 1 nhánh mới”. Đây là ý tưởng cho game, chưa có trong bản chơi.
 

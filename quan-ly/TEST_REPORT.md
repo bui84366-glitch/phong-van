@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.17
+# Kiểm tra bàn giao · 0.43.18
+
+## 0.43.18 · 25/12/2026
+
+Đối chiếu TH-12 và TH-13 với ba trường hợp trong bảng thiết kế. Chưa thử trong game.
 
 ## 0.43.17 · 25/12/2026
 

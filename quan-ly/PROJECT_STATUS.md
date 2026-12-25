@@ -1,4 +1,8 @@
-# Tiến độ 0.43.17 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.18 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.18 · 25/12/2026
+
+Học trò được công nhận trưởng thành khi đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng do thầy giao. Đã cập nhật thiết kế, chưa triển khai.
 
 ## 0.43.17 · 25/12/2026
 

@@ -403,3 +403,19 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Trạng thái** — Đã chốt phương án 3. Quan hệ thầy trò được giữ vĩnh viễn. Khi một học trò trưởng thành, người đó không còn chiếm suất hướng dẫn và thầy có thể nhận thêm một trò mới. Chưa chốt mốc trưởng thành.
 
 **Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Áp dụng cùng [TH-10 và TH-11](../game/LAM-THAY.md#sau-khi-được-làm-thầy).
+
+## 27 · TH-13 · Mốc trưởng thành · 25/12/2026
+
+**Câu hỏi** — Khi nào học trò được công nhận là trưởng thành?
+
+1. Khi tốt nghiệp học viện.
+2. Khi đạt Trung nhẫn.
+3. Khi đạt Thượng nhẫn.
+4. Khi hoàn thành một kỳ sát hạch riêng do thầy tổ chức.
+5. Khi đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng do thầy giao.
+
+**Trả lời** — “5”
+
+**Trạng thái** — Đã chốt phương án 5. Học trò được công nhận trưởng thành khi đã đạt Trung nhẫn và hoàn thành nhiệm vụ cuối cùng do thầy giao.
+
+**Căn cứ** — [Lời đáp](../input/CHAT-2026-12-23.md). Bổ sung điều kiện còn mở ở [TH-12](../game/LAM-THAY.md#sau-khi-được-làm-thầy).

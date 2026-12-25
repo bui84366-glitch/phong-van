@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.17
+# Lỗi và trở ngại · 0.43.18
+
+## 0.43.18 · 25/12/2026
+
+Cần tránh mở chỗ ngay khi trò lên Trung nhẫn dù chưa hoàn thành nhiệm vụ cuối.
 
 ## 0.43.17 · 25/12/2026
 

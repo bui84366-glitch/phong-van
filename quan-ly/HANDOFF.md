@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.17
+# Tiếp quản Phong Vân · 0.43.18
+
+## 0.43.18 · 25/12/2026
+
+Áp dụng [TH-13](../game/LAM-THAY.md#sau-khi-được-làm-thầy) cùng TH-12. Kiểm cả hai điều kiện trước khi mở thêm một chỗ.
 
 ## 0.43.17 · 25/12/2026
 

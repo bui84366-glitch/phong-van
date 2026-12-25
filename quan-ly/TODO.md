@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.17
+# Việc tiếp theo · 0.43.18
+
+## 0.43.18 · 25/12/2026
+
+Chốt nội dung nhiệm vụ cuối và cách xử lý khi thầy vắng lâu. Kiểm việc công nhận trưởng thành chỉ mở một chỗ, kể cả khi đăng nhập lại.
 
 ## 0.43.17 · 25/12/2026
 
