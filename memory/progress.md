@@ -1,0 +1,5 @@
+# Tiến độ
+
+Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [việc tiếp](../quan-ly/TODO.md), [kiểm thử](../quan-ly/TEST_REPORT.md), [lỗi](../quan-ly/BUGS.md) và [lịch sử](../quan-ly/CHANGELOG.md). Mỗi lần tiếp quản so mã Git thực với bản bàn giao.
+
+Điểm xuất phát 09e6cdf có luật nền đối chiếu 28 băng ghi. Không dùng mốc đó để chơi vì thiếu cảnh sân. Mốc làm tiếp là phân thân Godot trên máy Windows.

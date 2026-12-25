@@ -1,0 +1,6 @@
+# Tiếp quản Phong Vân
+
+1. Đọc [quy tắc chung](../AGENTS.md), [bàn giao hiện hành](../quan-ly/HANDOFF.md) và làm theo thứ tự ở đó.
+2. Đọc [yêu cầu](requirements.md), [quyết định](decisions.md), [tiến độ](progress.md), [kinh nghiệm](lessons-learned.md). Kiểm lại đầu main, quyền kho riêng tư và thay đổi chưa lưu trong từng thư mục. Đừng coi bản đang chạy trong trình sửa là bản trên GitHub.
+3. Theo [phân công](../dieu-phoi/README.md). Mỗi tệp có một người ghi. Nếu phiên hết lượt, giữ phần dở và ghi rõ người nhận, đường dẫn tương đối, phép thử còn thiếu và mốc có thể phục hồi vào [TODO](../quan-ly/TODO.md).
+4. Codex nghiệm thu và cập nhật sáu báo cáo gốc. Chỉ thay những mục bộ nhớ bị ảnh hưởng. Không đưa câu trả lời thô hoặc dữ liệu tài khoản vào kho.

@@ -1,0 +1,7 @@
+# Quyết định
+
+Đọc [01–11 và PT-01, PT-02](../tai-lieu/NHAT-KY-CAU-HOI.md), [lời đáp gốc](../input/CHAT-2026-12-24-LAM-GAME.md) và [luật đã chọn](../game/QUYET-DINH.md).
+
+Ngày 25/12/2026, cấp 1 đến 7 gọi từ 2 đến 8 bóng. Bóng tự đánh mục tiêu, bấm lại để hợp kích. Bấm né đúng lúc để đổi chỗ. Người thật được di chuyển, bấm Đánh mới lao theo. Dấu nhỏ chỉ người điều khiển thấy. Kẻ địch có thể nhắm nhầm.
+
+Các con số cân bằng ở [luật thử](../godot/PHAN-THAN.md) còn cần chơi thử. Không coi thông số mẫu hoặc gợi ý của AI là lời duyệt.

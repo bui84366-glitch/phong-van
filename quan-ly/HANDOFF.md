@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.41.0
+# Tiếp quản Phong Vân · 0.41.1
+
+## 0.41.1 · 25/12/2026
+
+Mở [bộ nhớ](../memory/handoff.md), [PT-01, PT-02](../tai-lieu/NHAT-KY-CAU-HOI.md) và [thứ tự kiểm](../godot/PHAN-THAN.md). Claude ở lam giữ luật và sân, Codex ghép, Google kiểm. Bản Git của mốc tài liệu này vẫn thiếu cảnh.
 
 ## 0.41.0 · 25/12/2026
 

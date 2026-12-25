@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.41.1 · 25/12/2026
+
+Thêm GEMINI.md, 5 mục [bộ nhớ](../memory/handoff.md), thống nhất AGENTS và CLAUDE, ghi PT-01, PT-02, sửa thứ tự thử trong [kế hoạch](../godot/PHAN-THAN.md). Giữ nguyên mã game ở mốc này.
+
 ## 0.41.0 · 25/12/2026
 
 Thêm dự án [godot](../godot/PHAN-THAN.md) gồm luật nền và bài kiểm, thêm [bộ điều phối ba AI](../dieu-phoi/README.md), ghi [quyết định ngày 25/12](../game/QUYET-DINH.md). Không đổi bản thử cũ và bộ luật JS.

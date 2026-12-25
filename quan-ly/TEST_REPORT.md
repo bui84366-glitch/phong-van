@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.41.0
+# Kiểm tra bàn giao · 0.41.1
+
+## 0.41.1 · 25/12/2026
+
+Windows 11 Pro, Ryzen 5 5600X, khoảng 16 GiB RAM. Git 2.56.1, Node 26.13.1, Godot 4.7.2. Mốc 09e6cdf đạt 909 mã băm, 1.071 liên kết, 175/175 JS và 3/3 Godot. Đã quét 231 tệp chữ, 679 tệp nhị phân, kiểm dữ liệu hai ZIP. Chưa xem từng ảnh hay nghe từng tệp. Cảnh chính trên main không nạp được. Bản sao sân riêng sau nhập lại mở 10 khung, cảnh báo Camera2D. Khi thêm thu_hop_den.gd của Claude vào bản riêng, đạt 4, trượt 11 như dự kiến trên khung rỗng. Ca ngắt ấn đã đạt sẵn. Google Neon ra đề, chưa kiểm kết quả cuối.
 
 ## 0.41.0 · 25/12/2026
 

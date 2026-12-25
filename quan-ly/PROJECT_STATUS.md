@@ -1,4 +1,8 @@
-# Tiến độ 0.41.0 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.41.1 · Giai đoạn 01 · 25/12/2026
+
+## 0.41.1 · 25/12/2026
+
+Đã kiểm lại 09e6cdf trên main của kho riêng tư, có quyền ghi. Máy đủ công cụ để thử trực tiếp. Đã phân công, Google Neon trả 10 ca và Claude viết 12 bài kiểm ngoài bản chính. Sân ở bản làm riêng mở được. Chưa nghiệm thu kỹ năng.
 
 ## 0.41.0 · 25/12/2026
 

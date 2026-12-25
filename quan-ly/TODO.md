@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.41.0
+# Việc tiếp theo · 0.41.1
+
+## 0.41.1 · 25/12/2026
+
+Claude ở lam hoàn thành hai thuật, điều khiển, trùm và hiển thị. Claude ở thư mục kiểm chỉ giao bài kiểm và công cụ mở, không sửa luật. Codex chạy lại bộ kiểm độc lập, so điều khiển với PT-01, dấu nhận diện với PT-02, kiểm bản sạch. Chưa có câu hỏi bắt buộc tiếp theo.
 
 ## 0.41.0 · 25/12/2026
 

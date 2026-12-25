@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.41.0
+# Lỗi và trở ngại · 0.41.1
+
+## 0.41.1 · 25/12/2026
+
+09e6cdf thiếu canh/san_thu.tscn dù 3 bài luật đạt. Lần đầu nạp bản sân riêng thiếu tệp hình đã nhập. Nhập lại đủ 57 tài nguyên thì cảnh mở, còn cảnh báo camera. Hai lượt Claude trùng phạm vi luật và sân đã dừng trước khi ghi mã trùng, giữ nguyên bản lam. Lỗi tính công nhiệm vụ JS còn mở.
 
 ## 0.41.0 · 25/12/2026
 
