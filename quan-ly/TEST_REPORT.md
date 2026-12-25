@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.42
+# Kiểm tra bàn giao · 0.43.43
+
+## 0.43.43 · 25/12/2026
+
+[Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Đã so tệp với bản nguồn, kiểm kích thước 1254 × 1254, kênh trong suốt và xem thu nhỏ trong khung 130 × 110 px.
 
 ## 0.43.42 · 25/12/2026
 

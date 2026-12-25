@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.42
+# Lỗi và trở ngại · 0.43.43
+
+## 0.43.43 · 25/12/2026
+
+[Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Đã sửa kích thước nón và gấu váy trong ảnh riêng. Godot vẫn dùng bộ cũ.
 
 ## 0.43.42 · 25/12/2026
 

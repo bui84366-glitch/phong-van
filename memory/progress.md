@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · [Mẫu đứng 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+
 25/12/2026 · [Thay bốn ảnh riêng](../tai-nguyen/nhan-vat/chot-05/README.md), giữ Hạ Phong B, bổ sung hướng dẫn phong cách NRO.
 
 25/12/2026 · [Đã lưu từng nhân vật](../tai-nguyen/nhan-vat/chot-05/README.md) với ảnh PNG và hồ sơ riêng.

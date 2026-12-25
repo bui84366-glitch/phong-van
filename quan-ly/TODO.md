@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.42
+# Việc tiếp theo · 0.43.43
+
+## 0.43.43 · 25/12/2026
+
+[Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Khi làm chuyển động, kiểm tra tóc, nón, cuộn thư và dù lúc quay hướng.
 
 ## 0.43.42 · 25/12/2026
 

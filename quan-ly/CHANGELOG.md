@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.43 · 25/12/2026
+
+[Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Thêm năm hồ sơ kèm PNG. Thu nón của Lá, rút ngắn gấu váy của Kính.
+
 ## 0.43.42 · 25/12/2026
 
 [Hồ sơ từng người](../tai-nguyen/nhan-vat/chot-05/README.md) · Thay ảnh Bạch Mộc, Chú Tín, Tiểu Mai và Thanh Trúc. Ghi hướng dẫn vẽ theo phong cách NRO.

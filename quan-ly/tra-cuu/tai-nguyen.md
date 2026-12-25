@@ -796,6 +796,47 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [README.md](../../tai-nguyen/nhan-vat/chot-05/tieu-mai/README.md) | Tiểu Mai · Tạo hình đã chốt |
 | [tieu-mai.png](../../tai-nguyen/nhan-vat/chot-05/tieu-mai/tieu-mai.png) | Ảnh |
 
+## tai-nguyen/nhan-vat/chot-06-10/06-nu-kiem-khach
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [06-nu-kiem-khach.png](../../tai-nguyen/nhan-vat/chot-06-10/06-nu-kiem-khach/06-nu-kiem-khach.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-06-10/06-nu-kiem-khach/README.md) | 06 · Nữ kiếm khách |
+
+## tai-nguyen/nhan-vat/chot-06-10/07-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [07-la.png](../../tai-nguyen/nhan-vat/chot-06-10/07-la/07-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-06-10/07-la/README.md) | 07 · Lá |
+
+## tai-nguyen/nhan-vat/chot-06-10/08-dau
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [08-dau.png](../../tai-nguyen/nhan-vat/chot-06-10/08-dau/08-dau.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-06-10/08-dau/README.md) | 08 · Đấu |
+
+## tai-nguyen/nhan-vat/chot-06-10/09-kinh
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [09-kinh.png](../../tai-nguyen/nhan-vat/chot-06-10/09-kinh/09-kinh.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-06-10/09-kinh/README.md) | 09 · Kính |
+
+## tai-nguyen/nhan-vat/chot-06-10/10-bim
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [10-bim.png](../../tai-nguyen/nhan-vat/chot-06-10/10-bim/10-bim.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/chot-06-10/10-bim/README.md) | 10 · Bím |
+
+## tai-nguyen/nhan-vat/chot-06-10
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/chot-06-10/README.md) | Nhân vật 06–10 · 25/12/2026 |
+
 ## tai-nguyen/nhan-vat/gia-toc-02
 
 | Mở tệp | Nội dung hoặc loại |

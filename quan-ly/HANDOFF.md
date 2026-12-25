@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.42
+# Tiếp quản Phong Vân · 0.43.43
+
+## 0.43.43 · 25/12/2026
+
+[Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Dùng từng PNG riêng làm chuẩn cho các tư thế sau.
 
 ## 0.43.42 · 25/12/2026
 

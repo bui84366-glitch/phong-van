@@ -1,5 +1,7 @@
 # Phong Vân · Sổ nhân vật và kế hoạch vẽ
 
+25/12/2026 · [Mẫu đứng 06–10](../chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+
 25/12/2026 · [Năm nhân vật đã chốt](../chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
 
 Đối chiếu ảnh tĩnh ngày 25/12/2026 ở bản b3b0230. Giữ [sân B18](../../../game/anh-mau/san-nam-nguoi-b18.png) làm chuẩn kích thước khi ghép cảnh. Chưa thay tài nguyên trong Godot hay duyệt chuyển động.

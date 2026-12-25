@@ -1,5 +1,7 @@
 # Phong Vân
 
+25/12/2026 · [Mẫu đứng 06–10](tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+
 25/12/2026 · [Năm nhân vật đã chốt](tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
 
 [Sổ nhân vật · 19 trang và kế hoạch vẽ](tai-nguyen/nhan-vat/ra-soat/README.md) · 25/12/2026

@@ -1,5 +1,7 @@
 # Nhật ký câu hỏi của Phong Vân
 
+25/12/2026 · [Mẫu đứng 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
+
 25/12/2026 · [Hướng dẫn nhân vật](../tai-nguyen/nhan-vat/chot-05/README.md) · Khi vẽ mới hoặc sửa, tham khảo phong cách Ngọc Rồng Online (NRO) ở cỡ chơi trên điện thoại. Dùng dáng chibi gọn, viền đậm, mảng màu tách rõ, ít chi tiết vụn. Giữ nét riêng của Phong Vân và nhận dạng đã chốt. Đối chiếu tư thế với phim. Thu nhỏ để kiểm mắt, tay, vũ khí và hướng ra đòn trước khi giao.
 
 25/12/2026 · [Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Chọn giữa A và B cho Hạ Phong. Chủ dự án chọn B và chốt năm người đứng trên đường trong tranh rừng trúc. Áp dụng nét này khi tạo và sửa nhân vật, bám sát phim và giữ nét riêng.
