@@ -1,0 +1,157 @@
+{
+ "lang": {
+  "la": {
+   "ten": "Làng Lá",
+   "mau": "#3f8f4a",
+   "thay": "Thầy Bạch Mộc"
+  },
+  "cat": {
+   "ten": "Làng Cát",
+   "mau": "#c99a4a",
+   "thay": "Thầy Hoàng Sa"
+  },
+  "suong": {
+   "ten": "Làng Sương Mù",
+   "mau": "#4a86b8",
+   "thay": "Thầy Hải Vân"
+  },
+  "may": {
+   "ten": "Làng Mây",
+   "mau": "#d8b63c",
+   "thay": "Thầy Lôi Hạc"
+  },
+  "da": {
+   "ten": "Làng Đá",
+   "mau": "#9a7358",
+   "thay": "Thầy Thạch Sơn"
+  }
+ },
+ "toc": {
+  "hyuga": {
+   "ten": "Minh Nguyệt",
+   "lang": "la",
+   "vai": "Đánh gần",
+   "loi": "Đánh gần mạnh hơn, thấy kẻ đang ẩn",
+   "gia": "Có một điểm mù sau lưng, mở mắt trắng thì hao chakra"
+  },
+  "nara": {
+   "ten": "Ảnh Sơn",
+   "lang": "la",
+   "vai": "Giữ chân đối thủ",
+   "loi": "Trói lâu hơn, nhiều chakra hơn",
+   "gia": "Đứng yên khi giữ bóng, trời tối thì bóng ngắn lại"
+  },
+  "akimichi": {
+   "ten": "Đại Lực",
+   "lang": "la",
+   "vai": "Chịu đòn",
+   "loi": "Nhiều máu nhất",
+   "gia": "Mau đói gấp rưỡi người khác"
+  },
+  "inuzuka": {
+   "ten": "Lang Nha",
+   "lang": "la",
+   "vai": "Đánh gần",
+   "loi": "Chạy nhanh hơn, đánh hơi ra kẻ ẩn",
+   "gia": "Khói cay và mùi nồng làm mất hướng lâu gấp đôi"
+  },
+  "yamanaka": {
+   "ten": "Tâm Hoa",
+   "lang": "la",
+   "vai": "Giữ chân đối thủ",
+   "loi": "Khó bị ảo thuật, khống chế lâu hơn",
+   "gia": "Khi nhập hồn, thân mình đứng yên không đỡ được"
+  },
+  "aburame": {
+   "ten": "Trùng Vân",
+   "lang": "la",
+   "vai": "Đánh xa",
+   "loi": "Đòn xa hút chakra, bọ báo có kẻ ẩn",
+   "gia": "Bọ ăn bớt một phần mười chakra tối đa, sợ lửa"
+  },
+  "kazekage": {
+   "ten": "Sa Thuẫn",
+   "lang": "cat",
+   "vai": "Chịu đòn",
+   "loi": "Cát đỡ bớt đòn",
+   "gia": "Chậm chân, gặp nước thì cát nặng lại"
+  },
+  "roi": {
+   "ten": "Mộc Ngẫu",
+   "lang": "cat",
+   "vai": "Đánh xa",
+   "loi": "Đánh xa nhất, rối ra đòn thay mình",
+   "gia": "Rối hỏng phải sửa, bị áp sát thì yếu"
+  },
+  "quat": {
+   "ten": "Quạt Gió",
+   "lang": "cat",
+   "vai": "Giữ chân đối thủ",
+   "loi": "Thuật mạnh hơn, đẩy lùi xa hơn",
+   "gia": "Quạt nặng nên né chậm hơn một nhịp"
+  },
+  "hozuki": {
+   "ten": "Thủy Thân",
+   "lang": "suong",
+   "vai": "Chịu đòn",
+   "loi": "Đỡ đòn đánh thường, hồi máu nhanh hơn",
+   "gia": "Sét đánh đau gấp rưỡi, phải uống nước đều"
+  },
+  "yuki": {
+   "ten": "Băng Hoa",
+   "lang": "suong",
+   "vai": "Đánh xa",
+   "loi": "Đòn làm chậm, thuật mạnh hơn",
+   "gia": "Lửa làm tan băng rất nhanh"
+  },
+  "kaguya": {
+   "ten": "Bạch Cốt",
+   "lang": "suong",
+   "vai": "Đánh gần",
+   "loi": "Đánh gần đau nhất",
+   "gia": "Ra thuật mạnh thì mất máu của chính mình"
+  },
+  "yotsuki": {
+   "ten": "Lôi Quyền",
+   "lang": "may",
+   "vai": "Đánh gần",
+   "loi": "Vừa khỏe vừa đánh đau",
+   "gia": "Đánh thẳng nên dễ bị thế thân đánh lừa"
+  },
+  "chinoike": {
+   "ten": "Xích Tuyền",
+   "lang": "may",
+   "vai": "Giữ chân đối thủ",
+   "loi": "Khó bị ảo thuật, thuật mạnh hơn",
+   "gia": "Dùng mắt lâu thì choáng, ở nơi khô thuật yếu đi"
+  },
+  "kiem": {
+   "ten": "Kiếm Mây",
+   "lang": "may",
+   "vai": "Đánh gần",
+   "loi": "Nhanh và chém xa hơn tay không",
+   "gia": "Bị đánh rơi kiếm thì yếu trong năm giây"
+  },
+  "kamizuru": {
+   "ten": "Kim Phong",
+   "lang": "da",
+   "vai": "Đánh xa",
+   "loi": "Đòn làm dính chân, ong bay xa",
+   "gia": "Khói làm ong tan đàn"
+  },
+  "no": {
+   "ten": "Hỏa Thạch",
+   "lang": "da",
+   "vai": "Đánh xa",
+   "loi": "Thuật đau nhất",
+   "gia": "Hết đất sét thì phải dừng, sét làm bom tịt"
+  },
+  "tsuchikage": {
+   "ten": "Trọng Nham",
+   "lang": "da",
+   "vai": "Chịu đòn",
+   "loi": "Đỡ đòn tốt, không bị hất ngã",
+   "gia": "Dùng lâu thì đau lưng, đi chậm một lúc"
+  }
+ }
+}
