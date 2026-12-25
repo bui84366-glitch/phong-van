@@ -1,6 +1,25 @@
 # Phong Vân
 
-**[Xem năm học viên trong Godot](godot/Xem-lop.cmd)** · [Mẫu đứng 01](tai-nguyen/ve-lai/ban-cung-lop/README.md). Phím 1 xem trong sân, 2 xem gần, 3 xem tranh hộ tống. Có thể mở [cảnh xem](godot/canh/xem_lop.tscn) rồi bấm F6. F5 vẫn chơi phân thân.
+**25/12/2026 · Bản thử chơi đơn** · [Lộ trình và việc cần bạn duyệt](quan-ly/LO-TRINH-DE-DOC.md) · [Xem 10 hiệu ứng](tai-nguyen/ve-lai/hieu-ung/xem.png)
+
+### Bắt đầu ở đây
+
+| Bạn muốn | Cách xem |
+|---|---|
+| Xem trên GitHub | Bấm ảnh bên dưới để phóng to. So với [mẫu 03](tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-03.png) và [tranh hộ tống](tai-nguyen/thu-nghiem/ho-tong-rung-truc.png). |
+| Chơi buổi học đầu | Trên Windows có Godot, chọn **Code → Download ZIP**, giải nén, mở thư mục **godot** rồi nhấp đúp **Buoi-hoc.cmd**. |
+| Thử chiến đấu | Mở **Choi.cmd**. Đây cũng là sân hiện ra khi nhấn F5 trong Godot. |
+| Xem nhóm trong sân | Mở **Xem-lop.cmd**, nhấn 1 để nhìn cả sân, 2 để xem gần, 3 để so với tranh. |
+
+**Đang chờ bạn chọn** · Mẫu 04 đã được đưa vào cảnh thử. Hãy nhìn nón lá sen, áo lông, cuộn thư, dù hoa và khăn dài khi thu nhỏ. Bạn có thể trả lời “Giữ cả năm” hoặc ghi tên người và chi tiết muốn sửa.
+
+[![Mẫu 04 · Năm học viên và một dáng khăn ngắn của Hạ Phong](tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png)](tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png)
+
+### Hướng dẫn chi tiết và các bản trước
+
+Các tệp .cmd chỉ chạy sau khi tải về máy. Bấm tên tệp trên GitHub sẽ hiện nội dung lệnh.
+
+**[Xem năm học viên trong Godot](godot/Xem-lop.cmd)** · [Lịch sử mẫu 01–04](tai-nguyen/ve-lai/ban-cung-lop/README.md). Phím 1 xem trong sân, 2 xem gần, 3 xem tranh hộ tống. Có thể mở [cảnh xem](godot/canh/xem_lop.tscn) rồi bấm F6. F5 vẫn chơi phân thân.
 
 **[Chơi Phong Vân trong Godot](godot/PHAN-THAN.md)** · [Chạy game](godot/Choi.cmd) · [Mở sân để chỉnh sửa](godot/Mo-Godot.cmd) · [Tiến độ](quan-ly/PROJECT_STATUS.md)
 
@@ -28,7 +47,7 @@ Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần t
 
 | Muốn | Vào |
 |---|---|
-| 🎮 Chơi thử | [ban-thu/](ban-thu/) (xem cách chạy bên dưới) |
+| 🎮 Bản web cũ | [ban-thu/](ban-thu/) (xem cách chạy bên dưới) |
 | 📖 Đọc về game | [tai-lieu/](tai-lieu/README.md) |
 | 📋 Xem tiến độ, lỗi, việc cần làm | [quan-ly/](quan-ly/README.md) |
 | 📥 Xem đề bài và trao đổi gốc | [input/](input/README.md) |
@@ -37,7 +56,7 @@ Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần t
 | 🧪 Kiểm tra dự án | [Cách kiểm](kiem-thu/README.md) · [Lưu và khôi phục từng mốc](kiem-thu/LUU-GIT.md) |
 | 🤖 Giao việc cho AI | [AGENTS.md](AGENTS.md), rồi [bàn giao](quan-ly/HANDOFF.md) |
 
-## Chạy bản chơi thử trên máy tính
+## Chạy bản web cũ trên máy tính
 
 1. Chọn nhánh `main`, bấm **Code → Download ZIP**, rồi giải nén.
 2. Mở cửa sổ lệnh trong thư mục vừa giải nén (máy cần có Python).
@@ -46,4 +65,4 @@ Trên Windows, dùng tệp trong bản sao Git đã kiểm. Bấm C sáu lần t
 
 ## Góp ý và sửa
 
-Ai cũng xem được. Muốn sửa, hãy bấm **Fork** rồi gửi **Pull request**, hoặc nhờ chủ dự án mời vào **Collaborators**.
+Kho riêng tư. Chỉ người có quyền mới xem được. Bạn có thể góp ý trong cuộc trò chuyện bằng tên màn chơi, điều bạn thấy và điều bạn muốn đổi. Người cùng làm cần được chủ dự án cấp quyền. Cách gửi bản sửa qua **Fork** và **Pull request** phụ thuộc quyền của kho.

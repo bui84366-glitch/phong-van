@@ -1,5 +1,7 @@
 # Tiến độ
 
+25/12/2026 · [Buổi học đầu và mẫu 04](../quan-ly/LO-TRINH-DE-DOC.md) đã có trong bản thử. Chờ duyệt dáng, kiểm Windows.
+
 25/12/2026 · Sân nhiều bậc đã ghép với bảng hình ở e611ea1. Mẫu bốn bạn có [cảnh so với Hạ Phong và tranh hộ tống](../godot/canh/xem_lop.tscn). Xem [phân công](../dieu-phoi/README.md).
 
 25/12/2026 · [Sân nhiều bậc](../godot/PHAN-THAN.md) đã qua kiểm Godot 4.8. Mẫu hình ở 59cad1f đang đợi duyệt. Mốc trước 227d341 đã kiểm sau giải nén, có .agents, không có .git.

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.2
+# Lỗi và trở ngại · 0.43.3
+
+## 0.43.3 · 25/12/2026
+
+Trang chính từng dẫn tới mẫu 01 và bản web cũ, mô tả sai quyền xem. Đã sửa liên kết, hướng dẫn và bảng việc. Godot khi nhập trong môi trường hạn chế báo lỗi mở cổng. Khi ép 60 khung hình/giây, hai bài giao diện báo còn tài nguyên lúc thoát. Cần kiểm lại trên máy chơi trước khi kết luận nguyên nhân.
 
 ## 0.43.2 · 25/12/2026
 

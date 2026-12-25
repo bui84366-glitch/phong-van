@@ -1,4 +1,8 @@
-# Tiến độ 0.43.2 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.3 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.3 · 25/12/2026
+
+Có [buổi học](../godot/Buoi-hoc.cmd), sân phân thân và cảnh xem lớp riêng. Mẫu 04 trùng tệp dùng trong Godot, chưa duyệt. [Thứ tự phát triển](LO-TRINH-DE-DOC.md). Kho riêng tư, main tại bc00712 trước lượt cập nhật tài liệu.
 
 ## 0.43.2 · 25/12/2026
 

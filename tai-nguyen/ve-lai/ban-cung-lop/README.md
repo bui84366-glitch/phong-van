@@ -1,5 +1,7 @@
 # Bốn bạn cùng lớp · mẫu đứng 01
 
+**Mới nhất** · [Mẫu 04](nam-nguoi-04.png) đang dùng thử, chờ duyệt. Bên dưới là lịch sử từ mẫu 01.
+
 ![Bốn dáng đứng trong suốt](mau-dung-01.png)
 
 Ngày 25/12/2026, ChatGPT tạo bằng ImageGen để so nét trong dự án riêng của Văn Anh. Tệp PNG 1920 × 819 có nền trong suốt. SHA-256 `d4a4732ee149ca6745eddd0c9e12cc3186bedafc47ef842a5f682ef463fba861`. Bản dùng trong Godot ở [bon-ban.png](../../../godot/mau/bon-ban.png) giống từng byte. Chỉ dùng nội bộ chờ duyệt, chưa có quyết định phát hành.

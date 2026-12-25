@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.2
+# Tiếp quản Phong Vân · 0.43.3
+
+## 0.43.3 · 25/12/2026
+
+Đọc [bảng dành cho chủ dự án](LO-TRINH-DE-DOC.md) trước. Từ bc00712 đã có Buoi-hoc.cmd và mẫu 04. Giữ F5 vào sân thử. Xem kết quả Linux trước khi kiểm Windows.
 
 ## 0.43.2 · 25/12/2026
 

@@ -1,4 +1,10 @@
-# Việc tiếp theo · 0.43.2
+# Việc tiếp theo · 0.43.3
+
+## 0.43.3 · 25/12/2026
+
+1. Codex kiểm buổi học trên Windows theo [ba bước](LO-TRINH-DE-DOC.md), ghi lỗi hiển thị và kiểm lưu. Cảnh đã có, bỏ qua chỉ dẫn viết mới bên dưới.
+2. Văn Anh xem mẫu 04 rồi duyệt riêng hiệu ứng. Claude chỉ vẽ thêm dáng sau duyệt.
+3. Theo [phân công](../dieu-phoi/README.md), chuẩn bị các bài sau và ca kiểm mất kết nối. Xin ý kiến về luật bài chung trước khi triển khai.
 
 ## 0.43.2 · 25/12/2026
 

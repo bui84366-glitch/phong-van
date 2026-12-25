@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.3 · 25/12/2026
+
+Từ bc00712, thêm [lộ trình dễ đọc](LO-TRINH-DE-DOC.md), cập nhật README, bảng theo dõi hình, báo cáo và bộ nhớ. Giữ nguyên mã chơi, hình, âm và dữ liệu. Các mục cũ là lịch sử.
+
 ## 0.43.2 · 25/12/2026
 
 Bổ sung [bốn bạn](../tai-nguyen/ve-lai/ban-cung-lop/README.md) và hai hình đối chiếu trong godot/mau. Claude viết cảnh xem và Xem-lop.cmd. Codex kiểm chuyển chế độ và tổng hợp kế hoạch. Có thể quay lại e611ea1 để chơi cùng sân không kèm màn duyệt.

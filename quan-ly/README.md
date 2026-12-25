@@ -1,5 +1,7 @@
 # Theo dõi dự án
 
+**[Xem việc trước, việc sau và các lựa chọn của bạn](LO-TRINH-DE-DOC.md)**
+
 [Về trang chính](../README.md)
 
 | Tệp | Nội dung |
