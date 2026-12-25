@@ -61,7 +61,7 @@ func kiem_trung_don_luc_ket_an_thi_hong() -> void:
 	var ev := chay(w, 80)
 	bang(w.c.size(), 0, "không có bản sao")
 	dung(w.p.ck >= truoc, "không mất chakra")
-	bang(dem(ev, "phan-than"), 0, "không có sự kiện gọi")
+	bang(dem(ev, "hien-bong") + dem(ev, "hien-ao"), 0, "không có sự kiện gọi")
 	goi(w)
 	bang(w.c.size(), 0, "chưa đủ 1,5 giây")
 	chay(w, 12)
@@ -74,7 +74,7 @@ func kiem_het_gio_thi_tan() -> void:
 		goi(w, o[0])
 		chay(w, o[1] - 2)
 		bang(w.c.size(), 2, "còn sát giờ, ô %d" % o[0])
-		bang(dem(chay(w, 4), "tan"), 2, "hết giờ thì báo tan, ô %d" % o[0])
+		bang(dem(chay(w, 4), ["tan-ao", "tan-bong"][int(o[0] == 0)]), 2, "hết giờ thì báo tan, ô %d" % o[0])
 		bang(w.c.size(), 0, "hết giờ")
 
 func kiem_ban_sao_khong_ra_ngoai_bac() -> void:
@@ -218,7 +218,7 @@ func kiem_don_chung_can_cho_0_6_giay() -> void:
 		goi(w)
 		chay(w, n - 1)
 		var ev: Array = w.buoc({o = 0})
-		bang(dem(ev, "don-chung"), int(n == 36), "bấm ở nhịp %d" % n)
+		bang(dem(ev, "lao"), int(n == 36), "bấm ở nhịp %d" % n)
 		bang(w.c.size(), 2, "chưa mất bóng nào")
 
 func kiem_don_chung_khong_co_dich_thi_khong_mat_gi() -> void:
@@ -231,8 +231,8 @@ func kiem_don_chung_khong_co_dich_thi_khong_mat_gi() -> void:
 		w.p.x = 1500
 		var ck := w.p.ck
 		var ev: Array = w.buoc({o = 0})
-		bang(dem(ev, "don-chung"), int(x == 2200), "địch cách %d" % int(x - 1500))
-		bang(dem(ev, "khong-dich"), int(x != 2200), "báo không có địch, cách %d" % int(x - 1500))
+		bang(dem(ev, "lao"), int(x == 2200), "địch cách %d" % int(x - 1500))
+		bang(dem(ev, "hut"), int(x != 2200), "báo không có địch, cách %d" % int(x - 1500))
 		dung(w.c.size() == 2 and w.p.ck >= ck, "không mất gì")
 
 func kiem_don_chung_bo_qua_khien_va_trum_khang_choang() -> void:
@@ -274,6 +274,7 @@ func kiem_dich_guc_giua_don_chung_thi_bong_con_lai_tan() -> void:
 	dung(b.tt != "choang", "con đứng sát bên không choáng")
 	bang(w.c.size(), 0, "bóng còn lại tan hết")
 	bang(ra.filter(func(e): return e.k == "ha").size(), 1, "chỉ hạ một lần")
+	bang(dem(ra, "cham-cuoi"), 1, "đòn hạ gục là đòn chạm cuối")
 
 func kiem_dich_guc_truoc_khi_bong_dau_toi_noi() -> void:
 	var w := tran(3)

@@ -1,4 +1,108 @@
-# Lỗi và trở ngại · 0.41.0
+# Lỗi và trở ngại · 0.42.19
+
+## 0.42.19 · 25/12/2026
+
+Chưa kiểm trong cảnh chạy thật.
+
+## 0.42.18 · 25/12/2026
+
+Chưa kiểm trong cảnh chạy thật.
+
+## 0.42.17 · 25/12/2026
+
+Chưa kiểm trong cảnh chạy thật.
+
+## 0.42.16 · 25/12/2026
+
+Chưa kiểm trong cảnh chạy thật.
+
+## 0.42.15 · 25/12/2026
+
+Chưa nghiệm thu khi ghép chuyển động trong cảnh.
+
+## 0.42.14 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.13 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.12 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.11 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.10 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.9 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.8 · 25/12/2026
+
+Chưa kiểm các ô mới trong game.
+
+## 0.42.7 · 25/12/2026
+
+Né và kiệt sức dùng lại dáng gần nhất.
+
+## 0.42.6 · 25/12/2026
+
+Một số nét mảnh ở ô lấy từ hiệu ứng.
+
+## 0.42.5 · 25/12/2026
+
+Cần kiểm tra độ dễ bấm khi màn nhỏ.
+
+## 0.42.4 · 25/12/2026
+
+Đã sửa trùng tên biến khi đưa thầy vào sân. Dùng HTTP để có hoạt ảnh đầy đủ. Khi mở tệp trực tiếp chỉ dùng hình dự phòng cho hai đối thủ sau.
+
+## 0.42.3 · 25/12/2026
+
+Chưa kiểm trong cảnh chơi. Cần kiểm độ rõ và điểm gắn của 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc ở tỉ lệ thật.
+
+## 0.42.2 · 25/12/2026
+
+Chưa kiểm trong cảnh chơi. Cần kiểm độ rõ và điểm gắn của 126 quái, 42 trùm và sửa nền trong bảng nữ ở tỉ lệ thật.
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Lệnh thoát cưỡng bức --quit-after có thể báo còn tài nguyên âm thanh ở bộ trộn. Kiểm khi giải phóng cảnh và chờ 0,35 giây không còn cảnh báo. Chưa nghiệm thu đầy đủ luật phân thân ngoài sân kiểm âm.
+
+## 0.42.1 · 25/12/2026
+
+Chưa kiểm trong cảnh chơi. Cần kiểm độ rõ và điểm gắn của 16 tư thế nữ, băng trán và phụ kiện hai nhân vật ở tỉ lệ thật.
+
+## 0.41.6 · 25/12/2026
+
+Chưa xác minh vùng va chạm của tám thú triệu hồi ở tư thế chờ trong cảnh. Không suy ra vùng đánh từ viền ảnh.
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Cần thử trên thiết bị thật để xác định độ trễ và mức chồng tiếng khi nhiều bóng cùng tan.
+
+## 0.41.4 · 25/12/2026
+
+Chưa xác minh vùng va chạm của sáu bộ địch học viện trong cảnh. Không suy ra vùng đánh từ viền ảnh.
+
+## 0.41.3 · 25/12/2026
+
+Godot vẫn đọc được ảnh nhưng báo lỗi khi mã nội bộ trong SpriteFrames chứa dấu gạch nối. Đổi mã nội bộ sang gạch dưới trong nguồn dựng, giữ nguyên tên hoạt ảnh. Thử lại trên dự án trống không còn lỗi này.
+
+## 0.41.2 · 25/12/2026
+
+Hai hình nắm đấm khó phân biệt khi thu nhỏ. Đã đổi Hợp kích thành ba mũi tên hội tụ. Chưa đo khả năng nhận diện khi giao tranh.
+
+## 0.41.1 · 25/12/2026
+
+09e6cdf thiếu canh/san_thu.tscn dù 3 bài luật đạt. Lần đầu nạp bản sân riêng thiếu tệp hình đã nhập. Nhập lại đủ 57 tài nguyên thì cảnh mở, còn cảnh báo camera. Hai lượt Claude trùng phạm vi luật và sân đã dừng trước khi ghi mã trùng, giữ nguyên bản lam. Lỗi tính công nhiệm vụ JS còn mở.
 
 ## 0.41.0 · 25/12/2026
 

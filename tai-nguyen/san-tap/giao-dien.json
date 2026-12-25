@@ -1,0 +1,165 @@
+{
+  "ti_le": 2,
+  "nut": {
+    "danh": {
+      "ten": "Đánh",
+      "dang": "tron",
+      "thuong": "png/danh-thuong.png",
+      "nhan": "png/danh-nhan.png",
+      "cho": "png/danh-cho.png"
+    },
+    "nhay": {
+      "ten": "Nhảy",
+      "dang": "tron",
+      "thuong": "png/nhay-thuong.png",
+      "nhan": "png/nhay-nhan.png",
+      "cho": "png/nhay-cho.png"
+    },
+    "ne": {
+      "ten": "Né",
+      "dang": "tron",
+      "thuong": "png/ne-thuong.png",
+      "nhan": "png/ne-nhan.png",
+      "cho": "png/ne-cho.png"
+    },
+    "com": {
+      "ten": "Cơm nắm",
+      "dang": "tron",
+      "thuong": "png/com-thuong.png",
+      "nhan": "png/com-nhan.png",
+      "cho": "png/com-cho.png"
+    },
+    "noi": {
+      "ten": "Trò chuyện",
+      "dang": "tron",
+      "thuong": "png/noi-thuong.png",
+      "nhan": "png/noi-nhan.png",
+      "cho": "png/noi-cho.png"
+    },
+    "tui": {
+      "ten": "Túi đồ",
+      "dang": "tron",
+      "thuong": "png/tui-thuong.png",
+      "nhan": "png/tui-nhan.png",
+      "cho": "png/tui-cho.png"
+    },
+    "la": {
+      "ten": "Giữ lá",
+      "dang": "vuong",
+      "thuong": "png/la-thuong.png",
+      "nhan": "png/la-nhan.png",
+      "cho": "png/la-cho.png"
+    },
+    "phan-than": {
+      "ten": "Phân thân",
+      "dang": "vuong",
+      "thuong": "png/phan-than-thuong.png",
+      "nhan": "png/phan-than-nhan.png",
+      "cho": "png/phan-than-cho.png"
+    },
+    "bien-than": {
+      "ten": "Biến thân",
+      "dang": "vuong",
+      "thuong": "png/bien-than-thuong.png",
+      "nhan": "png/bien-than-nhan.png",
+      "cho": "png/bien-than-cho.png"
+    },
+    "the-than": {
+      "ten": "Thế thân",
+      "dang": "vuong",
+      "thuong": "png/the-than-thuong.png",
+      "nhan": "png/the-than-nhan.png",
+      "cho": "png/the-than-cho.png"
+    },
+    "phi-tieu": {
+      "ten": "Phi tiêu",
+      "dang": "vuong",
+      "thuong": "png/phi-tieu-thuong.png",
+      "nhan": "png/phi-tieu-nhan.png",
+      "cho": "png/phi-tieu-cho.png"
+    },
+    "phan-than-bong": {
+      "ten": "Phân thân bóng",
+      "dang": "vuong",
+      "thuong": "png/phan-than-bong-thuong.png",
+      "nhan": "png/phan-than-bong-nhan.png",
+      "cho": "png/phan-than-bong-cho.png"
+    },
+    "hop-kich": {
+      "ten": "Hợp kích",
+      "dang": "vuong",
+      "thuong": "png/hop-kich-thuong.png",
+      "nhan": "png/hop-kich-nhan.png",
+      "cho": "png/hop-kich-cho.png"
+    },
+    "doi-cho": {
+      "ten": "Đổi chỗ",
+      "dang": "vuong",
+      "thuong": "png/doi-cho-thuong.png",
+      "nhan": "png/doi-cho-nhan.png",
+      "cho": "png/doi-cho-cho.png"
+    }
+  },
+  "khung": {
+    "ten": {
+      "tep": "png/ten.png",
+      "rong": 232,
+      "cao": 94
+    },
+    "mang": {
+      "tep": "png/mang.png",
+      "rong": 336,
+      "cao": 42
+    },
+    "mau": {
+      "tep": "png/mau.png",
+      "rong": 318,
+      "cao": 24
+    },
+    "chakra": {
+      "tep": "png/chakra.png",
+      "rong": 318,
+      "cao": 24
+    },
+    "nhiem-vu": {
+      "tep": "png/nhiem-vu.png",
+      "rong": 416,
+      "cao": 106
+    },
+    "dich": {
+      "tep": "png/dich.png",
+      "rong": 124,
+      "cao": 20
+    },
+    "mau-dich": {
+      "tep": "png/mau-dich.png",
+      "rong": 118,
+      "cao": 14
+    },
+    "muc-tieu": {
+      "tep": "png/muc-tieu.png",
+      "rong": 44,
+      "cao": 32
+    },
+    "minh": {
+      "tep": "png/minh.png",
+      "rong": 36,
+      "cao": 26
+    },
+    "can": {
+      "tep": "png/can.png",
+      "rong": 228,
+      "cao": 228
+    },
+    "num": {
+      "tep": "png/num.png",
+      "rong": 96,
+      "cao": 96
+    },
+    "o-trong": {
+      "tep": "png/o-trong.png",
+      "rong": 100,
+      "cao": 100
+    }
+  }
+}

@@ -1,4 +1,108 @@
-# Tiếp quản Phong Vân · 0.41.0
+# Tiếp quản Phong Vân · 0.42.19
+
+## 0.42.19 · 25/12/2026
+
+Bàn giao [tài nguyên mẫu 2](../tai-nguyen/mau-2/README.md). Chỉ thêm tài nguyên, chưa tích hợp.
+
+## 0.42.18 · 25/12/2026
+
+Bàn giao [tài nguyên mẫu 2](../tai-nguyen/mau-2/README.md). Chỉ thêm tài nguyên, chưa tích hợp.
+
+## 0.42.17 · 25/12/2026
+
+Bàn giao [tài nguyên mẫu 2](../tai-nguyen/mau-2/README.md). Chỉ thêm tài nguyên, chưa tích hợp.
+
+## 0.42.16 · 25/12/2026
+
+Bàn giao [tài nguyên mẫu 2](../tai-nguyen/mau-2/README.md). Chỉ thêm tài nguyên, chưa tích hợp.
+
+## 0.42.15 · 25/12/2026
+
+[Chỉ mục hình](../tai-nguyen/mau-2/tra-cuu.json) theo mã, đường dẫn từ gốc kho.
+
+## 0.42.14 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.13 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.12 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.11 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.10 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.9 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.8 · 25/12/2026
+
+[Tài nguyên rời](../tai-nguyen/mau-2/README.md) dành cho Claude tích hợp.
+
+## 0.42.7 · 25/12/2026
+
+Xem [bộ chọn](../tai-nguyen/mau-2/README.md).
+
+## 0.42.6 · 25/12/2026
+
+Xem [bảng thuật](../tai-nguyen/toan-game/bieu-tuong/thuat.png).
+
+## 0.42.5 · 25/12/2026
+
+[Ảnh sân](../game/san-thu/xem.png). Nút túi mở tùy chọn.
+
+## 0.42.4 · 25/12/2026
+
+Xem [sân thử web](../game/san-thu/) và [lộ trình](../game/LO-TRINH.md). Giữ Godot làm bản chính.
+
+## 0.42.3 · 25/12/2026
+
+Xem [bộ ảnh toàn game](../tai-nguyen/toan-game/README.md) và quy cách ghép.
+
+## 0.42.2 · 25/12/2026
+
+Xem [bộ ảnh toàn game](../tai-nguyen/toan-game/README.md) và quy cách ghép.
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Đọc [hướng dẫn nghe trong Godot](../godot/AM-THANH.md). Mở project.godot, nhập tài nguyên, F5. Bản web chạy độc lập.
+
+## 0.42.1 · 25/12/2026
+
+Xem [bộ ảnh toàn game](../tai-nguyen/toan-game/README.md) và quy cách ghép.
+
+## 0.41.6 · 25/12/2026
+
+Xem [thú triệu hồi](../tai-nguyen/san-tap/thu/README.md). Giữ PNG cạnh tres.
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Xem [tiếng sân tập](../tai-nguyen/am-thanh/san-tap/). Dùng mã hoạt ảnh để ghép với sự kiện trận.
+
+## 0.41.4 · 25/12/2026
+
+Xem [địch sân học viện](../tai-nguyen/san-tap/hoc-vien/README.md). Giữ đường dẫn tương đối đến bộ ảnh 25/12.
+
+## 0.41.3 · 25/12/2026
+
+Xem [bảy hiệu ứng](../tai-nguyen/san-tap/phan-than.gif) và [cách nhập SpriteFrames](../tai-nguyen/san-tap/README.md). Tệp tres dùng đường dẫn tương đối. Giữ các PNG cạnh tệp.
+
+## 0.41.2 · 25/12/2026
+
+Mở [bộ sân tập](../tai-nguyen/san-tap/README.md) và [tờ xem nhanh](../tai-nguyen/san-tap/giao-dien.png). Dùng dấu cá nhân theo PT-02. Hình ở ngoài dự án Godot để không ghi chồng lên phần sân đang làm.
+
+## 0.41.1 · 25/12/2026
+
+Mở [bộ nhớ](../memory/handoff.md), [PT-01, PT-02](../tai-lieu/NHAT-KY-CAU-HOI.md) và [thứ tự kiểm](../godot/PHAN-THAN.md). Claude ở lam giữ luật và sân, Codex ghép, Google kiểm. Bản Git của mốc tài liệu này vẫn thiếu cảnh.
 
 ## 0.41.0 · 25/12/2026
 

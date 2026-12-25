@@ -1,5 +1,7 @@
 # Claude đọc trước khi tiếp tục Phong Vân
 
+Đọc [AGENTS](AGENTS.md) và [bộ nhớ chung](memory/handoff.md). Làm theo phạm vi tệp Codex giao trong thư mục riêng. Bàn giao thay đổi, ca lỗi và kết quả để Codex thực hiện bước lưu và đẩy bên dưới. Không tự đồng bộ main từ thư mục phụ.
+
 **Quyết định 0.29 · Đã chốt phong cách [Sân học viện, mẫu 2](game/anh-mau/man-hinh-2.png).** Giữ nét chibi nhỏ gọn, cảnh sáng nhiều lớp, bảng tên xanh, nền nhiệm vụ mờ, nút tròn và các ô chiêu nhỏ. Dùng mẫu này khi hình 0.28 khác về nét vẽ hoặc giao diện. Đừng hỏi lại chủ dự án chọn mẫu nào.
 
 [![Mẫu 2 đã chọn](game/anh-mau/man-hinh-2.png)](game/THIET-KE.md)

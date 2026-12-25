@@ -1,4 +1,108 @@
-# Tiến độ 0.41.0 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.42.19 · Giai đoạn 01 · 25/12/2026
+
+## 0.42.19 · 25/12/2026
+
+Nền thử thách giữ nước ở Làng Cát. Chừa đường giữa mái bạt và cổng đá.
+
+## 0.42.18 · 25/12/2026
+
+Phông bến gỗ có cần cẩu và cầu đá đang xây cho nhiệm vụ hộ tống.
+
+## 0.42.17 · 25/12/2026
+
+Học viện, Thanh Trúc và Xích Giáp có thân riêng cho nam và nữ. Hai tên sau là tên tạm cho bộ hình. Vẽ thân theo điểm chân neo và tỉ lệ 0,18. Đặt neo của đầu vào điểm co của thân với tỉ lệ đầu 0,16.
+
+## 0.42.16 · 25/12/2026
+
+Tra kieu-toc theo hàng nam rồi nữ. Tra hoc-vien-nu cho 16 dáng gốc, neo chân (192,304). Bảng đầu gồm cả mặt để chọn nhân vật, giữ trán trần.
+
+## 0.42.15 · 25/12/2026
+
+1.489 mục trong 126 tệp, phân biệt hình thử và nháp.
+
+## 0.42.14 · 25/12/2026
+
+Né, ngồi thiền, viết bài, cúi chào, mừng và kiệt sức. Cộng với mười tư thế sẵn có thành 16 dáng.
+
+## 0.42.13 · 25/12/2026
+
+Mười hai ấn đầu dùng linh vật gợi nhớ, Mão dùng thỏ. Hai ấn đặc biệt dùng tay, hai ô cuối là nắm và mở bàn tay.
+
+## 0.42.12 · 25/12/2026
+
+Đủ 38 biểu tượng theo thứ tự truyện, thêm HV và bìa sổ. Hai bảng cùng cỡ ô 320 × 320.
+
+## 0.42.11 · 25/12/2026
+
+Hai mươi biểu tượng dùng trong sổ hành trình, neo tâm. HV là học viện, P01 là nhiệm vụ đầu tiên.
+
+## 0.42.10 · 25/12/2026
+
+Hai hàng trên đỡ đòn, hai hàng dưới trúng đòn, cùng thứ tự với bảng di chuyển.
+
+## 0.42.9 · 25/12/2026
+
+Đủ tám mã THU trong game/luat/thu.js. Giữ [dáng chờ đã có](../tai-nguyen/san-tap/thu/thu.png). Dùng hai hàng trên khi di chuyển, hai hàng dưới khi đánh.
+
+## 0.42.8 · 25/12/2026
+
+Gậy xoắn cùng phía trong cả sáu dáng. Dùng bảng này thay các tư thế tương ứng trong nhóm 04 khi thử mẫu 2.
+
+## 0.42.7 · 25/12/2026
+
+Dùng trong sân web.
+
+## 0.42.6 · 25/12/2026
+
+Đã tạo 128 ô thử và bảng tọa độ.
+
+## 0.42.5 · 25/12/2026
+
+Chỉnh riêng sân web, giữ bản chính Godot.
+
+## 0.42.4 · 25/12/2026
+
+Công cụ đối chiếu ba cảnh ở máy, dùng lại luật trận web. Đã nhận các mốc từ GitHub tới a878071. Kho hiện riêng tư.
+
+## 0.42.3 · 25/12/2026
+
+Có bản thử 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc, chưa ghép vào trận.
+
+## 0.42.2 · 25/12/2026
+
+Có bản thử 126 quái, 42 trùm và sửa nền trong bảng nữ, chưa ghép vào trận.
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Sân kiểm âm dùng Tran, ba vùng thử, bốn bản nhạc, 67 hiệu ứng và một nền. P nghe tín hiệu từng chặng. Chưa có đủ 38 cảnh để tự phát theo truyện.
+
+## 0.42.1 · 25/12/2026
+
+Có bản thử 16 tư thế nữ, băng trán và phụ kiện hai nhân vật, chưa ghép vào trận.
+
+## 0.41.6 · 25/12/2026
+
+Đã có hình thử tám thú triệu hồi ở tư thế chờ. Chưa ghép cảnh chơi.
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Đã có 7 tiếng riêng cho phân thân và 1 vòng âm nền sân tập. Chưa gắn vào Godot.
+
+## 0.41.4 · 25/12/2026
+
+Đã có hình thử sáu bộ địch học viện. Chưa ghép cảnh chơi.
+
+## 0.41.3 · 25/12/2026
+
+Đã so 5a2b27c với main và kiểm ZIP mốc giao diện. Bổ sung hình phân thân rời cho sân, đã nạp được vào dự án Godot trống. Chưa thay cảnh, luật và âm thanh.
+
+## 0.41.2 · 25/12/2026
+
+Mốc e7935b1 trên main của kho riêng tư. Theo yêu cầu tạo bộ tài nguyên, đã có 54 PNG giao diện tách rời. Chưa tích hợp, không thay đổi tiến độ luật và cảnh.
+
+## 0.41.1 · 25/12/2026
+
+Đã kiểm lại 09e6cdf trên main của kho riêng tư, có quyền ghi. Máy đủ công cụ để thử trực tiếp. Đã phân công, Google Neon trả 10 ca và Claude viết 12 bài kiểm ngoài bản chính. Sân ở bản làm riêng mở được. Chưa nghiệm thu kỹ năng.
 
 ## 0.41.0 · 25/12/2026
 

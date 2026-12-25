@@ -1,0 +1,12 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phong Vân · Sân tập</title>
+<style>body{background:#10252b;color:#fff8df;font:17px system-ui;margin:2em auto;padding:0 16px;max-width:680px}h1,b{color:#ffd284}section{border-top:1px solid #50615e;padding:16px 0}audio{display:block;width:100%;margin-top:10px}</style>
+<h1>Phong Vân · Sân tập</h1>Chọn một hiệu ứng để nghe cùng nền sân tập.
+<section><b>Sân tập</b> · Lặp 13 giây khi ở sân, giảm dần rồi dừng khi rời sân<audio controls preload="none" loop src="san-tap.ogg"></audio></section>
+<section><b>Chạm cuối</b> · Chỉ một lần khi trận xác nhận trúng<audio controls preload="none"  src="cham-cuoi.wav"></audio></section>
+<section><b>Lao</b> · Bắt đầu lao. Ngắt khi bị hủy hoặc chạm<audio controls preload="none"  src="lao.wav"></audio></section>
+<section><b>Đổi chỗ</b> · Một tiếng cho cả hai vị trí sau khi đổi thành công<audio controls preload="none"  src="doi-cho.wav"></audio></section>
+<section><b>Bóng tan</b> · Bóng thật biến mất<audio controls preload="none"  src="tan-bong.wav"></audio></section>
+<section><b>Bóng hiện</b> · Bóng thật xuất hiện<audio controls preload="none"  src="hien-bong.wav"></audio></section>
+<section><b>Ảo ảnh tan</b> · Thu hồi hoặc hết hạn. Đòn xuyên qua giữ im lặng<audio controls preload="none"  src="tan-ao.wav"></audio></section>
+<section><b>Ảo ảnh hiện</b> · Gọi ảo ảnh thành công<audio controls preload="none"  src="hien-ao.wav"></audio></section>
+<script>const clips=[...document.querySelectorAll('audio')];for(const a of clips.slice(1))a.onplay=()=>{for(const b of clips.slice(1))if(a!==b){b.pause();b.currentTime=0}};document.onvisibilitychange=()=>{if(document.hidden)clips.forEach(a=>a.pause())}</script></html>

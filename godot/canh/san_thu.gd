@@ -10,7 +10,7 @@ const PHIM := {
 	nhay = [KEY_SPACE], danh = [KEY_J, KEY_ENTER], ne = [KEY_K, KEY_SHIFT], com = [KEY_H], doi = [KEY_TAB],
 }
 const NHO := {
-	"cho-hoi": "Thuật chưa hồi", "thieu-ck": "Thiếu chakra", "hong-an": "Trúng đòn, hỏng ấn", "khong-dich": "Không có địch trong tầm",
+	"cho-hoi": "Thuật chưa hồi", "thieu-ck": "Thiếu chakra", "hong-an": "Trúng đòn, hỏng ấn", "hut": "Không có địch trong tầm",
 	"du-ban": "Đã đủ tám bóng", "guc": "Đã gục. Bấm R để thử lại",
 }
 
@@ -23,11 +23,11 @@ var nhan := {}           ## nút vừa bấm, chờ nhịp luật kế tiếp
 var hinh := {}           ## mã quái -> HinhQuai
 var bong := {}           ## mã bản sao -> HinhNguoi
 var rung := 0.0
+var am := preload("res://am/tran_am.gd").new()
 var dich_x = null        ## chỗ người chơi bấm xuống đất, null là không có
 @onready var nguoi: HinhNguoi = $NhanVat
 @onready var may: Camera2D = $May
 @onready var hu: HieuUng = $HieuUng
-@onready var tieng: Tieng = $Tieng
 @onready var hud: Hud = $Man/Hud
 
 func _ready() -> void:
@@ -36,7 +36,9 @@ func _ready() -> void:
 	nguoi.dau = true
 	hud.san = self
 	nhac_nho.connect(hud.bao)
-	tieng.nhac("san-nang")
+	add_child(am)
+	am.doi_nhac("san-nang")
+	am.dat_nen(true)
 	choi_lai()
 
 func doi_cap() -> void:
@@ -126,6 +128,8 @@ func _physics_process(giay: float) -> void:
 		w.p.hoi.clear()
 		w.p.ck = w.p.ck_max
 	var ds := w.buoc(i)
+	am.nhan(w, ds)
+	am.doi_nhac("tran-bao" if w.q.any(func(e): return e.boss and e.hp > 0 and absf(e.x - w.p.x) < (700 if am.bai == "tran-bao" else 480)) else "san-nang")
 	_dong_bo_bong()
 	for ev in ds:
 		_su_kien(ev)
@@ -171,14 +175,13 @@ func _su_kien(ev: Dictionary) -> void:
 		nhac_nho.emit(NHO[ev.k])
 	match ev.k:
 		"trung":
-			var chung: bool = ev.nguon == "don-chung"
+			var chung: bool = ev.nguon == "hop-kich"
 			var h: HinhQuai = hinh.get(ev.ai)
 			if h:
 				h.trung_don(ev.x > w.p.x, chung)
 				cho.y -= h.cao() * .5
 			hu.phat("va-dap" if chung else "dam", cho, {to = 1.5 if chung else 1.0})
 			hu.so("-%d" % ev.sat, cho - Vector2(0, 40), Color(1, .55, .25) if chung else Color(1, .87, .32), 30 if chung else 22)
-			tieng.keu("va-dap" if chung else "go-moc" if h and h.loai == "moc" else "dam")
 			if chung:
 				rung = 7
 			if ev.tu == w.p.id and ev.nguon == "tay":
@@ -193,18 +196,14 @@ func _su_kien(ev: Dictionary) -> void:
 			var b := _don(ev.ai)
 			if b:
 				b.ra_don(HinhNguoi.Dang.NEM)
-			tieng.keu("vat-nem")
-		"phan-than":
+		"hien-bong", "hien-ao":
 			hud.lam("bong" if ev.that else "ao")
 			hu.phat("phan-than", cho - Vector2(0, 60), {to = 1.15})
-			tieng.keu("khoi")
-		"tan":
+		"tan-bong", "tan-ao":
 			hu.phat("khoi-guc", cho - Vector2(0, 60))
-			tieng.keu("khoi", -4)
-		"don-chung":
+		"lao":
 			hud.lam("chung")
 			nhac_nho.emit("Đòn chung! Bấm Đánh để lao theo")
-			tieng.keu("luot-gio")
 		"doi-cho":
 			hud.lam("doi")
 			for c in [cho, Vector2(ev.cu_x, ev.cu_y)]:
@@ -212,46 +211,30 @@ func _su_kien(ev: Dictionary) -> void:
 			nguoi.position = cho
 			nguoi.reset_physics_interpolation()
 			nhac_nho.emit("Đổi chỗ!")
-			tieng.keu("khoi")
 		"an":
 			hu.phat("ket-an", Vector2(0, -62), {theo = nguoi})
-			tieng.keu("ket-an")
 		"the":
 			hu.phat("the-than", cho - Vector2(0, 60))
-			tieng.keu("khoi")
 		"nhay":
 			var b := _don(ev.ai)
 			if b:
 				b.bep = -1
-			if ev.ai == w.p.id:
-				tieng.keu("nhay", -6)
 		"cham-dat":
 			var b := _don(ev.ai)
 			if b:
 				b.bep = 1
 			if ev.ai == w.p.id:
 				hu.phat("bui", cho)
-				tieng.keu("tiep-dat", -8)
-		"luot":
-			if ev.ai == w.p.id:
-				tieng.keu("ne", -4)
 		"bi-danh":
 			nguoi.dau_t = .28
 			hu.phat("va-dap", cho - Vector2(0, 60))
 			hu.so("-%d" % ev.sat, cho - Vector2(0, 110), Color(1, .4, .38), 26)
-			tieng.keu("va-dap")
 			rung = 5
-		"bao":
-			tieng.keu("canh-bao", -8)
 		"ha":
 			if hinh.has(ev.ai) and hinh[ev.ai].loai == "quy":
 				hud.lam("trum")
 			hu.phat("khoi-guc", cho - Vector2(0, 60), {to = 1.4})
-			tieng.keu("ha")
 		"hoi":
 			hu.phat("hoi", Vector2(0, -60), {theo = nguoi})
-			tieng.keu("hoi")
-		"cho-hoi", "thieu-ck", "khong-dich", "du-ban":
-			tieng.keu("thieu", -6)
 		"guc":
 			hu.phat("khoi-guc", cho - Vector2(0, 60), {to = 1.4})

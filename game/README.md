@@ -1,6 +1,6 @@
 # Thư mục game
 
-**Chưa có màn chơi để mở.** Hiện có luật chơi viết bằng mã, bài kiểm và tài liệu. Muốn chơi thử thì có [bản cũ chơi đơn](../ban-thu/).
+**[Sân thử chiến đấu](san-thu/)** · [Lộ trình](LO-TRINH.md) · [Bản cũ](../ban-thu/). Công cụ web độc lập để so hình và thử luật. Bản chính nằm trong [Godot](../godot/).
 
 ## Muốn biết gì thì mở tệp nào
 

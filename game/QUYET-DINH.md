@@ -168,3 +168,9 @@ Bản sao trúng đòn là tan khói, quái không phân biệt được ai th�
 - Luôn tự hỏi phần này đã tốt chưa, chưa thì nên làm gì. Không biết thì hỏi, không giới hạn số câu, chưa hiểu lời đáp thì hỏi lại.
 - Chọn tài liệu, tài nguyên còn dùng được trong kho để làm. Thứ không còn hợp thì bỏ qua, không cần lọc.
 - Kho GitHub để riêng tư.
+
+## Người thật khi gọi đòn chung · 25/12/2026
+
+[PT-01](../tai-lieu/NHAT-KY-CAU-HOI.md) · “Tự do di chuyển, bấm Đánh để lao theo. Linh hoạt nhưng thêm một thao tác.” Giữ quyền né và điều khiển, không tự kéo người thật vào chỗ trùm.
+
+[PT-02](../tai-lieu/NHAT-KY-CAU-HOI.md) · “Dấu nhỏ chỉ mình thấy. Dễ theo dõi, các bóng vẫn giống người thật.”

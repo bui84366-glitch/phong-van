@@ -1,0 +1,764 @@
+{
+  "phan-than": {
+    "x": 0,
+    "y": 0,
+    "icon": "clone"
+  },
+  "bien-than": {
+    "x": 64,
+    "y": 0,
+    "icon": "portrait"
+  },
+  "the-than": {
+    "x": 128,
+    "y": 0,
+    "ma": "the-than",
+    "khung": 3
+  },
+  "don-chakra": {
+    "x": 192,
+    "y": 0,
+    "ma": "r-don-chakra",
+    "khung": 3
+  },
+  "giai": {
+    "x": 256,
+    "y": 0,
+    "ma": "r-giai",
+    "khung": 10
+  },
+  "trieu-hoi": {
+    "x": 320,
+    "y": 0,
+    "ma": "r-trieu-hoi-cho",
+    "khung": 1
+  },
+  "chay-cay": {
+    "x": 384,
+    "y": 0,
+    "ma": "r-chay-cay",
+    "khung": 0
+  },
+  "chay-nuoc": {
+    "x": 448,
+    "y": 0,
+    "ma": "gon-nuoc",
+    "khung": 9
+  },
+  "thuan-than": {
+    "x": 512,
+    "y": 0,
+    "ma": "r-thuan-than",
+    "khung": 0
+  },
+  "buoc-coi": {
+    "x": 576,
+    "y": 0,
+    "ma": "r-buoc-coi",
+    "khung": 0
+  },
+  "loc-la": {
+    "x": 640,
+    "y": 0,
+    "icon": "dash"
+  },
+  "nhap-tran": {
+    "x": 704,
+    "y": 0,
+    "ma": "r-nhap-tran",
+    "khung": 0
+  },
+  "su-tu": {
+    "x": 768,
+    "y": 0,
+    "ma": "r-su-tu",
+    "khung": 11
+  },
+  "sen-dau": {
+    "x": 832,
+    "y": 0,
+    "ma": "r-sen-dau",
+    "khung": 11
+  },
+  "loc-manh": {
+    "x": 896,
+    "y": 0,
+    "ma": "r-loc-manh",
+    "khung": 8
+  },
+  "sen-nguoc": {
+    "x": 960,
+    "y": 0,
+    "ma": "r-sen-nguoc",
+    "khung": 9
+  },
+  "cong-sang": {
+    "x": 0,
+    "y": 64,
+    "ma": "r-cong-sang",
+    "khung": 0
+  },
+  "ho-trua": {
+    "x": 64,
+    "y": 64,
+    "ma": "r-ho-trua",
+    "khung": 11
+  },
+  "rong-dem": {
+    "x": 128,
+    "y": 64,
+    "ma": "r-rong-dem",
+    "khung": 5
+  },
+  "phi-tieu": {
+    "x": 192,
+    "y": 64,
+    "icon": "star"
+  },
+  "kunai": {
+    "x": 256,
+    "y": 64,
+    "icon": "kunai"
+  },
+  "bua-no": {
+    "x": 320,
+    "y": 64,
+    "ma": "r-bua-no",
+    "khung": 0
+  },
+  "coi-xay": {
+    "x": 384,
+    "y": 64,
+    "ma": "r-coi-xay",
+    "khung": 5
+  },
+  "day-thep": {
+    "x": 448,
+    "y": 64,
+    "ma": "r-day-thep",
+    "khung": 0
+  },
+  "song-long": {
+    "x": 512,
+    "y": 64,
+    "ma": "r-song-long",
+    "khung": 6
+  },
+  "phi-tieu-bong": {
+    "x": 576,
+    "y": 64,
+    "ma": "r-phi-tieu-bong",
+    "khung": 9
+  },
+  "trang-khuyet-vu": {
+    "x": 640,
+    "y": 64,
+    "ma": "r-trang-khuyet-vu",
+    "khung": 0
+  },
+  "cau-lua": {
+    "x": 704,
+    "y": 64,
+    "icon": "fire"
+  },
+  "hoa-lua": {
+    "x": 768,
+    "y": 64,
+    "ma": "r-hoa-lua",
+    "khung": 3
+  },
+  "rong-lua": {
+    "x": 832,
+    "y": 64,
+    "ma": "r-rong-lua",
+    "khung": 11
+  },
+  "tro-no": {
+    "x": 896,
+    "y": 64,
+    "ma": "r-tro-no",
+    "khung": 0
+  },
+  "bien-lua": {
+    "x": 960,
+    "y": 64,
+    "ma": "r-bien-lua",
+    "khung": 9
+  },
+  "gio-lon": {
+    "x": 0,
+    "y": 128,
+    "ma": "r-gio-lon",
+    "khung": 11
+  },
+  "chuong-gio": {
+    "x": 64,
+    "y": 128,
+    "ma": "r-chuong-gio",
+    "khung": 5
+  },
+  "dan-gio": {
+    "x": 128,
+    "y": 128,
+    "ma": "r-dan-gio",
+    "khung": 8
+  },
+  "luoi-gio": {
+    "x": 192,
+    "y": 128,
+    "ma": "r-luoi-gio",
+    "khung": 0
+  },
+  "luoi-bay": {
+    "x": 256,
+    "y": 128,
+    "ma": "r-luoi-bay",
+    "khung": 11
+  },
+  "nanh-set": {
+    "x": 320,
+    "y": 128,
+    "ma": "r-nanh-set",
+    "khung": 0
+  },
+  "kim-set": {
+    "x": 384,
+    "y": 128,
+    "ma": "r-kim-set",
+    "khung": 5
+  },
+  "ngan-chim": {
+    "x": 448,
+    "y": 128,
+    "ma": "ngan-chim",
+    "khung": 1
+  },
+  "dong-set": {
+    "x": 512,
+    "y": 128,
+    "ma": "r-dong-set",
+    "khung": 6
+  },
+  "bon-cot-set": {
+    "x": 576,
+    "y": 128,
+    "ma": "r-bon-cot-set",
+    "khung": 0
+  },
+  "keo-dat": {
+    "x": 640,
+    "y": 128,
+    "ma": "r-keo-dat",
+    "khung": 11
+  },
+  "tuong-dat": {
+    "x": 704,
+    "y": 128,
+    "ma": "r-tuong-dat",
+    "khung": 11
+  },
+  "rong-dat-dan": {
+    "x": 768,
+    "y": 128,
+    "ma": "r-rong-dat-dan",
+    "khung": 4
+  },
+  "dam-lay": {
+    "x": 832,
+    "y": 128,
+    "ma": "r-dam-lay",
+    "khung": 9
+  },
+  "vo-da": {
+    "x": 896,
+    "y": 128,
+    "ma": "vo-da",
+    "khung": 9
+  },
+  "song-du": {
+    "x": 960,
+    "y": 128,
+    "ma": "r-song-du",
+    "khung": 0
+  },
+  "tuong-nuoc": {
+    "x": 0,
+    "y": 192,
+    "ma": "r-tuong-nuoc",
+    "khung": 5
+  },
+  "nguc-nuoc": {
+    "x": 64,
+    "y": 192,
+    "ma": "nguc-nuoc",
+    "khung": 2
+  },
+  "rong-nuoc": {
+    "x": 128,
+    "y": 192,
+    "ma": "r-rong-nuoc",
+    "khung": 6
+  },
+  "thac-lon": {
+    "x": 192,
+    "y": 192,
+    "ma": "r-thac-lon",
+    "khung": 11
+  },
+  "ao-canh": {
+    "x": 256,
+    "y": 192,
+    "ma": "r-ao-canh",
+    "khung": 1
+  },
+  "canh-gia": {
+    "x": 320,
+    "y": 192,
+    "ma": "r-canh-gia",
+    "khung": 8
+  },
+  "cay-troi": {
+    "x": 384,
+    "y": 192,
+    "ma": "r-cay-troi",
+    "khung": 11
+  },
+  "long-vu": {
+    "x": 448,
+    "y": 192,
+    "ma": "r-long-vu",
+    "khung": 9
+  },
+  "man-dem": {
+    "x": 512,
+    "y": 192,
+    "ma": "r-man-dem",
+    "khung": 11
+  },
+  "suong-mu": {
+    "x": 576,
+    "y": 192,
+    "ma": "r-suong-mu",
+    "khung": 7
+  },
+  "ban-tay-lanh": {
+    "x": 640,
+    "y": 192,
+    "ma": "r-ban-tay-lanh",
+    "khung": 1
+  },
+  "dao-chakra": {
+    "x": 704,
+    "y": 192,
+    "ma": "r-dao-chakra",
+    "khung": 11
+  },
+  "rut-doc": {
+    "x": 768,
+    "y": 192,
+    "ma": "r-rut-doc",
+    "khung": 0
+  },
+  "truyen-chakra": {
+    "x": 832,
+    "y": 192,
+    "ma": "truyen-chakra",
+    "khung": 3
+  },
+  "tram-ngay": {
+    "x": 896,
+    "y": 192,
+    "ma": "r-tram-ngay",
+    "khung": 11
+  },
+  "cuon-phong": {
+    "x": 960,
+    "y": 192,
+    "ma": "r-cuon-phong",
+    "khung": 5
+  },
+  "khoa-ngu-hanh": {
+    "x": 0,
+    "y": 256,
+    "ma": "r-khoa-ngu-hanh",
+    "khung": 9
+  },
+  "bon-lua-tim": {
+    "x": 64,
+    "y": 256,
+    "ma": "r-bon-lua-tim",
+    "khung": 1
+  },
+  "vong-tay": {
+    "x": 128,
+    "y": 256,
+    "ma": "r-vong-tay",
+    "khung": 4
+  },
+  "xich-phong": {
+    "x": 192,
+    "y": 256,
+    "ma": "xich-phong",
+    "khung": 5
+  },
+  "cau-xoay": {
+    "x": 256,
+    "y": 256,
+    "ma": "cau-xoay",
+    "khung": 6
+  },
+  "phan-than-bong": {
+    "x": 320,
+    "y": 256,
+    "ma": "r-phan-than-bong",
+    "khung": 6
+  },
+  "cau-xoay-lon": {
+    "x": 384,
+    "y": 256,
+    "ma": "cau-xoay-lon",
+    "khung": 1
+  },
+  "cau-xoay-he": {
+    "x": 448,
+    "y": 256,
+    "ma": "r-cau-xoay-he-hoa",
+    "khung": 1
+  },
+  "ky-lan": {
+    "x": 512,
+    "y": 256,
+    "ma": "r-ky-lan",
+    "khung": 11
+  },
+  "don-doi": {
+    "x": 576,
+    "y": 256,
+    "ma": "r-don-doi",
+    "khung": 8
+  },
+  "nhu-quyen": {
+    "x": 640,
+    "y": 256,
+    "ma": "r-nhu-quyen",
+    "khung": 0
+  },
+  "hoi-thien": {
+    "x": 704,
+    "y": 256,
+    "ma": "r-hoi-thien",
+    "khung": 3
+  },
+  "sau-tu-chuong": {
+    "x": 768,
+    "y": 256,
+    "ma": "r-sau-tu-chuong",
+    "khung": 6
+  },
+  "bong-troi": {
+    "x": 832,
+    "y": 256,
+    "ma": "r-bong-troi",
+    "khung": 11
+  },
+  "bong-bop": {
+    "x": 896,
+    "y": 256,
+    "ma": "r-bong-bop",
+    "khung": 11
+  },
+  "bong-khau": {
+    "x": 960,
+    "y": 256,
+    "ma": "r-bong-khau",
+    "khung": 11
+  },
+  "phinh-to": {
+    "x": 0,
+    "y": 320,
+    "ma": "r-phinh-to",
+    "khung": 11
+  },
+  "xe-lan": {
+    "x": 64,
+    "y": 320,
+    "ma": "r-xe-lan",
+    "khung": 5
+  },
+  "canh-buom": {
+    "x": 128,
+    "y": 320,
+    "ma": "r-canh-buom",
+    "khung": 4
+  },
+  "nanh-xoay": {
+    "x": 192,
+    "y": 320,
+    "ma": "r-nanh-xoay",
+    "khung": 11
+  },
+  "nguoi-cho": {
+    "x": 256,
+    "y": 320,
+    "ma": "r-nguoi-cho",
+    "khung": 1
+  },
+  "soi-hai-dau": {
+    "x": 320,
+    "y": 320,
+    "ma": "r-soi-hai-dau",
+    "khung": 1
+  },
+  "chuyen-tam": {
+    "x": 384,
+    "y": 320,
+    "ma": "r-chuyen-tam",
+    "khung": 0
+  },
+  "loan-tam": {
+    "x": 448,
+    "y": 320,
+    "ma": "r-loan-tam",
+    "khung": 8
+  },
+  "truyen-tam": {
+    "x": 512,
+    "y": 320,
+    "ma": "r-truyen-tam",
+    "khung": 5
+  },
+  "dan-bo": {
+    "x": 576,
+    "y": 320,
+    "ma": "r-dan-bo",
+    "khung": 0
+  },
+  "tuong-bo": {
+    "x": 640,
+    "y": 320,
+    "ma": "r-tuong-bo",
+    "khung": 11
+  },
+  "cau-bo": {
+    "x": 704,
+    "y": 320,
+    "ma": "cau-bo",
+    "khung": 3
+  },
+  "khien-cat": {
+    "x": 768,
+    "y": 320,
+    "ma": "khien-cat",
+    "khung": 8
+  },
+  "quan-tai-cat": {
+    "x": 832,
+    "y": 320,
+    "ma": "r-quan-tai-cat",
+    "khung": 0
+  },
+  "mo-cat": {
+    "x": 896,
+    "y": 320,
+    "ma": "r-mo-cat",
+    "khung": 11
+  },
+  "roi-qua": {
+    "x": 960,
+    "y": 320,
+    "ma": "r-roi-qua",
+    "khung": 10
+  },
+  "roi-kien": {
+    "x": 0,
+    "y": 384,
+    "ma": "r-roi-kien",
+    "khung": 6
+  },
+  "tram-roi": {
+    "x": 64,
+    "y": 384,
+    "ma": "r-tram-roi",
+    "khung": 11
+  },
+  "quat-bao": {
+    "x": 128,
+    "y": 384,
+    "ma": "r-quat-bao",
+    "khung": 11
+  },
+  "chon-gio": {
+    "x": 192,
+    "y": 384,
+    "ma": "r-chon-gio",
+    "khung": 5
+  },
+  "quat-lon": {
+    "x": 256,
+    "y": 384,
+    "ma": "r-quat-lon",
+    "khung": 11
+  },
+  "hoa-nuoc": {
+    "x": 320,
+    "y": 384,
+    "ma": "r-hoa-nuoc",
+    "khung": 11
+  },
+  "tay-nuoc": {
+    "x": 384,
+    "y": 384,
+    "ma": "r-tay-nuoc",
+    "khung": 11
+  },
+  "sung-nuoc": {
+    "x": 448,
+    "y": 384,
+    "ma": "r-sung-nuoc",
+    "khung": 11
+  },
+  "kim-nuoc": {
+    "x": 512,
+    "y": 384,
+    "ma": "kim-nuoc",
+    "khung": 6
+  },
+  "guong-bang": {
+    "x": 576,
+    "y": 384,
+    "ma": "guong-bang",
+    "khung": 8
+  },
+  "rong-bang": {
+    "x": 640,
+    "y": 384,
+    "ma": "r-rong-bang",
+    "khung": 11
+  },
+  "dieu-lieu": {
+    "x": 704,
+    "y": 384,
+    "ma": "r-dieu-lieu",
+    "khung": 11
+  },
+  "dieu-tra-mi": {
+    "x": 768,
+    "y": 384,
+    "ma": "r-dieu-tra-mi",
+    "khung": 7
+  },
+  "rung-xuong": {
+    "x": 832,
+    "y": 384,
+    "ma": "r-rung-xuong",
+    "khung": 11
+  },
+  "don-kim": {
+    "x": 896,
+    "y": 384,
+    "ma": "r-don-kim",
+    "khung": 11
+  },
+  "vat-sam": {
+    "x": 960,
+    "y": 384,
+    "ma": "r-vat-sam",
+    "khung": 11
+  },
+  "ao-set": {
+    "x": 0,
+    "y": 448,
+    "ma": "ao-set",
+    "khung": 3
+  },
+  "mat-me": {
+    "x": 64,
+    "y": 448,
+    "ma": "r-mat-me",
+    "khung": 3
+  },
+  "nuoc-do": {
+    "x": 128,
+    "y": 448,
+    "ma": "r-nuoc-do",
+    "khung": 10
+  },
+  "rong-do": {
+    "x": 192,
+    "y": 448,
+    "ma": "r-rong-do",
+    "khung": 6
+  },
+  "trang-khuyet": {
+    "x": 256,
+    "y": 448,
+    "ma": "r-trang-khuyet",
+    "khung": 11
+  },
+  "chem-doi": {
+    "x": 320,
+    "y": 448,
+    "ma": "r-chem-doi",
+    "khung": 10
+  },
+  "kiem-set": {
+    "x": 384,
+    "y": 448,
+    "ma": "r-kiem-set",
+    "khung": 11
+  },
+  "mat-dinh": {
+    "x": 448,
+    "y": 448,
+    "ma": "r-mat-dinh",
+    "khung": 3
+  },
+  "phan-than-sap": {
+    "x": 512,
+    "y": 448,
+    "ma": "r-phan-than-sap",
+    "khung": 11
+  },
+  "nghin-ngoi": {
+    "x": 576,
+    "y": 448,
+    "ma": "r-nghin-ngoi",
+    "khung": 11
+  },
+  "chim-dat": {
+    "x": 640,
+    "y": 448,
+    "ma": "r-chim-dat",
+    "khung": 0
+  },
+  "nhen-no": {
+    "x": 704,
+    "y": 448,
+    "ma": "r-nhen-no",
+    "khung": 10
+  },
+  "rong-dat": {
+    "x": 768,
+    "y": 448,
+    "ma": "r-rong-dat",
+    "khung": 10
+  },
+  "da-nhe": {
+    "x": 832,
+    "y": 448,
+    "ma": "r-da-nhe",
+    "khung": 11
+  },
+  "da-nang": {
+    "x": 896,
+    "y": 448,
+    "ma": "r-da-nang",
+    "khung": 0
+  },
+  "khoi-tran": {
+    "x": 960,
+    "y": 448,
+    "ma": "r-khoi-tran",
+    "khung": 3
+  }
+}

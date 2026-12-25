@@ -4,6 +4,8 @@ Bản chơi thử đầu tiên bằng Godot 4.7.2. Tệp này là nguồn chính
 
 ## 1. Chủ dự án đã chốt ngày 25/12/2026
 
+[PT-01 và PT-02](../tai-lieu/NHAT-KY-CAU-HOI.md) · Khi bóng cùng đánh, người thật tự do di chuyển, bấm Đánh để lao theo. Chỉ người điều khiển thấy dấu nhỏ trên đầu mình. Bóng chiến đấu vẫn giống người thật.
+
 | Câu hỏi | Lựa chọn |
 |---|---|
 | Phân Thân Bóng đánh thế nào | Bản sao tự lao vào mục tiêu người chơi chọn. Bấm nút lần nữa thì cả bọn cùng lao vào một đòn lớn rồi tan khói. |
@@ -40,13 +42,15 @@ Con số 8 giây, 0,9 giây, 2/3, 5, 0,4 giây là đề xuất để chơi th�
 
 | AI | Việc | Được sửa |
 |---|---|---|
-| Codex | Điều phối và kiểm duyệt: duyệt kế hoạch, soát mã từng phần, quyết định đạt hay chưa | Không sửa mã. Chỉ đọc. |
+| Codex | Điều phối, kiểm duyệt mã, ghép bản đã kiểm, lưu và bàn giao | Bộ nhớ, báo cáo và tài liệu. Chỉ đọc mã triển khai. |
 | Claude Code | Triển khai: viết bài kiểm trước, viết mã, chạy, sửa | `godot/`, `dieu-phoi/`, tài liệu |
 | Google AI | Nghiên cứu, phản biện, ra đề kiểm độc lập từ mục 2 mà không xem mã | Không sửa mã. Chỉ đọc. |
 
-Gọi bằng [dieu-phoi/goi.ps1](../dieu-phoi/goi.ps1). Mỗi lúc chỉ một bên được ghi tệp. Làm trong nhánh tạm `lam/phan-than` ở thư mục riêng, chỉ đẩy `main`.
+Xem [phân công](../dieu-phoi/README.md). Chỉ một bên ghi mỗi tệp. Giữ nguyên thư mục đang dở ở nhánh tạm `lam/phan-than`. Dùng bản sao riêng để kiểm, chỉ đẩy `main`.
 
 ## 4. Các phần
+
+**Thứ tự điều chỉnh ngày 25/12** · Giữ các số dưới làm mã tra cứu. Sau phần 1, mở cảnh phần 4 trước để xác nhận có thể chạy từ bản sạch. Viết kiểm phần 2 và 3 trên khung cũ, ghép luật, hoàn thành điều khiển và hiển thị trong phần 4, rồi kiểm chéo 5 và giao 6.
 
 Chung cho mọi phần. Công cụ: Godot 4.7.2, Node, Git worktree, PowerShell. Khôi phục: mỗi phần một commit, hỏng thì quay về commit trước, bản chơi thử ổn định nằm ở thư mục khác.
 
@@ -61,4 +65,4 @@ Chung cho mọi phần. Công cụ: Godot 4.7.2, Node, Git worktree, PowerShell.
 
 ## 5. Kết quả
 
-Ghi sau mỗi phần.
+Phần 1 ở a7b8b46, kiểm lại trên 09e6cdf đạt 3 bài Godot và 175 bài JS. Bản đó chưa có cảnh và chưa có phân thân hoạt động. Xem [báo cáo](../quan-ly/TEST_REPORT.md) cho các lần kiểm sau.

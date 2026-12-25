@@ -61,3 +61,21 @@ for(const [id,t] of Object.entries(THUAT)){
   }
 }
 console.log('Đã đối chiếu',Object.keys(map).length,'mã thuật và',Object.keys(HIEU).length,'trạng thái.');
+
+// Mã chính không được mượn hình riêng của thuật khác.
+const owners=new Map()
+for(const [id,m] of Object.entries(map)){
+  const variants=m.bienThe?Object.values(m.bienThe):[m.chinh]
+  const expected=id==='trieu-hoi'?8:id==='cau-xoay-he'?5:1
+  assert.equal(variants.length,expected,id)
+  assert(variants.includes(m.chinh),id)
+  for(const k of variants){
+    assert(Object.hasOwn(clips,k),k)
+    assert(!owners.has(k),k+' trùng '+owners.get(k))
+    owners.set(k,id)
+    if(k.startsWith('r-'))assert.equal(clips[k].note,m.rieng,id)
+  }
+  if(m.coSo)assert(m.coSo.startsWith('cu/')?before.clips[m.coSo.slice(3)]:clips[m.coSo],id)
+}
+for(const k of Object.keys(clips))if(k.startsWith('r-'))assert(owners.has(k),k)
+console.log('Đã kiểm',owners.size,'hình chính và biến thể, không dùng trùng mã.')

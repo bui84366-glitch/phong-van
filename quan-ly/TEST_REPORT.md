@@ -1,4 +1,108 @@
-# Kiểm tra bàn giao · 0.41.0
+# Kiểm tra bàn giao · 0.42.19
+
+## 0.42.19 · 25/12/2026
+
+So hai mép lối đi và kiểm kích thước, độ phủ, mã làng, tệp trùng trên bản sao sạch.
+
+## 0.42.18 · 25/12/2026
+
+So hai mép lối đi và kiểm kích thước, độ phủ, mã làng, tệp trùng trên bản sao sạch.
+
+## 0.42.17 · 25/12/2026
+
+So 18 cách ghép trên hai nền ở cỡ chơi. 112 ô qua kiểm, 1.517 mục tra cứu.
+
+## 0.42.16 · 25/12/2026
+
+Kiểm 1.353 ô cũ, 106 ô mẫu 2 và 1.511 vùng tra cứu. Đã căn lại đuôi tóc đầu tiên.
+
+## 0.42.15 · 25/12/2026
+
+Kiểm mã 132 quái, 43 trùm, 128 thuật, tọa độ và trùng vùng. 7 bảng mới có 100 ô đạt.
+
+## 0.42.14 · 25/12/2026
+
+Xem sáu ô trên nền xanh, kiểm 100 ô trong bảy bảng. Không trùng ô và không chạm biên.
+
+## 0.42.13 · 25/12/2026
+
+94 ô qua kiểm. Đọc đủ 14 mã AN và kiểm từng chuỗi trong 128 thuật.
+
+## 0.42.12 · 25/12/2026
+
+Kiểm 78 ô, tọa độ neo, 38 mã khớp HANH-TRINH.md và 8 mã thú × 4 động tác. Kiểm riêng đường phân chia pháo và trạm.
+
+## 0.42.11 · 25/12/2026
+
+Kiểm 58 ô. So bảng 5 × 4 trên nền xanh, căn lại ranh giới bia và cờ.
+
+## 0.42.10 · 25/12/2026
+
+38 ô qua kiểm. So nền tối rồi loại vệt trắng giữa sên và chó.
+
+## 0.42.9 · 25/12/2026
+
+So trực tiếp 16 ô trên nền xanh. Chỉnh đường chia rùa và mèo trước khi đóng bảng. Tổng 22 ô đạt.
+
+## 0.42.8 · 25/12/2026
+
+6 ô không trùng, không chạm biên. Xem bằng mắt cả sáu dáng, bỏ bản nháp đổi tay gậy.
+
+## 0.42.7 · 25/12/2026
+
+So bảng thu nhỏ 1.022 ảnh. Kiểm Chromium 1366×768 và 844×390 không lỗi trang hoặc tải hình.
+
+## 0.42.6 · 25/12/2026
+
+Đọc đủ 128 mã. node kiem.cjs kiểm 1.353 ô, không trùng, rỗng hay chạm biên.
+
+## 0.42.5 · 25/12/2026
+
+Chromium 1366×768 và 844×390 chạm đôi, bật tắt tiếng, đổi sân, tung thuật. Giữ J qua bài đầu trên máy tính. Không lỗi trang hay tải ảnh.
+
+## 0.42.4 · 25/12/2026
+
+Chromium 1366×768, 844×390 giả lập. Đã xem ba cảnh, chuyển sân, thử thuật, hoàn thành mộc nhân bằng J trên máy tính. Không lỗi trang hay HTTP. Chưa thử thắng cả ba bằng cảm ứng.
+
+## 0.42.3 · 25/12/2026
+
+Kiểm PNG và danh mục trên Linux cho 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc. Chưa thử Windows.
+
+## 0.42.2 · 25/12/2026
+
+Kiểm PNG và danh mục trên Linux cho 126 quái, 42 trùm và sửa nền trong bảng nữ. Chưa thử Windows.
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Godot 4.7.2 từ bản giải nén sạch đạt 3 bài luật và 24 kiểm tra âm thanh. Kiểm đủ bảng 128, chạy 125 thuật chủ động và nạp chakra, thử tín hiệu 38 chặng độc lập. Đỉnh đo nền cùng nhạc 0,095 và nhảy riêng 0,050. Khi tắt đo được 0. Chromium chạy 29 tiếng, ẩn trang và bật lại không có lỗi JavaScript. So mã blob 86 tệp với GitHub ở 105a741 đều khớp. Chưa nghe trên thiết bị thật.
+
+## 0.42.1 · 25/12/2026
+
+Kiểm PNG và danh mục trên Linux cho 16 tư thế nữ, băng trán và phụ kiện hai nhân vật. Chưa thử Windows.
+
+## 0.41.6 · 25/12/2026
+
+Godot 4.7.2 Linux nhập tám thú triệu hồi ở tư thế chờ trong dự án trống và đọc đúng tám vùng 128 px trên một bảng. Chưa thử Windows.
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Kiểm bằng Python, FFmpeg và git hash-object. Bảy WAV mono PCM16 và một Ogg mono cùng tần số 48 kHz. Mã blob khớp bản xuất. Chưa thử trong trận.
+
+## 0.41.4 · 25/12/2026
+
+Godot 4.7.2 Linux nhập sáu bộ địch học viện trong dự án trống và đọc 30 hoạt ảnh từ 24 PNG 384 × 320. Chưa thử Windows.
+
+## 0.41.3 · 25/12/2026
+
+ZIP 0.41.2 đạt 974 mã, 1.127 liên kết. Debian 13, Python kiểm 84 ô riêng biệt, có hình và không chạm biên. Lần đầu Godot báo lỗi mã tài nguyên. Sau sửa, nhập lại vào dự án trống bằng Godot 4.7.2 và chạy kiem_godot.gd. Đạt 54 ảnh, 7 hoạt ảnh, 84 vùng, đúng thời lượng và không lặp, nhật ký sạch. Chưa thử sân có người chơi.
+
+## 0.41.2 · 25/12/2026
+
+Debian 13, Python 3.12, Pillow 13, Chromium 156. Lần đầu Chromium bị chặn khi khởi động, chạy lại với quyền cho phép đã xuất đủ ảnh. Chạy python tai-nguyen/san-tap/kiem.py kiểm 54 ảnh RGBA, kích thước, nền trong suốt và ảnh trùng. Đạt sau khi đổi Hợp kích. Đã xem bảng tổng hợp. Godot 4.7.2 nạp 54 Texture2D từ dự án trống dù trình sửa báo lỗi mở cổng cục bộ trong môi trường giới hạn. Bản nguồn đạt 915 mã, 1.117 liên kết, hai ZIP đọc được. Chưa rà thủ công hết ảnh, âm thanh và từng nguồn nghiên cứu. Chưa thử trên Windows hoặc thiết bị cảm ứng.
+
+## 0.41.1 · 25/12/2026
+
+Windows 11 Pro, Ryzen 5 5600X, khoảng 16 GiB RAM. Git 2.56.1, Node 26.13.1, Godot 4.7.2. Mốc 09e6cdf đạt 909 mã băm, 1.071 liên kết, 175/175 JS và 3/3 Godot. Đã quét 231 tệp chữ, 679 tệp nhị phân, kiểm dữ liệu hai ZIP. Chưa xem từng ảnh hay nghe từng tệp. Cảnh chính trên main không nạp được. Bản sao sân riêng sau nhập lại mở 10 khung, cảnh báo Camera2D. Khi thêm thu_hop_den.gd của Claude vào bản riêng, đạt 4, trượt 11 như dự kiến trên khung rỗng. Ca ngắt ấn đã đạt sẵn. Google Neon ra đề, chưa kiểm kết quả cuối.
 
 ## 0.41.0 · 25/12/2026
 

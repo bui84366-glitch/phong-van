@@ -1,4 +1,4 @@
-"""Gom hình, tiếng, chữ đã chọn trong kho vào dự án Godot. Chạy lại được, không sửa tệp gốc.
+"""Gom hình, chữ đã chọn trong kho vào dự án Godot. Chạy lại được, không sửa tệp gốc.
 python godot/cong-cu/lay_hinh.py [gốc kho, khi hình nằm ở bản sao khác]"""
 import pathlib, shutil, sys
 from PIL import Image
@@ -13,8 +13,6 @@ DANG = ['idle', 'run-a', 'run-pass', 'run-b', 'jump', (330, 950, 612, 1236), (62
 QUAI = {'moc': 'dummy', 'cao': 'fox', 'bong': 'rogue', 'quy': 'oni', 'ma': 'wisp'}
 BIEU_TUONG = ['clone', 'portrait', 'wood', 'fire', 'wind', 'star', 'sword', 'up', 'dash', 'auto', 'onigiri', 'sound', 'mute', 'shop', 'coin', 'gem', 'chat', 'close']
 HIEU_UNG = ['ket-an', 'phan-than', 'khoi-guc', 'dam', 'da', 'va-dap', 'vet-lao', 'bui', 'the-than', 'hoa-cau', 'hoa-vung', 'bao-lao', 'bao-nhay', 'bao-chem', 'bao-nem', 'go-vo', 'hoi', 'phong-vung', 'tt-chay', 'tt-choang', 'tt-hat']
-TIENG = ['ban-tay', 'hien', 'khoi', 'go-moc', 'dam', 'da', 'ne', 'canh-bao', 'nhay', 'tiep-dat', 'ket-an', 'pha-an', 'vat-nem', 'va-dap', 'hoa', 'lua-lon', 'gio-lon', 'hoi', 'thieu', 'ha', 'len', 'ui-mo', 'buoc-chan', 'chop', 'no', 'luot-gio']
-NHAC = ['san-nang', 'tran-bao']
 
 def bang(ten, hinh, cot):
     hang = (len(hinh) + cot - 1) // cot
@@ -47,7 +45,5 @@ chep(MAU / 'thay.png', RA / 'hinh/thay-bach-moc.png')
 chep(KHO / 'tai-nguyen/canh/san-hoc-vien.png', RA / 'hinh/nen-hoc-vien.png')
 chep(KHO / 'tai-nguyen/nhan-vat/hoc-vien/phi-tieu.png', RA / 'hinh/phi-tieu.png')
 for n in HIEU_UNG: chep(KHO / f'tai-nguyen/hieu-ung/sheets/{n}.png', RA / f'hinh/hieu-ung/{n}.png')
-for n in TIENG: chep(KHO / f'tai-nguyen/am-thanh/tieng/{n}.wav', RA / f'tieng/{n}.wav')
-for n in NHAC: chep(KHO / f'tai-nguyen/am-thanh/nhac/{n}.wav', RA / f'tieng/nhac-{n}.wav')
 for n in ('Bold.ttf', 'Medium.ttf', 'OFL.txt'): chep(KHO / f'ban-thu/assets/{n}', RA / f'chu/{n}')
 print('xong')

@@ -1,0 +1,49 @@
+# Tiến độ
+
+Xem mục mới nhất trong [trạng thái](../quan-ly/PROJECT_STATUS.md), [việc tiếp](../quan-ly/TODO.md), [kiểm thử](../quan-ly/TEST_REPORT.md), [lỗi](../quan-ly/BUGS.md) và [lịch sử](../quan-ly/CHANGELOG.md). Mỗi lần tiếp quản so mã Git thực với bản bàn giao.
+
+Điểm xuất phát 09e6cdf có luật nền đối chiếu 28 băng ghi. Không dùng mốc đó để chơi vì thiếu cảnh sân. Mốc làm tiếp là phân thân Godot trên máy Windows.
+
+[Bộ tài nguyên sân tập](../tai-nguyen/san-tap/README.md) nằm ngoài godot. Kiểm tra trên bản sao trước khi ghép vào cảnh. Không suy ra trạng thái chơi được từ tờ xem nhanh.
+
+0.41.4 · Có sáu bộ địch học viện trong tai-nguyen/san-tap/hoc-vien, tách khỏi cảnh Godot.
+
+0.41.6 · Có tám thú triệu hồi ở tư thế chờ trong tai-nguyen/san-tap/thu, tách khỏi cảnh Godot.
+
+0.42.1 · 16 tư thế nữ, băng trán và phụ kiện hai nhân vật trong tai-nguyen/toan-game.
+
+0.42.2 · 126 quái, 42 trùm và sửa nền trong bảng nữ trong tai-nguyen/toan-game.
+
+0.42.3 · 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc trong tai-nguyen/toan-game.
+
+Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
+
+0.42.5 · Trả sân thử về bố cục mẫu 2 và thu gọn nút điều khiển.
+
+0.42.6 · Bổ sung bảng biểu tượng cho 128 thuật theo mã luật.
+
+0.42.7 · Khôi phục Hạ Phong, Bạch Mộc và mộc nhân từ mẫu 2.
+
+0.42.8 · Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc.
+
+0.42.9 · Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi.
+
+0.42.10 · Dáng phòng thủ và trúng đòn cho tám thú.
+
+0.42.11 · Biểu tượng học viện và chặng P01 đến P19.
+
+0.42.12 · Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ.
+
+0.42.13 · Bảng ấn 64 × 64 theo 14 mã luật.
+
+0.42.14 · Bổ sung sáu dáng còn thiếu của Hạ Phong.
+
+0.42.15 · Bàn giao danh mục tra ảnh toàn game cho Claude.
+
+0.42.16 · Ba kiểu tóc mỗi giới và 16 tư thế học viên nữ.
+
+0.42.17 · Ba bộ trang phục ghép được với sáu mẫu đầu.
+
+0.42.18 · Bến dựng cầu trong sương.
+
+0.42.19 · Hẻm bão cát lúc chiều tà.

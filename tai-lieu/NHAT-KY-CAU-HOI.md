@@ -176,3 +176,35 @@ Chủ dự án đã chọn [mẫu 2](../game/anh-mau/man-hinh-2.png) khi đượ
 **Phản hồi** — “bạn thấy hợp lý thì làm bann tự hỏi bản thân đi”.
 
 **Tác động** — Chủ dự án giao tự quyết. Chọn kiểm chứng bản cũ, sửa lỗi đã xác minh, làm luật trận và sân thử web riêng. Chưa mở mạng hoặc phát hành. [Kế hoạch](../game/KE-HOACH.md) đặt trận đấu trước sân thử.
+
+## 12 · PT-01 · Đòn chung · 25/12/2026
+
+**Câu hỏi** — Khi bấm Phân Thân Bóng lần hai, Văn Anh muốn nhân vật thật làm gì? Ví dụ trùm đang chuẩn bị đập xuống. Tôi khuyên giữ quyền di chuyển để anh còn né, muốn áp sát thì chủ động bấm Đánh.
+
+**Phương án**
+
+1. Tự do di chuyển, bấm Đánh để lao theo. Linh hoạt nhưng thêm một thao tác.
+2. Chỉ các bóng lao vào. Dễ né, nhân vật thật không tham gia cú cuối.
+3. Tự lao theo tung cú cuối. Đẹp mắt nhưng có thể lao trúng đòn trùm.
+
+**Trả lời** — “Tự do di chuyển, bấm Đánh để lao theo. Linh hoạt nhưng thêm một thao tác.”
+
+**Trạng thái** — Đã chốt. Người thật vẫn di chuyển và né được. Bấm Đánh mới lao theo mục tiêu của đòn chung. Không tự cộng thêm sát thương.
+
+**Căn cứ** — Câu hỏi trực tiếp trong phiên điều phối. [Quyết định](../game/QUYET-DINH.md) đã chốt bấm lại để các bóng cùng đánh. [Đối chiếu](DOI-CHIEU.md) và [NRO](NRO.md) không định luật cho người thật trong cú này.
+
+## 13 · PT-02 · Nhận biết người thật · 25/12/2026
+
+**Câu hỏi** — Khi tám bóng vây trùm, anh muốn nhận ra nhân vật mình điều khiển bằng cách nào? Tôi khuyên có dấu nhỏ trên đầu để sau khi đổi chỗ anh vẫn thấy mình ngay. Quái vẫn có thể nhắm nhầm.
+
+**Phương án**
+
+1. Dấu nhỏ chỉ mình thấy. Dễ theo dõi, các bóng vẫn giống người thật.
+2. Bóng nhạt màu hơn. Dễ nhìn cả nhóm nhưng bớt giống người thật.
+3. Giống hệt nhau, không dấu. Đánh lừa tự nhiên nhưng dễ lạc nhân vật.
+
+**Trả lời** — “Dấu nhỏ chỉ mình thấy. Dễ theo dõi, các bóng vẫn giống người thật.”
+
+**Trạng thái** — Đã chốt. Dấu theo người thật ngay sau đổi chỗ, chỉ thuộc phần vẽ của người điều khiển.
+
+**Căn cứ** — Câu hỏi trực tiếp trong phiên điều phối. [Đối chiếu](DOI-CHIEU.md) và [NRO](NRO.md) gợi ý giữ thao tác và mục tiêu dễ nhìn. Hình dấu do Phong Vân chọn.

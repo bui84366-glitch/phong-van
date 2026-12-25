@@ -4,7 +4,7 @@ extends Node2D
 ## Vẽ một con quái theo trạng thái của luật. Đặt sẵn trong cảnh, kéo tới đâu thì quái đứng ở đó.
 
 const LOAI := {
-	"moc": {ten = "Mộc nhân", kieu = "dung", co = .41, hp = 6000, lanh = true},
+	"moc": {ten = "Mộc nhân", kieu = "dung", co = .41, hp = 6000, ma = "moc-nhan", lanh = true},
 	"cao": {ten = "Cáo Lửa", kieu = "vo", co = .38, hp = 1400},
 	"bong": {ten = "Kẻ Áo Choàng", kieu = "lao", co = .46, hp = 1800},
 	"quy": {ten = "Tướng Giáp Đỏ", kieu = "boss", co = .76, hp = 24000, ma = "hac-van", boss = true},

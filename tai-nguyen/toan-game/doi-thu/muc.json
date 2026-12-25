@@ -1,0 +1,674 @@
+{
+ "quai-P01": {
+  "ids": [
+   "cuop-duong",
+   "linh-thue",
+   "anh-em-vuot",
+   "cam-dau-cuop",
+   "ban-sao-nuoc",
+   "ma-suong"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P02": {
+  "ids": [
+   "ret-rung",
+   "dia-rung",
+   "ninja-mua-la",
+   "ho-rung",
+   "ran-lon",
+   "gau-dem"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P03": {
+  "ids": [
+   "ninja-xam-nhap",
+   "ran-tuong",
+   "linh-cat",
+   "chi-huy-gia",
+   "ran-ba-dau",
+   "do-tham-dem"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P04": {
+  "ids": [
+   "tay-chan-song",
+   "ke-doi-no",
+   "oc-sen-doc",
+   "ve-si-song",
+   "chu-song",
+   "ran-thuoc"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P05": {
+  "ids": [
+   "linh-canh-am",
+   "nhen-to",
+   "quy-dat",
+   "nhac-cong",
+   "quy-khong-lo",
+   "xac-dem"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P10": {
+  "ids": [
+   "bo-cap-cat",
+   "roi-go",
+   "chim-no",
+   "ban-sao-doi-thu",
+   "roi-khong-lo",
+   "ma-sa-mac"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P11": {
+  "ids": [
+   "ran-trang",
+   "bay-tuong",
+   "linh-an",
+   "thi-nghiem",
+   "ran-tram-mat",
+   "cao-do"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P12": {
+  "ids": [
+   "xac-dung",
+   "trom-mo",
+   "moc-nhan-he",
+   "ve-binh-cu",
+   "khoi-xac",
+   "ho-ly-lua"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P13": {
+  "ids": [
+   "san-thuong",
+   "mat-na-gio",
+   "mat-na-set",
+   "mat-na-lua",
+   "mat-na-nuoc",
+   "tin-do"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P15": {
+  "ids": [
+   "linh-mua",
+   "ca-sau-ong",
+   "cua-bot",
+   "cho-tach",
+   "te-giac",
+   "giay-dem"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P17": {
+  "ids": [
+   "ret-gai",
+   "bo-huc",
+   "chim-mo",
+   "tac-ke-an",
+   "gau-truc",
+   "bong-que-sat"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P19": {
+  "ids": [
+   "soi-tuyet",
+   "trang-ban-sao",
+   "samurai",
+   "doi-can-ve",
+   "tuong-tuyet",
+   "ma-tuyet"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P21": {
+  "ids": [
+   "muc-lon",
+   "vuon-dao",
+   "trang-gia-dang",
+   "soc-khong-lo",
+   "vua-vuon",
+   "thac-ma"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P22": {
+  "ids": [
+   "linh-hoi-hon",
+   "cung-thu",
+   "no-xac",
+   "doi-truong-hon",
+   "tuong-quan-hon",
+   "suong-kiem"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P24": {
+  "ids": [
+   "ngao-ao",
+   "bong-dau",
+   "trang-gia-y-si",
+   "bui-vuong",
+   "cat-vang",
+   "me-cung"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P25": {
+  "ids": [
+   "ran-da",
+   "ban-sao-trum",
+   "ran-tien",
+   "am-thanh-xuong",
+   "xuong-hon",
+   "quan-tai"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P27": {
+  "ids": [
+   "manh-to",
+   "manh-nho",
+   "gai-go",
+   "manh-ghep",
+   "duoi-quai",
+   "tro-tan"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P28": {
+  "ids": [
+   "nguoi-xoan",
+   "re-hut",
+   "bong-khong-gian",
+   "moc-khong-lo",
+   "que-den",
+   "mat-na-vo"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P30": {
+  "ids": [
+   "cau-den",
+   "bong-vo-hinh",
+   "ken-nguoi",
+   "rong-set-den",
+   "hoa-than-cay",
+   "trang-do"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P33": {
+  "ids": [
+   "tho-tuyet",
+   "da-song",
+   "axit",
+   "y-chi-den",
+   "lua-coi",
+   "tuyet-dem"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "quai-P34": {
+  "ids": [
+   "tay-chakra",
+   "cau-truy-tim",
+   "ky-uc-thu",
+   "ban-sao-xua",
+   "tuong-vo",
+   "set-den"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "danh",
+   "trung-don"
+  ]
+ },
+ "trum-P01": {
+  "ids": [
+   "kiem-suong",
+   "cuop-ao-anh",
+   "trom-cuon",
+   "tho-set-tre"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P02": {
+  "ids": [
+   "xa-nhan"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P03": {
+  "ids": [
+   "cau-be-cat",
+   "cat-duoi-trang"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P04": {
+  "ids": [
+   "y-su"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P05": {
+  "ids": [
+   "thieu-chu",
+   "bon-thuoc-ha"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P10": {
+  "ids": [
+   "mua-roi",
+   "tho-dat-set"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P11": {
+  "ids": [
+   "xa-nhan-2"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P12": {
+  "ids": [
+   "cuu-ve-binh",
+   "toan-tat-den"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P13": {
+  "ids": [
+   "bat-tu",
+   "nhieu-tim"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P15": {
+  "ids": [
+   "co-giay",
+   "ba-than"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P17": {
+  "ids": [
+   "sau-than",
+   "nguoi-anh",
+   "bay-qua"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P19": {
+  "ids": [
+   "nguoi-ca-map",
+   "lao-tay-mat"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P21": {
+  "ids": [
+   "chinh-minh"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P22": {
+  "ids": [
+   "chan-kep",
+   "chan-set",
+   "chan-no",
+   "chan-bua",
+   "chan-song-kiem",
+   "muon-mat"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P24": {
+  "ids": [
+   "ong-ngao",
+   "kiem-trang"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P25": {
+  "ids": [
+   "goi-hon"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P27": {
+  "ids": [
+   "quai-khong-lo"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P28": {
+  "ids": [
+   "deo-mat-na",
+   "nguoi-hai-mau"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P30": {
+  "ids": [
+   "manh-nhat",
+   "nguoi-ngu"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P33": {
+  "ids": [
+   "ba-to"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ },
+ "trum-P34": {
+  "ids": [
+   "ba-to-2",
+   "lanh-phong-cuoi"
+  ],
+  "poses": [
+   "dung",
+   "di-a",
+   "di-b",
+   "bao-don",
+   "danh",
+   "lao",
+   "nhay",
+   "trung-don"
+  ]
+ }
+}

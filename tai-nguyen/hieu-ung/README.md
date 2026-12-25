@@ -1,6 +1,13 @@
 # Phong Vân · Hiệu ứng hình
 
-**82 hiệu ứng mới và 22 hiệu ứng cũ · 1.248 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi dòng cho biết hình chuẩn bị, hình chính, hình khi có sự kiện chạm và phần riêng còn cần vẽ. Giá trị null nghĩa là không tự thêm hình ở bước đó. Tiền tố cu/ chỉ đến bộ cũ. Nhiều thuật dùng chung hình cơ sở. Số dòng không phải số hoạt ảnh riêng đã hoàn thiện.
+**208 bảng trong thư viện chính và 22 bảng cũ · 2.760 khung.** [Bảng ghép 128 thuật](thuat.json) dùng đúng mã của [luật thuật](../../game/luat/thuat.js). Mỗi thuật có hình chính riêng. Giữ nguyên bước chuẩn bị, va chạm và các giá trị null. Chỉ gọi va chạm khi trận xác nhận.
+
+## Tra hình cho 128 thuật
+
+- 16 thuật dùng lại hình riêng sẵn có. [Mã dựng bổ sung](rieng.cjs) vẽ 123 bảng cho 112 thuật còn lại, gồm 110 hình đơn, 8 dấu triệu hồi và 5 cầu mang hệ. Tìm theo tên thuật trong trình xem. Nhóm **Thuật riêng** chỉ chứa phần mới.
+- Dùng `chinh` cho thuật đơn. Với Triệu Hồi và Cầu Xoáy Mang Hệ, tra `bienThe` theo loài (cho, meo, ran, sen, rua, dieu, coc, khi) hoặc hệ (hoa, phong, loi, tho, thuy). Khi chưa biết loài hay hệ, dùng `coSo` làm hình chung. Giá trị `chinh` ở hai dòng này là hình mẫu để xem. Không tự gán loài hoặc hệ trong trận.
+- `coSo` giữ mã cũ để đối chiếu, tiền tố cu/ trỏ tới bộ cũ. Không chồng hình mẫu lên bản riêng. `rieng` mô tả ý đồ hình ảnh. Lấy điểm neo và cờ lặp từ manifest.js. Dừng vòng lặp theo sự kiện thật. Đường nối và khoảng cách hai đầu là mẫu, cần đặt lại theo vị trí nhân vật khi ghép cảnh.
+- 139 hình chính tính cả biến thể. Kiểm bằng `node kiem.cjs` sau khi lấy đủ kho. Chép cùng thuat.json khi dựng lại. Thời lượng hình không quy định sát thương, thời gian hồi hoặc tầm đánh.
 
 **[Mở trình xem](index.html)** sau khi tải và giải nén. Giữ nguyên cấu trúc của cả tai-nguyen và bo-tai-nguyen để so đủ hai bộ. Chọn nhóm Đối chiếu hoặc Giấy thử để xem bản cũ. Chọn một hình, chạm vào dải khung để dừng, đổi nền, lật hướng hoặc bật điểm neo. Nút Tải PNG lấy cả bảng trong suốt. Trên GitHub, trang HTML chỉ hiện mã nguồn.
 
@@ -44,7 +51,7 @@ Trong kho chỉ giữ bảng và danh mục dùng được khi mở ngoại tuy�
 
 ### Hỏa Độn · Cầu lửa, luồng lửa và lửa lan · 0.37.2
 
-Cầu Lửa có tâm sáng, đầu nặng và đuôi tàn ngược hướng bay. Luồng uốn theo hướng tay. Vùng lửa lan từ chân ngọn giữa ra hai mép. Dùng nhiều khối nhỏ khi cần Hoa Lửa. Rồng Lửa còn cần chi tiết đầu và thân riêng.
+Cầu Lửa có tâm sáng, đầu nặng và đuôi tàn ngược hướng bay. Luồng uốn theo hướng tay. Vùng lửa lan từ chân ngọn giữa ra hai mép. Dùng nhiều khối nhỏ khi cần Hoa Lửa. Dùng r-rong-lua cho đầu và thân riêng của Rồng Lửa.
 
 ### Phong Độn · Vành gió, cánh cắt và lốc cuốn · 0.37.3
 
@@ -101,9 +108,13 @@ Trong [trình xem](index.html), lọc nhóm **Hành trình**. [Bảng 38 chặng
 
 | Tệp | Dùng ở đâu | Giới hạn |
 |---|---|---|
-| [Hai ngọn đèn](sheets/den-gio.png) | P01B và P38 | Một cặp trên giá, chỉ lúc cả hai sáng. Còn cần tách lúc cầm riêng và khi đèn tắt. |
+| [Hai ngọn đèn](sheets/den-gio.png) | P01B và P38 | Một cặp trên giá, chỉ lúc cả hai sáng. Khi cầm riêng dùng các bảng bên dưới. |
 | [Nhặt cuộn](sheets/cuon-viec.png) | P06 | Phản hồi nhận đồ sau xác nhận, không tự cộng thêm cuộn. |
 | [Đánh vào mai](sheets/mai-da.png) | P09 | Biểu diễn bật đòn, không tính phá giáp. |
 | [Lột xác](sheets/lot-xac.png) | P11 | Vỏ tách ra. Không hiện gỗ, trạng thái gục hoặc thưởng sớm. |
 | [Vòng che](sheets/vong-che.png) | P30 | Dấu thu vào từ bốn hướng. Bán kính thật do trận quyết định. |
 | [Băng vỡ](sheets/manh-bang.png) | P33 | Mảnh rơi lệch nhau, không dùng thay gương quanh đối thủ. |
+
+### Đèn cầm tay · P01B và P38
+
+Mỗi đèn dùng một đối tượng riêng, neo (64, 19) vào tay. [Đèn sáng](sheets/den-cam.png) và [đèn tắt](sheets/den-tat.png) lặp 1.440 ms. Khi trận xác nhận đèn bị thổi tắt, phát [gió thổi tắt](sheets/den-gio-tat.png) một lần trong 720 ms rồi chuyển sang đèn tắt. Nếu vào cảnh sau sự kiện, dùng thẳng đèn tắt. Ngôi sao đổi thành vạch ngang để phân biệt khi mất màu. Không hiện đồng thời giá hai đèn và đèn rời cho cùng vật.

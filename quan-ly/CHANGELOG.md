@@ -1,5 +1,109 @@
 # Lịch sử thay đổi
 
+## 0.42.19 · 25/12/2026
+
+Hẻm bão cát lúc chiều tà. Không sửa mã game.
+
+## 0.42.18 · 25/12/2026
+
+Bến dựng cầu trong sương. Không sửa mã game.
+
+## 0.42.17 · 25/12/2026
+
+Ba bộ trang phục ghép được với sáu mẫu đầu. Không sửa mã game.
+
+## 0.42.16 · 25/12/2026
+
+Ba kiểu tóc mỗi giới và 16 tư thế học viên nữ. Không sửa mã game.
+
+## 0.42.15 · 25/12/2026
+
+Liên kết tài nguyên hiện có, không sao chép lại tệp.
+
+## 0.42.14 · 25/12/2026
+
+Bổ sung sáu dáng còn thiếu của Hạ Phong. Giữ nguyên mã game.
+
+## 0.42.13 · 25/12/2026
+
+Bảng ấn 64 × 64 theo 14 mã luật. Giữ nguyên mã game.
+
+## 0.42.12 · 25/12/2026
+
+Hoàn tất biểu tượng hành trình P20 đến P38 và bìa sổ. Giữ nguyên mã game.
+
+## 0.42.11 · 25/12/2026
+
+Biểu tượng học viện và chặng P01 đến P19. Giữ nguyên mã game.
+
+## 0.42.10 · 25/12/2026
+
+Dáng phòng thủ và trúng đòn cho tám thú. Giữ nguyên mã game.
+
+## 0.42.9 · 25/12/2026
+
+Bổ sung dáng di chuyển và đánh cho tám thú triệu hồi. Giữ nguyên mã game.
+
+## 0.42.8 · 25/12/2026
+
+Sáu tư thế thầy Bạch Mộc theo mẫu áo xanh ngọc. Giữ nguyên mã game.
+
+## 0.42.7 · 25/12/2026
+
+Ba hình từ mẫu, chín dáng vẽ thêm.
+
+## 0.42.6 · 25/12/2026
+
+Trích khung hiệu ứng và dùng sáu biểu tượng sẵn có.
+
+## 0.42.5 · 25/12/2026
+
+Thu gọn HUD, sáng sân học viện, chạm đôi cần né, giữ thanh chakra nạp.
+
+## 0.42.4 · 25/12/2026
+
+Thêm sân thử, cần di chuyển, năm ô thuật, hiệu ứng, âm báo, thời gian tốt nhất và lộ trình. Tách khỏi dữ liệu bản cũ.
+
+## 0.42.3 · 25/12/2026
+
+Thêm 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc theo mẫu 2, giữ nguyên hình cũ.
+
+## 0.42.2 · 25/12/2026
+
+Thêm 126 quái, 42 trùm và sửa nền trong bảng nữ theo mẫu 2, giữ nguyên hình cũ.
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+63bb1c1 đưa thư viện vào Godot. a027168 nối sân và sự kiện phân thân. dcdaf3a bổ sung 12 tiếng web. 105a741 bổ sung chọn thuật và tín hiệu hành trình.
+
+## 0.42.1 · 25/12/2026
+
+Thêm 16 tư thế nữ, băng trán và phụ kiện hai nhân vật theo mẫu 2, giữ nguyên hình cũ.
+
+## 0.41.6 · 25/12/2026
+
+Thêm tám thú triệu hồi ở tư thế chờ, một PNG dùng chung cho tám AtlasTexture.
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Thêm bảy WAV theo tên hoạt ảnh, nền Ogg Vorbis và bảng nghe thử. Giữ bộ 60 tiếng trước.
+
+## 0.41.4 · 25/12/2026
+
+Thêm sáu bộ địch học viện, mỗi loại một SpriteFrames dùng lại bốn ảnh.
+
+## 0.41.3 · 25/12/2026
+
+Thêm bảy bảng PNG, tệp SpriteFrames, thời lượng và vị trí trong JSON, GIF xem chậm, nguồn dựng và kiểm Godot. Mở rộng kiểm ảnh của bộ sân tập.
+
+## 0.41.2 · 25/12/2026
+
+Thêm tai-nguyen/san-tap gồm 14 nút × 3 trạng thái và 12 thành phần rời, tờ duyệt, bảng JSON, nguồn dựng và kiểm ảnh. Ghi yêu cầu mới và lối vào thư viện.
+
+## 0.41.1 · 25/12/2026
+
+Thêm GEMINI.md, 5 mục [bộ nhớ](../memory/handoff.md), thống nhất AGENTS và CLAUDE, ghi PT-01, PT-02, sửa thứ tự thử trong [kế hoạch](../godot/PHAN-THAN.md). Giữ nguyên mã game ở mốc này.
+
 ## 0.41.0 · 25/12/2026
 
 Thêm dự án [godot](../godot/PHAN-THAN.md) gồm luật nền và bài kiểm, thêm [bộ điều phối ba AI](../dieu-phoi/README.md), ghi [quyết định ngày 25/12](../game/QUYET-DINH.md). Không đổi bản thử cũ và bộ luật JS.

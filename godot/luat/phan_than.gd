@@ -77,7 +77,7 @@ static func goi(w: Tran, id: String, cap: Dictionary) -> void:
 		m.sat = p.sd * cap.suc * SUC_NHIP / n
 		m.chung = p.sd * cap.suc * SUC_CHUNG / n
 		w.c.append(m)
-		w.bao("phan-than", m, {id = id, that = that})
+		w.bao("hien-bong" if that else "hien-ao", m, {id = id, that = that})
 
 static func _ben(i: int) -> int:
 	return 1 if i % 2 == 0 else -1
@@ -90,7 +90,7 @@ static func _tan(w: Tran, m: BanSao, vi: String) -> void:
 		return
 	m.tan = true
 	w.c.erase(m)
-	w.bao("tan", m, {vi = vi, that = m.that})
+	w.bao("tan-bong" if m.that else "tan-ao", m, {vi = vi})
 
 static func tan_het(w: Tran) -> void:
 	for m in w.c.duplicate():
@@ -218,13 +218,13 @@ static func bam_lan_hai(w: Tran, id: String) -> bool:
 	if e == null or So.xa(p, e) > TIM:
 		e = w.gan(p, Tran.thay, TIM + 1e-6)
 	if e == null:
-		w.bao("khong-dich", p, {id = id})
+		w.bao("hut", p, {id = id})
 		return true
 	p.muc = e.id
 	p.lao = LAO
 	for k in bong.size():
 		bong[k].bay = {id = e.id, cho = CACH_CHUNG * k, t = 0.0, x = bong[k].x, y = bong[k].y}
-	w.bao("don-chung", p, {id = id, muc = e.id, so = bong.size()})
+	w.bao("lao", p, {id = id, muc = e.id, so = bong.size()})
 	return true
 
 static func _lao_vao(w: Tran, m: BanSao) -> void:
@@ -253,10 +253,12 @@ static func _lao_vao(w: Tran, m: BanSao) -> void:
 	if s < 1:
 		return
 	var cuoi := not w.c.any(func(k): return k != m and k.bay != null)
-	w.danh_trung(e, m.chung, {id = BONG, nguon = "don-chung", tu = m, dot = true})
+	w.danh_trung(e, m.chung, {id = BONG, nguon = "hop-kich", tu = m, dot = true})
+	cuoi = cuoi or e.hp <= 0      # hạ được đích thì các bóng sau tan, nên đây là đòn cuối
 	if cuoi:
 		w.gay(e, "choang", m.chung, CHOANG / Tran.TRANG_THAI.choang.t)
-	_tan(w, m, "don-chung")
+	w.bao("cham-cuoi" if cuoi else "cham-bong", e)
+	_tan(w, m, "hop-kich")
 
 # ---- Bấm né lúc sắp trúng đòn: đổi chỗ với một bóng, bóng chịu đòn thay
 static func doi_cho(w: Tran) -> bool:

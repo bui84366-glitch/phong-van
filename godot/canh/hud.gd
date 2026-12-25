@@ -87,7 +87,7 @@ func _bam(t: String) -> void:
 	match t:
 		"danh", "nhay", "ne", "com": san.nhan[t] = true
 		"giup": giup = true
-		"tieng": san.tieng.bat = not san.tieng.bat
+		"tieng": san.am.dat_bat(not san.am.bat)
 		"tiem": bao("Cửa hàng chưa mở ở bản chơi thử")
 		"lai": san.choi_lai()
 		"cap": san.doi_cap()
@@ -163,7 +163,7 @@ func _draw() -> void:
 	draw_texture_rect(_hinh.gem, Rect2(size.x - 326, 25, 34, 34), false)
 	chu("0", Vector2(size.x - 288, 50), 20)
 	tron("tiem", "shop", Color("f39a3e"), 1.25)
-	tron("tieng", "sound" if san.tieng.bat else "mute", Color("f39a3e"), 1.15)
+	tron("tieng", "sound" if san.am.bat else "mute", Color("f39a3e"), 1.15)
 	tron("giup", "chat", Color("f39a3e"), 1.15)
 	for v in [["lai", "Chơi lại"], ["cap", "Cấp %d: %d bóng" % [san.cap, san.cap + 1]], ["hoi", "Chờ hồi: %s" % ("Tắt" if san.khong_cho else "Bật")]]:
 		hop(nut[v[0]].o, Color(.1, .13, .27, .82) if not giu(v[0]) else Color(.24, .3, .5, .9), 9, 2, VANG)

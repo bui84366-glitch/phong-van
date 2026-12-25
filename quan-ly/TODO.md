@@ -1,4 +1,108 @@
-# Việc tiếp theo · 0.41.0
+# Việc tiếp theo · 0.42.19
+
+## 0.42.19 · 25/12/2026
+
+Khi ghép cảnh, dùng đường chân y = 643 px trên ảnh gốc.
+
+## 0.42.18 · 25/12/2026
+
+Khi ghép cảnh, dùng đường chân y = 604 px trên ảnh gốc.
+
+## 0.42.17 · 25/12/2026
+
+Dành cho dáng đứng. Các tư thế khác vẫn dùng hình liền thân.
+
+## 0.42.16 · 25/12/2026
+
+Chỉ ghép đầu với thân đã tách. Tránh đè lên đầu vẽ liền của bảng nữ.
+
+## 0.42.15 · 25/12/2026
+
+Còn dáng ghép trang bị, tóc, nhân vật nữ, cảnh chơi và các hình nháp cần duyệt.
+
+## 0.42.14 · 25/12/2026
+
+Dùng neo chân từng ô, kiểm khi chuyển dáng.
+
+## 0.42.13 · 25/12/2026
+
+Các đầu linh vật chỉ là ký hiệu nhận biết, cần hình ngón tay riêng cho bài dạy kết ấn.
+
+## 0.42.12 · 25/12/2026
+
+Biểu tượng sổ hành trình chưa thay cho phông cảnh từng chặng.
+
+## 0.42.11 · 25/12/2026
+
+Tách biểu tượng khỏi tranh nền và hiệu ứng chiến đấu.
+
+## 0.42.10 · 25/12/2026
+
+Khiên xanh đã vẽ trên ô đỡ, tránh chồng thêm hiệu ứng khiên.
+
+## 0.42.9 · 25/12/2026
+
+Cần thêm dáng bị thương và bảo vệ.
+
+## 0.42.8 · 25/12/2026
+
+Trao cuộn giấy khác với trao băng tốt nghiệp.
+
+## 0.42.7 · 25/12/2026
+
+Duyệt các dáng còn thiếu và ghép đồ.
+
+## 0.42.6 · 25/12/2026
+
+Gắn vào Godot và so kích thước khi thu nhỏ.
+
+## 0.42.5 · 25/12/2026
+
+So tiếp trên điện thoại thật.
+
+## 0.42.4 · 25/12/2026
+
+Rà hình thiếu trên toàn game, ưu tiên bộ có thể nhập vào Godot. Kiểm điều khiển trên điện thoại thật.
+
+## 0.42.3 · 25/12/2026
+
+Thử 82 nhân vật, 18 huy hiệu và 18 dấu gia tộc trên nền sáng, tối và trong Godot. Đối chiếu với từng sự kiện luật trước khi dùng.
+
+## 0.42.2 · 25/12/2026
+
+Thử 126 quái, 42 trùm và sửa nền trong bảng nữ trên nền sáng, tối và trong Godot. Đối chiếu với từng sự kiện luật trước khi dùng.
+
+## Âm thanh · 0.42.2 · 25/12/2026
+
+Thử bằng loa và tai nghe trên điện thoại. Khi có cảnh truyện, nối moc_truyen theo đúng hành động. Kiểm địa hình nước, cây, đánh trùm và né khi nhiều đối thủ.
+
+## 0.42.1 · 25/12/2026
+
+Thử 16 tư thế nữ, băng trán và phụ kiện hai nhân vật trên nền sáng, tối và trong Godot. Đối chiếu với từng sự kiện luật trước khi dùng.
+
+## 0.41.6 · 25/12/2026
+
+Người giữ cảnh thử tám thú triệu hồi ở tư thế chờ trên sân ở cỡ thật, đồng bộ chuyển động với luật.
+
+## Sân tập · 0.41.5 · 25/12/2026
+
+Thử với 2 và 8 bóng, đổi chỗ hụt, hủy lao và rời sân khi đang phát nền.
+
+## 0.41.4 · 25/12/2026
+
+Người giữ cảnh thử sáu bộ địch học viện trên sân ở cỡ thật, đồng bộ chuyển động với luật.
+
+## 0.41.3 · 25/12/2026
+
+Người giữ cảnh thử trên nền sáng và tối với 2 và 8 bóng. Kiểm ngắt ấn, hủy lao, đổi chỗ thất bại, cú cuối hụt và dấu cá nhân sau khi đổi. Đợi sự kiện thật để ghép.
+
+## 0.41.2 · 25/12/2026
+
+Codex bổ sung hiệu ứng riêng cho phân thân. Khi lắp thử vào sân, người giữ cảnh kiểm tên dài, vị trí hai dấu, chuyển nút theo luật và độ rõ trên màn hình nhỏ.
+
+## 0.41.1 · 25/12/2026
+
+Claude ở lam hoàn thành hai thuật, điều khiển, trùm và hiển thị. Claude ở thư mục kiểm chỉ giao bài kiểm và công cụ mở, không sửa luật. Codex chạy lại bộ kiểm độc lập, so điều khiển với PT-01, dấu nhận diện với PT-02, kiểm bản sạch. Chưa có câu hỏi bắt buộc tiếp theo.
 
 ## 0.41.0 · 25/12/2026
 

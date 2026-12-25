@@ -1,22 +1,26 @@
 // Đạo cụ, địa hình và dấu báo. Chỉ dùng để diễn tả một sự kiện đã được xác nhận.
 module.exports=({clip,oval,poly,arc,line,glow,around,spark,sweep,phase,ink,gold,white,sea,teal,pale,ice,navy,mud,sand,orange,red})=>{
  const {PI,sin,cos}=Math, group='Hành trình'
+ function lantern(c,a,j,light){
+     if(light)glow(c,0,38,31*light,gold)
+     line(c,ink,5,[[0,0],[0,19]])
+     for(let k=-1;k<=1;k++)line(c,k?red:gold,3,[[0,64],[k*5+4*sin(a+1),82+4*cos(k*2)]])
+     oval(c,0,70,4,4,gold)
+     oval(c,0,41,21,25,light?red:mud,ink,5)
+     oval(c,0,41,16,24,light?orange:"#934454",null)
+     if(light)oval(c,0,41,(11+sin(a+j))*light,22*light,gold,null)
+     for(let n=-2;n<=2;n++)line(c,'#b74739',1.5,[[-19+1.5*n*n,40+8*n],[0,42+8*n],[19-1.5*n*n,40+8*n]])
+     for(let y of [16,64])poly(c,navy,[[-12,y-4],[12,y-4],[12,y+3],[-12,y+3]])
+     poly(c,red,[[0,27],[10,40],[0,55],[-10,40]],mud,2)
+     if(light)spark(c,0,41,(5+sin(a+j))*light,white)
+     else line(c,ink,3,[[-4,41],[4,41]])
+ }
  clip('den-gio','Hai ngọn đèn',group,1440,true,'Trên giá đèn','Hai đèn đỏ cho ba học viên. Chỉ hiện trạng thái cả hai còn sáng.',(c,t,i)=>{
    const a=phase(i)
    line(c,ink,8,[[13,19],[115,19]])
    line(c,sand,4,[[13,18],[115,18]])
    for(let j=0;j<2;j++)around(c,34+56*j,19,.1*sin(a+j*.7),()=>{
-     glow(c,0,38,31,gold)
-     line(c,ink,5,[[0,0],[0,19]])
-     for(let k=-1;k<=1;k++)line(c,k?red:gold,3,[[0,64],[k*5+4*sin(a+1),82+4*cos(k*2)]])
-     oval(c,0,70,4,4,gold)
-     oval(c,0,41,21,25,red,ink,5)
-     oval(c,0,41,16,24,orange,null)
-     oval(c,0,41,11+sin(a+j),22,gold,null)
-     for(let n=-2;n<=2;n++)line(c,'#b74739',1.5,[[-19+1.5*n*n,40+8*n],[0,42+8*n],[19-1.5*n*n,40+8*n]])
-     for(let y of [16,64])poly(c,navy,[[-12,y-4],[12,y-4],[12,y+3],[-12,y+3]])
-     poly(c,red,[[0,27],[10,40],[0,55],[-10,40]],mud,2)
-     spark(c,0,41,5+sin(a+j),white)
+     lantern(c,a,j,1)
    })
    for(let n=0;n<2;n++){
      const u=(i+6*n)%12/12
@@ -96,4 +100,30 @@ module.exports=({clip,oval,poly,arc,line,glow,around,spark,sweep,phase,ink,gold,
    arc(c,62,64,42,43,3.6+a*5,5.0+a*3,4,gold,mud)
    spark(c,54+32*t,47-21*d,6+10*d,white)
  })
+
+ // P01B và P38. Mỗi đèn gắn vào một tay, không vẽ thêm giá.
+ function held(c,a,light,tilt){
+   around(c,64,19,tilt,()=>lantern(c,a,0,light))
+ }
+ clip('den-cam','Đèn cầm tay',group,1440,true,'Tay cầm','Một đèn còn sáng.',(c,t,i)=>{
+   const a=phase(i)
+   held(c,a,1,.1*sin(a))
+ },[64,19])
+ clip('den-tat','Đèn đã tắt',group,1440,true,'Tay cầm','Mất sao sáng, còn vạch ngang trên giấy.',(c,t,i)=>{
+   const a=phase(i)
+   held(c,a,0,.1*sin(a))
+ },[64,19])
+ clip('den-gio-tat','Gió thổi tắt đèn',group,720,false,'Tay cầm','Chỉ phát khi xác nhận tắt, sau đó chuyển sang den-tat.',(c,t,i)=>{
+   const gust=sin(PI*t)
+   held(c,2*PI*t,Math.max(0,1-i/6),-.39*gust*gust)
+   if(i>0 && i<11){
+     const x=22+82*t
+     arc(c,x,43-9*gust,17,5,.25,3,2,pale,sea)
+     arc(c,x-5,75+5*gust,12,4,3.4,5.9,2,white,sea)
+     if(i>=5)for(let k=0;k<3;k++){
+       const u=(i-5)/6
+       oval(c,80+30*u+4*k,54-u*(23+k*8)+4*k,4-3*u,5-4*u,'#c1c4da',navy,1)
+     }
+   }
+ },[64,19])
 }

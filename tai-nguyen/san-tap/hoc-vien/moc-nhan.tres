@@ -1,0 +1,15 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="../../anh-phong-van-25-12/05-025-Dau-tap-moc-nhan-dung.png" id="img0"]
+[ext_resource type="Texture2D" path="../../anh-phong-van-25-12/05-026-Dau-tap-moc-nhan-rung-phai.png" id="img1"]
+[ext_resource type="Texture2D" path="../../anh-phong-van-25-12/05-027-Dau-tap-moc-nhan-rung-trai.png" id="img2"]
+[ext_resource type="Texture2D" path="../../anh-phong-van-25-12/05-028-Dau-tap-moc-nhan-vo.png" id="img3"]
+
+[resource]
+animations = [
+{"frames": [{"duration": 1.0, "texture": ExtResource("img0")}], "loop": true, "name": &"dung", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("img1")}], "loop": false, "name": &"rung-phai", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("img2")}], "loop": false, "name": &"rung-trai", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("img3")}], "loop": false, "name": &"vo", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("img1")}, {"duration": 1.0, "texture": ExtResource("img2")}, {"duration": 1.0, "texture": ExtResource("img0")}], "loop": false, "name": &"rung", "speed": 8.0}
+]

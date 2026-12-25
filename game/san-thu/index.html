@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#121a31">
+  <title>Phong Vân · Sân thử</title>
+  <link rel="icon" href="../../bo-tai-nguyen/hinh/icons32/secret.png">
+  <link rel="stylesheet" href="san.css">
+</head>
+<body>
+<main id="san" aria-label="Phong Vân · Sân thử chiến đấu">
+  <canvas id="canh" width="1366" height="768" aria-label="Sân đấu. Chạm đối thủ để đánh."></canvas>
+  <div class="hoso">
+    <div class="ten">Hạ Phong<br>20.000</div>
+    <div class="thanh mau"><i></i><span></span></div>
+    <div class="thanh ck" data-nut="nap" title="Giữ để nạp chakra (R)"><i></i><span></span></div>
+  </div>
+  <button id="chon" aria-label="Chọn sân thử"><span></span></button>
+  <div class="tienich">
+    <button id="giup" aria-label="Cách chơi" title="Cách chơi"><img src="../../tai-nguyen/san-tap/png/noi-thuong.png" alt=""></button>
+    <button id="dung" aria-label="Tạm dừng" title="Tạm dừng (Esc)"><img src="../../tai-nguyen/san-tap/png/tui-thuong.png" alt=""></button>
+  </div>
+  <div id="viec"><strong></strong><div id="muc"></div></div>
+  <div id="tin" role="status" hidden></div>
+  <div id="can" aria-label="Kéo để di chuyển"><i></i></div>
+  <div id="thuat"></div>
+  <button class="tron" data-nut="com" title="Cơm nắm (H)" aria-label="Ăn cơm nắm"><img src="../../bo-tai-nguyen/hinh/icons/onigiri.png" alt=""><small>H</small><b></b><i hidden></i></button>
+  <button class="tron" data-nut="nhay" aria-label="Nhảy" title="Nhảy (W hoặc phím cách)"><svg viewBox="0 0 48 48"><path d="M24 4L45 25H33V42H15V25H3Z" fill="#fff4ba" stroke="#66342c"/></svg><small>W</small></button>
+  <button class="tron" data-nut="danh" aria-label="Đánh" title="Đánh (giữ J để liên kích)">
+    <img src="../../bo-tai-nguyen/hinh/icons/sword.png" alt="">
+  </button>
+  <div id="man" hidden><section role="dialog" aria-modal="true" aria-labelledby="tua"><h1 id="tua"></h1><div id="noiDung"></div><div id="tuyChon" hidden><button id="tieng">Bật âm thanh</button><button id="rong">Toàn màn hình</button></div><footer></footer></section></div>
+  <div id="tai">Đang mở sân tập…</div>
+</main>
+<script src="../luat/suc-manh.js"></script>
+<script src="../luat/lang.js"></script>
+<script src="../luat/thuat.js"></script>
+<script src="../luat/quai.js"></script>
+<script src="../luat/di-chuyen.js"></script>
+<script src="../luat/tran.js"></script>
+<script src="../../tai-nguyen/hieu-ung/manifest.js"></script>
+<script src="ve.js"></script>
+<script src="san.js"></script>
+</body>
+</html>

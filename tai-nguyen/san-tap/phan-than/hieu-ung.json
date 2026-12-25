@@ -1,0 +1,100 @@
+{
+  "hien-ao": {
+    "ten": "Gọi ảo ảnh",
+    "durationMs": 300,
+    "note": "Hai viền rẽ sang hai bên, không vẽ bóng chân.",
+    "src": "hien-ao.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  },
+  "tan-ao": {
+    "ten": "Tan ảo ảnh",
+    "durationMs": 350,
+    "note": "Ảo ảnh hết hạn hoặc bị thu hồi. Không phát khi đòn xuyên qua.",
+    "src": "tan-ao.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  },
+  "hien-bong": {
+    "ten": "Gọi bóng",
+    "durationMs": 300,
+    "note": "Khói mở ngang tại từng bóng mới, khớp nhịp xuất hiện.",
+    "src": "hien-bong.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  },
+  "tan-bong": {
+    "ten": "Tan khói",
+    "durationMs": 400,
+    "note": "Một lần tại nơi bóng biến mất, kể cả khi hết hạn.",
+    "src": "tan-bong.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  },
+  "doi-cho": {
+    "ten": "Đổi chỗ",
+    "durationMs": 250,
+    "note": "Hai đầu đổi chỗ thành công. Lật ngang ở đầu bên kia.",
+    "src": "doi-cho.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  },
+  "lao": {
+    "ten": "Lao hợp kích",
+    "durationMs": 200,
+    "note": "Sau lưng bóng đang lao sang phải. Lật khi đi trái. Dừng khi chạm hoặc hủy.",
+    "src": "lao.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  },
+  "cham-cuoi": {
+    "ten": "Cú cuối",
+    "durationMs": 300,
+    "note": "Chỉ tại điểm va chạm cuối được xác nhận. Bỏ qua khi hụt.",
+    "src": "cham-cuoi.png",
+    "anchor": [
+      64,
+      64
+    ],
+    "frames": 12,
+    "columns": 4,
+    "rows": 3,
+    "loop": false
+  }
+}
