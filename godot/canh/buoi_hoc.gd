@@ -49,8 +49,10 @@ func _ready() -> void:
 	go.draw.connect(_ve_bac.bind(go))
 	add_child(go)
 	_dat_nguoi(load("res://hinh/thay-bach-moc.png"), THAY, Vector2(-80, -132), 1.0, -8)
-	for b in BAN:
-		_dat_nguoi(load("res://hinh/buoi-hoc/ban-%s.png" % b), BAN[b][0], Vector2(-192, -304), .4)
+	var i := 0
+	for b in BAN:  # thứ tự la, dau, kinh, bim = Nhom 0..3
+		_dat_nguoi(Nhom.lay(i), BAN[b][0], -Nhom.chan(i), 110.0 / Nhom.O[i].size.y)
+		i += 1
 	for x in MOC:
 		var h := HinhQuai.new()
 		h.loai = "moc"

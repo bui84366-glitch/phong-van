@@ -25,6 +25,7 @@ var sm := int(SucManh.DAU)
 var tn := 0
 var cong := {hp = 0, ck = 0, sd = 0}
 var thuong: Array = []
+var so := 0                     ## số thứ tự lần lưu; bản cũ không có thì là 0
 
 # ---- Tạo nhân vật
 func chon_lang(l: String) -> void:
@@ -105,8 +106,11 @@ func chi_so() -> Dictionary:
 
 # ---- Bản lưu
 func ra() -> Dictionary:
-	return {ban = BAN, ten = ten.strip_edges(), lang = lang, toc = toc, phai = phai, kieu_toc = kieu_toc, buoc = buoc, quen = quen.duplicate(),
+	var r := {ban = BAN, ten = ten.strip_edges(), lang = lang, toc = toc, phai = phai, kieu_toc = kieu_toc, buoc = buoc, quen = quen.duplicate(),
 		danh = danh, sm = sm, tn = tn, cong = cong.duplicate(), thuong = thuong.duplicate()}
+	if so > 0:                                              # chưa từng lưu thì không có mục này, giống bản cũ
+		r.so = so
+	return r
 
 static func _nguyen(x) -> bool:
 	return (x is int or x is float) and x == floorf(x) and x >= 0 and x < 1e15
@@ -121,7 +125,9 @@ static func vao(d) -> HoSo:
 		if not d[k] is String: return null
 	if d.ban != BAN or not d.quen is Array or not d.thuong is Array or not d.cong is Dictionary or d.cong.size() != CONG.size() or not d.cong.has_all(CONG):
 		return null
+	if d.has("so") and not _nguyen(d.so): return null
 	var h := HoSo.new()
+	h.so = int(d.get("so", 0))
 	h.ten = d.ten
 	h.lang = d.lang
 	h.toc = d.toc
@@ -165,37 +171,61 @@ static func _tep(noi: String):
 	var j := JSON.new()
 	return j.data if j.parse(FileAccess.get_file_as_string(noi)) == OK else null
 
-## Có bản lưu của game mới hơn ở tệp chính, tệp tạm hay tệp dự phòng không.
-static func _moi_hon(noi: String) -> bool:
-	return ["", ".tam", ".cu"].any(func(duoi):
-		var d = _tep(noi + duoi)
-		return d is Dictionary and _nguyen(d.get("ban")) and d.ban > BAN)
+static func _moi_hon(d) -> bool:
+	return d is Dictionary and _nguyen(d.get("ban")) and d.ban > BAN
 
-## {hs, nguon}. nguon: "chinh", "tam" hoặc "cu" là đọc từ đâu, "moi-hon" là bản lưu của game mới hơn, "hong" là hỏng hết, "" là chưa có.
+const DUOI := [["", "chinh"], [".tam", "tam"], [".cu", "cu"]]    ## thứ tự ưu tiên khi số lần lưu bằng nhau
+
+## Đọc cả ba tệp: [{duoi, nguon, d, hs}], hs là null nếu tệp không dùng được.
+static func _doc_het(noi: String) -> Array:
+	var r := []
+	for v in DUOI:
+		var d = _tep(noi + v[0])
+		r.append({duoi = v[0], nguon = v[1], d = d, hs = vao(d)})
+	return r
+
+## Tệp hợp lệ có số lần lưu lớn nhất, bằng nhau thì lấy tệp đứng trước. Không có thì null.
+static func _tot(r: Array):
+	var t = null
+	for e in r:
+		if e.hs and (t == null or e.hs.so > t.hs.so):
+			t = e
+	return t
+
+## {hs, nguon}. nguon: "chinh", "tam" hoặc "cu" là đọc từ đâu, "moi-hon" là có tệp của game mới hơn, "hong" là hỏng hết, "" là chưa có.
 static func doc(noi := NOI) -> Dictionary:
-	if _moi_hon(noi):
-		return {hs = null, nguon = "moi-hon"}
-	for v in [["", "chinh"], [".tam", "tam"], [".cu", "cu"]]:
-		var h := vao(_tep(noi + v[0]))
-		if h:
-			return {hs = h, nguon = v[1]}
-		if v[0] == "" and FileAccess.file_exists(noi):      # giữ tệp hỏng lại để còn cứu được
-			DirAccess.copy_absolute(noi, noi + ".hong")
+	var r := _doc_het(noi)
+	for e in r:
+		if _moi_hon(e.d):
+			return {hs = null, nguon = "moi-hon"}
+	if r[0].hs == null and FileAccess.file_exists(noi):     # giữ tệp hỏng lại để còn cứu được
+		DirAccess.copy_absolute(noi, noi + ".hong")
+	var t = _tot(r)
+	if t:
+		return {hs = t.hs, nguon = t.nguon}
 	return {hs = null, nguon = "hong" if FileAccess.file_exists(noi) or FileAccess.file_exists(noi + ".cu") else ""}
 
-## Ghi tệp tạm, đọc lại thấy đúng rồi mới thay. Luôn giữ bản liền trước ở đuôi .cu.
+## Ghi ra tệp .moi, đọc lại thấy đúng rồi mới thay. Bản tốt nhất đang có luôn được giữ ở .cu, không bao giờ bị bản kém hơn đè.
 static func luu(h: HoSo, noi := NOI) -> bool:
-	if _moi_hon(noi):
-		return false
-	var cu = _tep(noi)
-	var f := FileAccess.open(noi + ".tam", FileAccess.WRITE)
+	var r := _doc_het(noi)
+	for e in r:
+		if _moi_hon(e.d):
+			return false
+	var t = _tot(r)
+	var so_cu := h.so
+	h.so = maxi(h.so, t.hs.so if t else 0) + 1
+	var f := FileAccess.open(noi + ".moi", FileAccess.WRITE)
 	if f == null:
+		h.so = so_cu
 		return false
 	f.store_string(JSON.stringify(h.ra(), "\t"))
 	f.close()
-	if vao(_tep(noi + ".tam")) == null:
-		return false
-	if vao(cu) != null:                                     # bản đang hỏng thì không đè lên bản trước còn tốt
-		if DirAccess.rename_absolute(noi, noi + ".cu") != OK:
-			return false
-	return DirAccess.rename_absolute(noi + ".tam", noi) == OK
+	var ok := vao(_tep(noi + ".moi")) != null
+	if ok and r[0].d != null and r[0].hs == null and not FileAccess.file_exists(noi + ".hong"):
+		DirAccess.copy_absolute(noi, noi + ".hong")         # tệp chính hỏng thì giữ lại trước khi thay
+	if ok and t and t.nguon != "cu":
+		ok = DirAccess.rename_absolute(noi + t.duoi, noi + ".cu") == OK
+	ok = ok and DirAccess.rename_absolute(noi + ".moi", noi) == OK
+	if not ok:
+		h.so = so_cu
+	return ok

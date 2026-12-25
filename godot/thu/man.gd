@@ -32,8 +32,10 @@ func tam(ten: String) -> Vector2:
 
 func bam(ten: String, giu := 3) -> void:
 	cham(tam(ten))
+	await process_frame          # có cửa sổ thì chạm chỉ tới sau khung hình kế
 	await nhip(giu)
 	cham(tam(ten), false)
+	await process_frame
 	await nhip(2)
 
 func phim(k: Key) -> void:

@@ -7,15 +7,8 @@ extends Node2D
 
 const MAN := Vector2(1366, 768)
 const Y_SAN := 585.0
-const CAO_BAN := 112.0
+const CAO_NGUOI := 110.0  ## cao một ô người trong sân (px), ô lấy từ Nhom.O
 const ZOOM := 2.2
-const TUONG_BAN := 77.0
-const CAO_ANH_BAN := 652.0
-const CHAN_X := [285.0, 731.0, 1200.0, 1712.0]
-const CAT_X := [0.0, 480.0, 960.0, 1390.0, 1920.0]
-const HP_O := Rect2(0, 0, 384, 320)
-const HP_CHAN := Vector2(192, 304)
-const HP_TL := 0.4
 const SO_LECH := [0.0, -12.0, 8.0, -10.0, 5.0]
 const Y_GAN := 580.0
 const BANG_Y := 684.0
@@ -35,8 +28,6 @@ var a_anh: float = 0.0
 var nut_hover: int = -1
 
 var _nen: Texture2D
-var _ban: Texture2D
-var _hv: Texture2D
 var _anh: Texture2D
 var _dam: Font
 var _vua: Font
@@ -44,8 +35,6 @@ var _vua: Font
 
 func _ready() -> void:
 	_nen = _tai("res://hinh/nen-hoc-vien.png")
-	_ban = _tai("res://mau/bon-ban.png")
-	_hv = _tai("res://hinh/hoc-vien.png")
 	_anh = _tai("res://mau/ho-tong.png")
 	_dam = _tai("res://chu/Bold.ttf")
 	_vua = _tai("res://chu/Medium.ttf")
@@ -139,14 +128,9 @@ func _ve_san() -> void:
 
 func _ve_nguoi(i: int, z: float, mo: float) -> void:
 	var chan := vi_tri_chan(i)
-	var tl: float
-	var rong_bong: float
-	if i < 4:
-		tl = CAO_BAN / CAO_ANH_BAN * z
-		rong_bong = 36.0 * z
-	else:
-		tl = HP_TL * z
-		rong_bong = 34.0 * z
+	var o: Rect2 = Nhom.O[i]
+	var tl := CAO_NGUOI / o.size.y * z
+	var rong_bong := 36.0 * z
 	# bóng bầu dục dưới chân
 	var pts := PackedVector2Array()
 	for j in 24:
@@ -154,18 +138,7 @@ func _ve_nguoi(i: int, z: float, mo: float) -> void:
 		pts.append(chan + Vector2(cos(g) * rong_bong, sin(g) * rong_bong * 0.22))
 	draw_colored_polygon(pts, Color(0, 0, 0, 0.30 * mo))
 	var mau := Color(1, 1, 1, mo)
-	if i < 4:
-		if _ban == null:
-			return
-		var x0: float = CAT_X[i]
-		var rong: float = CAT_X[i + 1] - x0
-		var nguon := Rect2(x0, TUONG_BAN, rong, CAO_ANH_BAN)
-		var neo := Vector2(CHAN_X[i] - x0, CAO_ANH_BAN)
-		draw_texture_rect_region(_ban, Rect2(chan - neo * tl, nguon.size * tl), nguon, mau)
-	else:
-		if _hv == null:
-			return
-		draw_texture_rect_region(_hv, Rect2(chan - HP_CHAN * tl, HP_O.size * tl), HP_O, mau)
+	draw_texture_rect(Nhom.lay(i), Rect2(chan - Nhom.chan(i) * tl, o.size * tl), false, mau)
 
 
 func _ve_anh(a: float) -> void:

@@ -15,8 +15,10 @@ func chay() -> void:
 	root.add_child(san)
 	current_scene = san
 	await process_frame
-	kiem(san.che_do == 0 and san._nen and san._hv and san._ban and san._anh and san._dam and san._vua, "đủ tài nguyên")
-	kiem(san._ban.get_size() == Vector2(1920, 819) and san._anh.get_size() == Vector2(1672, 941), "đúng tờ mẫu và ảnh đối chiếu")
+	kiem(san.che_do == 0 and san._nen and Nhom.HINH and san._anh and san._dam and san._vua, "đủ tài nguyên")
+	kiem(Nhom.HINH.get_size() == Vector2(1400, 256) and san._anh.get_size() == Vector2(1672, 941), "đúng tờ mẫu và ảnh đối chiếu")
+	for i in 5:
+		kiem(Nhom.lay(i).get_size() == Nhom.O[i].size and Nhom.chan(i).y == Nhom.O[i].size.y, "đúng ô hình và chân nhân vật %d" % i)
 	var anh := OS.get_cmdline_user_args()
 	for i in [0, 1, 2, 1, 0, 2]:
 		if i == 1:

@@ -5,6 +5,7 @@ extends Sprite2D
 enum Dang {DUNG, CHAY_A, CHAY_QUA, CHAY_B, NHAY, DAM, DA, NE, NEM, KET_AN, THIEN, DAU, VIET, CHAO, MUNG, GUC}
 const CHAY := [Dang.CHAY_A, Dang.CHAY_QUA, Dang.CHAY_B, Dang.CHAY_QUA]
 const CO := .4
+const CAO_MOI := 110.0  ## cao hiển thị của tư thế sẵn sàng mới (px, ở tỉ lệ CO)
 
 var co_bong := true     ## ảo ảnh không có bóng dưới chân
 var dau := false        ## dấu nhỏ trên đầu người thật, chỉ người điều khiển thấy
@@ -18,6 +19,7 @@ var san := {}
 var _nen := Node2D.new()
 var _tren := Node2D.new()
 var _dat := 0.0
+var _sp: Sprite2D       ## tư thế sẵn sàng mới của Hạ Phong, chỉ dùng trong sân phân thân
 
 static func tao(hinh: Texture2D) -> HinhNguoi:
 	var h := HinhNguoi.new()
@@ -33,7 +35,13 @@ func _ready() -> void:
 	_tren.z_index = 20
 	_nen.draw.connect(_ve_bong)
 	_tren.draw.connect(_ve_dau)
+	_sp = Sprite2D.new()
+	_sp.centered = false
+	_sp.texture = Nhom.lay(Nhom.HA_PHONG)
+	_sp.scale = Vector2.ONE * (CAO_MOI / Nhom.O[Nhom.HA_PHONG].size.y / CO)
+	_sp.visible = false
 	add_child(_nen)
+	add_child(_sp)
 	add_child(_tren)
 
 func ra_don(dang: int, giay := .2) -> void:
@@ -64,12 +72,32 @@ func ve(n: DiChuyen.Nguoi, giay: float, ket_an := false, nap := false) -> void:
 		frame = CHAY[int(quang / 34) % 4]
 	else:
 		frame = Dang.DUNG
+	_dung_moi()
 	var nhun := bep + (sin(tho * 3.4) * .09 if frame == Dang.DUNG else 0.0)
 	scale = Vector2(CO * (1 + .14 * nhun), CO * (1 - .14 * nhun))
 	var b = DiChuyen.cham_bac(san, n.x, n.y - 1, n.y + 900) if san else null
 	_dat = (b.y - n.y) / scale.y if b else 9999.0
 	_nen.queue_redraw()
 	_tren.queue_redraw()
+
+## Dáng mới chỉ khi có san (sân phân thân, bóng và buổi học) và là thân nam.
+## Thân nữ và các kiểu trong res://hinh/buoi-hoc/ giữ nguyên dáng riêng.
+func _la_nam() -> bool:
+	var d := texture.resource_path if texture else ""
+	return not d.begins_with("res://hinh/buoi-hoc/")
+
+func _dung_moi() -> void:
+	if _sp == null:
+		return
+	var moi := not san.is_empty() and frame == Dang.DUNG and _la_nam()
+	self_modulate.a = 0.0 if moi else 1.0
+	_sp.visible = moi
+	if not moi:
+		return
+	var c := Nhom.chan(Nhom.HA_PHONG)
+	var r: Rect2 = Nhom.O[Nhom.HA_PHONG]
+	_sp.flip_h = flip_h
+	_sp.offset = Vector2(-(r.size.x - c.x) if flip_h else -c.x, -c.y)
 
 func _ve_bong() -> void:
 	if not co_bong or _dat > 2000:
