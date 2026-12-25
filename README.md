@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[Sân học viện B2 · Xem ảnh mới và đối chiếu với bản B](game/SO-SANH-SAN.md)**
+
 **[Xem mẫu sân năm người và so sánh ba ảnh](game/SO-SANH-SAN.md)** · Bản minh họa đang chờ duyệt.
 
 **[Xem 18 huy hiệu và 18 dấu gia tộc mới · Bản 02](tai-nguyen/nhan-vat/NGOAI-HINH.md)**

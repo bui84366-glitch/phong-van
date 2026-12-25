@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.25 · 25/12/2026
+
+Thêm ảnh B2 và liên kết so sánh. Giữ bản B và mẫu 2.
+
 ## 0.43.24 · 25/12/2026
 
 Thêm bản B và bảng so sánh. Giữ hình gốc và bản chơi.

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.24
+# Tiếp quản Phong Vân · 0.43.25
+
+## 0.43.25 · 25/12/2026
+
+Chủ dự án thích góc nhìn B. Xem [B2](../game/SO-SANH-SAN.md) trước khi chỉnh tiếp.
 
 ## 0.43.24 · 25/12/2026
 

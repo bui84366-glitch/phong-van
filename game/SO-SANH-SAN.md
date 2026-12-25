@@ -1,5 +1,13 @@
 # So sánh ba ảnh · Nhìn rõ khi chơi trên điện thoại
 
+## B2 · Sân học viện với tháp chuông
+
+[![Bản B2 với năm nhân vật](anh-mau/san-nam-nguoi-b2.png)](anh-mau/san-nam-nguoi-b2.png)
+
+Chủ dự án thích góc nhìn của bản B. B2 giữ bố cục năm người và các nút điều khiển, làm rõ nét nhân vật, thêm mái ngói xanh, tháp chuông, cờ và hoa theo mẫu 2. Lớp sương sau tên nhân vật giữ chữ dễ đọc. So với [bản B](anh-mau/san-nam-nguoi.png) và [mẫu 2](anh-mau/man-hinh-2.png).
+
+25/12/2026 · ChatGPT dùng ImageGen chỉnh bản B theo mẫu 2. PNG 1672 × 941, chỉ để duyệt nội bộ, chưa tích hợp vào game hoặc xác minh quyền phát hành. SHA-256 `300c82d85f47af122dc9d0a63e95127bdfe379e57a2366b500301fd74369b65f`.
+
 [Trang chính](../README.md) · [Ngoại hình nhân vật](../tai-nguyen/nhan-vat/NGOAI-HINH.md)
 
 **Hướng chủ dự án muốn** · Giữ nét và dáng của năm nhân vật trong tranh hộ tống. Lấy độ dễ nhìn của giao diện NRO làm chuẩn. Chủ dự án chấm giao diện NRO 8 điểm, phần hình ảnh game 6 điểm. Chưa có điểm cho mẫu mới.

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.24
+# Việc tiếp theo · 0.43.25
+
+## 0.43.25 · 25/12/2026
+
+Đối chiếu độ rõ của B2 khi thu nhỏ và khi có nhiều nhân vật.
 
 ## 0.43.24 · 25/12/2026
 

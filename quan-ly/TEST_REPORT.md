@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.24
+# Kiểm tra bàn giao · 0.43.25
+
+## 0.43.25 · 25/12/2026
+
+Kiểm PNG 1672 × 941 khớp kích thước B. Đã xem năm nhân vật, tên, mục tiêu và các nút trong ảnh tĩnh.
 
 ## 0.43.24 · 25/12/2026
 

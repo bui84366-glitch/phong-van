@@ -27,6 +27,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [man-hinh-2.png](../../game/anh-mau/man-hinh-2.png) | Ảnh |
+| [san-nam-nguoi-b2.png](../../game/anh-mau/san-nam-nguoi-b2.png) | Ảnh |
 | [san-nam-nguoi.png](../../game/anh-mau/san-nam-nguoi.png) | Ảnh |
 
 ## game/he-thong

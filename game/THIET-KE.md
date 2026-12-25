@@ -1,5 +1,7 @@
 # Thiết kế màn Học viện ninja
 
+[B2 · Sân học viện với tháp chuông](SO-SANH-SAN.md) giữ góc nhìn B mà chủ dự án thích. Ảnh mới chờ duyệt.
+
 [Đối chiếu mới · Nét nhân vật nhóm hộ tống và cách đọc giao diện](SO-SANH-SAN.md). Bản B là phương án thử. Giữ mẫu 2 để đối chiếu.
 
 [Toàn game](THIET-KE-TONG-THE.md) · [Chín bài và một đêm](COT-TRUYEN.md) · [Mọi điều chủ dự án đã chọn](QUYET-DINH.md)

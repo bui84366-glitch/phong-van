@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.24
+# Lỗi và trở ngại · 0.43.25
+
+## 0.43.25 · 25/12/2026
+
+B2 giữ nền nhạt sau tên. Chưa kiểm độ dễ đọc trên điện thoại thật.
 
 ## 0.43.24 · 25/12/2026
 
