@@ -1,5 +1,7 @@
 # Tiến độ
 
+[Mẫu 108–112](../tai-nguyen/nhan-vat/mau-108-112/README.md)
+
 [Mẫu 103–107](../tai-nguyen/nhan-vat/mau-103-107/README.md)
 
 [Mẫu 98–102](../tai-nguyen/nhan-vat/mau-98-102/README.md)

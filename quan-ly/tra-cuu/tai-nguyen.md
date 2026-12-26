@@ -1004,6 +1004,58 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-103-107/README.md) | Mẫu 103–107 · Chờ duyệt |
 
+## tai-nguyen/nhan-vat/mau-108-112
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [108-112.png](../../tai-nguyen/nhan-vat/mau-108-112/108-112.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-108-112/108-thuy-sach
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [108-thuy-sach.png](../../tai-nguyen/nhan-vat/mau-108-112/108-thuy-sach/108-thuy-sach.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-108-112/108-thuy-sach/README.md) | 108 · Thủy Sách |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-108-112/108-thuy-sach/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-108-112/109-kim-sa
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [109-kim-sa.png](../../tai-nguyen/nhan-vat/mau-108-112/109-kim-sa/109-kim-sa.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-108-112/109-kim-sa/README.md) | 109 · Kim Sa |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-108-112/109-kim-sa/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-108-112/110-thach-an
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [110-thach-an.png](../../tai-nguyen/nhan-vat/mau-108-112/110-thach-an/110-thach-an.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-108-112/110-thach-an/README.md) | 110 · Thạch Ẩn |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-108-112/110-thach-an/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-108-112/111-ong-ngao
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [111-ong-ngao.png](../../tai-nguyen/nhan-vat/mau-108-112/111-ong-ngao/111-ong-ngao.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-108-112/111-ong-ngao/README.md) | 111 · Thủ lĩnh sương cũ |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-108-112/111-ong-ngao/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-108-112/112-kinh-quy
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [112-kinh-quy.png](../../tai-nguyen/nhan-vat/mau-108-112/112-kinh-quy/112-kinh-quy.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-108-112/112-kinh-quy/README.md) | 112 · Kính Quy |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-108-112/112-kinh-quy/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-108-112
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-108-112/README.md) | Mẫu 108–112 · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/mau-21-30
 
 | Mở tệp | Nội dung hoặc loại |

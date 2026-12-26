@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.83
+# Lỗi và trở ngại · 0.43.84
+
+## 0.43.84
+
+Đã thay bảng gốc có nền mờ và kiểm lại các khung.
 
 ## 0.43.83
 

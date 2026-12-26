@@ -1,12 +1,12 @@
 # Đối chiếu 101 vai với ảnh Phong Vân
 
-Theo [danh sách trong kho](../../tai-lieu/NHAN-VAT-101.csv), có 51 dòng nối được với mẫu tương ứng hoặc gợi ý và 50 dòng chưa tìm thấy mẫu riêng. Phạm vi gồm 101 dòng của tệp này, chưa bao quát toàn bộ phim.
+Theo [danh sách trong kho](../../tai-lieu/NHAN-VAT-101.csv), có 56 dòng nối được với mẫu tương ứng hoặc gợi ý và 45 dòng chưa tìm thấy mẫu riêng. Phạm vi gồm 101 dòng của tệp này, chưa bao quát toàn bộ phim.
 
 Dựa trên [hồ sơ 01–50](san-50/HO-SO.md), bảng 51–60 và từng hồ sơ sau đó. Không tính các tham khảo nghề, huy hiệu hay kỹ năng đơn lẻ. Trường Vũ điều khiển sáu thân. Mẫu thân đại diện được ghi riêng. Sakon và Ukon giữ hai dòng theo tệp nguồn, cần rà hồ sơ chung trước khi vẽ.
 
 **Thứ tự còn lại**
 
-Tobirama → Rasa → Mu → Gengetsu → Yagura → Yugito → Roshi → Han → Utakata → Fu → Ao → Baki → Kimimaro → Tayuya → Kidomaru → Sakon → Ukon → Jirobo → Dosu → Zaku → Kin → Karin → Suigetsu → Jugo → Darui → C → Omoi → Karui → Samui → Kurotsuchi → Hanzo → Yahiko → Madara → Izuna → Kushina → Fugaku → Mikoto → Sakumo → Ebisu → Hayate → Genma → Ayame → Tazuna → Inari → Guren → Yukimaru → Sora → Hotaru → Dokku → Miina
+Yugito → Roshi → Han → Utakata → Fu → Ao → Baki → Kimimaro → Tayuya → Kidomaru → Sakon → Ukon → Jirobo → Dosu → Zaku → Kin → Karin → Suigetsu → Jugo → Darui → C → Omoi → Karui → Samui → Kurotsuchi → Hanzo → Yahiko → Madara → Izuna → Kushina → Fugaku → Mikoto → Sakumo → Ebisu → Hayate → Genma → Ayame → Tazuna → Inari → Guren → Yukimaru → Sora → Hotaru → Dokku → Miina
 
 | STT nguồn | Vai tham khảo | Mẫu Phong Vân |
 |---|---|---|
@@ -42,16 +42,16 @@ Tobirama → Rasa → Mu → Gengetsu → Yagura → Yugito → Roshi → Han �
 | 30 | Zetsu | [106 · Người trắng mọc từ đất](mau-103-107/106-trang-ban-sao/README.md) · nhánh trắng |
 | 31 | Obito | [66 · Ảnh Không](mau-61-70/66-anh-khong/README.md) |
 | 32 | Hashirama | [107 · Lâm Tổ](mau-103-107/107-lam-to/README.md) |
-| 33 | Tobirama | Chưa tìm thấy mẫu riêng |
+| 33 | Tobirama | [108 · Thủy Sách](mau-108-112/108-thuy-sach/README.md) |
 | 34 | Hiruzen | [29 · Ông Cổ Tùng](mau-21-30/29-co-tung/README.md) |
 | 35 | Minato | [30 · Hoàng Quang](mau-21-30/30-hoang-quang/README.md) |
 | 36 | Gaara | [49 · Sa Lam](mau-41-50/49-sa-lam/README.md) |
-| 37 | Rasa | Chưa tìm thấy mẫu riêng |
+| 37 | Rasa | [109 · Kim Sa](mau-108-112/109-kim-sa/README.md) |
 | 38 | Onoki | [59 · Ông Thạch Lão](mau-51-60/59-thach-lao/README.md) |
-| 39 | Mu | Chưa tìm thấy mẫu riêng |
+| 39 | Mu | [110 · Thạch Ẩn](mau-108-112/110-thach-an/README.md) |
 | 40 | Mei | [53 · Bà Dung Hoa](mau-51-60/53-dung-hoa/README.md) |
-| 41 | Gengetsu | Chưa tìm thấy mẫu riêng |
-| 42 | Yagura | Chưa tìm thấy mẫu riêng |
+| 41 | Gengetsu | [111 · Thủ lĩnh sương cũ](mau-108-112/111-ong-ngao/README.md) |
+| 42 | Yagura | [112 · Kính Quy](mau-108-112/112-kinh-quy/README.md) |
 | 43 | Yugito | Chưa tìm thấy mẫu riêng |
 | 44 | Roshi | Chưa tìm thấy mẫu riêng |
 | 45 | Han | Chưa tìm thấy mẫu riêng |
