@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.82
+
+Thêm [Mẫu 98–102](../tai-nguyen/nhan-vat/mau-98-102/README.md) và cập nhật thứ tự các vai còn thiếu. Giữ nguyên mã game.
+
 ## 0.43.81
 
 Thêm [Nhóm 92–97 · Làng Đá](../tai-nguyen/nhan-vat/mau-92-97/README.md) từ Chú Bàn Thạch đến Chú Dơi Núi. Giữ nguyên mã game.

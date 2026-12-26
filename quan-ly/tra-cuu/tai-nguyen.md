@@ -730,6 +730,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [DANH-SACH.md](../../tai-nguyen/nhan-vat/DANH-SACH.md) | Tám nhóm ảnh nhân vật trong lần chọn đầu |
+| [DOI-CHIEU-101.md](../../tai-nguyen/nhan-vat/DOI-CHIEU-101.md) | Đối chiếu 101 vai với ảnh Phong Vân |
 | [DOI-CHIEU-61-80.md](../../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md) | Đối chiếu nhân vật 61–80 · 26/12/2026 |
 | [NGHE-NAM-LANG.md](../../tai-nguyen/nhan-vat/NGHE-NAM-LANG.md) | 30 người làm nghề ở năm làng |
 | [NGOAI-HINH.md](../../tai-nguyen/nhan-vat/NGOAI-HINH.md) | Chọn ngoại hình · Nhân vật nam trước |
@@ -1692,6 +1693,58 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-92-97/README.md) | Nhóm 92–97 · Làng Đá · Chờ duyệt |
+
+## tai-nguyen/nhan-vat/mau-98-102/100-nguoi-ca-map
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [100-nguoi-ca-map.png](../../tai-nguyen/nhan-vat/mau-98-102/100-nguoi-ca-map/100-nguoi-ca-map.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-98-102/100-nguoi-ca-map/README.md) | 100 · Người cá mập |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-98-102/100-nguoi-ca-map/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-98-102/101-sau-than
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [101-sau-than.png](../../tai-nguyen/nhan-vat/mau-98-102/101-sau-than/101-sau-than.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-98-102/101-sau-than/README.md) | 101 · Sáu thân một ý chí |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-98-102/101-sau-than/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-98-102/102-tho-dat-set
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [102-tho-dat-set.png](../../tai-nguyen/nhan-vat/mau-98-102/102-tho-dat-set/102-tho-dat-set.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-98-102/102-tho-dat-set/README.md) | 102 · Thợ đất sét |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-98-102/102-tho-dat-set/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-98-102
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [98-102.png](../../tai-nguyen/nhan-vat/mau-98-102/98-102.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-98-102/98-diep-an
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [98-diep-an.png](../../tai-nguyen/nhan-vat/mau-98-102/98-diep-an/98-diep-an.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-98-102/98-diep-an/README.md) | 98 · Cô Điệp An |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-98-102/98-diep-an/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-98-102/99-phi-linh
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [99-phi-linh.png](../../tai-nguyen/nhan-vat/mau-98-102/99-phi-linh/99-phi-linh.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-98-102/99-phi-linh/README.md) | 99 · Phi Linh |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-98-102/99-phi-linh/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-98-102
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-98-102/README.md) | Mẫu 98–102 · Chờ duyệt |
 
 ## tai-nguyen/nhan-vat/nv05
 

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.81
+# Lỗi và trở ngại · 0.43.82
+
+## 0.43.82
+
+Đã căn lại mẫu 100 sau khi phát hiện đao chạm đất làm lệch tâm đo. Mẫu 101 chỉ thể hiện một thân.
 
 ## 0.43.81
 

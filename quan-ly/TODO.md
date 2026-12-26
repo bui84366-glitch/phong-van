@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.81
+# Việc tiếp theo · 0.43.82
+
+## 0.43.82
+
+Chờ duyệt Mẫu 98–102. Tiếp theo trong danh sách là Sasori.
 
 ## 0.43.81
 
