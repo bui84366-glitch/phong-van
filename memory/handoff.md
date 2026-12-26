@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.98 · [Lộ trình sản phẩm](../quan-ly/ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md). V0.1 cần thử buổi học. Chưa đóng tập phim bằng dữ liệu gợi ý.
+
 0.43.97 · Đọc [sổ nguồn](../tai-lieu/ra-soat/README.md) và [thứ tự làm tài nguyên](../tai-lieu/ra-soat/SAN-XUAT.md). Tiếp theo là kiểm sân đầu, giữ nguyên 117 mẫu.
 
 0.43.96 · Đã đồng bộ phòng nghe với hiệu ứng. Đang rà nguồn toàn game, giữ nguyên 117 mẫu.

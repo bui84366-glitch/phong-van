@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.97
+# Tiếp quản Phong Vân · 0.43.98
+
+## 0.43.98 · 26/12/2026
+
+Đã xác minh 6dd1f88 trên main. [Lộ trình sản phẩm](ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md) chia 217 mã theo nhóm chính. Giữ [10 mốc kỹ thuật](ke-hoach/README.md) để tra phụ thuộc. Không đổi số phiên bản kho theo tên bản thử.
 
 ## 0.43.97 · 26/12/2026
 

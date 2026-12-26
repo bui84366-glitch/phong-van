@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.97
+# Lỗi và trở ngại · 0.43.98
+
+## 0.43.98 · 26/12/2026
+
+Chưa có bằng chứng kiểm đủ ba nhóm cho từng tập. Kế hoạch mới có kiểm trùng và bỏ sót mã, không tự xác minh nội dung phim.
 
 ## 0.43.97 · 26/12/2026
 

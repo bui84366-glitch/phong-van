@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.97
+# Kiểm tra bàn giao · 0.43.98
+
+## 0.43.98 · 26/12/2026
+
+Linux, Python 3.12. Đối chiếu độc lập 217 mã ở bảy trang với 12 nhóm chính, không trùng hoặc thiếu. Bộ kiểm từ chối năm trường hợp mô phỏng gồm thiếu mã, trùng mã, khoảng ngược, khoảng khác nhóm và trùng phiên bản. Kiểm nguồn đạt. Ba cột của 720 dòng đều còn Chờ. Không thực hiện kiểm trực tiếp phim hay bản chơi trong lượt này.
 
 ## 0.43.97 · 26/12/2026
 

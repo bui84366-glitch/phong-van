@@ -148,7 +148,29 @@ def check_plan():
         codes = re.findall(r'^\| ([' + group + r']\d\d) ', read(ROOT / ref), re.M)
         planned = {code for code in seen if code[0] in group}
         require(len(codes) == len(planned) and set(codes) == planned, f'Mã {group} lệch với {ref}')
+    check_product_plan(read(folder / 'TU-CO-BAN-DEN-NANG-CAO.md'), seen)
     return len(seen)
+
+
+def check_product_plan(text, expected):
+    stages = re.findall(r'^\| (\d\d) · [^|]+\| ([^|]+) \|', text, re.M)
+    require([n for n, _ in stages] == [f'{i:02}' for i in range(1, 13)],
+            'Thiếu hoặc sai thứ tự 12 giai đoạn')
+    assigned = set()
+    for stage, group in stages:
+        for part in group.split(', '):
+            m = re.fullmatch(r'([A-Z])(\d{2})(?:–\1(\d{2}))?', part)
+            require(m, f'Giai đoạn {stage} sai mã {part}')
+            start, end = int(m[2]), int(m[3] or m[2])
+            require(start <= end, f'Khoảng mã ngược {part}')
+            for i in range(start, end + 1):
+                key = f'{m[1]}{i:02}'
+                require(key not in assigned, f'Mã {key} có hai nhóm chính')
+                assigned.add(key)
+    require(assigned == expected, f'Mã lệch giữa hai bảng {sorted(assigned ^ expected)}')
+    versions = re.findall(r'^\| (V\d+\.\d+) \|', text, re.M)
+    require(versions == [f'V0.{i}' for i in range(1, 10)] + ['V1.0'],
+            'Kiểm lại các phiên bản V0.1 đến V1.0')
 
 
 def check_questions():

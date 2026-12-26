@@ -1,5 +1,7 @@
 # Phong Vân
 
+**[12 giai đoạn, 10 phiên bản và tiêu chuẩn đối chiếu phim](quan-ly/ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md)**
+
 [Tra vai, thuật và thú theo tập](tai-lieu/ra-soat/README.md) · [Bộ tài nguyên còn thiếu](tai-lieu/ra-soat/SAN-XUAT.md)
 
 Game nhập vai ninja 2D màn hình ngang. Từ buổi đầu ở học viện, người chơi làm quen với bạn cùng lớp, học thuật và trưởng thành cùng đồng đội.

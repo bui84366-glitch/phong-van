@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.98 · 26/12/2026
+
+Gắn 12 giai đoạn với mã hiện có, thêm phiên bản sản phẩm, công cụ, tám tiêu chí nghiệm thu và kiểm tương ứng cho mã cùng phiên bản. Không đổi luật hay tài nguyên.
+
 ## 0.43.97 · 26/12/2026
 
 Thêm [sổ nghiên cứu](../tai-lieu/ra-soat/README.md), [bộ kiểm ngoại tuyến](../kiem-thu/kiem-nguon.py) và đường dẫn từ trang chính, kế hoạch hệ thống, tài liệu và kho hình. Không thay mã chơi hoặc tạo ảnh mới.

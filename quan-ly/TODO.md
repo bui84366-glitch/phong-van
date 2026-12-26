@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.97
+# Việc tiếp theo · 0.43.98
+
+## 0.43.98 · 26/12/2026
+
+Thử K01–K03 trên Windows, M01–M03 cho web, K04–K10 với hồ sơ mẫu. Rà vai, thuật và thú riêng, bắt đầu từ N1 và ví dụ N57. Giữ B18 và 117 mẫu.
 
 ## 0.43.97 · 26/12/2026
 

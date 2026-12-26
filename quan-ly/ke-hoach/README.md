@@ -1,5 +1,7 @@
 # Kế hoạch hoàn thành Phong Vân
 
+**[12 giai đoạn, 10 phiên bản và tiêu chuẩn đối chiếu phim](TU-CO-BAN-DEN-NANG-CAO.md)**
+
 [Trang chính](../../README.md) · [Bản tóm tắt](../LO-TRINH-DE-DOC.md) · [Việc đang làm](../TODO.md) · [Bằng chứng](../TEST_REPORT.md) · [Lỗi](../BUGS.md)
 
 **Mốc gần nhất cần đạt** · Người mới tự đi từ cổng đến lúc cộng điểm sau bài mộc nhân, có thể thoát giữa chừng và trở lại đúng chỗ. Khi đã ổn định, nối bài chiếc lá. Giữ nguyên sân B18, Hạ Phong B và thầy Bạch Mộc.

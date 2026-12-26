@@ -1,4 +1,4 @@
-# Phong Van · 2591 files
+# Phong Van · 2592 files
 479368985bd27595b7da2de17ef7e0ff16c9202bafd1af226fc6bb5d856b0920  .agents/skills/2d-animation/SKILL.md
 cba046820799fbf5f2abdf29efb5010db81bd4a47acd5283cff5c79945fd905a  .agents/skills/ability-system/SKILL.md
 646e3b97b2e9591508125202a1d48bac1e695c6a348734269e1362374e5a6e38  .agents/skills/anti-cheat/SKILL.md
@@ -37,7 +37,7 @@ efab6d748f93bd28a3bd2b474502e2200fcc7c58a4ca4edd30ec8d4315908087  .gitignore
 0bad87eb4e43445f7c065ce391dac041df801e57a3f4e16e32d020bf9e7c6057  AGENTS.md
 1541b87d95bb8d8efbffe26ed2159b04e2c62d2e9ec881a46683b64029ff2733  CLAUDE.md
 33c64e697cd39c9fb12a6bfc4f8840aa877a4cfd9e71c9bc12f031a6bb1bddad  GEMINI.md
-0a39586c06360a6e1826c74e0e9557d267c15a61acfa7ca077becd752c04d710  README.md
+2b4839f563c6471f831fad1468f41b78ae1ce637b19af808d208461c940d3aad  README.md
 116124d76142998ec6b49b76b0024314d5f0ef910e8898fa75a5dc38f6f03c6a  ban-thu/assets/Bold.ttf
 cbf437bf71c8536a7aaed632dce2583ea5ec97c07efffc625c31991d1027ba3b  ban-thu/assets/Medium.ttf
 6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85  ban-thu/assets/OFL.txt
@@ -1013,7 +1013,7 @@ e691a94b209f76db995a45c476a6fd7555ce9dc25f3246d1c436a5d94b7f37aa  godot/thu/thu_
 d83633efb5ba5913c41dc43a70cabaca4e9be0d797ffbe86b3c9a9f2a1ab642a  godot/thu/xem_lop.gd
 7dcc0500627148bc7b4021737b229ac434d2bcfbfec5d1dfb1c5d446cc56e6d1  godot/thu/xem_lop.gd.uid
 aad03a67bebaa1e88eb71e589f2e223515b229b90bdf63768ff4176ca3e55845  input/CHAT-2026-12-23-DOAN-CU.md
-677a3236ddefdeb4e6b893c2233aaf18fe42e143217e4d87855b3d1e8eaea2a7  input/CHAT-2026-12-23.md
+2b2c55e9d56ab69a15e907a37be71720a5f68c30357eba59952e000692ee926f  input/CHAT-2026-12-23.md
 95ea2a017ad0c2f2d7f6d3c8d9ce37e4403d5e794527e751bc3ab2a4aa0b7f1c  input/CHAT-2026-12-24-LAM-GAME.md
 d6eb2b9dd0109ad17a26b3709501b2b5744d0883bbd82cce0f6c7d2c90132cd0  input/DOI-CHIEU-NRO-23-12.md
 52c36595ab201772e28c8372452504c0d2d364cd33719d8a8d3fb9f031848cf2  input/Naruto_NRO_Nghien_cuu_01-20.zip
@@ -1036,7 +1036,7 @@ a2bb04754818769038473f8b0412f6301c713551e5d2a7cd0d6af97fb21ae890  kiem-thu/check
 bfe4b9364a1b2fb9f92575acd30bd8fe48d03ae96acd83397e901af732aa6347  kiem-thu/kiem-luu.gd
 f254846962654e0f9907ad06e670d602d756c8b1b4e41c90f169c187be654917  kiem-thu/kiem-nguon.py
 bd1b0dbce6dc2f11cb96968f7d9a9fb367dee5c900425330a26859dd67103fc1  kiem-thu/kiem-nhan-vat.py
-5ccd8cfac9b2a3b3b3e1ae8baf128d4506a25cabe3ec39e5ff2cb1acefcf1d5a  kiem-thu/kiem-tra-ban-giao.py
+e1dc25027513c1a0b8bdccdba3bad212916bec33d79b14d00c94a6e1dbcde38d  kiem-thu/kiem-tra-ban-giao.py
 c8a501609a5617f83d265d88ff91a36e11919ee93701987fe9420db741af86be  kiem-thu/luu-tru/enemy-preview.js
 6362d863aec19b6ec5a685f27da8056f04f676ed931e4fb4709fa63953d9dbf8  kiem-thu/luu-tru/run.py
 aed64d628e9f87594d4b3547bb026ce8afb70ea453b6692970488f3c22c8bc35  kiem-thu/muc-luc.py
@@ -1049,21 +1049,21 @@ cccde79379bdf7b5fcc2523b9b511abed589c2ead1d1e643f3c3d362336de161  kiem-thu/test-
 e64cacd13125420eac2037858d208adee95303b41b529dd706d22f1645620792  kiem-thu/test-san.py
 b0c380057f69993d8d2dc9980d4f74c1878d3fec5f2815b740123b6f3af25dca  kiem-thu/test_audio.py
 ea5b861bc4ad1411ffc985cd48ecc485226f4965915005c24d02a9f1187b35d9  memory/decisions.md
-58a5785afb4544d6a1df827b2a06d773dc7e48202327bc9f92506c735b61b348  memory/handoff.md
+01c8ca4c28a0e6abb0a104d86d5338d6c3e65cb3e7dd944cfae1def95c73037f  memory/handoff.md
 5fd6145fefb4788e01dd32c35e17b4410ff7bf5c0954392573382dc9dbda6391  memory/lessons-learned.md
-e60f7e71d9335ee1cdc941cc47a7f8db852dea04e4b88855e28fb0965f20713a  memory/progress.md
+3c91f922657b729a477fbe105979cbbb895a28e639f74374e3b8766a6ded0164  memory/progress.md
 efbc5547f81d662436a88fa9b51cab0ca0c6caca7991e03770efbb660f70c067  memory/requirements.md
 111c5e223173adcf4daf525aad97eb07214ee8bdaa78c6bd66dc128403ee3f20  quan-ly/BAN-DO.md
-8f666a018349c3f3192b1fed6fbcd20767e404c18d4353e4c08a47b3941a73ad  quan-ly/BUGS.md
-0cef784096912c5ae03c6cf3709f676e79db3abfcaa8f2a67e9f03fd5d3d1bb5  quan-ly/CHANGELOG.md
+ef462bef899d5394f98e1b25c8051644274e9fd64fa1a41740c742a8a90a5ca4  quan-ly/BUGS.md
+1e0f860bee4a32126022da0465461a03562faf33313f6841ef341e5a0381b711  quan-ly/CHANGELOG.md
 2b88a3e00b43f42d0dc5dfdb66cedce3a84ff0d7744b3e4e7cc7dc338b84a386  quan-ly/DON-KHO.md
 30f3b8a77633f4e959da10ad13abbcc24e790f568d0e7bcb1e6517f5737e0526  quan-ly/GIAO-VIEC.md
-906a2ae44992778c9b8432446fb8ffea9ebe1bca6495292ff633a32608b6f604  quan-ly/HANDOFF.md
-8cbf379e6872e7e0ad2aac4dfbf36ca31cab75d4151f416e43cc58bb0d64db5b  quan-ly/LO-TRINH-DE-DOC.md
-4f8bdaba416db290a87082079c250fd42304e2577c35f0c26c411a0a7286b395  quan-ly/PROJECT_STATUS.md
+2ca9108b6c4e72031c905064258c13ee3e667cfd0b601d4b50c6bd1d6e29b740  quan-ly/HANDOFF.md
+ef2a7f6fd91a219893a37ac3dec1c572f47a5a132d26a7fdd2d9f04a5115f655  quan-ly/LO-TRINH-DE-DOC.md
+59f6f88408ff29d94a97f2884d96fcbad2b95c01915c0d5345618fc78518749c  quan-ly/PROJECT_STATUS.md
 125a8c187c29e1e3d8a11f48d6dc6afd55e62b2f02155b04b8216f25a3b83250  quan-ly/README.md
-720c38f19543e016754a25eeb4fd0afe0b692bd231fb63622191c7aa75f47f80  quan-ly/TEST_REPORT.md
-3e7b93228d045af8a6931780bd7df258f2aa517da0957161e16dedc5fe556327  quan-ly/TODO.md
+3b7de7dd4c46f237921b7f32d9cd107f487f2f8d2d3ae9b1a29791343f3f045b  quan-ly/TEST_REPORT.md
+00689ed7bdb1cb62ad1d4bcf3462f51c2abeea45ad7420b5158ab8da01785808  quan-ly/TODO.md
 6b8482012370f5ea3600ad7917277d8d7ba52bdf8da752d93881e97ac82048c4  quan-ly/ke-hoach/01-BUOI-HOC.md
 5504d3b9582f1f8963457858df389645989c8b8002cab7e4805589ba766200a8  quan-ly/ke-hoach/02-HOC-VIEN.md
 2359f53e0220f81b212a6fb121095b32bfec8bf38b9c41b257052c448f898e0d  quan-ly/ke-hoach/03-HE-THONG.md
@@ -1071,8 +1071,9 @@ efbc5547f81d662436a88fa9b51cab0ca0c6caca7991e03770efbb660f70c067  memory/require
 73e1f1256a52fcff688dcc8bc26873a9867e41b74af9be8c73fbe121772fb884  quan-ly/ke-hoach/05-CHOI-CHUNG.md
 8c41f9951e474108588c6064eb2066547821d386cc19f03fe70fd94db1a39e69  quan-ly/ke-hoach/06-PHAT-HANH.md
 a293a48c67a57d4861b637b36801aa08f02a5596f198fb6851c27a2533a64117  quan-ly/ke-hoach/07-GHEP-BAN.md
-5913f993d4864559eae9b6c182ce85c1eca04bb1323bed582fb83fc5e98b0e28  quan-ly/ke-hoach/README.md
-e94520371df43a63a924c2f61f3d38b6ec070ac151ee677cabbb76dca745bc29  quan-ly/tra-cuu/README.md
+e16f7326cd0400eaff6d0c2d760d7d48178a18871824c5237339b7bd7af9a710  quan-ly/ke-hoach/README.md
+6c563b8f76a65fc3e91cb8cab76cd695abb7ecbe0ba8c1acb46e30100e79019b  quan-ly/ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md
+d686ec7261e96ca3b0b720fdadb3bc1d4cf583133152de91b0ad00388a82adff  quan-ly/tra-cuu/README.md
 0d53500d245f98528138e76c154055029e627fd1952feba72bae2accdedf76e9  quan-ly/tra-cuu/agents.md
 f0517d7d45e5ee86162c25fa0d756b93ffb6556c4c6df5a0b298e1c2648879c5  quan-ly/tra-cuu/ban-thu.md
 d1c1101ee39d7cf81e74137881178c1a98e363bd77f6c7cf075f41d18ecdd5c2  quan-ly/tra-cuu/bo-tai-nguyen.md
@@ -1084,7 +1085,7 @@ ff9d54f72500fccbd5d316115e45a51a308ad2e415ca7df2a6434e06c71eb9f6  quan-ly/tra-cu
 f997a489a94d35f70cf6c12018b0100dc26332ef58b13ca6b9709416ba50df12  quan-ly/tra-cuu/input.md
 6405365a84c24c557ad850b9c3bf7e99cbdeebf336d5efd305a33a07e7de1db6  quan-ly/tra-cuu/kiem-thu.md
 00ab968438859c1ceaa9c3bdb94d7a742fdc4f01c1af68ee5b259379b12e1704  quan-ly/tra-cuu/memory.md
-d0996c083a7aa028fbe5217a5d7dbdda16612129169b8c67501c9050184b4ad7  quan-ly/tra-cuu/quan-ly.md
+115001996e38f43de11093ced9f8d37809dd839f73f56872f4a97200a6ba7237  quan-ly/tra-cuu/quan-ly.md
 d68f48ae9fc9236fbe196d2be43a5610b7e0b9aa7310c931cffcf1c3c2e301a7  quan-ly/tra-cuu/tai-lieu.md
 05efb731b92661342cc409089563b10fea6340627a14201cb643dea3e6daa1a7  quan-ly/tra-cuu/tai-nguyen.md
 1acf8464c1e1990bc046d770b35bb35f50b21bd78ed954ca599b66f6e3489427  tai-lieu/BO-KY-NANG.md

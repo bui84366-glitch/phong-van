@@ -1,4 +1,8 @@
-# Tiến độ 0.43.97 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.98 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.98 · 26/12/2026
+
+12 giai đoạn và 10 đích thử được ghi vào kế hoạch. V0.1 chưa nghiệm thu. 720 tập TV còn 2.160 ô chờ kiểm độc lập. Không kết luận thiếu toàn bộ dữ liệu từ số ô chờ.
 
 ## 0.43.97 · 26/12/2026
 
