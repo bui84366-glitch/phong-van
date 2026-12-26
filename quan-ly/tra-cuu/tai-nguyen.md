@@ -631,6 +631,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
+| [bai-chuong.png](../../tai-nguyen/mau-2/ban-do/bai-chuong.png) | Ảnh |
 | [cau-suong.png](../../tai-nguyen/mau-2/ban-do/cau-suong.png) | Ảnh |
 | [hem-bao-cat.png](../../tai-nguyen/mau-2/ban-do/hem-bao-cat.png) | Ảnh |
 | [lo-gom.png](../../tai-nguyen/mau-2/ban-do/lo-gom.png) | Ảnh |

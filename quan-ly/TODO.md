@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.88
+# Việc tiếp theo · 0.43.89
+
+## 0.43.89 · 26/12/2026
+
+Chờ duyệt 117 mẫu. Claude có thể tra canh/bai-chuong để thử nền riêng.
 
 ## 0.43.88 · 26/12/2026
 

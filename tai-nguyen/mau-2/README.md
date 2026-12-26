@@ -104,3 +104,9 @@ Khi ghép cảnh, dùng đường chân y = 643 px trên ảnh gốc.
 [Phông thử](ban-do/lo-gom.png) · ImageGen, 26/12/2026. Lò đất và tinh thể đánh dấu hai đầu đường tìm cuộn thuật. Đường chân y = 636 px. Giữ nguyên sân B18 và 117 mẫu. Đã so năm dáng đứng ở cỡ 640 × 360. Chưa duyệt phát hành.
 
 Đối chiếu danh mục [Shippuden 255](https://naruto-official.com/en/anime/naruto2/list/01_699), mốc tham khảo chủ đề nghệ nhân. Chưa xem trực tiếp cảnh phim. Địa hình và cách đặt đạo cụ do Phong Vân thiết kế theo luật làng.
+
+## 0.43.89 · Bãi luyện chuông ven suối
+
+[Phông thử](ban-do/bai-chuong.png) · ImageGen, 26/12/2026. Hai chuông trang trí trên cây và giá tập ngoài lối đi. Đường chân y = 683 px. Giữ nguyên sân B18 và 117 mẫu. Đã so năm dáng đứng ở cỡ 640 × 360. Chưa duyệt phát hành.
+
+Đối chiếu danh mục [Naruto 5](https://naruto-official.com/en/anime/naruto1/list/01_229), bài thử phối hợp. Chưa xem trực tiếp cảnh phim. Địa hình và cách đặt đạo cụ do Phong Vân thiết kế theo luật làng.

@@ -30,6 +30,7 @@
   "canh/Lang-canh-san-gio": {"tep":"tai-nguyen/anh-phong-van-25-12/01-001-Lang-canh-san-gio.jpg","cat":null,"tinhTrang":"nhap"},
   "canh/Lang-canh-suong": {"tep":"tai-nguyen/anh-phong-van-25-12/01-003-Lang-canh-suong.jpg","cat":null,"tinhTrang":"nhap"},
   "canh/Lang-thu-thanh-do": {"tep":"tai-nguyen/anh-phong-van-25-12/01-006-Lang-thu-thanh-do.jpg","cat":null,"tinhTrang":"nhap"},
+  "canh/bai-chuong": {"tep":"tai-nguyen/mau-2/ban-do/bai-chuong.png","cat":null,"tinhTrang":"thu","ten":"Bãi luyện chuông ven suối","lang":"la","rong":1672,"cao":941,"duong":[627,728],"chan":683},
   "canh/cau-suong": {"tep":"tai-nguyen/mau-2/ban-do/cau-suong.png","cat":null,"tinhTrang":"thu","ten":"Bến dựng cầu trong sương","lang":"suong","rong":1672,"cao":941,"duong":[584,617],"chan":604},
   "canh/hem-bao-cat": {"tep":"tai-nguyen/mau-2/ban-do/hem-bao-cat.png","cat":null,"tinhTrang":"thu","ten":"Hẻm bão cát lúc chiều tà","lang":"cat","rong":1672,"cao":941,"duong":[627,652],"chan":643},
   "canh/lo-gom": {"tep":"tai-nguyen/mau-2/ban-do/lo-gom.png","cat":null,"tinhTrang":"thu","ten":"Lò gốm trong lòng núi","lang":"da","rong":1672,"cao":941,"duong":[600,659],"chan":636},

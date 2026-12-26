@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.89 · 26/12/2026
+
+Bãi luyện chuông ven suối. Hai chuông trang trí trên cây và giá tập ngoài lối đi. Không sửa sân B18 hay mã game.
+
 ## 0.43.88 · 26/12/2026
 
 Lò gốm trong lòng núi. Lò đất và tinh thể đánh dấu hai đầu đường tìm cuộn thuật. Không sửa sân B18 hay mã game.
