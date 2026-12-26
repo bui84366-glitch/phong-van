@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.76
+
+Thêm [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) từ Xà Nhân đến Ông Hồng Lô, hai bảng gốc, ảnh từng người, khung đứng và hồ sơ. Không sửa mã game.
+
 ## 0.43.75
 
 Đối chiếu phim, thi lại đúng kỳ, đấu phụ và lưu ba thuật để chọn hai.

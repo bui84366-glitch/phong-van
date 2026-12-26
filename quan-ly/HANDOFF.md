@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.75
+# Tiếp quản Phong Vân · 0.43.76
+
+## 0.43.76
+
+Xem [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) và sổ thứ tự trong nhóm 41–50. Chỉ tạo hình đứng. Giữ nguyên B18 và các bộ đã có.
 
 ## 0.43.75
 

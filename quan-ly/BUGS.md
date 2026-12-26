@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.75
+# Lỗi và trở ngại · 0.43.76
+
+## 0.43.76
+
+Ở khung xem 112 × 94 px, kính của Kính Nguyệt và nét xoắn trên mặt nạ Ảnh Không khó thấy. Cần kiểm lại ở cỡ chơi trước khi duyệt.
 
 ## 0.43.75
 

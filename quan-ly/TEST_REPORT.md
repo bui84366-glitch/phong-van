@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.75
+# Kiểm tra bàn giao · 0.43.76
+
+## 0.43.76
+
+Đối chiếu 10 mã với game/luat/nguoi.js. Kiểm PNG bằng ImageMagick và Node.js trên Linux. Mười ảnh riêng, mười khung đứng khác nhau. Khung 384 × 320 px, chân sát đường y = 304, tâm hai chân lệch tối đa 1 px so với x = 192. Đã xem nền sáng, tối, bóng lật ngang và chạy kiem-nhan-vat.py cho bộ cũ. Chưa thử trên điện thoại.
 
 ## 0.43.75
 

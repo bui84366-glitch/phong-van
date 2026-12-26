@@ -1,4 +1,8 @@
-# Tiến độ 0.43.75 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.76 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.76
+
+[Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) có đủ mười ảnh riêng và mười khung đứng. Chờ duyệt, chưa ghép vào game.
 
 ## 0.43.75
 

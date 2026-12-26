@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.75
+# Việc tiếp theo · 0.43.76
+
+## 0.43.76
+
+Chờ duyệt [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md). Sổ cũ còn 27 vai theo nghề, bắt đầu từ Chị Tịnh An.
 
 ## 0.43.75
 

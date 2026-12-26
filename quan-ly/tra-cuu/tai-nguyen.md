@@ -1317,6 +1317,104 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [README.md](../../tai-nguyen/nhan-vat/mau-51-60/README.md) | Nhân vật 51–60 · Chờ duyệt |
 | [duyet.html](../../tai-nguyen/nhan-vat/mau-51-60/duyet.html) | Trang web |
 
+## tai-nguyen/nhan-vat/mau-61-70
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [61-65.png](../../tai-nguyen/nhan-vat/mau-61-70/61-65.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/61-xa-nhan-goc
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [61-xa-nhan-goc.png](../../tai-nguyen/nhan-vat/mau-61-70/61-xa-nhan-goc/61-xa-nhan-goc.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/61-xa-nhan-goc/README.md) | 61 · Xà Nhân |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/61-xa-nhan-goc/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/62-kinh-nguyet
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [62-kinh-nguyet.png](../../tai-nguyen/nhan-vat/mau-61-70/62-kinh-nguyet/62-kinh-nguyet.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/62-kinh-nguyet/README.md) | 62 · Kính Nguyệt |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/62-kinh-nguyet/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/63-lanh-nguyet
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [63-lanh-nguyet.png](../../tai-nguyen/nhan-vat/mau-61-70/63-lanh-nguyet/63-lanh-nguyet.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/63-lanh-nguyet/README.md) | 63 · Lãnh Nguyệt |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/63-lanh-nguyet/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/64-chi-dien
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [64-chi-dien.png](../../tai-nguyen/nhan-vat/mau-61-70/64-chi-dien/64-chi-dien.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/64-chi-dien/README.md) | 64 · Chỉ Diên |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/64-chi-dien/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/65-truong-vu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [65-truong-vu.png](../../tai-nguyen/nhan-vat/mau-61-70/65-truong-vu/65-truong-vu.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/65-truong-vu/README.md) | 65 · Trường Vũ |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/65-truong-vu/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [66-70.png](../../tai-nguyen/nhan-vat/mau-61-70/66-70.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/66-anh-khong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [66-anh-khong.png](../../tai-nguyen/nhan-vat/mau-61-70/66-anh-khong/66-anh-khong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/66-anh-khong/README.md) | 66 · Ảnh Không |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/66-anh-khong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/67-thiet-tam
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [67-thiet-tam.png](../../tai-nguyen/nhan-vat/mau-61-70/67-thiet-tam/67-thiet-tam.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/67-thiet-tam/README.md) | 67 · Tướng Thiết Tâm |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/67-thiet-tam/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/68-ban-viec-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [68-ban-viec-la.png](../../tai-nguyen/nhan-vat/mau-61-70/68-ban-viec-la/68-ban-viec-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/68-ban-viec-la/README.md) | 68 · Chú Mã Đề |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/68-ban-viec-la/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/69-mi-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [69-mi-la.png](../../tai-nguyen/nhan-vat/mau-61-70/69-mi-la/69-mi-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/69-mi-la/README.md) | 69 · Bác Nhất Lạc |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/69-mi-la/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70/70-ren-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [70-ren-la.png](../../tai-nguyen/nhan-vat/mau-61-70/70-ren-la/70-ren-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/70-ren-la/README.md) | 70 · Ông Hồng Lô |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-61-70/70-ren-la/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-61-70
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-61-70/README.md) | Nhân vật 61–70 · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/nv05
 
 | Mở tệp | Nội dung hoặc loại |
