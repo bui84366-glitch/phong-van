@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.71
+# Việc tiếp theo · 0.43.72
+
+## 0.43.72
+
+Chưa nối trận đấu và lưu hồ sơ. Tỷ lệ các lần sau chưa chốt.
 
 ## 0.43.71
 

@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.72 · Thử luật nhận thuật cơ bản sau đối luyện trong Godot. Chưa nối trận đấu và lưu hồ sơ. Tỷ lệ các lần sau chưa chốt.
+
 0.43.71 · Ghi luật thi học thuật, đồ tập và chỉ mục tra cứu hai loạt TV. Chưa chốt tỷ lệ thưởng sau lần đạt đầu. Chỉ mục chưa xác minh từng cảnh.
 
 0.43.70 · Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản. Thông số giao dịch và các ngoại lệ trong ghi chú chưa chốt.

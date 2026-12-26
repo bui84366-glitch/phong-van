@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.72
+
+Thử luật nhận thuật cơ bản sau đối luyện trong Godot.
+
 ## 0.43.71
 
 Ghi luật thi học thuật, đồ tập và chỉ mục tra cứu hai loạt TV.

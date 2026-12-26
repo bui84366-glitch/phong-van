@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.71
+# Kiểm tra bàn giao · 0.43.72
+
+## 0.43.72
+
+Godot 4.7.2 đạt 84 bài gồm hai bài mới về lượt đầu, cơ hội, trùng kết quả và giới hạn mười.
 
 ## 0.43.71
 

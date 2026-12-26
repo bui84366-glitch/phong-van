@@ -413,6 +413,8 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [so.gd.uid](../../godot/luat/so.gd.uid) | Mã nhận diện Godot |
 | [suc_manh.gd](../../godot/luat/suc_manh.gd) | Sức mạnh và nhịp chơi. Chuyển từ game/luat/suc-manh.js. |
 | [suc_manh.gd.uid](../../godot/luat/suc_manh.gd.uid) | Mã nhận diện Godot |
+| [thi_hoc_thuat.gd](../../godot/luat/thi_hoc_thuat.gd) | HV-01. Một hồ sơ cho mỗi học viên. Chỉ gọi với kết quả đã được trọng tài xác nhận. |
+| [thi_hoc_thuat.gd.uid](../../godot/luat/thi_hoc_thuat.gd.uid) | Mã nhận diện Godot |
 | [thuat.gd](../../godot/luat/thuat.gd) | Sức và cấp của từng thuật. Chuyển từ game/luat/thuat.js. Tên, ấn, giá nằm ở du-lieu/bang.json. |
 | [thuat.gd.uid](../../godot/luat/thuat.gd.uid) | Mã nhận diện Godot |
 | [tran.gd](../../godot/luat/tran.gd) | Một bước trận đúng 1/60 giây. Chỉ tính luật, không đọc bàn phím, đồng hồ hay vẽ hình. |
@@ -468,5 +470,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [thu_nhom.gd.uid](../../godot/thu/thu_nhom.gd.uid) | Mã nhận diện Godot |
 | [thu_phan_than.gd](../../godot/thu/thu_phan_than.gd) | Luật phân thân ở PHAN-THAN.md mục 2. Mỗi bài nêu tình huống, bấm nút như người chơi rồi xem kết quả. |
 | [thu_phan_than.gd.uid](../../godot/thu/thu_phan_than.gd.uid) | Mã nhận diện Godot |
+| [thu_thi_hoc_thuat.gd](../../godot/thu/thu_thi_hoc_thuat.gd) | Mã Godot |
+| [thu_thi_hoc_thuat.gd.uid](../../godot/thu/thu_thi_hoc_thuat.gd.uid) | Mã nhận diện Godot |
 | [xem_lop.gd](../../godot/thu/xem_lop.gd) | Kiểm đầu vào Godot cho cảnh duyệt, không đổi sân chính. |
 | [xem_lop.gd.uid](../../godot/thu/xem_lop.gd.uid) | Mã nhận diện Godot |

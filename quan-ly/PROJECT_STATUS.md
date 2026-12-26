@@ -1,4 +1,8 @@
-# Tiến độ 0.43.71 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.72 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.72
+
+Thử luật nhận thuật cơ bản sau đối luyện trong Godot.
 
 ## 0.43.71
 

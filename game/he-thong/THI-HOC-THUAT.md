@@ -32,3 +32,9 @@ Ví dụ A và B quay cùng một vai. A thi trượt rồi đỗ, nhận đúng
 - [Chỉ mục hai loạt TV](../../tai-lieu/TRA-CUU-TV.csv) đối chiếu trường debut.anime từ [Dattebayo](https://dattebayo-api.onrender.com/characters?limit=2000) với [720 trang tập](../../tai-lieu/tap-phim.json). Từ 1.431 bản ghi nguồn phụ, giữ 867 có mốc tập và tách trạng thái ba mục chỉ nhắc tên, một mục chỉ nghe giọng. Không cộng 101 vào 871. Thứ tự tập là dữ liệu tra cứu, chưa xác nhận cảnh xuất hiện đầu tiên. Mã nguồn là mã bản ghi Dattebayo.
 - Hai bảng dùng tra cứu, không nạp vào trò chơi. Từ khóa tiếng Anh có thể lẫn giai đoạn hoặc nguồn phụ, cần đối chiếu cảnh trước khi chọn thuật. Không dùng Boruto. Chưa bao quát mọi vai vô danh, nhân vật chỉ có ở điện ảnh hoặc ngoài hai loạt TV.
 - Không suy ra mỗi mã là một người chơi được. Sakon và Ukon có chung hồ sơ nguồn. Pain cần đối chiếu với Nagato, Zetsu có nhiều thực thể. Một vũ khí chuyển tay như Samehada chỉ có một mã gốc, nhiều người từng giữ. Chỉ mục không chứa ảnh hoặc âm thanh từ phim.
+
+## Bản thử luật Godot
+
+[Hàm xét kết quả](../../godot/luat/thi_hoc_thuat.gd) nhận hồ sơ học viên, mã trận, kết quả đạt, danh sách thuật cơ bản hợp lệ, tỷ lệ và bộ sinh số ngẫu nhiên. Lượt đầu đạt không cần tỷ lệ. Các lượt đạt sau cần tỷ lệ lớn hơn 0 và nhỏ hơn 1. Nếu thiếu cấu hình hoặc không có thuật mới trước khi đủ 10, hàm báo lỗi để xử lý lại, không tiêu lượt. Bản thử chọn ngẫu nhiên đều trong các mã chưa học. Con số 0,5 chỉ dùng trong [bài kiểm](../../godot/thu/thu_thi_hoc_thuat.gd).
+
+Chạy `godot --headless --path godot -s res://thu/chay.gd -- thi_hoc_thuat` sau khi nhập dự án. Luật hiện chạy riêng trong bộ kiểm. Chưa nối ghép trận, trọng tài, giao diện, lưu hồ sơ lâu dài hoặc cấp và thu hồi đồ tập. Khi có máy chủ cần lưu kết quả và quyền nhận thưởng cùng nhau để không quay lại sau ngắt mạng.

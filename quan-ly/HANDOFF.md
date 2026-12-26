@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.71
+# Tiếp quản Phong Vân · 0.43.72
+
+## 0.43.72
+
+Thử luật nhận thuật cơ bản sau đối luyện trong Godot. Chưa nối trận đấu và lưu hồ sơ. Tỷ lệ các lần sau chưa chốt.
 
 ## 0.43.71
 
