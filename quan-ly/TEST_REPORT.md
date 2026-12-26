@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.90
+# Kiểm tra bàn giao · 0.43.91
+
+## 0.43.91 · 26/12/2026
+
+Trên bản sạch c984c28, Linux, Node 24.22.3 và Godot 4.7.2 không giao diện, hồ sơ thử riêng. 175/175 kiểm JavaScript, 90/90 kiểm luật Godot, 29/29 buổi học và 21/21 sân phân thân. Đạt kiểm sân luyện 50, xem lớp và chuyển trạng thái âm thanh. Danh mục mẫu 2 có 1.522 mục, 134 tệp và 5 phông. Kiểm nhân vật vòng đầu đạt. Không suy ra chất lượng nghe nhìn trên máy thật.
+
+Ở mốc tài liệu này, kiểm 201 mã duy nhất, 21 mốc chính, 6 phụ, 2 săn, 6 sách, 3 hậu chiến và 19 mã D/B khớp nguồn. Giữ đủ 237 đích cũ, 117 hồ sơ và 117 PNG. Kiểm liên kết, mục lục và danh mục trên bản sao sạch. Chưa thử chơi mạng hoặc gói phát hành.
 
 ## 0.43.90 · 26/12/2026
 

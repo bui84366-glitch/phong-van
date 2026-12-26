@@ -1,5 +1,7 @@
 # Kế hoạch làm game Phong Vân
 
+> **Tài liệu thiết kế và tình trạng tại thời điểm viết.** Dùng [kế hoạch đang theo dõi](../quan-ly/ke-hoach/README.md) để giao việc. Xem [phần 03](../quan-ly/ke-hoach/03-HE-THONG.md) để kiểm từng hệ thống trong game. Các dòng đã xong trong bảng dưới có thể mới đạt ở mô phỏng.
+
 **Cập nhật 25/12/2026.** Làm lần lượt từ trên xuống, xong mục nào lưu lên GitHub mục đó. Thứ tự chủ dự án đã dặn: xong các hệ thống trước, rồi mới biết cần vẽ hình gì. Truyện chỉ là một phần, phần còn lại chạy như NRO.
 
 ## Làm lần lượt

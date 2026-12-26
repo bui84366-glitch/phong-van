@@ -9,16 +9,28 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [BAN-DO.md](../../quan-ly/BAN-DO.md) | Có vấn đề ở đâu thì xem phần nào? |
-| [BUGS.md](../../quan-ly/BUGS.md) | Lỗi và trở ngại · 0.43.90 |
+| [BUGS.md](../../quan-ly/BUGS.md) | Lỗi và trở ngại · 0.43.91 |
 | [CHANGELOG.md](../../quan-ly/CHANGELOG.md) | Lịch sử thay đổi |
 | [DON-KHO.md](../../quan-ly/DON-KHO.md) | Đã dọn gì và giữ lại gì? |
 | [GIAO-VIEC.md](../../quan-ly/GIAO-VIEC.md) | Nhờ AI làm tiếp mà không phải kể lại từ đầu |
-| [HANDOFF.md](../../quan-ly/HANDOFF.md) | Tiếp quản Phong Vân · 0.43.90 |
+| [HANDOFF.md](../../quan-ly/HANDOFF.md) | Tiếp quản Phong Vân · 0.43.91 |
 | [LO-TRINH-DE-DOC.md](../../quan-ly/LO-TRINH-DE-DOC.md) | Phong Vân · Từ buổi học đầu tới bản chơi chung |
-| [PROJECT_STATUS.md](../../quan-ly/PROJECT_STATUS.md) | Tiến độ 0.43.90 · Giai đoạn 01 · 26/12/2026 |
+| [PROJECT_STATUS.md](../../quan-ly/PROJECT_STATUS.md) | Tiến độ 0.43.91 · Giai đoạn 01 · 26/12/2026 |
 | [README.md](../../quan-ly/README.md) | Theo dõi dự án |
-| [TEST_REPORT.md](../../quan-ly/TEST_REPORT.md) | Kiểm tra bàn giao · 0.43.90 |
-| [TODO.md](../../quan-ly/TODO.md) | Việc tiếp theo · 0.43.90 |
+| [TEST_REPORT.md](../../quan-ly/TEST_REPORT.md) | Kiểm tra bàn giao · 0.43.91 |
+| [TODO.md](../../quan-ly/TODO.md) | Việc tiếp theo · 0.43.91 |
+
+## quan-ly/ke-hoach
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [01-BUOI-HOC.md](../../quan-ly/ke-hoach/01-BUOI-HOC.md) | 01 · Người mới tự hoàn thành hai bài đầu |
+| [02-HOC-VIEN.md](../../quan-ly/ke-hoach/02-HOC-VIEN.md) | 02 · Từ chiếc lá đến tổ đầu tiên |
+| [03-HE-THONG.md](../../quan-ly/ke-hoach/03-HE-THONG.md) | 03 · Từ sân tập tới thế giới có nhiệm vụ |
+| [04-HANH-TRINH.md](../../quan-ly/ke-hoach/04-HANH-TRINH.md) | 04 · Bảng nghiệm thu 38 mốc truyện |
+| [05-CHOI-CHUNG.md](../../quan-ly/ke-hoach/05-CHOI-CHUNG.md) | 05 · Từ hai máy đến thế giới chung |
+| [06-PHAT-HANH.md](../../quan-ly/ke-hoach/06-PHAT-HANH.md) | 06 · Kiểm thiết bị, mở thử và vận hành |
+| [README.md](../../quan-ly/ke-hoach/README.md) | Kế hoạch hoàn thành Phong Vân |
 
 ## quan-ly/tra-cuu
 

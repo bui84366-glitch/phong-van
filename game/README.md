@@ -1,5 +1,7 @@
 # Thư mục game
 
+**[Kế hoạch đang dùng](../quan-ly/ke-hoach/README.md)** · [Bảng kiểm 38 mốc](../quan-ly/ke-hoach/04-HANH-TRINH.md)
+
 [Chín bài học](COT-TRUYEN.md) · [38 chặng](HANH-TRINH.md) · [Thi học thuật](he-thong/THI-HOC-THUAT.md) · [Phân loại thuật](he-thong/THUAT-VA-TRANG-BI.md) · [Bản đồ lỗi](../quan-ly/BAN-DO.md)
 
 [Giao diện chức năng và thứ tự triển khai](GIAO-DIEN-CHUC-NANG.md)

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.90
+# Lỗi và trở ngại · 0.43.91
+
+## 0.43.91 · 26/12/2026
+
+Các tài liệu trước ghi phạm vi khác nhau theo ngày. Đã gắn lối vào kế hoạch hiện tại, giữ bản trước để tra. Còn thiếu bằng chứng thủ công Windows, web và điện thoại thật, chặng liền mạch và đồng bộ hai máy. Cách nhận thuật thứ mười chưa chốt.
 
 ## 0.43.90 · 26/12/2026
 

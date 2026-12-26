@@ -2,7 +2,7 @@
 
 Game nhập vai ninja 2D màn hình ngang. Từ buổi đầu ở học viện, người chơi làm quen với bạn cùng lớp, học thuật và trưởng thành cùng đồng đội.
 
-**[Việc tiếp theo](quan-ly/LO-TRINH-DE-DOC.md)** · [Tìm tài nguyên](tai-nguyen/TRA-NHANH.md) · [Tìm theo lỗi](quan-ly/BAN-DO.md) · [Tất cả tệp](quan-ly/tra-cuu/README.md)
+**[Kế hoạch hoàn thành game](quan-ly/ke-hoach/README.md)** · [Việc tiếp theo](quan-ly/LO-TRINH-DE-DOC.md) · [Tìm tài nguyên](tai-nguyen/TRA-NHANH.md) · [Tìm theo lỗi](quan-ly/BAN-DO.md) · [Tất cả tệp](quan-ly/tra-cuu/README.md)
 
 ### Bắt đầu ở đây
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.91 · 26/12/2026
+
+Bổ sung [kế hoạch](ke-hoach/README.md) gồm sáu danh sách. Tách 38 mốc truyện với 19 mục ngoại truyện và tham khảo, ghi rõ nhánh làm thầy đang hoãn. Liên kết trang chính, mục quản lý, bản đồ lỗi và thiết kế cũ. Không đổi dữ liệu hay cách chạy.
+
 ## 0.43.90 · 26/12/2026
 
 Sắp xếp README, bản đồ, thư viện, danh sách nhân vật và lộ trình ngắn. Đưa 12 tệp đệm cũ ra ngoài thư mục làm việc. Giữ 111 nhóm trùng có lý do.

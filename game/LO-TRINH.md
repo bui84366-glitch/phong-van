@@ -1,5 +1,7 @@
 # Phong Vân · Từ sân thử đến bản phát hành
 
+> **Căn cứ thử trải nghiệm.** Phần phạm vi bên dưới mô tả đợt sân thử trước đây. Theo dõi việc đang làm tại [kế hoạch chung](../quan-ly/ke-hoach/README.md) và [kiểm thiết bị, phát hành](../quan-ly/ke-hoach/06-PHAT-HANH.md).
+
 **Mục tiêu gần nhất là chơi trọn một buổi học, thoát rồi quay lại đúng bài.** Đây là công cụ kiểm hình độc lập, bản thử chính vẫn dùng Godot. Phạm vi [đợt hiện tại](../tai-lieu/NHAT-KY-CAU-HOI.md) dừng ở luật trận và sân thử web với ba đối thủ, năm ô thuật. Các mốc tiếp theo dưới đây là đề xuất. Xem [báo cáo kiểm thử](../quan-ly/TEST_REPORT.md) để biết phần nào đã chạy.
 
 [Quyết định của chủ dự án](QUYET-DINH.md) ưu tiên một thế giới chung, nơi người chơi tự luyện, gặp bạn và mạnh dần. [Bản chơi đơn cũ](../ban-thu/) hữu ích để so cảm giác điều khiển. Bản mới cần chứng minh được cả ba việc đó trước khi sản xuất hàng loạt cảnh và chiêu.

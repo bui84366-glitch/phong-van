@@ -1,4 +1,8 @@
-# Tiến độ 0.43.90 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.91 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.91 · 26/12/2026
+
+Giai đoạn 01. Đã nối [24 giai đoạn và 14 hệ thống](ke-hoach/README.md) với 201 mục theo dõi. Có bốn lối thử Godot riêng, luật mô phỏng và tài nguyên. Chưa có bản nối hết 38 mốc hay máy chủ được nghiệm thu. Số mục kế hoạch không phải tỉ lệ hoàn thành.
 
 ## 0.43.90 · 26/12/2026
 

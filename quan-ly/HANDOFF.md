@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.90
+# Tiếp quản Phong Vân · 0.43.91
+
+## 0.43.91 · 26/12/2026
+
+Mốc sắp xếp c984c28 đã khớp main trên GitHub. Dùng [kế hoạch 6 phần](ke-hoach/README.md) làm nơi giao việc. Chọn [K01–K03](ke-hoach/01-BUOI-HOC.md) trước. Giữ quy tắc B18, mốc dừng 117 và nhánh làm thầy tạm gác. Không sửa mã game trong đợt này.
 
 ## 0.43.90 · 26/12/2026
 

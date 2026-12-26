@@ -1,4 +1,11 @@
-# Việc tiếp theo · 0.43.90
+# Việc tiếp theo · 0.43.91
+
+## 0.43.91 · 26/12/2026
+
+1. Người kiểm mở [K01–K03](ke-hoach/01-BUOI-HOC.md) trên Windows. Ghi máy, bản Godot và ảnh mục tiêu đầu, giữ hồ sơ cũ.
+2. Kiểm K04–K05 với hai bạn, bốn bạn và báo thầy lặp. Ghi danh sách, điểm và kết quả sau khi mở lại.
+3. Kiểm K06–K10, thoát ở đòn chín, hoàn thành đòn mười, cộng điểm rồi kiểm phục hồi. Claude sửa lỗi có bước tái hiện trước khi nối bài 3.
+4. Song song, Codex đối chiếu A01–A02, giữ Hạ Phong B và thầy Bạch Mộc. Các việc khác theo [mã kế hoạch](ke-hoach/README.md).
 
 ## 0.43.90 · 26/12/2026
 

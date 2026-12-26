@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.91 · Theo [kế hoạch chung](../quan-ly/ke-hoach/README.md). Kiểm K01–K10 trên Windows trước khi nghiệm thu hai bài đầu. A01–A02 có thể làm song song. Mã game do Claude phụ trách.
+
 0.43.90 · Xem [bàn giao](../quan-ly/HANDOFF.md), [tra tài nguyên](../tai-nguyen/TRA-NHANH.md) và [biên bản](../quan-ly/DON-KHO.md). Giữ B18, năm mẫu chuẩn và mốc dừng 117.
 
 ## Các mốc trước

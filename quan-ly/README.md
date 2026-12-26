@@ -1,5 +1,7 @@
 # Theo dõi dự án
 
+**[Kế hoạch 6 phần](ke-hoach/README.md)** · [Ba việc đầu tiên](ke-hoach/README.md#bắt-đầu-từ-ba-việc-nhỏ) · [Những gì đã dọn và giữ lại](DON-KHO.md)
+
 [Bản đồ 10 nhóm việc](BAN-DO.md) · [Mẫu giao việc](GIAO-VIEC.md) · [Tra từng tệp](tra-cuu/README.md)
 
 **[Xem việc trước, việc sau và các lựa chọn của bạn](LO-TRINH-DE-DOC.md)**

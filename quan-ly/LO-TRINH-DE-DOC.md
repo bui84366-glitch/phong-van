@@ -1,5 +1,9 @@
 # Phong Vân · Từ buổi học đầu tới bản chơi chung
 
+**[Mở kế hoạch 201 mục](ke-hoach/README.md)** · [Ghi kết quả buổi đầu](ke-hoach/01-BUOI-HOC.md) · [Tra từng mốc truyện](ke-hoach/04-HANH-TRINH.md)
+
+Trang này tóm tắt các mục tiêu. Làm theo mã trong kế hoạch. Thử web trên thiết bị và đồng bộ hai máy từ sớm, sau đó kiểm lại khi mở rộng nội dung.
+
 [Trang chính](../README.md) · [Bằng chứng kiểm tra](TEST_REPORT.md) · [Các quyết định đã ghi](../tai-lieu/NHAT-KY-CAU-HOI.md)
 
 **26/12/2026** · Dự án vẫn đang xác định phạm vi. Có thể thử từng cảnh riêng. Chưa thể chơi xuyên suốt 38 chặng hay gặp người chơi khác trên mạng.
@@ -41,4 +45,4 @@ Nếu bị kẹt, chỉ cần ghi kiểu “Tôi gặp Kính rồi, mở lại v
 | Có âm thanh cho 38 mốc nên dễ tưởng đã có đủ cảnh. | Theo dõi riêng [âm thanh](../godot/AM-THANH.md), [kịch bản](../game/THIET-KE-TONG-THE.md) và [phần đã chạy](PROJECT_STATUS.md). |
 | Báo cáo cũ còn ghi việc đã làm. | Đọc mục đầu mỗi báo cáo. Khi đổi mẫu hoặc thêm cảnh, cập nhật trang chính, việc tiếp theo và kết quả kiểm cùng lượt. |
 
-[Phân công](../dieu-phoi/README.md) · [Kế hoạch đầy đủ](../game/KE-HOACH.md) · [Lộ trình chi tiết](../game/LO-TRINH.md) · [Lịch sử thay đổi](CHANGELOG.md)
+[Phân công](../dieu-phoi/README.md) · [Thiết kế 14 hệ thống](../game/KE-HOACH.md) · [Câu hỏi khi chơi thử](../game/LO-TRINH.md) · [Lịch sử thay đổi](CHANGELOG.md)

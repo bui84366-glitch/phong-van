@@ -1,6 +1,6 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
-[Trang chính](../README.md) · [Tất cả tệp](tra-cuu/README.md) · [Thứ tự làm game](LO-TRINH-DE-DOC.md) · [Mẫu giao việc](GIAO-VIEC.md)
+[Trang chính](../README.md) · [Tất cả tệp](tra-cuu/README.md) · [Thứ tự làm game](LO-TRINH-DE-DOC.md) · [Mã từng việc](ke-hoach/README.md) · [Mẫu giao việc](GIAO-VIEC.md)
 
 **Bạn chỉ cần đọc phần đầu.** Chọn dòng giống việc bạn đang gặp. Nếu cần nhờ AI sửa, gửi tên dòng cùng điều bạn nhìn thấy. Các số dưới đây dùng để tìm việc, không phải thứ tự phát triển.
 
