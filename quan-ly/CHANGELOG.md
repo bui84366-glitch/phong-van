@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.54
+
+Lưu phối đồ, tách nút ăn và khóa đòn trong lúc né ở sân thử.
+
 ## 0.43.53 · 25/12/2026
 
 [Sân luyện](../tai-nguyen/nhan-vat/san-50/README.md) · Thay mẫu minh họa đơn giản bằng bảng áo năm làng, thêm ảnh xem ngay.

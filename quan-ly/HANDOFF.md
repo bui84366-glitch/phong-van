@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.53
+# Tiếp quản Phong Vân · 0.43.54
+
+## 0.43.54
+
+Lưu phối đồ, tách nút ăn và khóa đòn trong lúc né ở sân thử. Chưa thử máy thật. Tiếp theo kiểm khung hình.
 
 ## 0.43.53 · 25/12/2026
 

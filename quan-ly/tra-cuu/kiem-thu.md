@@ -34,4 +34,5 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [test-battle-edges.js](../../kiem-thu/test-battle-edges.js) | Mã JavaScript |
 | [test-battle.js](../../kiem-thu/test-battle.js) | Mã JavaScript |
 | [test-buoi-dau.py](../../kiem-thu/test-buoi-dau.py) | Công cụ Python |
+| [test-san.py](../../kiem-thu/test-san.py) | Công cụ Python |
 | [test_audio.py](../../kiem-thu/test_audio.py) | Công cụ Python |

@@ -1,0 +1,56 @@
+"""Kiểm sân và hai trang phối đồ bằng Chromium, chạy từ gốc kho."""
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
+from playwright.sync_api import sync_playwright
+from shutil import which
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+server = ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+Thread(target=server.serve_forever, daemon=True).start()
+url = f'http://127.0.0.1:{server.server_port}/tai-nguyen/nhan-vat/san-50/'
+with sync_playwright() as w:
+    browser = w.chromium.launch(executable_path=which('chromium'))
+    p = browser.new_page(viewport={'width':390,'height':844})
+    errors = []
+    p.on('pageerror', lambda e: errors.append(str(e)))
+    p.set_default_timeout(5000)
+    for path in ['phoi.html','tai-ve/Phoi-do-Phong-Van.html']:
+        p.goto(url+path+'#c5-1')
+        p.wait_for_function("choice.textContent.includes('49/162')")
+        p.locator('button').last.click()
+        p.select_option('#hair',index=2)
+        assert p.url.endswith('#c5-2-2')
+        p.reload()
+        p.wait_for_function("choice.textContent.includes('54/162')")
+        p.goto('about:blank')
+        p.goto(url+path)
+        p.wait_for_function("choice.textContent.includes('54/162')")
+        assert p.evaluate("""()=>{
+          let frames=new Set()
+          for(let i=0;i<18;i++)for(let j=0;j<3;j++)for(let t=0;t<3;t++){
+            $('v').value=clans[i][0];family(i);active=j;$('hair').selectedIndex=t;draw()
+            if(location.hash!=='#c'+i+'-'+j+'-'+t)return -1
+            frames.add(document.querySelector('button[aria-pressed=true] canvas').toDataURL())
+          }
+          return frames.size
+        }""")==162
+        assert p.evaluate('document.documentElement.scrollWidth')==390
+        print(path,162)
+    p.goto(url)
+    p.wait_for_function('ready')
+    assert p.evaluate("""()=>{
+      reset();input('dodge');press('j','hit');input('skill');tick(.01)
+      if(player.attack||player.energy!==100)return false
+      for(let i=0;i<20;i++)tick(.02)
+      if(!player.attack)return false
+      reset();press('j','hit')
+      for(let i=0;i<600;i++)tick(.02)
+      return count===10&&!!finished
+    }""")
+    assert not errors, errors
+    print('Sân đạt')
+    browser.close()
+server.shutdown()

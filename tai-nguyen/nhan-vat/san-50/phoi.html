@@ -48,10 +48,24 @@ function draw(){
   b.onclick=()=>{active=j;draw()}
  })
  $('choice').textContent='Mẫu '+String(i+1).padStart(2,'0')+'-'+(active+1)+' · '+$('hair').value+' · Phối '+(i*9+active*3+t+1)+'/162'
+ const code='#c'+i+'-'+active+'-'+t
+ try{localStorage.setItem('phong-van.phoi',code)}catch{}
+ if(location.hash!==code){
+  try{history.replaceState(null,'',code)}catch{location.replace(code)}
+ }
+}
+function restore(){
+ let code=location.hash
+ if(!code)try{code=localStorage.getItem('phong-van.phoi')||''}catch{}
+ const m=code.match(/^#c([0-9]|1[0-7])-([012])(?:-([012]))?$/)
+ const i=m?Number(m[1]):0
+ active=m?Number(m[2]):0
+ $('hair').selectedIndex=Number(m?.[3]||0)
+ $('v').value=clans[i][0];family(i);draw()
 }
 Promise.all([head,badge,mark,suits].map(im=>im.decode())).then(()=>{
- let m=location.hash.match(/^#c(\d+)-([012])$/),i=m&&+m[1]<18?+m[1]:0
- active=m?+m[2]:0;$('v').value=clans[i][0];family(i);draw()
+ restore()
+ window.addEventListener('hashchange',restore)
  $('v').onchange=()=>{family();draw()};$('g').onchange=$('hair').onchange=draw
-})
+}).catch(()=>{$('choice').textContent='Thiếu ảnh. Hãy giải nén đủ thư mục hoặc dùng bản tải riêng.'})
 </script></html>

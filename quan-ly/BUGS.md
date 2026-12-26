@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.53
+# Lỗi và trở ngại · 0.43.54
+
+## 0.43.54
+
+Chưa thử máy thật. Tiếp theo kiểm khung hình.
 
 ## 0.43.53 · 25/12/2026
 

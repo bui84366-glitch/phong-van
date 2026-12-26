@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.53
+# Kiểm tra bàn giao · 0.43.54
+
+## 0.43.54
+
+Chromium 390 px, python kiem-thu/test-san.py đạt 162 mẫu ở mỗi bản, tải lại và giữ đánh sau né.
 
 ## 0.43.53 · 25/12/2026
 

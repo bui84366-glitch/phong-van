@@ -41,6 +41,7 @@ function input(k){
  if(k==='swap'&&!mode){$('who').value=a.id%50+1;reset();return}
  if(k==='food'&&a.food&&a.life<1200){a.food--;a.life=Math.min(1200,a.life+360);return}
  if(time<a.root||time<a.stun)return
+ if(time<a.inv&&['hit','skill'].includes(k))return
  if(k==='jump'&&!a.y&&!a.vy)a.vy=760
  if(k==='dodge'&&time>=a.recharge){
   a.recharge=time+.88;a.inv=time+.26;a.attack=null;a.queue=0
@@ -50,7 +51,7 @@ function input(k){
  if(k==='skill'&&!support(a.id)&&!a.attack&&a.energy>=30){a.energy-=30;attack(a,true)}
 }
 function press(key,k){if(keys.has(key))return;keys.set(key,k);input(k)}
-const keymap={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'jump',Space:'jump',KeyJ:'hit',KeyK:'dodge',KeyL:'skill',KeyA:'left',KeyD:'right'}
+const keymap={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'jump',Space:'jump',KeyJ:'hit',KeyK:'dodge',KeyL:'skill',KeyH:'food',KeyA:'left',KeyD:'right'}
 onkeydown=e=>{if(e.target.tagName==='SELECT'&&e.code.startsWith('Arrow'))return;let k=keymap[e.code];if(k){e.preventDefault();press(e.code,k)}}
 onkeyup=e=>keys.delete(e.code)
 onblur=()=>keys.clear()
@@ -72,7 +73,7 @@ canvas.onpointerdown=e=>{
  if(x<300&&y>660){stick=e.pointerId;steer(e);return}
  if(y>650&&x>1420)press(e.pointerId,y<760?'swap':'hit')
  else if(y>745&&x>1270)input('food')
- else if(y>740&&x>570&&x<1100)input(['hit','dodge','skill','jump','skill'][Math.floor((x-570)/106)])
+ else if(y>740&&x>570&&x<1100)input(['hit','dodge','skill','jump','food'][Math.floor((x-570)/106)])
  else if(y<150&&x>1450&&document.fullscreenElement)document.exitFullscreen()
 }
 canvas.onpointermove=e=>{if(e.pointerId===stick)steer(e)}
@@ -96,7 +97,7 @@ function update(a,b,dt){
    a.dir=v;a.move=true;a.step+=dt*(a.id===37?13:9)
    a.x=clamp(a.x+v*dt*(a.id===37?470:345),85,1585)
   }
-  if(!a.attack&&(a.queue||held('hit'))){if(a.queue)a.queue--;attack(a,false)}
+  if(time>=a.inv&&!a.attack&&(a.queue||held('hit'))){if(a.queue)a.queue--;attack(a,false)}
  }else if(!a.attack){
   a.dir=Math.sign(b.x-a.x)||1
   if(time>=a.next){attack(a,true);a.next=time+2.35}
@@ -205,7 +206,7 @@ function render(){
    c.fillStyle='#402738';c.fillRect(229,y,w,15);c.fillStyle=col;c.fillRect(229,y,w*val,15)
   }
   line(1414,854,18,18,'#2b2321');label(player.food,1414,863,24)
-  ;['Đánh','Né','Kỹ năng','Nhảy','Kỹ năng'].forEach((s,i)=>label(s,623+i*103,893,21,'white',94))
+  ;['Đánh','Né','Kỹ năng','Nhảy','Ăn'].forEach((s,i)=>label(s,623+i*103,893,21,'white',94))
   line(830,826,26,23,'#452322');label(Math.floor(player.energy),830,834,24)
   if(finished||paused)label(paused?'Tạm dừng':finished,835,340,47,'white',1150)
  }

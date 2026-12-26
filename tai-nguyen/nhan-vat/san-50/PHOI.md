@@ -44,3 +44,5 @@ Bấm từng mã khi mở từ gói đã giải nén. Mỗi mã mở một bộ 
 | Làng Đá | Kim Phong | Cổ | [16-1](phoi.html#c15-0) | [16-2](phoi.html#c15-1) | [16-3](phoi.html#c15-2) |
 | Làng Đá | Hỏa Thạch | Đai | [17-1](phoi.html#c16-0) | [17-2](phoi.html#c16-1) | [17-3](phoi.html#c16-2) |
 | Làng Đá | Trọng Nham | Vai | [18-1](phoi.html#c17-0) | [18-2](phoi.html#c17-1) | [18-3](phoi.html#c17-2) |
+
+Trang nhớ lựa chọn trên trình duyệt nếu cho phép lưu. Sao chép liên kết có đuôi như `#c5-2-2` để mở đúng cả tóc và bộ.
