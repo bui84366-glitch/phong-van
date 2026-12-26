@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.100
+# Tiếp quản Phong Vân · 0.43.101
+
+## 0.43.101 · 26/12/2026
+
+Xác minh 8a6f577. Xem [bảng X03](ke-hoach/TIEN-DO.md) và [cách lọc](../kiem-thu/README.md#bảng-tiến-độ-x03). Tạm dừng sau khi lưu.
 
 ## 0.43.100 · 26/12/2026
 

@@ -1,5 +1,7 @@
 # Kế hoạch hoàn thành Phong Vân
 
+**[Bảng tiến độ từng việc và tài nguyên](TIEN-DO.md)**
+
 [Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](08-CHOT-BO-SUNG.md)
 
 **[12 giai đoạn, 10 phiên bản và tiêu chuẩn đối chiếu phim](TU-CO-BAN-DEN-NANG-CAO.md)**

@@ -127,3 +127,4 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.43.98 · 12 giai đoạn, 10 phiên bản sản phẩm, 217 mã có nhóm chính, 2.160 ô TV còn chờ.
 0.43.99 · Chốt X01–X26, đề xuất X27–X32, giữ 217 mã gốc. Tổng 249 mã.
 0.43.100 · X01–X02 có bài kiểm. LH01 còn mở ở cảnh trả bài.
+0.43.101 · Lưu bảng X03. Tạm dừng sau khi xác minh main.

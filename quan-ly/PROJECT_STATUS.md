@@ -1,4 +1,8 @@
-# Tiến độ 0.43.100 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.101 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.101 · 26/12/2026
+
+X03 có bản đọc trên GitHub và lệnh lọc tại máy. 249 việc, 5 nhóm hình. Trạng thái đạt chỉ theo ô đã có chứng cứ.
 
 ## 0.43.100 · 26/12/2026
 

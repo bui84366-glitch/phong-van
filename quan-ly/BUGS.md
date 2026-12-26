@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.100
+# Lỗi và trở ngại · 0.43.101
+
+## 0.43.101 · 26/12/2026
+
+LH01 giữ mở tại K07. Bảng không tự suy ra người hoặc phiên bản còn thiếu. Số ghép và duyệt phụ thuộc xác nhận trong sổ hình.
 
 ## 0.43.100 · 26/12/2026
 

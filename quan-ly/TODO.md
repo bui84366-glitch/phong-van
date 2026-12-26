@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.100
+# Việc tiếp theo · 0.43.101
+
+## 0.43.101 · 26/12/2026
+
+Khi tiếp tục, ưu tiên LH01. Lập lại bảng sau khi cập nhật việc, ghi chú và báo cáo.
 
 ## 0.43.100 · 26/12/2026
 

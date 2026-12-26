@@ -157,3 +157,17 @@ python3 kiem-thu/kiem-tra-ban-giao.py
 ```
 
 Lập ZIP bằng `git archive` từ đúng commit, giữ thư mục ẩn .agents. Thử lại lệnh mặc định sau khi giải nén và so với bản Git. Danh mục giúp nhận biết thiếu hoặc đổi nội dung kể từ lúc lập. Không chứng minh nguồn gốc, không phát hiện điều chưa từng được ghi và không thay thế bản sao lưu.
+
+## Bảng tiến độ X03
+
+[Xem bản đã lưu](../quan-ly/ke-hoach/TIEN-DO.md). Chạy ở gốc kho, dùng Python 3. Mỗi bộ lọc tìm chuỗi con, có thể dùng nhiều bộ lọc cùng lúc. Lọc việc không làm đổi tổng kho hình.
+
+```sh
+python3 kiem-thu/tien-do.py --ma A03
+python3 kiem-thu/tien-do.py --phien-ban V0.1 --nguoi Claude --loi LH01
+python3 kiem-thu/tien-do.py --cho Windows --nguon 01-BUOI --trang-thai Mở
+python3 kiem-thu/tien-do.py --bang-chung TEST_REPORT
+python3 kiem-thu/tien-do.py > quan-ly/ke-hoach/TIEN-DO.md
+```
+
+Chạy dòng cuối sau khi cập nhật danh sách và báo cáo, trước khi lập mục lục. Dữ liệu trạng thái lấy từ tám trang kế hoạch. Người phụ trách và lý do chờ dùng phân công nhóm cùng ghi chú trong tien-do.py, cập nhật khi đổi người hoặc xử lý lỗi. Chưa gán là chưa ghi thông tin riêng. Dùng kiểm-nguồn qua lệnh `python3 kiem-thu/kiem-nguon.py` để so sổ hình với tệp.

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.100
+# Kiểm tra bàn giao · 0.43.101
+
+## 0.43.101 · 26/12/2026
+
+Linux, Python 3. Kiểm A03 còn chờ duyệt băng tay, K06 còn cần Windows, LH01 dẫn tới K07. Kiểm số việc và nhóm hình từ tệp nguồn. Không dùng kết quả này để nghiệm thu V0.1.
 
 ## 0.43.100 · 26/12/2026
 

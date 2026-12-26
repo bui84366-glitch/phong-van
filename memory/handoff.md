@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.101 · [Bảng tiến độ](../quan-ly/ke-hoach/TIEN-DO.md). LH01 còn mở. Dừng theo yêu cầu chủ dự án.
+
 0.43.100 · [LH01 và cách tái hiện](../kiem-thu/DU-LIEU-BUOI-DAU.md). Claude xử lý phần mã cảnh, Codex theo dõi X03.
 
 0.43.99 · [Phạm vi đã chốt và sáu rủi ro](../quan-ly/ke-hoach/08-CHOT-BO-SUNG.md). K01–K10 và M01–M04 dẫn đến V0.1.

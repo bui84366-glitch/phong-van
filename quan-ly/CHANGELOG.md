@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.101 · 26/12/2026
+
+Thêm trình lọc Python và bảng Markdown cho X03. Không sửa mã chơi.
+
 ## 0.43.100 · 26/12/2026
 
 Thêm sơ đồ và hai bài kiểm độc lập đối với dữ liệu cùng cảnh trả bài. Đánh dấu X01–X02 theo phạm vi mô hình.
