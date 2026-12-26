@@ -23,3 +23,22 @@ Mỗi ô 256 × 192, đặt đường chân ở hàng 180. Chiều cao tùy nhó
 Năm người gồm Hạ Phong, Ngọc Liên, Tiểu Hổ, Bạch Dực và Ảnh Lộc. Mỗi người có bốn khung chạy, hai khung chuẩn bị, một khung ra đòn, một khung trúng đòn. Các vai khác có hai khung chạy và hai khung động tác. Chưa có đủ hình riêng cho từng đòn liên hoàn, biểu cảm, ngã, đứng lên hoặc mọi kỹ năng. Né và nhảy dùng lại tư thế. Thông số đấu chỉ để thử.
 
 Các bảng chuyển động và phần nền che chỗ người đứng do ChatGPT dựng thử bằng ImageGen theo ảnh dự án. Chưa duyệt làm chuẩn. Đặc biệt cần so tay áo Hạ Phong, băng tay Đấu, nếp áo, hướng cầm vũ khí khi quay trái và các chi tiết nhỏ. Không thay ảnh gốc hay tự quyết định thay ngoại hình. Các mốc phim trong hồ sơ chỉ phục vụ đối chiếu. Chưa xác minh quyền phát hành thương mại.
+
+## Đấu thử 31–40
+
+Chọn bài cuối, tiến lại gần và bấm L. Mỗi vai tiêu 30 nội lực. Thông số chỉ áp dụng trong sân HTML.
+
+| Vai | Tác dụng thử |
+|---|---|
+| 31 | Hồi 180 máu khi ra đòn |
+| 32 | Đốt mục tiêu trong 1,6 giây |
+| 33 | Tránh đòn trong 0,38 giây |
+| 34 | Lao lên tối đa 185 đơn vị |
+| 35 | Ngắt đòn và hoãn lượt kế của đối thủ |
+| 36 | Giữ chân và gây độc |
+| 37 | Tăng tốc chạy trong 2 giây |
+| 38 | Khóa thuật 3 giây |
+| 39 | Phản lại một đòn trong 1,25 giây |
+| 40 | Kéo bóng giữ chân khi dùng kỹ năng |
+
+Đây là phần thử luật. Vẫn dùng khung cũ, chưa có hình triệu hồi và hoạt ảnh riêng cho từng kỹ năng.

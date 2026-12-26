@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.58
+# Tiếp quản Phong Vân · 0.43.59
+
+## 0.43.59
+
+Thử mười kỹ năng nhóm 31–40 khi đấu Ảnh Lộc trên web. Chưa có hình triệu hồi, chuỗi riêng và cân bằng cuối.
 
 ## 0.43.58
 

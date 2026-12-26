@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.59
+
+Thử mười kỹ năng nhóm 31–40 khi đấu Ảnh Lộc trên web.
+
 ## 0.43.58
 
 Ghép năm vai vào sân luyện B18 độc lập trong Godot.

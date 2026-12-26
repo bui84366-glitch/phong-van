@@ -4,7 +4,7 @@
 
 **Đã duyệt hướng thiết kế ngày 25/12/2026.** Mục tiêu là người chơi vẫn nhận ra từng người khi che tên và bỏ màu trang phục. Dùng chung cách điều khiển dễ học, tạo khác biệt qua dáng nghỉ, nhịp di chuyển, tầm đánh và thời điểm ra đòn.
 
-Đây là kế hoạch cho bản thử. [Sân Godot hiện có](../godot/PHAN-THAN.md) dùng để thử phân thân. Các chuỗi đòn và trận đấu dưới đây chưa được lập trình.
+Đây là kế hoạch cho bản thử. [Sân Godot hiện có](../godot/PHAN-THAN.md) dùng để thử phân thân. [Sân HTML](../tai-nguyen/nhan-vat/san-50/README.md) đã thử một tác dụng mỗi vai 31–40. Chuỗi đòn riêng vẫn cần hoàn thiện.
 
 ## Cùng một nút, mỗi người một cách đánh
 

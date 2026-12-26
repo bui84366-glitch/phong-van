@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.58
+# Việc tiếp theo · 0.43.59
+
+## 0.43.59
+
+Chưa có hình triệu hồi, chuỗi riêng và cân bằng cuối.
 
 ## 0.43.58
 

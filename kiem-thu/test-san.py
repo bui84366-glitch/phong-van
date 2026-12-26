@@ -63,6 +63,26 @@ with sync_playwright() as w:
       for(let i=0;i<600;i++)tick(.02)
       return count===10&&!!finished
     }""")
+    assert p.evaluate("""()=>{
+      $('mode').selectedIndex=5
+      for(let id=31;id<=40;id++){
+        $('who').value=id;reset()
+        player.life=800;enemy.x=700;enemy.next=1.1
+        input('skill')
+        if(player.energy!==70)return false
+        for(let i=0;i<100&&count===0;i++)tick(.01)
+        if(!count||![player.life===980,enemy.burn>time,player.inv>time,player.x>550,
+          enemy.next>2.5,enemy.root>time&&enemy.burn>time,player.buff>time,
+          enemy.seal>time,player.buff>time,enemy.root>time][id-31])return false
+        if(id===39){
+          const hp=enemy.life
+          enemy.attack=null;enemy.x=player.x+105;enemy.next=time
+          for(let j=0;j<90;j++)tick(.01)
+          if(player.life!==800||enemy.life>=hp)return false
+        }
+      }
+      return true
+    }""")
     assert not errors, errors
     print('Sân đạt')
     browser.close()

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.58
+# Kiểm tra bàn giao · 0.43.59
+
+## 0.43.59
+
+Chromium kiểm tiêu hao, tác dụng mười vai ở cự ly 150 và phản đòn Nguyệt Hà.
 
 ## 0.43.58
 

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.58
+# Lỗi và trở ngại · 0.43.59
+
+## 0.43.59
+
+Chưa có hình triệu hồi, chuỗi riêng và cân bằng cuối.
 
 ## 0.43.58
 
