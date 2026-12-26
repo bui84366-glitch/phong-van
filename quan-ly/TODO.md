@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.82
+# Việc tiếp theo · 0.43.83
+
+## 0.43.83
+
+Chờ duyệt Mẫu 103–107. Tiếp theo trong danh sách là Tobirama.
 
 ## 0.43.82
 

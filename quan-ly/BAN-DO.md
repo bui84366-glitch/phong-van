@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[Mẫu 103–107](../tai-nguyen/nhan-vat/mau-103-107/README.md)
+
 [Mẫu 98–102](../tai-nguyen/nhan-vat/mau-98-102/README.md)
 
 [Nhóm 92–97 · Làng Đá](../tai-nguyen/nhan-vat/mau-92-97/README.md)

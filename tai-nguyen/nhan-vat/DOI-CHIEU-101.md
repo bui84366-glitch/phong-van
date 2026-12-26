@@ -1,12 +1,12 @@
 # Đối chiếu 101 vai với ảnh Phong Vân
 
-Theo [danh sách trong kho](../../tai-lieu/NHAN-VAT-101.csv), có 46 dòng nối được với mẫu tương ứng hoặc gợi ý và 55 dòng chưa tìm thấy mẫu riêng. Phạm vi gồm 101 dòng của tệp này, chưa bao quát toàn bộ phim.
+Theo [danh sách trong kho](../../tai-lieu/NHAN-VAT-101.csv), có 51 dòng nối được với mẫu tương ứng hoặc gợi ý và 50 dòng chưa tìm thấy mẫu riêng. Phạm vi gồm 101 dòng của tệp này, chưa bao quát toàn bộ phim.
 
 Dựa trên [hồ sơ 01–50](san-50/HO-SO.md), bảng 51–60 và từng hồ sơ sau đó. Không tính các tham khảo nghề, huy hiệu hay kỹ năng đơn lẻ. Trường Vũ điều khiển sáu thân. Mẫu thân đại diện được ghi riêng. Sakon và Ukon giữ hai dòng theo tệp nguồn, cần rà hồ sơ chung trước khi vẽ.
 
 **Thứ tự còn lại**
 
-Sasori → Hidan → Kakuzu → Zetsu → Hashirama → Tobirama → Rasa → Mu → Gengetsu → Yagura → Yugito → Roshi → Han → Utakata → Fu → Ao → Baki → Kimimaro → Tayuya → Kidomaru → Sakon → Ukon → Jirobo → Dosu → Zaku → Kin → Karin → Suigetsu → Jugo → Darui → C → Omoi → Karui → Samui → Kurotsuchi → Hanzo → Yahiko → Madara → Izuna → Kushina → Fugaku → Mikoto → Sakumo → Ebisu → Hayate → Genma → Ayame → Tazuna → Inari → Guren → Yukimaru → Sora → Hotaru → Dokku → Miina
+Tobirama → Rasa → Mu → Gengetsu → Yagura → Yugito → Roshi → Han → Utakata → Fu → Ao → Baki → Kimimaro → Tayuya → Kidomaru → Sakon → Ukon → Jirobo → Dosu → Zaku → Kin → Karin → Suigetsu → Jugo → Darui → C → Omoi → Karui → Samui → Kurotsuchi → Hanzo → Yahiko → Madara → Izuna → Kushina → Fugaku → Mikoto → Sakumo → Ebisu → Hayate → Genma → Ayame → Tazuna → Inari → Guren → Yukimaru → Sora → Hotaru → Dokku → Miina
 
 | STT nguồn | Vai tham khảo | Mẫu Phong Vân |
 |---|---|---|
@@ -36,12 +36,12 @@ Sasori → Hidan → Kakuzu → Zetsu → Hashirama → Tobirama → Rasa → Mu
 | 24 | Pain | [101 · Sáu thân một ý chí](mau-98-102/101-sau-than/README.md) · một thân đại diện |
 | 25 | Konan | [64 · Chỉ Diên](mau-61-70/64-chi-dien/README.md) |
 | 26 | Deidara | [102 · Thợ đất sét](mau-98-102/102-tho-dat-set/README.md) |
-| 27 | Sasori | Chưa tìm thấy mẫu riêng |
-| 28 | Hidan | Chưa tìm thấy mẫu riêng |
-| 29 | Kakuzu | Chưa tìm thấy mẫu riêng |
-| 30 | Zetsu | Chưa tìm thấy mẫu riêng |
+| 27 | Sasori | [103 · Người múa rối cát đỏ](mau-103-107/103-mua-roi/README.md) |
+| 28 | Hidan | [104 · Kẻ bất tử](mau-103-107/104-bat-tu/README.md) |
+| 29 | Kakuzu | [105 · Kẻ nhiều tim](mau-103-107/105-nhieu-tim/README.md) |
+| 30 | Zetsu | [106 · Người trắng mọc từ đất](mau-103-107/106-trang-ban-sao/README.md) · nhánh trắng |
 | 31 | Obito | [66 · Ảnh Không](mau-61-70/66-anh-khong/README.md) |
-| 32 | Hashirama | Chưa tìm thấy mẫu riêng |
+| 32 | Hashirama | [107 · Lâm Tổ](mau-103-107/107-lam-to/README.md) |
 | 33 | Tobirama | Chưa tìm thấy mẫu riêng |
 | 34 | Hiruzen | [29 · Ông Cổ Tùng](mau-21-30/29-co-tung/README.md) |
 | 35 | Minato | [30 · Hoàng Quang](mau-21-30/30-hoang-quang/README.md) |

@@ -952,6 +952,58 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [viet.png](../../tai-nguyen/nhan-vat/kiem-b18/viet.png) | Ảnh |
 | [xem.html](../../tai-nguyen/nhan-vat/kiem-b18/xem.html) | Trang web |
 
+## tai-nguyen/nhan-vat/mau-103-107
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [103-107.png](../../tai-nguyen/nhan-vat/mau-103-107/103-107.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-103-107/103-mua-roi
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [103-mua-roi.png](../../tai-nguyen/nhan-vat/mau-103-107/103-mua-roi/103-mua-roi.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-103-107/103-mua-roi/README.md) | 103 · Người múa rối cát đỏ |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-103-107/103-mua-roi/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-103-107/104-bat-tu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [104-bat-tu.png](../../tai-nguyen/nhan-vat/mau-103-107/104-bat-tu/104-bat-tu.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-103-107/104-bat-tu/README.md) | 104 · Kẻ bất tử |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-103-107/104-bat-tu/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-103-107/105-nhieu-tim
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [105-nhieu-tim.png](../../tai-nguyen/nhan-vat/mau-103-107/105-nhieu-tim/105-nhieu-tim.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-103-107/105-nhieu-tim/README.md) | 105 · Kẻ nhiều tim |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-103-107/105-nhieu-tim/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-103-107/106-trang-ban-sao
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [106-trang-ban-sao.png](../../tai-nguyen/nhan-vat/mau-103-107/106-trang-ban-sao/106-trang-ban-sao.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-103-107/106-trang-ban-sao/README.md) | 106 · Người trắng mọc từ đất |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-103-107/106-trang-ban-sao/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-103-107/107-lam-to
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [107-lam-to.png](../../tai-nguyen/nhan-vat/mau-103-107/107-lam-to/107-lam-to.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-103-107/107-lam-to/README.md) | 107 · Lâm Tổ |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-103-107/107-lam-to/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-103-107
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-103-107/README.md) | Mẫu 103–107 · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/mau-21-30
 
 | Mở tệp | Nội dung hoặc loại |

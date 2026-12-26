@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.82
+# Lỗi và trở ngại · 0.43.83
+
+## 0.43.83
+
+Mẫu 106 mới thể hiện nhánh trắng. Chưa xác định tạo hình cho nhánh đen.
 
 ## 0.43.82
 

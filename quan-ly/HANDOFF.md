@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.82
+# Tiếp quản Phong Vân · 0.43.83
+
+## 0.43.83
+
+[Mẫu 103–107](../tai-nguyen/nhan-vat/mau-103-107/README.md) · Tiếp tục theo [bảng 101 vai](../tai-nguyen/nhan-vat/DOI-CHIEU-101.md).
 
 ## 0.43.82
 

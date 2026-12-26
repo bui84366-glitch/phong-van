@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.82
+# Kiểm tra bàn giao · 0.43.83
+
+## 0.43.83
+
+Kiểm PNG và điểm chân của Mẫu 103–107 bằng Node.js và ImageMagick. Đã xem bóng lật và ảnh nhỏ trên nền tối. Chưa thử trên điện thoại.
 
 ## 0.43.82
 
