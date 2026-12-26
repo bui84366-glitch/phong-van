@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.89
+# Tiếp quản Phong Vân · 0.43.90
+
+## 0.43.90 · 26/12/2026
+
+Bắt đầu từ [trang chính](../README.md). Dùng [bản đồ lỗi](BAN-DO.md), [thư viện theo việc](../tai-nguyen/TRA-NHANH.md) và [biên bản dọn kho](DON-KHO.md). Không xóa bản gốc hay đổi mã game.
 
 ## 0.43.89 · 26/12/2026
 

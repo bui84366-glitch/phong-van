@@ -11,6 +11,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [DE-XUAT-CHATGPT.md](../../tai-nguyen/DE-XUAT-CHATGPT.md) | Đề xuất bộ tài nguyên của ChatGPT · 25/12/2026 |
 | [DOI-CHIEU.md](../../tai-nguyen/DOI-CHIEU.md) | Hình ảnh và âm thanh của dự án |
 | [README.md](../../tai-nguyen/README.md) | Tài nguyên hình · đợt 1 |
+| [TRA-NHANH.md](../../tai-nguyen/TRA-NHANH.md) | Tra tài nguyên theo việc |
 
 ## tai-nguyen/am-thanh
 

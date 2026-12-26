@@ -1,61 +1,5 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
-[Rà nhân vật 01–117](../tai-nguyen/nhan-vat/KIEM-01-117.md)
-
-[Mẫu 113–117](../tai-nguyen/nhan-vat/mau-113-117/README.md)
-
-[Mẫu 108–112](../tai-nguyen/nhan-vat/mau-108-112/README.md)
-
-[Mẫu 103–107](../tai-nguyen/nhan-vat/mau-103-107/README.md)
-
-[Mẫu 98–102](../tai-nguyen/nhan-vat/mau-98-102/README.md)
-
-[Nhóm 92–97 · Làng Đá](../tai-nguyen/nhan-vat/mau-92-97/README.md)
-
-[Nhóm 86–91 · Làng Mây](../tai-nguyen/nhan-vat/mau-86-91/README.md)
-
-[Nhóm 81–85 · Làng Sương Mù](../tai-nguyen/nhan-vat/mau-81-85/README.md)
-
-[Đối chiếu 61–80](../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md)
-
-[Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
-
-[Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
-
-[TH-01 · Thuật, trang bị và giao dịch](../game/he-thong/THUAT-VA-TRANG-BI.md) · Phân biệt phương án C đã chốt với các đề xuất.
-
-[Phối đồ 0.43.53](../tai-nguyen/nhan-vat/san-50/PHOI.md) · Có bản tải lẻ, đang chờ duyệt.
-
-**[Sân luyện 50 người](../tai-nguyen/nhan-vat/san-50/README.md)** · [Xem hồ sơ](../tai-nguyen/nhan-vat/san-50/HO-SO.md) · [Phối đồ](../tai-nguyen/nhan-vat/san-50/PHOI.md) · [Duyệt mẫu 51–60](../tai-nguyen/nhan-vat/mau-51-60/README.md). Bản trình duyệt thử riêng. Giữ nguyên B18 và các ảnh gốc.
-
-**[B18 · 50 ảnh gốc và năm nhịp đánh thử](../tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc.
-
-**[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](../tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
-
-**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
-
-**[Nhóm 31–40 · Xem hai bảng và từng nhân vật](../tai-nguyen/nhan-vat/mau-31-40/README.md)** · Sáu người lớn và bốn học viên theo hướng D.
-
-**[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](../game/PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.
-
-**[Xem mẫu 21–30 và ảnh riêng từng người](../tai-nguyen/nhan-vat/mau-21-30/README.md)** · Tám thầy cô của bốn làng, ông Cổ Tùng và Hoàng Quang.
-
-**[Xem 10 nhân vật 11–20 đã chốt](../tai-nguyen/nhan-vat/chot-11-20/README.md)** · [Chuẩn tạo hình 01–05](../tai-nguyen/nhan-vat/chot-05/README.md) · [Mẫu 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md)
-
-25/12/2026 · Lấy năm mẫu đầu gồm Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín và Thanh Trúc làm chuẩn chính khi vẽ mới hoặc sửa nhân vật. Đối chiếu tỷ lệ đầu và thân, nét mặt, viền, màu và tư thế với cả nhóm. Giữ đặc điểm riêng theo hồ sơ từng người. Tranh rừng trúc dùng để xem cách đặt nhân vật trong cảnh.
-
-25/12/2026 · [Mẫu đứng 06–10](../tai-nguyen/nhan-vat/chot-06-10/README.md) · Lá dùng nón sen nhỏ hơn có ếch vàng. Kính có gấu váy ngắn hơn. Giữ nguyên nữ kiếm khách, Đấu và Bím.
-
-25/12/2026 · [Năm nhân vật đã chốt](../tai-nguyen/nhan-vat/chot-05/README.md) · Hạ Phong dùng B bên phải. Mọi lần tạo hoặc sửa nhân vật phải đối chiếu nét tranh rừng trúc, bám sát phim và giữ đặc điểm riêng từng người.
-
-[Sổ nhân vật · 19 trang và kế hoạch vẽ](../tai-nguyen/nhan-vat/ra-soat/README.md) · 25/12/2026
-
-[10 ảnh giao diện](../game/giao-dien/README.md) · Xem theo mã 01–09, gồm các trạng thái 03A–B và 05A–C.
-
-[Giao diện chức năng và thứ tự triển khai](../game/GIAO-DIEN-CHUC-NANG.md)
-
-05 · [B18](../game/DIEU-KHIEN-B18.md) · Cần trái, nhảy, đổi mục tiêu, cơm, hồi chiêu và phép thử cảm ứng.
-
 [Trang chính](../README.md) · [Tất cả tệp](tra-cuu/README.md) · [Thứ tự làm game](LO-TRINH-DE-DOC.md) · [Mẫu giao việc](GIAO-VIEC.md)
 
 **Bạn chỉ cần đọc phần đầu.** Chọn dòng giống việc bạn đang gặp. Nếu cần nhờ AI sửa, gửi tên dòng cùng điều bạn nhìn thấy. Các số dưới đây dùng để tìm việc, không phải thứ tự phát triển.
@@ -67,11 +11,17 @@
 | 03 · Nói chuyện mãi chưa qua bài | [Buổi học đầu](LO-TRINH-DE-DOC.md) | Gặp đủ bốn bạn và báo thầy. Khách trong tranh không tính vào bài. |
 | 04 · Mất tiến độ hoặc nhận thưởng hai lần | [Kết quả thử](TEST_REPORT.md) | Mở lại đúng người, đúng số đòn, đúng điểm. Không xóa hồ sơ để chữa lỗi. |
 | 05 · Nhảy, đánh hoặc gọi bóng | [Cách chơi sân tập](../godot/PHAN-THAN.md) | Thử sát bậc, khi có tám bóng và sau đổi chỗ. Người thật vẫn dễ nhận ra. |
-| 06 · Hình người, trang phục hoặc hiệu ứng | [Các mẫu học viên](../tai-nguyen/ve-lai/ban-cung-lop/README.md) · [Hiệu ứng](../tai-nguyen/ve-lai/hieu-ung/xem.png) | Mẫu 04 đang thử. Chưa duyệt hàng loạt. Giữ các mẫu cũ để so. |
+| 06 · Hình người, trang phục hoặc hiệu ứng | [Tra 117 nhân vật](../tai-nguyen/nhan-vat/README.md) · [Mẫu cũ](../tai-nguyen/ve-lai/ban-cung-lop/README.md) · [Hiệu ứng](../tai-nguyen/ve-lai/hieu-ung/xem.png) | Dùng [Hướng D](../game/PHONG-CACH-D.md) và B18. Giữ cỡ đã tăng 5%. Mẫu 04 dùng để đối chiếu. |
 | 07 · Tiếng sai hoặc mất tiếng | [Cách nghe thử](../godot/AM-THANH.md) | Phân biệt đòn hụt với trúng, tắt nhạc riêng với tắt toàn bộ âm. |
 | 08 · Cốt truyện và nhiệm vụ | [Chín bài](../game/COT-TRUYEN.md) · [38 chặng](../game/HANH-TRINH.md) | Ghi rõ bài nào mới thiết kế. Không suy từ số tranh hay bản nhạc ra số màn chơi được. |
 | 09 · Bản web cũ | [Mở bản cũ](../README.md) | Lỗi chỉ gặp ở bản web thì kiểm riêng bản web. |
 | 10 · Chơi chung, thiết bị và chi phí | [Yêu cầu](../tai-lieu/YEU-CAU.md) · [Kết nối](../tai-lieu/KET-NOI.md) | Chưa xác nhận tải thật. Xin duyệt trước khi thuê máy chủ hoặc phát hành. |
+
+## Tra theo tính năng
+
+- **Hình, tiếng, phông và trang phục** · [Tra nhanh](../tai-nguyen/TRA-NHANH.md) → [các mẫu cần sửa](../tai-nguyen/nhan-vat/KIEM-01-117.md).
+- **Sân luyện B18** · [Điều khiển](../game/DIEU-KHIEN-B18.md) → [cảnh](../godot/canh/san_luyen.gd) → [bài kiểm riêng](../godot/thu/san_luyen.gd). Đối chiếu [kỹ năng 31–40](../game/CHIEN-DAU-TUNG-NHAN-VAT.md) ở sân HTML.
+- **Thi và nhận thuật** · [Thi học thuật](../game/he-thong/THI-HOC-THUAT.md) → [luật](../godot/luat/thi_hoc_thuat.gd) → [bài kiểm](../godot/thu/thu_thi_hoc_thuat.gd). Tra [nguồn thuật và trang bị](../game/he-thong/THUAT-VA-TRANG-BI.md) khi xét khả năng trao đổi. Phương án C đã chốt, các đề xuất còn lại cần xem riêng.
 
 ## Dành cho người sửa và AI
 

@@ -2,7 +2,7 @@
 
 [Trang chính](../README.md) · [Bằng chứng kiểm tra](TEST_REPORT.md) · [Các quyết định đã ghi](../tai-lieu/NHAT-KY-CAU-HOI.md)
 
-**25/12/2026** · Dự án vẫn đang xác định phạm vi. Có thể thử từng cảnh riêng. Chưa thể chơi xuyên suốt 38 chặng hay gặp người chơi khác trên mạng.
+**26/12/2026** · Dự án vẫn đang xác định phạm vi. Có thể thử từng cảnh riêng. Chưa thể chơi xuyên suốt 38 chặng hay gặp người chơi khác trên mạng.
 
 ## Việc đầu tiên bạn có thể tự xem
 
@@ -27,7 +27,7 @@ Nếu bị kẹt, chỉ cần ghi kiểu “Tôi gặp Kính rồi, mở lại v
 
 ## Những việc cần bạn quyết định
 
-- **Bây giờ** · [Mẫu 04 · lịch sử](https://github.com/bui84366-glitch/phong-van/blob/03bc179976aabe2049abac960c6bba556bc2b5d2/tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png) có đủ dễ phân biệt trong sân để vẽ tiếp động tác không? Nên chỉnh từng người trước khi vẽ hàng loạt để tránh làm lại cả bộ.
+- **Nhân vật** · Kiểm [08, 46, 51–60, 65 và 115](../tai-nguyen/nhan-vat/KIEM-01-117.md) trước khi mở rộng động tác. Dừng ở 117. [Mẫu 04 · lịch sử](https://github.com/bui84366-glitch/phong-van/blob/03bc179976aabe2049abac960c6bba556bc2b5d2/tai-nguyen/ve-lai/ban-cung-lop/nam-nguoi-04.png) dùng để so lại các lần thử.
 - **Sau khi chốt dáng** · Chọn hiệu ứng giữ hoặc sửa trong [bảng mười mẫu](../tai-nguyen/ve-lai/hieu-ung/xem.png). Nên thử gọi bóng và đổi chỗ trước vì bóng có thể che người thật.
 - **Trước bài chung** · Chốt cách ghép bạn, tính phần đang làm dở, điều kiện đạt và phạm vi thi. Giữ quyết định đã có về tự luyện và vào bài khi thầy gọi. [Xem căn cứ và phương án thử](../tai-lieu/YEU-CAU.md).
 - **Trước khi chi tiền hoặc công bố** · Duyệt ngân sách máy chủ, tên phát hành và phạm vi công bố. Kiểm tra quyền dùng hình, âm thanh và nội dung trước khi phát hành.
@@ -37,7 +37,7 @@ Nếu bị kẹt, chỉ cần ghi kiểu “Tôi gặp Kính rồi, mở lại v
 | Vấn đề | Cách xử lý |
 |---|---|
 | [Thống kê tư liệu](../tai-lieu/BO-KY-NANG.md) ghi thiếu bốn mẫu gốc và hai ảnh AI thử nghiệm. | Giữ riêng ảnh dựng lại. Khi có bản gốc, đối chiếu nguồn và quyền dùng rồi bổ sung. |
-| Phong cách sân mẫu 2 đã chốt, dáng học viên 04 đang thử. Tranh hộ tống có vai trò nhân vật khác. | Giữ [mẫu sân đã chọn](../game/THIET-KE.md). Duyệt dáng không đổi cốt truyện hoặc luật tổ đội. |
+| Sân B18 đã chốt. Dùng [Hướng D](../game/PHONG-CACH-D.md) và năm mẫu chuẩn. Mẫu 04 thuộc lịch sử. Tranh hộ tống có vai trò nhân vật khác. | Giữ [mẫu sân đã chọn](../game/THIET-KE.md). Duyệt dáng không đổi cốt truyện hoặc luật tổ đội. |
 | Có âm thanh cho 38 mốc nên dễ tưởng đã có đủ cảnh. | Theo dõi riêng [âm thanh](../godot/AM-THANH.md), [kịch bản](../game/THIET-KE-TONG-THE.md) và [phần đã chạy](PROJECT_STATUS.md). |
 | Báo cáo cũ còn ghi việc đã làm. | Đọc mục đầu mỗi báo cáo. Khi đổi mẫu hoặc thêm cảnh, cập nhật trang chính, việc tiếp theo và kết quả kiểm cùng lượt. |
 

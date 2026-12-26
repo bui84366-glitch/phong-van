@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.90 · 26/12/2026
+
+Sắp xếp README, bản đồ, thư viện, danh sách nhân vật và lộ trình ngắn. Đưa 12 tệp đệm cũ ra ngoài thư mục làm việc. Giữ 111 nhóm trùng có lý do.
+
 ## 0.43.89 · 26/12/2026
 
 Bãi luyện chuông ven suối. Hai chuông trang trí trên cây và giá tập ngoài lối đi. Không sửa sân B18 hay mã game.

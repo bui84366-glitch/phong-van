@@ -1,5 +1,7 @@
 # Thư mục game
 
+[Chín bài học](COT-TRUYEN.md) · [38 chặng](HANH-TRINH.md) · [Thi học thuật](he-thong/THI-HOC-THUAT.md) · [Phân loại thuật](he-thong/THUAT-VA-TRANG-BI.md) · [Bản đồ lỗi](../quan-ly/BAN-DO.md)
+
 [Giao diện chức năng và thứ tự triển khai](GIAO-DIEN-CHUC-NANG.md)
 
 **[Sân thử chiến đấu](san-thu/)** · [Lộ trình](LO-TRINH.md) · [Bản cũ](../ban-thu/). Công cụ web độc lập để so hình và thử luật. Bản chính nằm trong [Godot](../godot/).

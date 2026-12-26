@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.89
+# Lỗi và trở ngại · 0.43.90
+
+## 0.43.90 · 26/12/2026
+
+Trang chính lẫn hướng dẫn cũ và mẫu đã chốt. Danh sách tên riêng chỉ đến 50. Đã gom lại và đối chiếu đích liên kết. Vẫn còn các điểm cần rà hình [08, 46 và nhóm sau 50](../tai-nguyen/nhan-vat/KIEM-01-117.md).
 
 ## 0.43.89 · 26/12/2026
 

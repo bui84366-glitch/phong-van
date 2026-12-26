@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.89
+# Kiểm tra bàn giao · 0.43.90
+
+## 0.43.90 · 26/12/2026
+
+Linux, Python 3.12. So các đích liên kết tại d6229dc của trang chính, bản đồ việc, lộ trình ngắn và README của game, tài nguyên, nhân vật với sáu trang mới cùng trang tra nhanh. Giữ đủ 237 đích. Kiểm số liên tục 01–117, 117 đường dẫn hồ sơ và 117 PNG riêng. Kiểm mục lục và bàn giao trên bản sao sạch. Chưa thử Windows hay cảm ứng thật ở mốc này.
 
 ## 0.43.89 · 26/12/2026
 

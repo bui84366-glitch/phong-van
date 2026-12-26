@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.89
+# Việc tiếp theo · 0.43.90
+
+## 0.43.90 · 26/12/2026
+
+Tiếp theo, Codex chia nhỏ lộ trình từ kiểm buổi học đến bản phát hành, gắn người phụ trách, điều kiện đạt và bằng chứng. Giữ mốc chờ duyệt 117.
 
 ## 0.43.89 · 26/12/2026
 

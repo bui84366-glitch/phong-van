@@ -1,5 +1,9 @@
 # Tiếp quản Phong Vân
 
+0.43.90 · Xem [bàn giao](../quan-ly/HANDOFF.md), [tra tài nguyên](../tai-nguyen/TRA-NHANH.md) và [biên bản](../quan-ly/DON-KHO.md). Giữ B18, năm mẫu chuẩn và mốc dừng 117.
+
+## Các mốc trước
+
 0.43.75 · Đối chiếu phim, thi lại đúng kỳ, đấu phụ và lưu ba thuật để chọn hai. Chưa nối màn chơi và máy chủ. Mốc thuật thứ mười vẫn để ngỏ.
 
 0.43.74 · Xét ba người trụ lại, lưu tiến độ và khóa đúng kỳ thi kế tiếp. Chưa nối trận online và cảnh sau tốt nghiệp. Mốc thuật thứ mười chờ chốt.

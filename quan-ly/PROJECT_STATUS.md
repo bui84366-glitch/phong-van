@@ -1,4 +1,8 @@
-# Tiến độ 0.43.89 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.90 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.90 · 26/12/2026
+
+Giai đoạn 01. Đã sắp lại lối vào bốn cảnh, các tài nguyên và danh sách [117 nhân vật](../tai-nguyen/nhan-vat/README.md). Giữ nguyên giới hạn chơi đơn từng cảnh.
 
 ## 0.43.89 · 26/12/2026
 
