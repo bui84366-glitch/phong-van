@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.54
+# Kiểm tra bàn giao · 0.43.55
+
+## 0.43.55
+
+Kiểm ảnh nguồn và 55 dáng đứng, 220 khung. Kênh trong suốt khớp, không trùng trong từng bảng, không chạm mép ô. WebP sai màu trung bình tối đa 8,66 trên 255.
 
 ## 0.43.54
 

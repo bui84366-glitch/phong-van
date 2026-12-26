@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.54
+# Việc tiếp theo · 0.43.55
+
+## 0.43.55
+
+Cần duyệt tay cầm, nét mặt và chân trụ bằng mắt.
 
 ## 0.43.54
 

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.55
+
+Thêm bảng đối chiếu hai hướng và kiểm 275 ô ảnh.
+
 ## 0.43.54
 
 Lưu phối đồ, tách nút ăn và khóa đòn trong lúc né ở sân thử.

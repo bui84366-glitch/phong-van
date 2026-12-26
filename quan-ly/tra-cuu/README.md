@@ -2,7 +2,7 @@
 
 [Trang chính](../../README.md) · [Tìm theo việc cần sửa](../BAN-DO.md)
 
-**2326 tệp** kể cả tệp ẩn và mục lục. Chọn một nhóm rồi tìm theo tên trong trang. Mỗi tên mở đúng bản gốc. Tệp ZIP được tính là một gói. Số tệp không đo tiến độ.
+**2328 tệp** kể cả tệp ẩn và mục lục. Chọn một nhóm rồi tìm theo tên trong trang. Mỗi tên mở đúng bản gốc. Tệp ZIP được tính là một gói. Số tệp không đo tiến độ.
 
 | Nhóm | Số tệp | Bên trong |
 |---|---:|---|
@@ -13,10 +13,10 @@
 | [tai-lieu](tai-lieu.md) | 28 | Yêu cầu, quyết định và nguồn đối chiếu |
 | [game](game.md) | 56 | Truyện, thiết kế, luật và mô phỏng |
 | [godot](godot.md) | 360 | Bản thử trên máy, cảnh, luật và bài kiểm |
-| [tai-nguyen](tai-nguyen.md) | 1250 | Kho hình, tiếng và các mẫu đang duyệt |
+| [tai-nguyen](tai-nguyen.md) | 1251 | Kho hình, tiếng và các mẫu đang duyệt |
 | [bo-tai-nguyen](bo-tai-nguyen.md) | 483 | Bộ tư liệu đầu vào để đối chiếu |
 | [ban-thu](ban-thu.md) | 17 | Bản web cũ để so sánh |
-| [kiem-thu](kiem-thu.md) | 18 | Công cụ kiểm tra và danh mục bảo toàn |
+| [kiem-thu](kiem-thu.md) | 19 | Công cụ kiểm tra và danh mục bảo toàn |
 | [dieu-phoi](dieu-phoi.md) | 35 | Phân công giữa các bên |
 | [.agents](agents.md) | 32 | Hướng dẫn theo vai trò |
 | [.github](github.md) | 1 | Chỉ dẫn cho trợ lý trên GitHub |

@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.55 · Thêm bảng đối chiếu hai hướng và kiểm 275 ô ảnh. Cần duyệt tay cầm, nét mặt và chân trụ bằng mắt.
+
 0.43.54 · Lưu phối đồ, tách nút ăn và khóa đòn trong lúc né ở sân thử. Chưa thử máy thật. Tiếp theo kiểm khung hình.
 
 [Phối đồ 0.43.53](../tai-nguyen/nhan-vat/san-50/PHOI.md) · Có bản tải lẻ, đang chờ duyệt.

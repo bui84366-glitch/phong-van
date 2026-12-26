@@ -1451,6 +1451,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [ho-so.json](../../tai-nguyen/nhan-vat/san-50/ho-so.json) | Dữ liệu |
 | [index.html](../../tai-nguyen/nhan-vat/san-50/index.html) | Trang web |
 | [khoang-san.webp](../../tai-nguyen/nhan-vat/san-50/khoang-san.webp) | Tệp dự án |
+| [kiem.html](../../tai-nguyen/nhan-vat/san-50/kiem.html) | Trang web |
 | [nam-lang.jpg](../../tai-nguyen/nhan-vat/san-50/nam-lang.jpg) | Ảnh |
 
 ## tai-nguyen/nhan-vat/san-50/nghi

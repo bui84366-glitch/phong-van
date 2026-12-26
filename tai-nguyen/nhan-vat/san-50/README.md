@@ -1,5 +1,7 @@
 # Sân luyện Phong Vân · 50 người
 
+[So từng khung và lật hướng](kiem.html) · Ảnh đầu mỗi hàng là mẫu gốc.
+
 [50 hồ sơ kèm ảnh](HO-SO.md) · [Thử đồ 18 tộc](PHOI.md) · [Xem 10 người tiếp theo](../mau-51-60/README.md) · [B18 gốc](../../../game/anh-mau/san-nam-nguoi-b18.png)
 
 ![Mẫu 01–50 từ trái sang phải](tong.jpg)

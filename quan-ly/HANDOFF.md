@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.54
+# Tiếp quản Phong Vân · 0.43.55
+
+## 0.43.55
+
+Thêm bảng đối chiếu hai hướng và kiểm 275 ô ảnh. Cần duyệt tay cầm, nét mặt và chân trụ bằng mắt.
 
 ## 0.43.54
 

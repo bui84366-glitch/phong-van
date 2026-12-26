@@ -1,0 +1,28 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Đối chiếu động tác</title>
+<style>
+body{background:#122731;color:#fff;font:16px system-ui;margin:auto;max-width:1120px;padding:12px}
+nav{position:sticky;top:0;background:#122731;padding:10px 0;z-index:1}
+label,a{color:#ffdc8c;margin-right:12px}article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(148px,100%),1fr));gap:4px}
+figure{margin:0;text-align:center;background:#34505a;padding-bottom:6px}img{width:100%;display:block;background:linear-gradient(transparent 93%,#ffc35b 93%,#ffc35b 94%,transparent 94%)}
+.flip img{transform:scaleX(-1)}.mono img{filter:grayscale(1)}.blind h2{visibility:hidden}
+</style>
+<nav><a href="index.html">Về sân</a><label><input type="checkbox" value="flip">Quay trái</label><label><input type="checkbox" value="mono">Đơn sắc</label><label><input type="checkbox" value="blind">Ẩn tên</label></nav>
+<h1>50 nhân vật · 220 khung</h1><p>Vạch vàng ở hàng 180. So tay cầm, chân trụ và đường viền với ảnh đứng đầu hàng. Số khung tính từ 0.</p>
+<script src="du-lieu.js"></script><script>
+for(const box of document.querySelectorAll('input'))box.onchange=()=>document.body.classList.toggle(box.value,box.checked)
+for(const {id,ten} of people){
+ const code=String(id).padStart(2,'0'),main=[1,31,37,38,40].includes(id)
+ const title=document.createElement('h2'),row=document.createElement('article')
+ title.textContent=code+' · '+ten
+ document.body.append(title,row)
+ function frame(path,name){
+  const fig=document.createElement('figure'),img=new Image()
+  img.src=path+'.png';img.alt=name
+  fig.append(img,name);row.append(fig)
+ }
+ frame('anh/'+code,'Gốc')
+ if(id>=46)frame('nghi/'+code,'Nghỉ')
+ for(let n=0;n<(main?8:4);n++)frame((main?'dong/':'vai/')+code+'-'+n,'Khung '+n)
+}
+</script></html>

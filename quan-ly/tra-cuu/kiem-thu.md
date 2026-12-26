@@ -15,6 +15,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [game-test-record.schema.json](../../kiem-thu/game-test-record.schema.json) | Dữ liệu |
 | [icons.py](../../kiem-thu/icons.py) | Công cụ Python |
 | [ket-qua-0.12.json](../../kiem-thu/ket-qua-0.12.json) | Dữ liệu |
+| [kiem-khung.py](../../kiem-thu/kiem-khung.py) | Công cụ Python |
 | [kiem-nhan-vat.py](../../kiem-thu/kiem-nhan-vat.py) | Công cụ Python |
 | [kiem-tra-ban-giao.py](../../kiem-thu/kiem-tra-ban-giao.py) | Công cụ Python |
 
