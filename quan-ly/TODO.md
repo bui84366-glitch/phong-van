@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.95
+# Việc tiếp theo · 0.43.96
+
+## 0.43.96 · 26/12/2026
+
+Rà nguồn theo vai, thuật, thú và tập. Với Triệu Hồi và Cầu Xoáy Mang Hệ, kiểm cả biến thể trước khi ghép vào cảnh.
 
 ## 0.43.95 · 26/12/2026
 

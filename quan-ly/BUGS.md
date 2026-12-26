@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.95
+# Lỗi và trở ngại · 0.43.96
+
+## 0.43.96 · 26/12/2026
+
+Phòng nghe dùng mã hình chính cũ ở 112 thuật. Đã lập lại nghe.js từ bảng hiệu ứng và âm thanh. Phòng nghe hiện lấy hình mặc định ở hai thuật nhiều biến thể.
 
 ## 0.43.95 · 26/12/2026
 

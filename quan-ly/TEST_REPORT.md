@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.95
+# Kiểm tra bàn giao · 0.43.96
+
+## 0.43.96 · 26/12/2026
+
+Linux, Node 24.22.3. Lần đầu node tai-nguyen/am-thanh/danh-muc.cjs báo sai bảng. Sau --xuat, so JSON trước và sau chỉ khác tên hình chính ở 112 thuật. Kiểm lại khớp 128 thuật, 60 tiếng, 4 nhạc, 38 chặng và 5 kết quả thử giấy. node tai-nguyen/hieu-ung/kiem.cjs đạt 139 hình chính kể cả biến thể. Chưa nghe thử trên thiết bị.
 
 ## 0.43.95 · 26/12/2026
 

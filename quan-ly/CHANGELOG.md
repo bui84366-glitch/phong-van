@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.96 · 26/12/2026
+
+Cập nhật [bảng phòng nghe](../tai-nguyen/am-thanh/nghe.js). Giữ WAV, ảnh, mã game và luật.
+
 ## 0.43.95 · 26/12/2026
 
 Thêm [16 việc và nguồn kỹ thuật](ke-hoach/07-GHEP-BAN.md), sắp 10 mốc có điều kiện bàn giao và gắn dải so sánh 08, 46 từ ảnh hiện có. Giữ nguyên mã game và tài nguyên.

@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.96 · Đã đồng bộ phòng nghe với hiệu ứng. Đang rà nguồn toàn game, giữ nguyên 117 mẫu.
+
 0.43.95 · Xem [10 mốc](../quan-ly/ke-hoach/README.md) và [16 việc ghép bản](../quan-ly/ke-hoach/07-GHEP-BAN.md). Tiếp theo K01–K03. Tạm dừng sau lưu theo yêu cầu.
 
 0.43.94 · Đạt kiểm lưu 36 hồ sơ Godot trên Linux. K01–K10 còn cần Windows. Xem [bài thử](../kiem-thu/README.md#lưu-giữa-buổi-trên-36-hồ-sơ-thử) và [kế hoạch](../quan-ly/ke-hoach/README.md).

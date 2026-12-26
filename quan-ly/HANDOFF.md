@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.95
+# Tiếp quản Phong Vân · 0.43.96
+
+## 0.43.96 · 26/12/2026
+
+Sau 53a2caf, chạy lại bộ kiểm phòng nghe và hiệu ứng khi sửa bảng thuật. Tiếp tục rà nguồn tham khảo tách khỏi bản chơi.
 
 ## 0.43.95 · 26/12/2026
 

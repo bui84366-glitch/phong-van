@@ -1,4 +1,8 @@
-# Tiến độ 0.43.95 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.96 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.96 · 26/12/2026
+
+Phòng nghe đã trỏ đến hình hiện hành của 128 thuật. Đây là thư viện thử ngoài Godot.
 
 ## 0.43.95 · 26/12/2026
 
