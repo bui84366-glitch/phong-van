@@ -8,6 +8,8 @@ Ria vểnh, mắt cười, khăn vàng. Hai tay bưng bát mì lớn.
 
 Vàng, đỏ rượu, kem · Cao khoảng 2,5 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Vai tham khảo gần nghề, chưa xác nhận tương ứng trực tiếp · Teuchi · [Naruto 52](https://naruto-official.com/en/anime/naruto1/list/01_276)
+Nghề nấu mì · [Naruto 168](https://naruto-official.com/en/anime/naruto1/list/01_392)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Chưa xác định chủ quán tương ứng ở Cát. Giữ ria vểnh, khăn vàng và tô đất để khác Nhất Lạc.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

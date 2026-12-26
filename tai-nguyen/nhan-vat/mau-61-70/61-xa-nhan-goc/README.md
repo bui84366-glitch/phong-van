@@ -4,10 +4,10 @@ Kẻ muốn học hết mọi thuật trên đời · Âm Thanh · Mã `xa-nhan-
 
 ![Xà Nhân](61-xa-nhan-goc.png)
 
-Hơi khom lưng, nheo mắt, rắn nhỏ quấn tay. Tóc dài tách ngọn giúp nhận ra khi quay lưng.
+Ngọc sẫm, ngà, đen · Khoảng 2,7 đầu.
 
-Ngọc sẫm, ngà, đen · Cao khoảng 2,8 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
+Orochimaru · [Naruto 30](https://naruto-official.com/en/anime/naruto1/list/01_254)
 
-Mốc tra cứu vai trong sổ · Orochimaru · [Naruto 27](https://naruto-official.com/en/anime/naruto1/list/01_251)
+Tóc đen buông quanh mặt và ánh mắt lạnh. Bỏ râu, giữ rắn nhỏ cùng áo vảy ngọc riêng.
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

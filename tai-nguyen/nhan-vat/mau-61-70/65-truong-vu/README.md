@@ -4,10 +4,10 @@ Người ngồi sau sáu thân · Làng Mưa · Mã `truong-vu` · Chờ duyệt
 
 ![Trường Vũ](65-truong-vu.png)
 
-Mắt trũng, tóc búi lệch. Khom người dưới khung gỗ, thả hai cổ tay như điều khiển rối.
+Tím mận, chàm, xanh sáng · Tư thế ngồi, lấy đáy ghế làm điểm chạm đất.
 
-Tím mận, chàm, xanh sáng · Cao khoảng 2,6 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
+Nagato · [Shippuden 172](https://naruto-official.com/en/anime/naruto2/list/01_616) · [Shippuden 174](https://naruto-official.com/en/anime/naruto2/list/01_618)
 
-Mốc tra cứu vai trong sổ · Nagato · [Shippuden 128](https://naruto-official.com/en/anime/naruto2/list/01_572)
+Mái đỏ sẫm che mắt và nét mệt mỏi. Chuyển sang ngồi theo hồ sơ game, hai tay thả về trước. Ghế gỗ và chuỗi hạt sáng là thiết kế riêng.
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

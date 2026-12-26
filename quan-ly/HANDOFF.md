@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.77
+# Tiếp quản Phong Vân · 0.43.78
+
+## 0.43.78
+
+[Đối chiếu 61–80](../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md) · Dùng ảnh riêng thay cho bảng gốc cũ.
 
 ## 0.43.77
 

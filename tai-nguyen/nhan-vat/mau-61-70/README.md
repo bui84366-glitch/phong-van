@@ -1,12 +1,14 @@
 # Nhân vật 61–70 · Chờ duyệt
 
-![Xà Nhân, Kính Nguyệt, Lãnh Nguyệt, Chỉ Diên và Trường Vũ](61-65.png)
+[Đối chiếu 20 vai và xem năm mẫu vẽ lại](../DOI-CHIEU-61-80.md)
 
-![Ảnh Không, Tướng Thiết Tâm, Chú Mã Đề, Bác Nhất Lạc và Ông Hồng Lô](66-70.png)
+<img src="61-xa-nhan-goc/61-xa-nhan-goc.png" width="17%" alt="61 · Xà Nhân"> <img src="62-kinh-nguyet/62-kinh-nguyet.png" width="17%" alt="62 · Kính Nguyệt"> <img src="63-lanh-nguyet/63-lanh-nguyet.png" width="17%" alt="63 · Lãnh Nguyệt"> <img src="64-chi-dien/64-chi-dien.png" width="17%" alt="64 · Chỉ Diên"> <img src="65-truong-vu/65-truong-vu.png" width="17%" alt="65 · Trường Vũ">
 
-Đọc hai hàng từ trái sang phải theo [sổ nhân vật](../mau-41-50/README.md) và [mã vai trong game](../../../game/luat/nguoi.js). Mở tên để xem hồ sơ và ảnh riêng. Mỗi khung đứng có nền trong, hướng phải, cỡ 384 × 320 px và điểm chân (192, 304) theo [quy cách](../../../game/CAN-HINH.md).
+<img src="66-anh-khong/66-anh-khong.png" width="17%" alt="66 · Ảnh Không"> <img src="67-thiet-tam/67-thiet-tam.png" width="17%" alt="67 · Tướng Thiết Tâm"> <img src="68-ban-viec-la/68-ban-viec-la.png" width="17%" alt="68 · Chú Mã Đề"> <img src="69-mi-la/69-mi-la.png" width="17%" alt="69 · Bác Nhất Lạc"> <img src="70-ren-la/70-ren-la.png" width="17%" alt="70 · Ông Hồng Lô">
 
-| Nhân vật | Vai trò | Khung đứng |
+Đọc hai hàng từ trái sang phải theo [sổ nhân vật](../mau-41-50/README.md) và [mã vai trong game](../../../game/luat/nguoi.js). Mở tên để xem hồ sơ và ảnh riêng. Mỗi khung có nền trong, hướng phải, cỡ 384 × 320 px và điểm tiếp đất (192, 304) theo [quy cách](../../../game/CAN-HINH.md).
+
+| Nhân vật | Vai trò | Khung |
 |---|---|---|
 | [61 · Xà Nhân](61-xa-nhan-goc/README.md) | Kẻ muốn học hết mọi thuật trên đời | [PNG](61-xa-nhan-goc/dung.png) |
 | [62 · Kính Nguyệt](62-kinh-nguyet/README.md) | Y sư hai mặt | [PNG](62-kinh-nguyet/dung.png) |
@@ -19,8 +21,4 @@
 | [69 · Bác Nhất Lạc](69-mi-la/README.md) | Chủ quán mì | [PNG](69-mi-la/dung.png) |
 | [70 · Ông Hồng Lô](70-ren-la/README.md) | Thợ rèn | [PNG](70-ren-la/dung.png) |
 
-26/12/2026 · ChatGPT tạo hai bảng PNG bằng ImageGen dựa trên [năm mẫu chuẩn](../chot-05/README.md) và [hướng D](../../../game/PHONG-CACH-D.md). Giữ hai bảng gốc, ảnh tách riêng và khung đứng. Mã kiểm tệp nằm trong [danh mục](../../../kiem-thu/danh-muc.sha256). Chưa duyệt phát hành.
-
-Các tập trong hồ sơ là mốc tra [danh sách vai](../../../tai-lieu/TRA-CUU-TV.csv) và [danh mục tập](../../../tai-lieu/tap-phim.json). Chưa xem lại từng cảnh. Dáng, màu và đạo cụ là đề xuất riêng của Phong Vân.
-
-Đã xem ở cỡ nhỏ trên nền sáng và tối, lật bóng đen và che tên. Khi thu nhỏ, nhận Kính Nguyệt qua bình thuốc và túi da, nhận Ảnh Không qua mặt nạ sáng và khăn bay. Kính và nét xoắn khó thấy ở cỡ này. Chưa thử trong cảnh chơi.
+Hai bảng gốc trước khi sửa được giữ để đối chiếu. Dùng ảnh riêng ở trên. Chưa duyệt phát hành hoặc thử trong game.

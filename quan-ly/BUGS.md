@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.77
+# Lỗi và trở ngại · 0.43.78
+
+## 0.43.78
+
+Các vai chỉ có bối cảnh nghề chưa xác định được nguyên mẫu trực tiếp.
 
 ## 0.43.77
 

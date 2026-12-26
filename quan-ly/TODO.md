@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.77
+# Việc tiếp theo · 0.43.78
+
+## 0.43.78
+
+Chờ duyệt năm mẫu. Còn 17 nhân vật nghề nghiệp từ Bác Rong Biển.
 
 ## 0.43.77
 

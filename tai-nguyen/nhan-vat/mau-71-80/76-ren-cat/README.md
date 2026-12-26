@@ -8,6 +8,8 @@ Râu vuông trắng, vai rộng, búa đồng tựa vai, kìm ở tạp dề da.
 
 Đồng, nâu, đỏ gạch · Cao khoảng 2,7 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Mốc trong sổ · [Naruto 21](https://naruto-official.com/en/anime/naruto1/list/01_245). Tham khảo nghề chế tạo vũ khí của Iō ở [Shippuden 184](https://naruto-official.com/en/anime/naruto2/list/01_628) (ngoại truyện).
+Chế tạo nhẫn cụ · ngoại truyện · [Shippuden 184](https://naruto-official.com/en/anime/naruto2/list/01_628)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Chưa xác định thợ rèn ở Cát. Giữ vai rộng, râu vuông và búa đồng lớn.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

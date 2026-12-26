@@ -1,4 +1,8 @@
-# Tiến độ 0.43.77 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.78 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.78
+
+Đã rà 20 vai và sửa năm mẫu. Chưa duyệt hay ghép game.
 
 ## 0.43.77
 

@@ -8,8 +8,8 @@ Mặt góc cạnh, ria mảnh, búi tóc tròn. Một tay ôm sổ và một tay
 
 Rêu, nâu, vàng đất · Cao khoảng 2,8 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Mốc tra cứu vai trong sổ · Kotetsu Hagane và Izumo Kamizuki · [Naruto 3](https://naruto-official.com/en/anime/naruto1/list/01_227)
+Bối cảnh giao nhiệm vụ · [Naruto 6](https://naruto-official.com/en/anime/naruto1/list/01_230)
 
-Tham khảo dáng nhân viên trực nhiệm vụ. Chưa xác định một vai tương ứng duy nhất.
+Chưa xác định người giữ bàn. Sổ ôm sát và dấu đỏ tạo dáng nhân viên trực.
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

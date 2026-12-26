@@ -1,12 +1,14 @@
 # Nhân vật 71–80 · Chờ duyệt
 
-![Tịnh An, Thiên Nhật, Cát Cánh, Sa Bàn và Hạt Kê](71-75.png)
+[Đối chiếu 20 vai và xem năm mẫu vẽ lại](../DOI-CHIEU-61-80.md)
 
-![Đồng Lô, Lô Hội, Hổ Phách, Ưng Sa và Hải Đăng](76-80.png)
+<img src="71-y-si-la/71-y-si-la.png" width="17%" alt="71 · Chị Tịnh An"> <img src="72-cho-la/72-cho-la.png" width="17%" alt="72 · Cô Thiên Nhật"> <img src="73-chim-la/73-chim-la.png" width="17%" alt="73 · Chú Cát Cánh"> <img src="74-ban-viec-cat/74-ban-viec-cat.png" width="17%" alt="74 · Chú Sa Bàn"> <img src="75-mi-cat/75-mi-cat.png" width="17%" alt="75 · Bác Hạt Kê">
 
-Đọc hai hàng từ trái sang phải theo [sổ nhân vật](../mau-41-50/README.md) và [mã vai trong game](../../../game/luat/nguoi.js). Mở tên để xem hồ sơ và ảnh riêng. Mỗi khung đứng có nền trong, hướng phải, cỡ 384 × 320 px và điểm chân (192, 304) theo [quy cách](../../../game/CAN-HINH.md).
+<img src="76-ren-cat/76-ren-cat.png" width="17%" alt="76 · Ông Đồng Lô"> <img src="77-y-si-cat/77-y-si-cat.png" width="17%" alt="77 · Chị Lô Hội"> <img src="78-cho-cat/78-cho-cat.png" width="17%" alt="78 · Cô Hổ Phách"> <img src="79-chim-cat/79-chim-cat.png" width="17%" alt="79 · Chú Ưng Sa"> <img src="80-ban-viec-suong/80-ban-viec-suong.png" width="17%" alt="80 · Chú Hải Đăng">
 
-| Nhân vật | Vai trò | Khung đứng |
+Đọc hai hàng từ trái sang phải theo [sổ nhân vật](../mau-41-50/README.md) và [mã vai trong game](../../../game/luat/nguoi.js). Mở tên để xem hồ sơ và ảnh riêng. Mỗi khung có nền trong, hướng phải, cỡ 384 × 320 px và điểm tiếp đất (192, 304) theo [quy cách](../../../game/CAN-HINH.md).
+
+| Nhân vật | Vai trò | Khung |
 |---|---|---|
 | [71 · Chị Tịnh An](71-y-si-la/README.md) | Y sĩ nhà thương | [PNG](71-y-si-la/dung.png) |
 | [72 · Cô Thiên Nhật](72-cho-la/README.md) | Chủ tiệm nhẫn cụ | [PNG](72-cho-la/dung.png) |
@@ -19,8 +21,4 @@
 | [79 · Chú Ưng Sa](79-chim-cat/README.md) | Người nuôi chim đưa thư | [PNG](79-chim-cat/dung.png) |
 | [80 · Chú Hải Đăng](80-ban-viec-suong/README.md) | Người giữ bàn nhiệm vụ | [PNG](80-ban-viec-suong/dung.png) |
 
-26/12/2026 · ChatGPT tạo hai bảng PNG bằng ImageGen dựa trên [năm mẫu chuẩn](../chot-05/README.md) và [hướng D](../../../game/PHONG-CACH-D.md). Giữ hai bảng gốc, ảnh tách riêng và khung đứng. Mã kiểm tệp nằm trong [danh mục](../../../kiem-thu/danh-muc.sha256). Chưa duyệt phát hành.
-
-Các tập trong hồ sơ là mốc tra [danh sách vai](../../../tai-lieu/TRA-CUU-TV.csv) và [danh mục tập](../../../tai-lieu/tap-phim.json). Chưa xem lại từng cảnh. Dáng, màu và đạo cụ là đề xuất riêng của Phong Vân.
-
-Đã xem ở cỡ nhỏ trên nền sáng và tối, lật bóng đen và che tên. Ở cỡ nhỏ, phân biệt Cát Cánh và Ưng Sa qua chim trắng nhỏ và chim ưng nâu lớn. Chưa thử trong cảnh chơi.
+Hai bảng gốc trước khi sửa được giữ để đối chiếu. Dùng ảnh riêng ở trên. Chưa duyệt phát hành hoặc thử trong game.

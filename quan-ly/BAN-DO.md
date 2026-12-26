@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[Đối chiếu 61–80](../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md)
+
 [Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
 
 [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.

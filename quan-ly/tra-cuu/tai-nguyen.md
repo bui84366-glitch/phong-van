@@ -730,6 +730,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [DANH-SACH.md](../../tai-nguyen/nhan-vat/DANH-SACH.md) | Tám nhóm ảnh nhân vật trong lần chọn đầu |
+| [DOI-CHIEU-61-80.md](../../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md) | Đối chiếu nhân vật 61–80 · 26/12/2026 |
 | [NGOAI-HINH.md](../../tai-nguyen/nhan-vat/NGOAI-HINH.md) | Chọn ngoại hình · Nhân vật nam trước |
 | [README.md](../../tai-nguyen/nhan-vat/README.md) | 01 · Nhân vật Phong Vân |
 
@@ -902,6 +903,12 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/chot-11-20/README.md) | Nhân vật 11–20 đã chốt |
+
+## tai-nguyen/nhan-vat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [doi-chieu-61-80.png](../../tai-nguyen/nhan-vat/doi-chieu-61-80.png) | Ảnh |
 
 ## tai-nguyen/nhan-vat/gia-toc-02
 

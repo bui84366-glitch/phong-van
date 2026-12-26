@@ -8,6 +8,8 @@ Tóc cắt ngang cằm, cài hạc giấy. Xòe bàn tay đỡ chim, gấu áo x
 
 Xanh mực, lam nhạt, trắng · Cao khoảng 2,7 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Mốc tra cứu vai trong sổ · Konan · [Shippuden 125](https://naruto-official.com/en/anime/naruto2/list/01_569)
+Konan · [Shippuden 252](https://naruto-official.com/en/anime/naruto2/list/01_696)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Tóc ngắn, giấy tách thành mảng quanh tay. Hạc cầm tay và nếp gấu áo thay cho hiệu ứng giấy bay.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

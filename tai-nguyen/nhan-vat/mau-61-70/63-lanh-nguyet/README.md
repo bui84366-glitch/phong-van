@@ -8,6 +8,8 @@ Mắt trầm, tóc buộc cao bằng dải đỏ. Cổ áo có trăng khuyết. 
 
 Chàm, đỏ rượu, bạc · Cao khoảng 2,8 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Mốc tra cứu vai trong sổ · Itachi Uchiha · [Naruto 80](https://naruto-official.com/en/anime/naruto1/list/01_304)
+Itachi · [Naruto 82](https://naruto-official.com/en/anime/naruto1/list/01_306)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Đối chiếu vai người anh và tâm thế giao đấu. Mắt trầm, tay kết ấn, dây đỏ và trăng khuyết là cách diễn riêng.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

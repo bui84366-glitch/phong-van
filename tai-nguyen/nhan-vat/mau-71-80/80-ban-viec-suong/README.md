@@ -8,6 +8,8 @@ Tóc mai trắng, áo họa tiết sóng, dây thừng thắt lưng. Kẹp sổ 
 
 Chàm, lam nhạt, trắng · Cao khoảng 2,7 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Vai tham khảo gần nghề, chưa xác nhận tương ứng trực tiếp · Kotetsu Hagane và Izumo Kamizuki · [Naruto 3](https://naruto-official.com/en/anime/naruto1/list/01_227)
+Bối cảnh giao nhiệm vụ · [Naruto 6](https://naruto-official.com/en/anime/naruto1/list/01_230)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Chưa xác định nguyên mẫu ở Sương Mù. Tóc mai trắng, vai ngang, sổ gỗ và áo sóng biển tạo nét riêng.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

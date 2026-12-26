@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.77
+# Kiểm tra bàn giao · 0.43.78
+
+## 0.43.78
+
+Đã xem ảnh minh họa và tóm tắt tập, chưa xem trọn phim. Kiểm 20 ảnh riêng và 20 khung 384 × 320 bằng Node.js và ImageMagick. Sửa lệch tâm ghế Trường Vũ 4 px, kiểm lại đạt. Đã xem bóng lật và nền tối, chưa thử trên điện thoại.
 
 ## 0.43.77
 

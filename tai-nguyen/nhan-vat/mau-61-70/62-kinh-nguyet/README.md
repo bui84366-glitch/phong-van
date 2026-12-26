@@ -8,6 +8,8 @@ Tóc tro rẽ lệch, kính mảnh và nụ cười nửa miệng. Giơ bình th
 
 Kem, lam ngọc, nâu · Cao khoảng 2,7 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Mốc tra cứu vai trong sổ · Kabuto Yakushi · [Naruto 23](https://naruto-official.com/en/anime/naruto1/list/01_247)
+Kabuto · [Naruto 23](https://naruto-official.com/en/anime/naruto1/list/01_247)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Tóc bạc, kính tròn và nụ cười kín. Bình thuốc và túi da giúp đọc nghề ở cỡ nhỏ.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

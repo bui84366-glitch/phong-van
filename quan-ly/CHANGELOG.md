@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.78
+
+Sửa Xà Nhân, Trường Vũ, Nhất Lạc, Hồng Lô và Lô Hội. Cập nhật hồ sơ và ảnh xem trước.
+
 ## 0.43.77
 
 Thêm [Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) từ Chị Tịnh An đến Chú Hải Đăng, hai bảng gốc, ảnh từng người, khung đứng và hồ sơ. Không sửa mã game.

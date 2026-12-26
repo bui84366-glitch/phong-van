@@ -4,10 +4,10 @@ Thợ rèn · Làng Lá · Mã `ren-la` · Chờ duyệt
 
 ![Ông Hồng Lô](70-ren-la.png)
 
-Vai ngang, râu bạc vuông, kính trên trán. Vác búa đầu lớn và đeo tạp dề da.
+Rêu, nâu, đồng · Khoảng 2,5 đầu.
 
-Nâu đỏ, rêu, thép xám · Cao khoảng 3,0 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
+Iō · ngoại truyện · [Shippuden 184](https://naruto-official.com/en/anime/naruto2/list/01_628)
 
-Sổ game ghi [Naruto 21](https://naruto-official.com/en/anime/naruto1/list/01_245). Tham khảo thêm nghề chế tạo vũ khí của Iō ở [Shippuden 184](https://naruto-official.com/en/anime/naruto2/list/01_628) (ngoại truyện). Chưa xác định vai tương ứng trực tiếp.
+Dáng già nhỏ, đỉnh đầu hói và tóc bạc hai bên. Thay búa bằng kìm và bánh răng để tách khỏi Đồng Lô.
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)

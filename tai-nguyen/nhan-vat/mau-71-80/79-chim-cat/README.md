@@ -8,6 +8,8 @@ Khăn đỏ bay sau lưng, ánh mắt sắc. Đỡ chim ưng trên găng tay dà
 
 Đỏ đất, kem, nâu · Cao khoảng 2,7 đầu, ước theo dáng hiện tại, bỏ phần tóc buộc và mũ.
 
-Mốc trong sổ · [Shippuden 199](https://naruto-official.com/en/anime/naruto2/list/01_643). Tham khảo chim đưa thư Takamaru ở [Shippuden 7](https://naruto-official.com/en/anime/naruto2/list/01_451). Người nuôi chim do Phong Vân thiết kế.
+Liên lạc giữa hai làng · [Shippuden 9](https://naruto-official.com/en/anime/naruto2/list/01_453)
 
-[Khung đứng](dung.png) · [So cả nhóm](../README.md)
+Tóm tắt xác nhận tin khẩn. Chưa xác định người nuôi chim. Chim ưng nâu và găng dày là thiết kế riêng.
+
+[Khung 384 × 320](dung.png) · [So cả nhóm](../README.md) · [Đối chiếu 20 vai](../../DOI-CHIEU-61-80.md)
