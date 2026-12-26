@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.63
+
+Chờ tải xong trước khi chuyển trang trong bài kiểm cảm ứng.
+
 ## 0.43.62
 
 Tối ưu sân ngang và tải dần ảnh đối chiếu trên điện thoại.

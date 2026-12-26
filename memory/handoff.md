@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.63 · Chờ tải xong trước khi chuyển trang trong bài kiểm cảm ứng. Chưa kiểm máy thật. Chờ duyệt nhóm 51–60, dáng mới và phom áo.
+
 0.43.62 · Tối ưu sân ngang và tải dần ảnh đối chiếu trên điện thoại. Chưa xác nhận trên thiết bị thật. Phom áo nữ riêng và mặt sau vẫn thiếu.
 
 0.43.61 · Thêm phiếu so dáng và lưu nhận xét cho mẫu 51–60. Ảnh nền trắng chờ chủ dự án duyệt, chưa có khung chuyển động.

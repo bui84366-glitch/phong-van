@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.62
+# Tiếp quản Phong Vân · 0.43.63
+
+## 0.43.63
+
+Chờ tải xong trước khi chuyển trang trong bài kiểm cảm ứng. Chưa kiểm máy thật. Chờ duyệt nhóm 51–60, dáng mới và phom áo.
 
 ## 0.43.62
 

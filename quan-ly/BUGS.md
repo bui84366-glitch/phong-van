@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.62
+# Lỗi và trở ngại · 0.43.63
+
+## 0.43.63
+
+Chưa kiểm máy thật. Chờ duyệt nhóm 51–60, dáng mới và phom áo.
 
 ## 0.43.62
 

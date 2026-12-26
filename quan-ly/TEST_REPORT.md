@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.62
+# Kiểm tra bàn giao · 0.43.63
+
+## 0.43.63
+
+Godot 4.7.2 đạt 82 bài cũ và kiểm riêng sân 50 vai. Chromium kiểm lại lưu mẫu nữ, đổi trang và đủ 324 phối ở hai bản.
 
 ## 0.43.62
 

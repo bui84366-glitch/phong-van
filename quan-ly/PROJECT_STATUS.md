@@ -1,4 +1,8 @@
-# Tiến độ 0.43.62 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.63 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.63
+
+Chờ tải xong trước khi chuyển trang trong bài kiểm cảm ứng.
 
 ## 0.43.62
 

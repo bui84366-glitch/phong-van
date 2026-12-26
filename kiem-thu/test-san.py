@@ -117,6 +117,8 @@ with sync_playwright() as w:
             phone.locator('button').last.tap()
             phone.reload()
             phone.wait_for_function('choice.textContent.includes("169/324")')
+            assert phone.locator("#body").input_value()=="Nữ"
+        phone.wait_for_load_state("networkidle")
         print('Cảm ứng',path or 'sân')
     phone.close()
     assert not errors, errors

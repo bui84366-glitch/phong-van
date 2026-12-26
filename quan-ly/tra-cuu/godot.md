@@ -13,7 +13,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [Choi.cmd](../../godot/Choi.cmd) | Lối mở Windows |
 | [Mo-Godot.cmd](../../godot/Mo-Godot.cmd) | Lối mở Windows |
 | [PHAN-THAN.md](../../godot/PHAN-THAN.md) | Kỹ năng phân thân · luật, kế hoạch, kết quả |
-| [SAN-LUYEN.md](../../godot/SAN-LUYEN.md) | Sân luyện B18 |
+| [SAN-LUYEN.md](../../godot/SAN-LUYEN.md) | Sân luyện B18 · 50 vai |
 | [San-luyen.cmd](../../godot/San-luyen.cmd) | Lối mở Windows |
 | [Xem-lop.cmd](../../godot/Xem-lop.cmd) | Lối mở Windows |
 
