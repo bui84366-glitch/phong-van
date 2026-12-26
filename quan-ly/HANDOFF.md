@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.55
+# Tiếp quản Phong Vân · 0.43.56
+
+## 0.43.56
+
+Tách nhịp năm vai, ưu tiên trúng đòn và thêm nhịp tiếp đất. Tái dùng dáng gốc, chưa có ảnh ngã và đứng dậy riêng.
 
 ## 0.43.55
 

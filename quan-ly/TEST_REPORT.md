@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.55
+# Kiểm tra bàn giao · 0.43.56
+
+## 0.43.56
+
+Chromium kiểm 275 ảnh, đủ các pha đánh và nhảy tiếp đất của năm người.
 
 ## 0.43.55
 

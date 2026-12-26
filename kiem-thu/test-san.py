@@ -39,9 +39,22 @@ with sync_playwright() as w:
         }""")==162
         assert p.evaluate('document.documentElement.scrollWidth')==390
         print(path,162)
+    p.goto(url+'kiem.html')
+    assert p.evaluate('Array.from(document.images).filter(im=>im.naturalWidth===256).length')==275
     p.goto(url)
     p.wait_for_function('ready')
     assert p.evaluate("""()=>{
+      for(const id of main){
+        $('who').value=id;reset();input('hit');tick(.01)
+        const frames=new Set()
+        for(let i=0;i<100;i++){frames.add(poseAt(player));tick(.01)}
+        if(![4,5,6,-1].every(f=>frames.has(f)))return false
+        input('jump');tick(.02)
+        if(poseAt(player)!==1)return false
+        while(player.y)tick(.02)
+        if(poseAt(player)!==4)return false
+      }
+      $('who').value=1
       reset();input('dodge');press('j','hit');input('skill');tick(.01)
       if(player.attack||player.energy!==100)return false
       for(let i=0;i<20;i++)tick(.02)

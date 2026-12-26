@@ -12,7 +12,7 @@ const keys=new Map()
 const held=k=>[...keys.values()].includes(k)
 function actor(id,x,dir=1){
  return {id,x,dir,y:0,vy:0,life:1200,energy:100,food:3,combo:0,chain:0,queue:0,attack:null,move:false,
-  next:0,root:0,stun:0,inv:0,step:0,recharge:0}
+  land:0,next:0,root:0,stun:0,inv:0,step:0,recharge:0}
 }
 function reset(){
  mode=$('mode').selectedIndex
@@ -89,7 +89,9 @@ function attack(a,special){
 }
 function update(a,b,dt){
  a.move=false;a.energy=Math.min(100,a.energy+dt*8)
+ const airborne=a.y>0
  a.y=Math.max(0,a.y+a.vy*dt);a.vy=a.y?a.vy-dt*1770:0
+ if(airborne&&!a.y)a.land=time+.09
  if(time<a.stun||time<a.root)return
  if(a===player){
   const v=Number(held('right'))-Number(held('left'))
@@ -143,20 +145,28 @@ function label(s,x,y,size,color='#fff7b1',width=255){
 function frame(img,n,cols){
  c.drawImage(img,n%cols*256,Math.floor(n/cols)*192,256,192,-128,-180,256,192)
 }
+// Giữ đúng ô ảnh gốc. Nhịp chuẩn bị, ra đòn, thu tay của mỗi vai.
+const timing={1:[.21,.78],31:[.34,.89],37:[.16,.72],38:[.22,.76],40:[.32,.83]}
+function poseAt(a){
+ if(time<a.stun)return 7
+ if(time<a.inv)return 4
+ if(a.attack){
+  const u=(time-a.attack.start)/a.attack.len
+  const [wind,recover]=timing[a.id]||[.25,.84]
+  return u<wind?4:u<.52?5:u<recover?6:4
+ }
+ if(a.y)return a.vy>0?1:3
+ if(time<a.land)return 4
+ return a.move?Math.floor(a.step)%4:-1
+}
 function draw(a,pose=-1){
  const k=main.indexOf(a.id), q=a.attack,u=q?(time-q.start)/q.len:0
  const h=a.y+(q&&a.id===37&&a.combo===3?Math.sin(u*Math.PI)*32:0)
- let f=pose
- if(time<a.stun)f=7
- else if(time<a.inv)f=4
- else if(q)f=u<.25?4:u<.52?5:u<.84?6:4
- if(q&&k<0)f=u<.45?5:6
- else if(!q&&a.y)f=a.vy>0?1:3
- else if(!q&&a.move)f=Math.floor(a.step)%4
+ const f=pose>=0?pose:poseAt(a)
  line(a.x,floor,52-h*.08,7,'#3d230e68')
  c.save();c.translate(a.x,floor-h);c.scale(a.dir*.83,.83)
  if(time<a.inv)c.globalAlpha=.54
- if(a.id>=46&&q&&u>.7)frame(idle,a.id-1,5)
+ if(a.id>=46&&q&&f===6)frame(idle,a.id-1,5)
  else if(f>=0&&k>=0)frame(motion,k*8+f,8)
  else if(f>=0&&extra&&extra.naturalWidth)frame(extra,others.indexOf(a.id)*4+[0,1,0,1,2,2,3,2][f],12)
  else frame(idle,a.id>=46&&f===-1?a.id+4:a.id-1,5)

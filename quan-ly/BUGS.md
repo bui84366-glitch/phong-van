@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.55
+# Lỗi và trở ngại · 0.43.56
+
+## 0.43.56
+
+Tái dùng dáng gốc, chưa có ảnh ngã và đứng dậy riêng.
 
 ## 0.43.55
 

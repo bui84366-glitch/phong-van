@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.56
+
+Tách nhịp năm vai, ưu tiên trúng đòn và thêm nhịp tiếp đất.
+
 ## 0.43.55
 
 Thêm bảng đối chiếu hai hướng và kiểm 275 ô ảnh.

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.55 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.56 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.56
+
+Tách nhịp năm vai, ưu tiên trúng đòn và thêm nhịp tiếp đất.
 
 ## 0.43.55
 

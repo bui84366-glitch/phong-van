@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.56 · Tách nhịp năm vai, ưu tiên trúng đòn và thêm nhịp tiếp đất. Tái dùng dáng gốc, chưa có ảnh ngã và đứng dậy riêng.
+
 0.43.55 · Thêm bảng đối chiếu hai hướng và kiểm 275 ô ảnh. Cần duyệt tay cầm, nét mặt và chân trụ bằng mắt.
 
 0.43.54 · Lưu phối đồ, tách nút ăn và khóa đòn trong lúc né ở sân thử. Chưa thử máy thật. Tiếp theo kiểm khung hình.
