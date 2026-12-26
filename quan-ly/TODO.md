@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.65
+# Việc tiếp theo · 0.43.66
+
+## 0.43.66
+
+Còn mười tộc dùng bản phác.
 
 ## 0.43.65
 

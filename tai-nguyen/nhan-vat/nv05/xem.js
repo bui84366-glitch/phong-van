@@ -31,7 +31,7 @@ function info(id,j,mode){
   top=[63,349,640,929,1225][v];foot=[317,606,896,1190,1494][v]
  }
  const k=166/(foot-top),cx=s.neck[j]
- const point=(x,y)=>[160+(x-cx)*k,136+(y-top)*k]
+ const point=(x,y)=>[160+(x-cx)*k,302+(y-foot)*k]
  const crop=[s.x[j],top-6,s.x[j+1]-s.x[j],foot-top+12]
  return {id,outfit:j+1,file:s.file,crop,k,origin:point(crop[0],crop[1]),neck:[160,136],foot:[160,302],prop:s.prop?point(...s.prop[j]):null,role:s.role}
 }
@@ -43,7 +43,7 @@ function paint(c,id,j,t,mode,markers=false){
  if(el('left').checked){c.translate(320,0);c.scale(-1,1)}
 
  const body=(x,y,width,height)=>c.drawImage(images[a.file],x,y,width,height,a.origin[0]+(x-sx)*a.k,a.origin[1]+(y-sy)*a.k,width*a.k,height*a.k)
- if(a.prop&&id===16&&j<2){
+ if(a.file==='ba-toc.png'&&id===16&&j<2){
   body(sx,sy,w,1120-sy)
   const x=j===0?sx:427
   body(x,1120,(j===0?427:sx+w)-x,sy+h-1120)
@@ -76,7 +76,9 @@ function render(){
  c.drawImage(images[files.at(-1)],0,97)
  const tmp=document.createElement('canvas')
  tmp.width=320;tmp.height=340
- ;[2,8,16].forEach((n,i)=>{
+ const group=[2,8,16].includes(id)?[2,8,16]:[0,1,2].map(i=>1+3*Math.floor((id-1)/3)+i)
+ el('legend').textContent=group.map(n=>clans[n-1][1]).join(' · ')
+ group.forEach((n,i)=>{
   paint(tmp.getContext('2d'),n,active,t,m)
   c.drawImage(tmp,68+i*278,132,152,161.5)
  })

@@ -31,7 +31,7 @@ with sync_playwright() as w:
           c.width=320;c.height=340
           const ctx=c.getContext('2d',{willReadFrequently:true})
           for(const mode of [0,1,2]){
-            const seen=new Set()
+            const seen=new Set(),shapes=new Map()
             for(let id=1;id<=18;id++)for(let j=0;j<3;j++)for(let t=0;t<3;t++){
               const a=paint(ctx,id,j,t,mode)
               const px=ctx.getImageData(0,0,320,340).data
@@ -43,6 +43,12 @@ with sync_playwright() as w:
                 n++
               }
               if(n<12500||bottom<296||bottom>307)throw Error('Chân '+[mode,id,j,t,n,bottom])
+              if(mode===0&&t===0){
+                let key=""
+                for(let y=144;y<307;y+=3)for(let x=0;x<320;x+=3)key+=px[4*(y*320+x)+3]>100?"1":"0"
+                if(shapes.has(key))throw Error("Trùng dáng "+[id,j,shapes.get(key)])
+                shapes.set(key,[id,j])
+              }
               if(mode!==2)seen.add(c.toDataURL())
             }
             if(mode!==2&&seen.size!==162)throw Error('Trùng ảnh '+seen.size)

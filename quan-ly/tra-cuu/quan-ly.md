@@ -9,15 +9,15 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [BAN-DO.md](../../quan-ly/BAN-DO.md) | Có vấn đề ở đâu thì xem phần nào? |
-| [BUGS.md](../../quan-ly/BUGS.md) | Lỗi và trở ngại · 0.43.65 |
+| [BUGS.md](../../quan-ly/BUGS.md) | Lỗi và trở ngại · 0.43.66 |
 | [CHANGELOG.md](../../quan-ly/CHANGELOG.md) | Lịch sử thay đổi |
 | [GIAO-VIEC.md](../../quan-ly/GIAO-VIEC.md) | Nhờ AI làm tiếp mà không phải kể lại từ đầu |
-| [HANDOFF.md](../../quan-ly/HANDOFF.md) | Tiếp quản Phong Vân · 0.43.65 |
+| [HANDOFF.md](../../quan-ly/HANDOFF.md) | Tiếp quản Phong Vân · 0.43.66 |
 | [LO-TRINH-DE-DOC.md](../../quan-ly/LO-TRINH-DE-DOC.md) | Phong Vân · Từ buổi học đầu tới bản chơi chung |
-| [PROJECT_STATUS.md](../../quan-ly/PROJECT_STATUS.md) | Tiến độ 0.43.65 · Giai đoạn 01 · 25/12/2026 |
+| [PROJECT_STATUS.md](../../quan-ly/PROJECT_STATUS.md) | Tiến độ 0.43.66 · Giai đoạn 01 · 25/12/2026 |
 | [README.md](../../quan-ly/README.md) | Theo dõi dự án |
-| [TEST_REPORT.md](../../quan-ly/TEST_REPORT.md) | Kiểm tra bàn giao · 0.43.65 |
-| [TODO.md](../../quan-ly/TODO.md) | Việc tiếp theo · 0.43.65 |
+| [TEST_REPORT.md](../../quan-ly/TEST_REPORT.md) | Kiểm tra bàn giao · 0.43.66 |
+| [TODO.md](../../quan-ly/TODO.md) | Việc tiếp theo · 0.43.66 |
 
 ## quan-ly/tra-cuu
 

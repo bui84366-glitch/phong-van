@@ -28,3 +28,5 @@ Bản phác dùng 54 bộ trên ba bảng riêng. Hình mới do ImageGen dựng
 | 16 · Kim Phong | [Naruto 150](https://naruto-official.com/en/anime/naruto1/list/01_374) | Kamizuru, điều khiển ong | Túi tổ ong, miếng đệm lục giác |
 | 17 · Hỏa Thạch | [Naruto Shippuden 124](https://naruto-official.com/en/anime/naruto2/list/01_568) | Deidara, đất sét nổ | Túi đất sét hai hông, tay dễ lấy vật liệu |
 | 18 · Trọng Nham | [Naruto Shippuden 204](https://naruto-official.com/en/anime/naruto2/list/01_648) | Ōnoki, kỹ thuật của người đứng đầu làng | Phiến vai nặng và chân trụ thấp theo vai đỡ đòn trong game |
+
+Làng Lá dùng lại Ảnh Sơn từ bảng ba tộc. Năm tộc còn lại đọc theo thứ tự 01, 03, 04, 05, 06 trong [bảng Làng Lá](vai-la.png). Kiểm hình bóng phần thân độc lập với màu và tóc bằng `python kiem-thu/test-nv05.py`.

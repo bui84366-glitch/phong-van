@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.66
+
+Hoàn thiện bản thử sáu tộc Lá, dùng lại Ảnh Sơn.
+
 ## 0.43.65
 
 Thử ba tộc trên B18, thêm 54 bộ phác và xuất PNG cùng điểm gắn.

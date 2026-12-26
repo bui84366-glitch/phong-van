@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.65
+# Tiếp quản Phong Vân · 0.43.66
+
+## 0.43.66
+
+Hoàn thiện bản thử sáu tộc Lá, dùng lại Ảnh Sơn. Còn mười tộc dùng bản phác.
 
 ## 0.43.65
 

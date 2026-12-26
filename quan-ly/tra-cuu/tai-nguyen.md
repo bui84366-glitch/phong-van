@@ -1328,6 +1328,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [la.png](../../tai-nguyen/nhan-vat/nv05/la.png) | Ảnh |
 | [may-da.png](../../tai-nguyen/nhan-vat/nv05/may-da.png) | Ảnh |
 | [neo.js](../../tai-nguyen/nhan-vat/nv05/neo.js) | Mã JavaScript |
+| [vai-la.png](../../tai-nguyen/nhan-vat/nv05/vai-la.png) | Ảnh |
 | [xem.js](../../tai-nguyen/nhan-vat/nv05/xem.js) | Mã JavaScript |
 
 ## tai-nguyen/nhan-vat/ra-soat

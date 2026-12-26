@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.65
+# Kiểm tra bàn giao · 0.43.66
+
+## 0.43.66
+
+Chromium kiểm hình bóng thân, hai hướng và xuất PNG. So năm hàng với ba kiểu tóc.
 
 ## 0.43.65
 
