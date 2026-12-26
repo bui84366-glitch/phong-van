@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.87 · 26/12/2026
+
+Thung lũng Sấm. Tháp trên biển mây, trống báo động và cờ chỉ gió ở hai mép. Không sửa sân B18 hay mã game.
+
 ## 0.43.86
 
 Thêm [Rà nhân vật 01–117](../tai-nguyen/nhan-vat/KIEM-01-117.md) và chỉ mục theo số. Không thay tài nguyên nhân vật.

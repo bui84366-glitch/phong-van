@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.86
+# Lỗi và trở ngại · 0.43.87
+
+## 0.43.87 · 26/12/2026
+
+Chưa kiểm va chạm và hiệu ứng trên nền mới.
 
 ## 0.43.86
 

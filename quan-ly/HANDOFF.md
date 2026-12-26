@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.86
+# Tiếp quản Phong Vân · 0.43.87
+
+## 0.43.87 · 26/12/2026
+
+Giữ mốc duyệt [117 nhân vật](../tai-nguyen/nhan-vat/KIEM-01-117.md). Thêm [phông Thung lũng Sấm](../tai-nguyen/mau-2/ban-do/thung-lung-sam.png) riêng.
 
 ## 0.43.86
 

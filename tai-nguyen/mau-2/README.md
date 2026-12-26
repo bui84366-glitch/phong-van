@@ -92,3 +92,9 @@ Khi ghép cảnh, dùng đường chân y = 604 px trên ảnh gốc.
 [Xem phông](ban-do/hem-bao-cat.png). Nền thử thách giữ nước ở Làng Cát. Chừa đường giữa mái bạt và cổng đá.
 
 Khi ghép cảnh, dùng đường chân y = 643 px trên ảnh gốc.
+
+## 0.43.87 · Thung lũng Sấm
+
+[Phông thử](ban-do/thung-lung-sam.png) · ImageGen, 26/12/2026. Tháp trên biển mây, trống báo động và cờ chỉ gió ở hai mép. Đường chân y = 692 px. Giữ nguyên sân B18 và 117 mẫu. Đã so năm dáng đứng ở cỡ 640 × 360. Chưa duyệt phát hành.
+
+Đối chiếu danh mục [Shippuden 143](https://naruto-official.com/en/anime/naruto2/list/01_587), mốc tham khảo vùng chiến đấu. Chưa xem trực tiếp cảnh phim. Địa hình và cách đặt đạo cụ do Phong Vân thiết kế theo luật làng.

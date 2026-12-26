@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.86
+# Việc tiếp theo · 0.43.87
+
+## 0.43.87 · 26/12/2026
+
+Chờ duyệt 117 mẫu. Claude có thể tra canh/thung-lung-sam để thử nền riêng.
 
 ## 0.43.86
 

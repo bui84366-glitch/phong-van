@@ -633,6 +633,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [cau-suong.png](../../tai-nguyen/mau-2/ban-do/cau-suong.png) | Ảnh |
 | [hem-bao-cat.png](../../tai-nguyen/mau-2/ban-do/hem-bao-cat.png) | Ảnh |
+| [thung-lung-sam.png](../../tai-nguyen/mau-2/ban-do/thung-lung-sam.png) | Ảnh |
 
 ## tai-nguyen/mau-2/bao-ve
 

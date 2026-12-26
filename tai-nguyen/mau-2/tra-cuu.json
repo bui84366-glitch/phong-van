@@ -32,6 +32,7 @@
   "canh/Lang-thu-thanh-do": {"tep":"tai-nguyen/anh-phong-van-25-12/01-006-Lang-thu-thanh-do.jpg","cat":null,"tinhTrang":"nhap"},
   "canh/cau-suong": {"tep":"tai-nguyen/mau-2/ban-do/cau-suong.png","cat":null,"tinhTrang":"thu","ten":"Bến dựng cầu trong sương","lang":"suong","rong":1672,"cao":941,"duong":[584,617],"chan":604},
   "canh/hem-bao-cat": {"tep":"tai-nguyen/mau-2/ban-do/hem-bao-cat.png","cat":null,"tinhTrang":"thu","ten":"Hẻm bão cát lúc chiều tà","lang":"cat","rong":1672,"cao":941,"duong":[627,652],"chan":643},
+  "canh/thung-lung-sam": {"tep":"tai-nguyen/mau-2/ban-do/thung-lung-sam.png","cat":null,"tinhTrang":"thu","ten":"Thung lũng Sấm","lang":"may","rong":1672,"cao":941,"duong":[673,710],"chan":692},
   "chang/HV": {"tep":"tai-nguyen/mau-2/hanh-trinh-a/bang.png","cat":[0,0,320,320],"neo":[160,160],"tiLe":0.24,"tinhTrang":"thu"},
   "chang/P01": {"tep":"tai-nguyen/mau-2/hanh-trinh-a/bang.png","cat":[320,0,320,320],"neo":[160,160],"tiLe":0.24,"tinhTrang":"thu"},
   "chang/P02": {"tep":"tai-nguyen/mau-2/hanh-trinh-a/bang.png","cat":[640,0,320,320],"neo":[160,160],"tiLe":0.24,"tinhTrang":"thu"},
