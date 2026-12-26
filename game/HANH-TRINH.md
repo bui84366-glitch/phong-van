@@ -79,7 +79,7 @@ Ba màn, trả bài riêng, lưu riêng. Năm làng có ba màn khác nhau, ph�
 - **Phim:** trượt phân thân, bị xúi lấy cuộn thuật cấm rồi được thầy bảo vệ [tập 1](https://naruto-official.com/en/anime/naruto1/list/01_225).
 - **Quái:** mộc nhân, lợn rừng, cáo rừng.
 - **Trùm:** **Thầy Hắc Vân**, kẻ xúi học trò lấy trộm cuộn thuật. Hỏi chuyện ngày nhập học để nhận ra kẻ giả thầy. Hắn ném phi tiêu to, có vạch báo. Dùng thế thân đúng lúc để tránh rồi phản đòn.
-- **Mở ra:** băng trán, khi đã được công nhận đỗ. Đêm cuộn thuật xảy ra sau đó.
+- **Mở ra:** băng trán, khi đã được công nhận đỗ. Giữ một thuật cơ bản khi đỗ lần đầu. [Vết nứt trên chuông](COT-TRUYEN.md) diễn ra trước Đêm cuộn thuật.
 
 **P01B · Bài thử của thầy.**
 

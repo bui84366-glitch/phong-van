@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.73
+
+Ghi HV-02 và viết cảnh Vết nứt trên chuông sau tốt nghiệp.
+
 ## 0.43.72
 
 Thử luật nhận thuật cơ bản sau đối luyện trong Godot.

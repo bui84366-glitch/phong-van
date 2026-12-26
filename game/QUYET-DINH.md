@@ -1,6 +1,6 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
-**[HV-01 · Thi học thuật](he-thong/THI-HOC-THUAT.md)** · Cho trùng vai, dùng đồ tập tạm thời. Lần đầu thi đạt chắc chắn nhận một thuật cơ bản. Những lần đạt sau có cơ hội nhận thêm, tối đa 10 thuật cơ bản.
+**[HV-02 · Tốt nghiệp và thi học thuật](he-thong/THI-HOC-THUAT.md)** · Giữ ngoại hình và gia tộc, mất thuật mượn và vũ khí tập. Kỳ đầu đỗ học một thuật. Từ kỳ hai, 10 người đấu đến khi còn 3 người, mỗi người trụ lại học 2 thuật. Trượt được đi tiếp truyện, phải thi lại đạt trước kỳ kế tiếp.
 
 **[TH-01 · Phương án C đã chốt](he-thong/THUAT-VA-TRANG-BI.md)** · Xét theo nguồn gốc thuật. Vũ khí và quần áo nguyên bản có một bản mỗi món trên mỗi máy chủ.
 

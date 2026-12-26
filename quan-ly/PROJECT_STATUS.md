@@ -1,4 +1,8 @@
-# Tiến độ 0.43.72 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.73 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.73
+
+Ghi HV-02 và viết cảnh Vết nứt trên chuông sau tốt nghiệp.
 
 ## 0.43.72
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.72
+# Tiếp quản Phong Vân · 0.43.73
+
+## 0.43.73
+
+Ghi HV-02 và viết cảnh Vết nứt trên chuông sau tốt nghiệp. Cốt truyện ở dạng kịch bản. Chưa quy định cách bù thuật thứ mười.
 
 ## 0.43.72
 

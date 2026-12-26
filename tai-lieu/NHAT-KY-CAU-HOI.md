@@ -1,5 +1,11 @@
 # Nhật ký câu hỏi của Phong Vân
 
+## HV-02 · 26/12/2026 · Thay phần xác suất ở HV-01
+
+- “Khi tốt nghiệp lần đầu, người chơi sẽ như thế nào?” A giữ ngoại hình, B bỏ vai và tạo lại, C giữ ngoại hình và gia tộc đã quay, mất thuật mượn và vũ khí tập. Chọn C. [Lời dặn](../input/CHAT-2026-12-23.md) bổ sung nguyên nhân trong cốt truyện.
+- “Trong kỳ thi 10 người, mình hiểu 3 người đứng đầu mỗi người nhận 2 thuật cơ bản chưa có, 7 người còn lại được thi lại. Bạn muốn chọn 3 người thế nào?” Chọn “Ba người trụ lại cuối cùng, mỗi người nhận 2 thuật”. Không chọn tính điểm hay bốc ngẫu nhiên.
+- [Luật mới](../game/he-thong/THI-HOC-THUAT.md) thay xác suất của các kỳ sau. Chờ tính tiếp nếu không đủ kỳ cho 10 thuật. Nguồn là trao đổi trực tiếp với chủ dự án.
+
 ## HV-01 · 26/12/2026 · Học viện
 
 - Khi hai người quay trúng cùng một nhân vật, bạn muốn xử lý thế nào? Đã chọn “Cho trùng vai, dùng đồ tập tạm thời, bản gốc vẫn duy nhất”. Không chọn giới hạn mỗi vai một học viên hoặc một người toàn máy chủ.

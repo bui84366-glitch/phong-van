@@ -16,7 +16,8 @@ Chủ dự án định hướng “làm giống phim naruto”. Người chơi l
 | 6. Đấu tập | Chào bạn đấu tập (ở Làng Lá là Lãnh Phong), đọc thế ra đòn, tự né rồi phản công và làm hòa bằng dấu tay. | Thầy nêu thao tác đã làm được và cho tập lại phần thiếu. |
 | 7. Bia trong gió | Bài chung. Một bạn đứng bên cờ đọc gió, ra dấu cho bạn ở vạch ném. Đổi vai. | Cả nhóm cùng đạt mới đạt. Bản đầu chưa có mạng thì tạm dùng bạn do máy điều khiển. |
 | 8. Thi tốt nghiệp | Thi ném rồi đấu tập. Khi thầy gọi tên, tự kết ấn làm phân thân cơ bản. | Thầy xác nhận từng phần. Trượt thì vẫn là học viên, hôm sau thi lại. Đỗ thì nhận băng trán. |
-| **Đêm cuộn thuật cấm** | Đêm sau kỳ thi, cuộn thuật cấm của làng biến mất. Đuổi vào rừng sau núi, gặp **Thầy Hắc Vân**, kẻ xúi học trò đi lấy trộm. | Trùm đầu tiên. Hắn mượn mặt thầy của bạn, hỏi chuyện ngày nhập học thì lộ. Dùng thế thân đúng lúc để tránh phi tiêu to. |
+| **Vết nứt trên chuông** | Sau khi đỗ lần đầu, bị đánh bại và cướp vũ khí tập trên đường về. | Giữ ngoại hình, gia tộc và thuật tự học. Không nhận thưởng lại khi xem lại. |
+| **Đêm cuộn thuật cấm** | Đêm sau kỳ thi, cuộn thuật cấm của làng biến mất. Đuổi vào rừng sau núi, gặp **Thầy Hắc Vân**, kẻ xúi học trò đi lấy trộm. | Trùm đầu tiên. Hắn mượn mặt thầy của bạn, hỏi chuyện ngày nhập học thì lộ. Né phi tiêu lớn hoặc dùng Thế thân nếu đã học. |
 | 9. Tổ mới | Gặp hai Hạ nhẫn còn lại và thầy Thượng nhẫn. | Gặp đủ tổ tại sân gió. Thử giấy chakra, tự chọn một hệ. Bài của thầy ở chặng kế tiếp. |
 
 **Lúc chuyển bài.** Bạn đến không ngắt lượt tự luyện. Khi thầy gọi, dừng tự luyện và vào bài chung ngay.
@@ -26,6 +27,46 @@ Chủ dự án định hướng “làm giống phim naruto”. Người chơi l
 **Sau bài 9.** [P01](HANH-TRINH.md) tiếp tục với bài thử của thầy: hai ngọn đèn cho ba người. Sau đó là việc nhỏ trong làng rồi mới hộ tống ông thợ cầu.
 
 **Năm làng.** Chín bài giống nhau, khác thầy, khác bạn, khác sân. Tên thầy của năm làng và bạn học Làng Lá đã có trong `luat/nguoi.js`. Bạn học của bốn làng kia chưa đặt tên.
+
+## Cảnh sau tốt nghiệp · Vết nứt trên chuông
+
+Cảnh gốc của Phong Vân, đặt giữa bài 8 và Đêm cuộn thuật cấm. Đã chốt biến cố bị đánh bại, chấn thương, mất vũ khí tập và không còn dùng được thuật mượn. Cây cầu, tiếng chuông, lời thoại và dấu vết dưới đây là bản viết thử. Chưa xác định danh tính kẻ ra tay.
+
+### 1. Qua cầu
+
+Thầy buộc lên chuôi vũ khí tập một sợi chỉ cùng màu với viền áo của làng. Trước khi trò đi, thầy đưa lại tấm thẻ ghi tên thuật cơ bản đầu tiên mà trò vừa tự học được.
+
+> **Thầy:** Cất kỹ. Hôm nay chính tay con đã làm được.
+
+Trên đường về, người chơi bước qua cây cầu gỗ sau học viện. Chuông ở hai đầu cầu thường kêu cách nhau một nhịp. Lần này hai tiếng vang lên cùng lúc. Một người mặc áo đi đường đã đứng giữa cầu.
+
+### 2. Một đòn
+
+Người chơi đưa tay kết ấn. Kẻ lạ khép hai ngón tay vào nhau. Mặt cầu dưới chân vẫn nguyên vẹn, nhưng cả hàng cọc buộc thuyền dưới sông cùng gãy. Một lực ép quật người chơi ngã xuống. Cánh tay tê dại. Kẻ lạ giật vũ khí khỏi tay, kéo đứt sợi chỉ.
+
+> **Người chơi:** Ngươi muốn lấy thứ này sao? Nó chỉ là đồ tập.
+>
+> **Kẻ lạ:** Ta biết. Ta cần biết ai đã buộc nút này.
+
+Kẻ lạ lật chuôi vũ khí, nhìn kỹ vết khắc dưới nút chỉ rồi biến mất. Người chơi cố gọi thuật từng dùng suốt học viện. Chakra dồn đến cổ tay rồi tắt. Trên cầu còn một mảnh chuông sứt và nửa sợi chỉ.
+
+Đây là biến cố truyện diễn ra một lần. Không tính thua kỳ thi, không trừ phần thưởng, không thu đồ cá nhân và không yêu cầu nộp thêm vũ khí khi xem lại. Nếu vai tay không, dùng nhẫn cụ tập do trường phát làm vật bị cướp.
+
+### 3. Thuật đầu tiên
+
+Thầy tìm thấy trò bên cầu. Thầy đặt tấm thẻ xuống trước mặt.
+
+> **Thầy:** Đừng cố gọi lại thuật cũ. Đọc cái tên trên thẻ cho thầy nghe.
+
+Người chơi gọi thuật cơ bản vừa học. Chỉ một nhịp chakra yếu, nhưng lần này dòng chảy đi qua được cổ tay. Dùng hiệu ứng của chính thuật đã nhận. Không bắt người chơi phải có một chiêu cụ thể mới xem tiếp được cảnh.
+
+> **Người chơi:** Con vẫn làm được.
+>
+> **Thầy:** Ừ. Còn sợi chỉ này… thầy chưa bao giờ buộc nút thứ hai.
+
+Thầy gỡ từ nửa sợi chỉ ra một mẩu giấy mỏng có dấu kho lưu trữ. Từ phía học viện vang lên hồi báo động. Chuyển sang **Đêm cuộn thuật cấm**. Khi tránh phi tiêu, luôn cho phép né bằng tay nếu chưa học Thế thân. Không xác nhận kẻ trên cầu là Thầy Hắc Vân.
+
+**Sau cảnh** · Giữ ngoại hình và gia tộc đã quay. Mất quyền mượn, giữ kiến thức tự học và quyền học lại theo [nguồn gốc thuật](he-thong/THUAT-VA-TRANG-BI.md). [Luật kỳ thi](he-thong/THI-HOC-THUAT.md) tách điều kiện thi tiếp khỏi nhiệm vụ truyện thông thường.
 
 ## Ý kiến ChatGPT và Gemini
 

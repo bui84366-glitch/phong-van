@@ -1,5 +1,7 @@
 # Phong Vân
 
+[HV-02 · Kỳ thi học thuật](game/he-thong/THI-HOC-THUAT.md) · [Cảnh sau tốt nghiệp](game/COT-TRUYEN.md)
+
 [TH-01 · Phân loại thuật theo nguồn gốc, trang bị và giao dịch](game/he-thong/THUAT-VA-TRANG-BI.md) · Đã chốt phương án C.
 
 [NV-05 · So dáng theo vai và tải PNG](tai-nguyen/nhan-vat/nv05/README.md)

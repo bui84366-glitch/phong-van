@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.72
+# Việc tiếp theo · 0.43.73
+
+## 0.43.73
+
+Cốt truyện ở dạng kịch bản. Chưa quy định cách bù thuật thứ mười.
 
 ## 0.43.72
 

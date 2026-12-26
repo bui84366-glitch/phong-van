@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.72
+# Kiểm tra bàn giao · 0.43.73
+
+## 0.43.73
+
+Đối chiếu vị trí giữa bài 8 và Đêm cuộn thuật, giữ thuật tự học và cho phép né tay.
 
 ## 0.43.72
 

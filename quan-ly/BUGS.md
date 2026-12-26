@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.72
+# Lỗi và trở ngại · 0.43.73
+
+## 0.43.73
+
+Cốt truyện ở dạng kịch bản. Chưa quy định cách bù thuật thứ mười.
 
 ## 0.43.72
 
