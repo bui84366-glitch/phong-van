@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.60 · Cho chọn đủ 50 vai trên sân Godot. Chưa chuyển đấu đối kháng vào Godot.
+
 0.43.59 · Thử mười kỹ năng nhóm 31–40 khi đấu Ảnh Lộc trên web. Chưa có hình triệu hồi, chuỗi riêng và cân bằng cuối.
 
 0.43.58 · Ghép năm vai vào sân luyện B18 độc lập trong Godot. Sân Godot mới tập với mộc nhân, chưa đấu người.

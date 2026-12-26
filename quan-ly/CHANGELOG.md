@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.60
+
+Cho chọn đủ 50 vai trên sân Godot.
+
 ## 0.43.59
 
 Thử mười kỹ năng nhóm 31–40 khi đấu Ảnh Lộc trên web.

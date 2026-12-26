@@ -8,7 +8,7 @@
 
 ## Thử chơi
 
-Tải ZIP từ GitHub, giải nén rồi mở **tai-nguyen → nhan-vat → san-50 → index.html** trong trình duyệt. Mở **phoi.html** để thử phối đồ. GitHub chỉ hiển thị mã HTML. Đây là sân thử riêng, chưa ghép vào trò chơi Godot.
+Tải ZIP từ GitHub, giải nén rồi mở **tai-nguyen → nhan-vat → san-50 → index.html** trong trình duyệt. Mở **phoi.html** để thử phối đồ. GitHub chỉ hiển thị mã HTML. [Cảnh riêng trong Godot](../../../godot/SAN-LUYEN.md) cho chọn 50 vai tập với mộc nhân. Đấu đối kháng vẫn thử trên web.
 
 - Chọn một người. Kéo cần trái để đi, kéo lên để nhảy. Nhấn dao hoặc giữ để đánh. Trên máy tính dùng ← →, Space, J đánh, K né, L dùng kỹ năng, H ăn khi thiếu máu. Sân thử khóa đòn trong 0,26 giây né, giữ đánh sẽ tiếp tục sau đó. Có thể nhấn nút phía dưới sân.
 - Tập với mộc nhân hoặc thử Tiểu Hổ gặp Ảnh Lộc ở giữa và sát mép sân. Khi Ảnh Lộc kết ấn, nhảy qua bóng hoặc né trước khi bóng chạm chân. Ba lần bấm nối đòn. Các vai hỗ trợ chỉ diễn động tác.

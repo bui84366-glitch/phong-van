@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.59
+# Kiểm tra bàn giao · 0.43.60
+
+## 0.43.60
+
+Godot 4.7.2 kiểm 270 ô dùng trong cảnh, 50 lượt nhảy né, 36 vai đánh và 14 vai hỗ trợ.
 
 ## 0.43.59
 

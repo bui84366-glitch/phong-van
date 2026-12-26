@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.59
+# Lỗi và trở ngại · 0.43.60
+
+## 0.43.60
+
+Chưa chuyển đấu đối kháng vào Godot.
 
 ## 0.43.59
 

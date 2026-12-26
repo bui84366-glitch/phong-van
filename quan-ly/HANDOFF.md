@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.59
+# Tiếp quản Phong Vân · 0.43.60
+
+## 0.43.60
+
+Cho chọn đủ 50 vai trên sân Godot. Chưa chuyển đấu đối kháng vào Godot.
 
 ## 0.43.59
 

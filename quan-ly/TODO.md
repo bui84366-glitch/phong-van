@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.59
+# Việc tiếp theo · 0.43.60
+
+## 0.43.60
+
+Chưa chuyển đấu đối kháng vào Godot.
 
 ## 0.43.59
 
