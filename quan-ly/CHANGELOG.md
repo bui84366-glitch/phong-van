@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.65
+
+Thử ba tộc trên B18, thêm 54 bộ phác và xuất PNG cùng điểm gắn.
+
 ## 0.43.64
 
 Áp dụng hướng D cho toàn bộ hình ảnh và ghi mốc phim của 18 tộc.

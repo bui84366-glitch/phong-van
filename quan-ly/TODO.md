@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.64
+# Việc tiếp theo · 0.43.65
+
+## 0.43.65
+
+Ba tộc có dáng theo vai, 15 tộc còn dùng phác.
 
 ## 0.43.64
 

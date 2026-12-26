@@ -1,0 +1,22 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Phong Vân · Xưởng tạo hình</title>
+<style>
+*{box-sizing:border-box}body{background:#10232c;color:#f4f0de;font:16px/1.5 system-ui;max-width:1080px;margin:auto;padding:16px}
+h1{font-size:clamp(22px,4vw,34px);margin:4px 0}b,small{color:#ffcf78}p{color:#c1d6d9;margin:8px 0}
+nav,section{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+button,select,label{background:#1b3944;color:inherit;border:1px solid #42626b;border-radius:7px;padding:9px;min-height:44px;font:inherit;max-width:100%;cursor:pointer}
+:checked+span,button[aria-pressed=true]{color:#ffcd79}button[aria-pressed=true]{border-color:#ffcd79}
+#scene{background:#203c47;width:100%;display:block;border-radius:12px}
+section button{flex:1;min-width:0;padding:4px}section canvas{display:block;width:100%;max-width:320px;margin:auto}
+.mono canvas{filter:grayscale(1)}.blind .name{visibility:hidden}
+@media(max-width:600px){body{padding:8px;font-size:14px}nav{gap:4px}label,select{padding:7px}}
+</style>
+<small>PHONG VÂN　/　NV-05</small><h1>So dáng trên sân học viện</h1>
+<nav><select id="clan" class="name" aria-label="Gia tộc"></select><select id="hair" aria-label="Tóc"><option>Tóc buộc</option><option>Tóc ngắn</option><option>Tóc búi</option></select>
+<select id="version" aria-label="Bản áo"><option>Theo vai</option><option>Bản phác</option><option>Bộ cũ</option></select></nav>
+<canvas id="scene" width="860" height="300"></canvas>
+<nav id="tools"></nav><p id="state" role="status">Đang tải…</p>
+<section></section>
+<nav><button id="save">Tải PNG nền trong</button><button id="data">Tải tọa độ</button></nav>
+<p class="name">Trên sân, ba người từ trái sang phải là Ảnh Sơn, Mộc Ngẫu và Kim Phong. Chọn một ô dưới để đổi bộ cho cả ba. Dấu xanh chỉ cổ, vàng chỉ đường chân và đỏ chỉ đạo cụ hoặc tay kết ấn. Tệp tải luôn giữ màu gốc.</p>
+<script src="../san-50/toc.js"></script><script src="neo.js"></script><script src="xem.js"></script></html>

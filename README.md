@@ -1,5 +1,7 @@
 # Phong Vân
 
+[NV-05 · So dáng theo vai và tải PNG](tai-nguyen/nhan-vat/nv05/README.md)
+
 [Mở sân luyện B18 trong Godot](godot/SAN-LUYEN.md) · Cảnh riêng, giữ sân phân thân mặc định.
 
 **[Xem ba bộ của mỗi làng và tải bản phối đồ](tai-nguyen/nhan-vat/san-50/PHOI.md)** · 18 tộc, ba bộ mỗi tộc, ba kiểu tóc nam và ba kiểu tóc nữ.

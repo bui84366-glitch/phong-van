@@ -1322,6 +1322,13 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/nv05/README.md) | NV-05 · Ba bộ nam cho từng tộc |
+| [ba-toc.png](../../tai-nguyen/nhan-vat/nv05/ba-toc.png) | Ảnh |
+| [cat-suong.png](../../tai-nguyen/nhan-vat/nv05/cat-suong.png) | Ảnh |
+| [index.html](../../tai-nguyen/nhan-vat/nv05/index.html) | Trang web |
+| [la.png](../../tai-nguyen/nhan-vat/nv05/la.png) | Ảnh |
+| [may-da.png](../../tai-nguyen/nhan-vat/nv05/may-da.png) | Ảnh |
+| [neo.js](../../tai-nguyen/nhan-vat/nv05/neo.js) | Mã JavaScript |
+| [xem.js](../../tai-nguyen/nhan-vat/nv05/xem.js) | Mã JavaScript |
 
 ## tai-nguyen/nhan-vat/ra-soat
 

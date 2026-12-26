@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.64
+# Kiểm tra bàn giao · 0.43.65
+
+## 0.43.65
+
+Chromium 320, 390, 1024 px kiểm hai hướng, 162 phối mỗi chế độ, xuất ảnh và tọa độ.
 
 ## 0.43.64
 

@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.65 · Thử ba tộc trên B18, thêm 54 bộ phác và xuất PNG cùng điểm gắn. Ba tộc có dáng theo vai, 15 tộc còn dùng phác.
+
 0.43.64 · Áp dụng hướng D cho toàn bộ hình ảnh và ghi mốc phim của 18 tộc. Chưa xác minh từng cảnh phim. Tạo hình mới cần duyệt.
 
 0.43.63 · Chờ tải xong trước khi chuyển trang trong bài kiểm cảm ứng. Chưa kiểm máy thật. Chờ duyệt nhóm 51–60, dáng mới và phom áo.

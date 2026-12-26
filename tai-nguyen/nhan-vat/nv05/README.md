@@ -1,5 +1,9 @@
 # NV-05 · Ba bộ nam cho từng tộc
 
+[Mở bảng so dáng](index.html) sau khi giải nén cả kho. Chuyển giữa bộ cũ, bản phác và bản theo vai. Tải PNG 320 × 340 hoặc tọa độ JSON. Điểm cổ (160,136), chân (160,302), đạo cụ theo từng mẫu. Quay trái phản chiếu toàn bộ hình, cần duyệt lại tay thuận.
+
+Bản phác dùng 54 bộ trên ba bảng riêng. Hình mới do ImageGen dựng theo mẫu dự án, chờ duyệt. Bảng theo vai đầu tiên gồm Ảnh Sơn, Mộc Ngẫu và Kim Phong. Dấu tộc là lớp thử tùy chọn. Chưa đưa vào game.
+
 [Quy chuẩn chung](../../../game/PHONG-CACH-D.md) · [Vai trò trong game](../../../godot/du-lieu/lang.json) · [Dấu và tóc](../NGOAI-HINH.md)
 
 Đã tra số tập và URL theo [danh mục](../../../tai-lieu/tap-phim.json). Mức tin cậy cao về liên kết trong kho, các liên hệ thị giác là gợi ý cần xem lại từng cảnh. Không coi quần áo đề xuất hoặc cách xếp 18 tộc là dữ kiện trong phim. Naruto 150 thuộc ngoại truyện anime, Shippuden 487 thuộc phần chuyển thể tiểu thuyết. Tên chức vụ và môn phái trong dữ liệu game không chứng minh quan hệ huyết thống.

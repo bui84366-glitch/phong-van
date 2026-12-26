@@ -1,4 +1,8 @@
-# Tiến độ 0.43.64 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.65 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.65
+
+Thử ba tộc trên B18, thêm 54 bộ phác và xuất PNG cùng điểm gắn.
 
 ## 0.43.64
 
