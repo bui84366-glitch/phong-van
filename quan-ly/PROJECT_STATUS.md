@@ -1,4 +1,8 @@
-# Tiến độ 0.43.98 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.99 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.99 · 26/12/2026
+
+Có 249 mã theo dõi qua tám trang. Giữ nguyên 217 việc trước. Thêm 26 việc đã chốt phạm vi và sáu kiểm tra đề xuất mới. Không có chức năng mới nào được đánh dấu đạt.
 
 ## 0.43.98 · 26/12/2026
 

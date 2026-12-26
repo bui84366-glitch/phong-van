@@ -1,5 +1,7 @@
 # Kế hoạch hoàn thành Phong Vân
 
+[Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](08-CHOT-BO-SUNG.md)
+
 **[12 giai đoạn, 10 phiên bản và tiêu chuẩn đối chiếu phim](TU-CO-BAN-DEN-NANG-CAO.md)**
 
 [Trang chính](../../README.md) · [Bản tóm tắt](../LO-TRINH-DE-DOC.md) · [Việc đang làm](../TODO.md) · [Bằng chứng](../TEST_REPORT.md) · [Lỗi](../BUGS.md)
@@ -49,8 +51,9 @@ Bản 80df5c3 có các cảnh thử riêng. [36 hồ sơ Linux](../TEST_REPORT.m
 | [05 · Chơi chung và hồ sơ](05-CHOI-CHUNG.md) | 26 | N01–N20 kiểm từ hai máy đến nhiều khu. G01–G06 giữ hồ sơ nhánh làm thầy đang tạm gác. |
 | [06 · Kiểm máy, mở thử và vận hành](06-PHAT-HANH.md) | 26 | Q01–Q16 và R01–R10 kiểm thiết bị, tải, quyền, phục hồi, gói cài, mở thử và vận hành. |
 | [07 · Ghép bản và kiểm phần thiếu](07-GHEP-BAN.md) | 16 | M01–M16 nối cảnh, xuất web, nâng hồ sơ, kiểm tiến độ, đồng bộ và diễn tập sự cố. |
+| [08 · Phạm vi bổ sung và rủi ro](08-CHOT-BO-SUNG.md) | 32 | X01–X26 đã chốt phạm vi, X27–X32 là ca kiểm mới đề xuất. |
 
-217 mục để theo dõi, bao gồm kiểm lại, đề xuất và việc hoãn. Không quy đổi số ô đã đánh dấu thành phần trăm hoàn thành game. Mỗi mục có mã riêng, dùng **Tìm trong trang** để tra. Khi một việc có nhiều biến thể, ghi riêng mã đã thử và mã còn thiếu.
+249 mục để theo dõi, bao gồm kiểm lại, đề xuất và việc hoãn. Không quy đổi số ô đã đánh dấu thành phần trăm hoàn thành game. Mỗi mục có mã riêng, dùng **Tìm trong trang** để tra. Khi một việc có nhiều biến thể, ghi riêng mã đã thử và mã còn thiếu.
 
 ## Việc nào làm trước, việc nào làm song song?
 

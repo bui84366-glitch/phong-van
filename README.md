@@ -1,5 +1,7 @@
 # Phong Vân
 
+[Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](quan-ly/ke-hoach/08-CHOT-BO-SUNG.md)
+
 **[12 giai đoạn, 10 phiên bản và tiêu chuẩn đối chiếu phim](quan-ly/ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md)**
 
 [Tra vai, thuật và thú theo tập](tai-lieu/ra-soat/README.md) · [Bộ tài nguyên còn thiếu](tai-lieu/ra-soat/SAN-XUAT.md)

@@ -1,5 +1,7 @@
 # Phong Vân · Yêu cầu sản phẩm
 
+[Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](../quan-ly/ke-hoach/08-CHOT-BO-SUNG.md)
+
 [Phạm vi hình ảnh](../game/PHONG-CACH-D.md) · Đối chiếu phim và tạo nét riêng cho toàn bộ hình ảnh, gồm cả bối cảnh, quái, trang bị, kỹ năng và giao diện.
 
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.

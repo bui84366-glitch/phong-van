@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.98
+# Kiểm tra bàn giao · 0.43.99
+
+## 0.43.99 · 26/12/2026
+
+Linux, kiểm độc lập cả tám danh sách theo từng khoảng mã. 249 mã có mặt đúng một lần ở 12 nhóm chính và giữ 10 mốc phiên bản. Kiểm lại sổ TV còn 2.160 ô Chờ. Đây là kiểm tài liệu. Chưa thử 32 việc mới trong game.
 
 ## 0.43.98 · 26/12/2026
 

@@ -1,5 +1,7 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
+[Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](../quan-ly/ke-hoach/08-CHOT-BO-SUNG.md)
+
 **[HV-03 · Tốt nghiệp và thi học thuật](he-thong/THI-HOC-THUAT.md)** · Giữ ngoại hình và gia tộc, mất thuật mượn và vũ khí tập. Kỳ đầu đỗ học một thuật. Từ kỳ hai, 10 người đấu đến khi còn 3 người, mỗi người trụ lại chọn 2 trong 3 thuật chưa học. Trượt vẫn đi tiếp truyện. Phải thi lại và đỗ kỳ 2 mới được dự kỳ 3. Áp dụng tương tự về sau.
 
 **[TH-01 · Phương án C đã chốt](he-thong/THUAT-VA-TRANG-BI.md)** · Xét theo nguồn gốc thuật. Vũ khí và quần áo nguyên bản có một bản mỗi món trên mỗi máy chủ.

@@ -1,8 +1,10 @@
 # Phong Vân · Từ buổi học đầu tới bản chơi chung
 
+[Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](ke-hoach/08-CHOT-BO-SUNG.md)
+
 **[12 giai đoạn, 10 phiên bản và tiêu chuẩn đối chiếu phim](ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md)**
 
-**[Mở kế hoạch 217 mục](ke-hoach/README.md)** · [Ghi kết quả buổi đầu](ke-hoach/01-BUOI-HOC.md) · [Tra từng mốc truyện](ke-hoach/04-HANH-TRINH.md)
+**[Mở kế hoạch 249 mục](ke-hoach/README.md)** · [Ghi kết quả buổi đầu](ke-hoach/01-BUOI-HOC.md) · [Tra từng mốc truyện](ke-hoach/04-HANH-TRINH.md)
 
 [10 mốc bàn giao](ke-hoach/README.md#từ-buổi-đầu-đến-vận-hành) · [16 việc bổ sung và căn cứ](ke-hoach/07-GHEP-BAN.md)
 

@@ -125,3 +125,4 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.43.96 · Đồng bộ 112 liên kết hình chính trong phòng nghe.
 0.43.97 · Bảy bảng tra nguồn, 286 mã hình, 128 thuật và 32 kỹ năng thú. Chưa xác nhận đủ phim.
 0.43.98 · 12 giai đoạn, 10 phiên bản sản phẩm, 217 mã có nhóm chính, 2.160 ô TV còn chờ.
+0.43.99 · Chốt X01–X26, đề xuất X27–X32, giữ 217 mã gốc. Tổng 249 mã.

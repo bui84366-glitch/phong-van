@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.98
+# Tiếp quản Phong Vân · 0.43.99
+
+## 0.43.99 · 26/12/2026
+
+Đã xác minh c2853ca trước khi ghép. [Phần 08](ke-hoach/08-CHOT-BO-SUNG.md) tách quyết định X01–X26 và ca kiểm đề xuất X27–X32. Tra phân công trong [12 giai đoạn](ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md).
 
 ## 0.43.98 · 26/12/2026
 

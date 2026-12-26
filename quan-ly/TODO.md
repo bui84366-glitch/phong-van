@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.98
+# Việc tiếp theo · 0.43.99
+
+## 0.43.99 · 26/12/2026
+
+K01–K10, M01–M04 và X01–X03 cho bản đầu. Thử X27 khi có bản web. Kiểm liên kết khách X28 trước mở tài khoản và giữ X29–X32 theo các mốc liên quan.
 
 ## 0.43.98 · 26/12/2026
 

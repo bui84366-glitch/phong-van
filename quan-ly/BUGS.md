@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.98
+# Lỗi và trở ngại · 0.43.99
+
+## 0.43.99 · 26/12/2026
+
+Sáu tình huống cần phòng ngừa gồm lệch tệp web, xung đột hồ sơ khách, thưởng lịch chạy lại, bản sao gần nhất hỏng, thanh toán dở và đóng gói nhầm. Chưa ghi nhận lỗi thực tế qua các ca này.
 
 ## 0.43.98 · 26/12/2026
 

@@ -2,7 +2,7 @@
 
 [Sổ nguồn phim](README.md) · [286 mã hình và đường dẫn](hinh.csv) · [Bảng cắt và điểm neo](../../tai-nguyen/mau-2/tra-cuu.json) · [M08 trong kế hoạch](../../quan-ly/ke-hoach/07-GHEP-BAN.md)
 
-**Đợt gần nhất cần bàn giao một sân có thể chơi.** Người mới tìm đúng thầy, làm quen, đánh trúng mộc nhân, nhận điểm một lần, thoát ở đòn chín rồi tiếp tục. Giữ B18, Hạ Phong B, thầy Bạch Mộc và tỷ lệ hiện có. Codex quản lý hồ sơ, hình, âm và đối chiếu. Claude ghép cảnh. Người kiểm độc lập ghi mã bản, máy, ảnh và lỗi. Các bước dưới đây chia nhỏ A, H, S, M và Q, không cộng lại vào 217 mã.
+**Đợt gần nhất cần bàn giao một sân có thể chơi.** Người mới tìm đúng thầy, làm quen, đánh trúng mộc nhân, nhận điểm một lần, thoát ở đòn chín rồi tiếp tục. Giữ B18, Hạ Phong B, thầy Bạch Mộc và tỷ lệ hiện có. Codex quản lý hồ sơ, hình, âm và đối chiếu. Claude ghép cảnh. Người kiểm độc lập ghi mã bản, máy, ảnh và lỗi. Các bước dưới đây chia nhỏ A, H, S, M và Q, không cộng lại vào tổng số mã kế hoạch.
 
 ## Kiểm kê theo mức sẵn sàng
 

@@ -1,6 +1,8 @@
 # Phong Vân · Từ cơ bản đến nâng cao
 
-[217 việc và 10 mốc bàn giao kỹ thuật](README.md) · [Tra nguồn phim](../../tai-lieu/ra-soat/README.md) · [Tài nguyên từng bộ](../../tai-lieu/ra-soat/SAN-XUAT.md) · [Kết quả kiểm](../TEST_REPORT.md)
+[Quyết định ngày 26/12 · 26 việc bổ sung và 6 ca kiểm đề xuất](08-CHOT-BO-SUNG.md)
+
+[249 việc và 10 mốc bàn giao kỹ thuật](README.md) · [Tra nguồn phim](../../tai-lieu/ra-soat/README.md) · [Tài nguyên từng bộ](../../tai-lieu/ra-soat/SAN-XUAT.md) · [Kết quả kiểm](../TEST_REPORT.md)
 
 **Ưu tiên đầu tiên là một buổi học chơi liền mạch.** Người mới vào Làng Lá, gặp thầy Bạch Mộc, làm quen bốn bạn, đánh mộc nhân, cộng điểm và tiếp tục sau khi thoát. Giữ Hạ Phong B, sân B18 và tỷ lệ đã duyệt. Chưa có bằng chứng hoàn thành mốc sản phẩm V0.1.
 
@@ -10,18 +12,18 @@
 
 | Giai đoạn | Mã phụ trách | Kết quả cần kiểm |
 |---|---|---|
-| 01 · Nền móng | K01–K02, A01–A02, M01–M04, Q01, Q10 | Mở đúng cảnh, dựng lại được bản web, giữ hồ sơ cũ. Tra từ mã vai đến nguồn hình và quyền sử dụng. |
-| 02 · Nhân vật và điều khiển | A03–A12, U01–U05, U08–U10, H01–H02, S02–S03, S09 | Tạo người, đi, nhảy, chọn đích, đổi ô thuật trên phím và cảm ứng. So năm làng, 18 tộc, lớp tóc và trang phục. |
-| 03 · Chiến đấu | S01, S04–S08, S18 | Cùng đầu vào cho kết quả đúng luật. Thử hụt, trúng, né, ngắt, thiếu chakra, hết hồi và nhận đòn đồng thời. So 128 mã và từng cấp. |
-| 04 · Học viện | K03–K10, H03–H17, T01–T09, M05 | Nối bài lá sau mộc nhân. Tốt nghiệp, nhận băng một lần, lập tổ và qua cầu. Thi học thuật theo kỳ riêng, kiểm nhiều người cùng N12. |
-| 05 · Thế giới | S13–S14, M08 | Đi hai chiều qua cổng, có điểm hồi, va chạm và lối về. Sau tuyến mẫu, đối chiếu đủ năm làng. |
-| 06 · Vật phẩm và kinh tế | U07, S23–S30 | Nhặt, mặc, tháo, dùng, nâng, bán, ký gửi. Thử túi đầy, hết tiền và giao dịch đang dở. |
-| 07 · Quái, trùm và sinh vật | S19–S22 | Kiểm theo mã từng đối thủ, bốn kỹ năng mỗi loài giao ước và chín trường hợp mượn sức. Đối chiếu thú nền, vật gọi và Thập Vĩ riêng. |
-| 08 · Nhiệm vụ và hành trình | U06, S10, S15–S17, S34, M06–M07, M09–M10, P01–P38, B01–B09, D01–D10 | Qua từng cổng truyện với hồ sơ không nạp. Có đường thử lại, phần thưởng duy nhất và lối về sau kết thúc. B theo dõi riêng, D là đề xuất. |
-| 09 · Chơi chung | N01–N20, M11–M14 | Hai người thấy cùng mục tiêu, mất mạng rồi trở lại không nhân đồ. Mở rộng sang tổ, kỳ thi, giao dịch và nhiều khu. |
-| 10 · Hoạt động nâng cao | S11–S12, S31–S33, G01–G06 | Kiểm lên hạng, rời làng, lịch hoạt động và tự luyện qua lần khởi động lại. G vẫn hoãn theo TH-16. |
-| 11 · Chất lượng | Q02–Q09, Q11–Q16 | Đo trên thiết bị đích, thử độc lập, phân biệt tải giả với người thật. Kiểm dữ liệu riêng, phục hồi và khả năng đọc cảnh đông. |
-| 12 · Phát hành và vận hành | M15–M16, R01–R10 | Kiểm quyền từng tệp, trực hỗ trợ, cảnh báo, thử kín, sửa lỗi và diễn tập quay lui. Chỉ mở sau phê duyệt. |
+| 01 · Nền móng | K01–K02, A01–A02, M01–M04, Q01, Q10, X01–X03, X27 | Mở đúng cảnh, dựng lại được bản web, giữ hồ sơ cũ. Tra từ mã vai đến nguồn hình và quyền sử dụng. |
+| 02 · Nhân vật và điều khiển | A03–A12, U01–U05, U08–U10, H01–H02, S02–S03, S09, X04, X12, X17 | Tạo người, đi, nhảy, chọn đích, đổi ô thuật trên phím và cảm ứng. So năm làng, 18 tộc, lớp tóc và trang phục. |
+| 03 · Chiến đấu | S01, S04–S08, S18, X05, X08, X13–X16 | Cùng đầu vào cho kết quả đúng luật. Thử hụt, trúng, né, ngắt, thiếu chakra, hết hồi và nhận đòn đồng thời. So 128 mã và từng cấp. |
+| 04 · Học viện | K03–K10, H03–H17, T01–T09, M05, X18 | Nối bài lá sau mộc nhân. Tốt nghiệp, nhận băng một lần, lập tổ và qua cầu. Thi học thuật theo kỳ riêng, kiểm nhiều người cùng N12. |
+| 05 · Thế giới | S13–S14, M08, X06, X19 | Đi hai chiều qua cổng, có điểm hồi, va chạm và lối về. Sau tuyến mẫu, đối chiếu đủ năm làng. |
+| 06 · Vật phẩm và kinh tế | U07, S23–S30, X22 | Nhặt, mặc, tháo, dùng, nâng, bán, ký gửi. Thử túi đầy, hết tiền và giao dịch đang dở. |
+| 07 · Quái, trùm và sinh vật | S19–S22, X23 | Kiểm theo mã từng đối thủ, bốn kỹ năng mỗi loài giao ước và chín trường hợp mượn sức. Đối chiếu thú nền, vật gọi và Thập Vĩ riêng. |
+| 08 · Nhiệm vụ và hành trình | U06, S10, S15–S17, S34, M06–M07, M09–M10, P01–P38, B01–B09, D01–D10, X07, X11, X20 | Qua từng cổng truyện với hồ sơ không nạp. Có đường thử lại, phần thưởng duy nhất và lối về sau kết thúc. B theo dõi riêng, D là đề xuất. |
+| 09 · Chơi chung | N01–N20, M11–M14, X09, X28 | Hai người thấy cùng mục tiêu, mất mạng rồi trở lại không nhân đồ. Mở rộng sang tổ, kỳ thi, giao dịch và nhiều khu. |
+| 10 · Hoạt động nâng cao | S11–S12, S31–S33, G01–G06, X21, X24–X25, X29 | Kiểm lên hạng, rời làng, lịch hoạt động và tự luyện qua lần khởi động lại. G vẫn hoãn theo TH-16. |
+| 11 · Chất lượng | Q02–Q09, Q11–Q16, X26 | Đo trên thiết bị đích, thử độc lập, phân biệt tải giả với người thật. Kiểm dữ liệu riêng, phục hồi và khả năng đọc cảnh đông. |
+| 12 · Phát hành và vận hành | M15–M16, R01–R10, X10, X30–X32 | Kiểm quyền từng tệp, trực hỗ trợ, cảnh báo, thử kín, sửa lỗi và diễn tập quay lui. Chỉ mở sau phê duyệt. |
 
 ## Mười phiên bản sản phẩm
 
