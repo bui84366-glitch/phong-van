@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.63
+# Việc tiếp theo · 0.43.64
+
+## 0.43.64
+
+Chưa xác minh từng cảnh phim. Tạo hình mới cần duyệt.
 
 ## 0.43.63
 

@@ -27,3 +27,20 @@
 **Phạm vi quyết định** · Giữ nguyên 30 mẫu hiện có. Khi đề xuất đổi tạo hình đã chốt, đặt bản cũ cạnh bản mới để chủ dự án duyệt. Lựa chọn D chưa ấn định thêm bảng màu cụ thể cho từng làng hay hiệu ứng của từng chiêu.
 
 [Trang chính](../README.md) · [Thiết kế tổng thể](THIET-KE-TONG-THE.md)
+
+## Đối chiếu trước khi làm bất kỳ hình ảnh nào
+
+Áp dụng cho toàn bộ hình ảnh, kể cả khi sửa hoặc làm biến thể. [Phạm vi phim](../tai-lieu/DOI-CHIEU.md) gồm Naruto và Naruto Shippuden. Ghi loạt, tập, đường dẫn và chi tiết muốn học. Tách ngoại truyện, điện ảnh, giả định và phần tự thiết kế. Không dùng Boruto. Phân biệt tra danh mục với đã xem cảnh. Khi chưa có căn cứ thì ghi chờ đối chiếu.
+
+Giữ nét chung theo năm mẫu đầu và [cách đọc ở cỡ nhỏ](../tai-lieu/NRO.md). Tạo khác biệt qua công dụng, nơi xuất thân, tuổi, vật liệu và dáng. Che tên, tắt màu, đổi hướng và so trên nền chơi ở kích thước điện thoại. Với hình đã chốt, giữ bản gốc và đặt phương án mới bên cạnh để duyệt.
+
+| Phần hình | Tìm gì trong phim | Kiểm trên hình Phong Vân |
+|---|---|---|
+| Người chơi, NPC, chân dung | Tuổi, vai trò, tay thuận, tư thế trước đòn | Bóng dáng, nét mặt, bàn tay và hướng nhìn |
+| Quần áo, tóc, dấu, vũ khí, vật phẩm | Vật liệu theo địa hình, cách đeo và sử dụng | Phom, điểm gắn, tay cầm, lớp trước sau khi đổi tóc và quay người |
+| Thú, quái, triệu hồi | Tầm vóc, tập tính, quan hệ với chủ | Phân biệt bạn và địch, chân chạm đất, dấu báo tấn công |
+| Bản đồ, nhà, nền, cây, đạo cụ | Địa hình, kiến trúc, khí hậu và sinh hoạt từng vùng | Đường đi, lớp xa gần, độ tương phản với nhân vật |
+| Động tác, kỹ năng, hiệu ứng | Nguồn phát, hướng, thời điểm xuất chiêu và kết thúc | Đọc được vùng nguy hiểm kể cả khi chồng hiệu ứng |
+| Giao diện, biểu tượng, nút, tranh minh họa | Ý nghĩa vật thể hoặc hành động được biểu diễn | Tự thiết kế bố cục, kiểm trạng thái, độ rõ và thao tác. Thành phần kỹ thuật không có mẫu phim thì ghi rõ. |
+
+Ví dụ [đối chiếu 18 tộc](../tai-nguyen/nhan-vat/nv05/README.md). Các đề xuất hình bên dưới từng tập chỉ là phương án để duyệt.

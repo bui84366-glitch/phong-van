@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.63
+# Kiểm tra bàn giao · 0.43.64
+
+## 0.43.64
+
+Đối chiếu thứ tự 18 tộc với lang.json và số tập với tap-phim.json.
 
 ## 0.43.63
 

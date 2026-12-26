@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.63
+# Tiếp quản Phong Vân · 0.43.64
+
+## 0.43.64
+
+Áp dụng hướng D cho toàn bộ hình ảnh và ghi mốc phim của 18 tộc. Chưa xác minh từng cảnh phim. Tạo hình mới cần duyệt.
 
 ## 0.43.63
 

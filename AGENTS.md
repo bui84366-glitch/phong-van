@@ -1,5 +1,7 @@
 # Quy tắc làm việc của Phong Vân
 
+**Mọi hình ảnh** · Đọc [phạm vi đối chiếu](game/PHONG-CACH-D.md) trước khi tạo hoặc sửa hình. Ghi căn cứ phim, nét riêng và phép kiểm cho cả cảnh, quái, đồ, hiệu ứng và giao diện.
+
 **[Mẫu nhân vật và sân B18](tai-nguyen/nhan-vat/kiem-b18/README.md)** · Giữ ngoại hình hiện có. B18 đã tăng 5% cho năm nhân vật. Không phóng thêm. Chỉ thử nhịp và hiệu ứng trên ảnh gốc. Không đổi tạo hình khi bổ sung động tác. Kiểm lại bằng `python3 kiem-thu/kiem-nhan-vat.py`.
 
 [Đối chiếu NRO và Naruto · 31–40](tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.

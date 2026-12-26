@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.64
+
+Áp dụng hướng D cho toàn bộ hình ảnh và ghi mốc phim của 18 tộc.
+
 ## 0.43.63
 
 Chờ tải xong trước khi chuyển trang trong bài kiểm cảm ứng.

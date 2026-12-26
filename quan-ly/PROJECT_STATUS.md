@@ -1,4 +1,8 @@
-# Tiến độ 0.43.63 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.64 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.64
+
+Áp dụng hướng D cho toàn bộ hình ảnh và ghi mốc phim của 18 tộc.
 
 ## 0.43.63
 

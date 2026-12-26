@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.63
+# Lỗi và trở ngại · 0.43.64
+
+## 0.43.64
+
+Chưa xác minh từng cảnh phim. Tạo hình mới cần duyệt.
 
 ## 0.43.63
 

@@ -1,0 +1,26 @@
+# NV-05 · Ba bộ nam cho từng tộc
+
+[Quy chuẩn chung](../../../game/PHONG-CACH-D.md) · [Vai trò trong game](../../../godot/du-lieu/lang.json) · [Dấu và tóc](../NGOAI-HINH.md)
+
+Đã tra số tập và URL theo [danh mục](../../../tai-lieu/tap-phim.json). Mức tin cậy cao về liên kết trong kho, các liên hệ thị giác là gợi ý cần xem lại từng cảnh. Không coi quần áo đề xuất hoặc cách xếp 18 tộc là dữ kiện trong phim. Naruto 150 thuộc ngoại truyện anime, Shippuden 487 thuộc phần chuyển thể tiểu thuyết. Tên chức vụ và môn phái trong dữ liệu game không chứng minh quan hệ huyết thống.
+
+| Mã và tộc | Tập tham khảo | Căn cứ chọn vai | Đề xuất nét riêng |
+|---|---|---|---|
+| 01 · Minh Nguyệt | [Naruto 47](https://naruto-official.com/en/anime/naruto1/list/01_271) | Hyūga, nhu quyền | Cổ chéo màu ngà, cổ tay thoáng để đọc chưởng |
+| 02 · Ảnh Sơn | [Naruto 64](https://naruto-official.com/en/anime/naruto1/list/01_288) | Shikamaru, giữ bóng | Vạt chéo tối như bóng đổ, tay áo gọn để kết ấn |
+| 03 · Đại Lực | [Naruto 114](https://naruto-official.com/en/anime/naruto1/list/01_338) | Chōji, sức mạnh thân thể | Vai rộng, đai dây thừng, giáp tay dày |
+| 04 · Lang Nha | [Naruto 44](https://naruto-official.com/en/anime/naruto1/list/01_268) | Kiba, phối hợp thú | Cổ lông, mép răng cưa, tay quấn thấp |
+| 05 · Tâm Hoa | [Naruto 41](https://naruto-official.com/en/anime/naruto1/list/01_265) | Ino, tập trung tinh thần | Dải vải hoa rủ lệch, giữ tay và trán rõ |
+| 06 · Trùng Vân | [Naruto 150](https://naruto-official.com/en/anime/naruto1/list/01_374) | Shino, điều khiển côn trùng | Cổ cao, giáp cánh chia đốt, miệng tay rộng |
+| 07 · Sa Thuẫn | [Naruto Shippuden 5](https://naruto-official.com/en/anime/naruto2/list/01_449) | Gaara, phòng thủ bằng cát | Túi cát tròn, quai chịu lực, vạt xoắn |
+| 08 · Mộc Ngẫu | [Naruto Shippuden 21](https://naruto-official.com/en/anime/naruto2/list/01_465) | Sasori, điều khiển rối | Ống cuộn chỉ và nẹp gỗ, ngón tay tự do |
+| 09 · Quạt Gió | [Naruto 125](https://naruto-official.com/en/anime/naruto1/list/01_349) | Temari, tạo gió | Quạt xếp sau lưng, vạt xòe theo gió |
+| 10 · Thủy Thân | [Naruto Shippuden 115](https://naruto-official.com/en/anime/naruto2/list/01_559) | Suigetsu, cơ thể nước | Bình nước ngang hông, vạt lượn sóng |
+| 11 · Băng Hoa | [Naruto 14](https://naruto-official.com/en/anime/naruto1/list/01_238) | Haku, kỹ thuật băng | Nếp gấp hình thoi và viền tinh thể |
+| 12 · Bạch Cốt | [Naruto 127](https://naruto-official.com/en/anime/naruto1/list/01_351) | Kimimaro, sử dụng xương | Giáp ngà nhô ở vai và cẳng tay |
+| 13 · Lôi Quyền | [Naruto Shippuden 202](https://naruto-official.com/en/anime/naruto2/list/01_646) | Raikage, cận chiến | Giáp cẳng tay lớn, vai mở, chân trụ rộng |
+| 14 · Xích Tuyền | [Naruto Shippuden 487](https://naruto-official.com/en/anime/naruto2/list/01_931) | Chino, nhãn thuật | Đai đỏ đan vòng, giữ vùng mắt thoáng |
+| 15 · Kiếm Mây | [Naruto Shippuden 142](https://naruto-official.com/en/anime/naruto2/list/01_586) | Killer Bee, kiếm thuật | Đai chéo, bao kiếm nghiêng sau vai |
+| 16 · Kim Phong | [Naruto 150](https://naruto-official.com/en/anime/naruto1/list/01_374) | Kamizuru, điều khiển ong | Túi tổ ong, miếng đệm lục giác |
+| 17 · Hỏa Thạch | [Naruto Shippuden 124](https://naruto-official.com/en/anime/naruto2/list/01_568) | Deidara, đất sét nổ | Túi đất sét hai hông, tay dễ lấy vật liệu |
+| 18 · Trọng Nham | [Naruto Shippuden 204](https://naruto-official.com/en/anime/naruto2/list/01_648) | Ōnoki, kỹ thuật của người đứng đầu làng | Phiến vai nặng và chân trụ thấp theo vai đỡ đòn trong game |
