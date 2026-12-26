@@ -10,6 +10,18 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [LUU-GIT.md](../../kiem-thu/LUU-GIT.md) | Lưu từng mốc mà vẫn khôi phục được |
 | [README.md](../../kiem-thu/README.md) | Kiểm tra Phong Vân tại máy |
+
+## kiem-thu/bang-chung
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [b18-093-don-sac.png](../../kiem-thu/bang-chung/b18-093-don-sac.png) | Ảnh |
+| [b18-093-mau.png](../../kiem-thu/bang-chung/b18-093-mau.png) | Ảnh |
+
+## kiem-thu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
 | [check-enemies.js](../../kiem-thu/check-enemies.js) | Mã JavaScript |
 | [danh-muc.sha256](../../kiem-thu/danh-muc.sha256) | Mã đối chiếu |
 | [doi-chieu-vai.cjs](../../kiem-thu/doi-chieu-vai.cjs) | Mã JavaScript |
@@ -34,6 +46,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [muc-luc.py](../../kiem-thu/muc-luc.py) | Công cụ Python |
 | [test-assets.py](../../kiem-thu/test-assets.py) | Công cụ Python |
+| [test-b18.py](../../kiem-thu/test-b18.py) | Công cụ Python |
 | [test-battle-edges.js](../../kiem-thu/test-battle-edges.js) | Mã JavaScript |
 | [test-battle.js](../../kiem-thu/test-battle.js) | Mã JavaScript |
 | [test-buoi-dau.py](../../kiem-thu/test-buoi-dau.py) | Công cụ Python |

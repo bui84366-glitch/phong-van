@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.92
+# Việc tiếp theo · 0.43.93
+
+## 0.43.93 · 26/12/2026
+
+Tiếp tục K01–K10 trên Windows. Phần hình ưu tiên A03 cổ tay Đấu 08 và A04 râu Mộc Vân 46, so từng khung hiện có trước khi chọn ảnh chỉnh. Không thêm vai sau 117 khi chưa duyệt.
 
 ## 0.43.92 · 26/12/2026
 

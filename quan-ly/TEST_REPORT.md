@@ -1,4 +1,14 @@
-# Kiểm tra bàn giao · 0.43.92
+# Kiểm tra bàn giao · 0.43.93
+
+## 0.43.93 · 26/12/2026
+
+A02 · Chromium không giao diện trên Linux, mở bản thử từ máy chủ tạm 127.0.0.1 vì môi trường chặn đường dẫn tệp trực tiếp. So đủ 50 tên và nguồn, 5 dáng nghỉ và ô viết. Ba cửa sổ 640 × 360, 844 × 390, 1280 × 720 có khung sân lần lượt 348 × 196, 401 × 226, 1156 × 651. Kiểm lớp mây tại x 1190–1344, y 477–488. Bài thử mới tái hiện lỗi ở d479686, qua sau sửa. Chọn lại chế độ tập, dấu mộc nhân hiện đúng.
+
+![Năm nhân vật trên sân thử](../kiem-thu/bang-chung/b18-093-mau.png)
+
+![Cỡ nhỏ không tên, đơn sắc](../kiem-thu/bang-chung/b18-093-don-sac.png)
+
+Codex chụp từ [sân HTML](../tai-nguyen/nhan-vat/san-50/index.html) của dự án ngày 26/12/2026, bản 0.43.93. Mã ảnh theo [danh mục](../kiem-thu/danh-muc.sha256). Ảnh dùng để kiểm nội bộ. Quyền phát hành theo nguồn, chưa duyệt riêng. Khi ẩn tên, có thể phân biệt khăn và đuôi tóc của Hạ Phong B, hai búi tóc và dao của Tiểu Mai, gậy và râu của thầy Bạch Mộc, nón và thư của Chú Tín, thế tay của Thanh Trúc. Chi tiết nhỏ khó thấy hơn ở 640. Chưa thử nhận diện với người chơi mới hay điện thoại thật.
 
 ## 0.43.92 · 26/12/2026
 

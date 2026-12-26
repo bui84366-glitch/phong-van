@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.92
+# Tiếp quản Phong Vân · 0.43.93
+
+## 0.43.93 · 26/12/2026
+
+A01 và A02 đã đối chiếu ở đúng phạm vi [dữ liệu và sân HTML](../kiem-thu/README.md#kiểm-sân-b18-và-năm-mẫu-chuẩn-a02). Dùng ảnh kiểm làm bằng chứng, không dùng ảnh chụp thay tài nguyên gốc. Chưa thay mã Godot hay đồ họa B18.
 
 ## 0.43.92 · 26/12/2026
 

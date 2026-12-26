@@ -14,6 +14,12 @@ python3 kiem-thu/kiem-khung.py
 2. Kiểm bộ B18 đã lưu, hồ sơ, kích thước nguồn, PNG liên kết, khung đứng, hàng chân và trùng điểm ảnh. Mẫu 51–60 đang dùng nguồn nền đục. Khi duyệt bản tách nền mới, cập nhật [sổ kiểm](../tai-nguyen/nhan-vat/KIEM-01-117.md) và điều kiện kiểm cùng lần.
 3. So từng ô trong ba bảng ảnh sân luyện với các khung rời. Các phép kiểm này không xét độ đẹp, quyền phát hành hay chuyển động trong trận.
 
+## Kiểm sân B18 và năm mẫu chuẩn A02
+
+Chạy `python3 kiem-thu/test-b18.py` với Playwright và Chromium như ở phần kiểm tài nguyên bên dưới. Dùng biến môi trường `CHROMIUM_PATH` nếu cần chọn tệp chạy. Lệnh dùng cổng tạm trên 127.0.0.1 và không thay đổi thư mục game. Muốn lưu sáu ảnh màu và đơn sắc thì thêm `--anh` và đường dẫn thư mục mới ngoài kho.
+
+Phép kiểm mở đủ 12 nhóm ảnh, so 50 tên và đường dẫn gốc, kiểm ẩn tên, bỏ màu, chiều ngang, lớp che mộc nhân và dấu chọn khi về chế độ tập. Mở [ảnh màu](bang-chung/b18-093-mau.png) và [ảnh nhỏ bỏ màu](bang-chung/b18-093-don-sac.png) để kiểm bằng mắt. Xem [kết quả và giới hạn](../quan-ly/TEST_REPORT.md#04393--26122026).
+
 ## Cập nhật mục lục GitHub trước khi lập danh mục bảo toàn
 
 Từ gốc kho, đưa đúng các tệp mới và thay đổi đã rà vào Git bằng git add. Chạy lần lượt các lệnh sau. Dừng nếu có lỗi.

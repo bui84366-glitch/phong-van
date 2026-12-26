@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.93 · A01 và A02 đã kiểm trên dữ liệu và sân HTML. [Ảnh kiểm](../kiem-thu/README.md#kiểm-sân-b18-và-năm-mẫu-chuẩn-a02). Giữ nguyên B18 và mã Godot. Hai điểm tiếp theo ở mẫu 08 và 46.
+
 0.43.92 · Đã kiểm A01. Tra [mã và nơi](../tai-nguyen/nhan-vat/README.md#cách-đọc-mã). Cần so A02 và ghi nhận hình thầy của năm làng ở cảnh học.
 
 0.43.91 · Theo [kế hoạch chung](../quan-ly/ke-hoach/README.md). Kiểm K01–K10 trên Windows trước khi nghiệm thu hai bài đầu. A01–A02 có thể làm song song. Mã game do Claude phụ trách.

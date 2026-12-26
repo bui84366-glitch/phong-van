@@ -24,7 +24,7 @@ Người kiểm độc lập ghi phiên bản, máy, bước làm, ảnh trướ
 Codex quản lý [thư viện](../../tai-nguyen/TRA-NHANH.md). Có thể làm song song K01–K10. Cần ghi nguồn, quyền dùng, người duyệt và kết quả xem trong sân. Mỗi lần sửa tạo bản mới để so. [Hướng D](../../game/PHONG-CACH-D.md), [B18](../../tai-nguyen/nhan-vat/kiem-b18/README.md) và [biên bản 117](../../tai-nguyen/nhan-vat/KIEM-01-117.md) là căn cứ.
 
 - [x] A01 · Lập bảng nối mã trong [83 hồ sơ luật](../../game/luat/nguoi.js) với 117 mẫu, tên hiển thị và làng. Ghi rõ vai chưa có ảnh, ảnh chưa có vai và tên trùng. Không ghép theo số thứ tự. [Bảng đối chiếu](../../tai-nguyen/nhan-vat/README.md#cách-đọc-mã) · [Kiểm 0.43.92](../TEST_REPORT.md#04392--26122026).
-- [ ] A02 · So năm dáng Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín, Thanh Trúc ở cỡ chơi. Che tên vẫn phân biệt được. Giữ mức tăng 5% của năm người trên B18.
+- [x] A02 · So năm dáng Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín, Thanh Trúc ở cỡ chơi. Che tên vẫn phân biệt được. Giữ mức tăng 5% của năm người trên B18. [Đã so trong sân HTML](../TEST_REPORT.md#04393--26122026) · [Ảnh nhỏ](../../kiem-thu/bang-chung/b18-093-don-sac.png). Đánh giá của người chơi mới ở Q08 vẫn cần thử riêng.
 - [ ] A03 · Kiểm riêng cổ tay Đấu 08 ở đứng, chạy và đấm. Duyệt dải so sánh trước khi thay khung có băng tay bị mất.
 - [ ] A04 · Kiểm râu và tuổi mặt thầy Mộc Vân 46 qua ba động tác. Chọn bản giữ diện mạo đã duyệt và xem lại trong sân.
 - [ ] A05 · Đối chiếu 01–50 ở 256 × 192. Kiểm mép dưới hàng 180, chân không trượt khi chuyển tư thế. Phân biệt 36 người đánh và 14 vai hỗ trợ.

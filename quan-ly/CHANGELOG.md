@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.93 · 26/12/2026
+
+Sửa riêng cách hiển thị lớp che ở [trang thử](../tai-nguyen/nhan-vat/san-50/san.js). Thêm [bài kiểm trình duyệt](../kiem-thu/test-b18.py) và hai ảnh đối chiếu. Giữ nguyên hình, nhịp đòn, sát thương, cỡ năm người và phần Godot.
+
 ## 0.43.92 · 26/12/2026
 
 Thêm cột tra mã ngay trong danh sách hiện có. Bổ sung [kiểm nhân vật](../kiem-thu/README.md#đối-chiếu-nhân-vật-a01), sửa ba nơi ghi địa điểm mẫu 32 và hướng dẫn K03. Ghi nhận A01. Không đổi tệp hình hay mã chạy game.

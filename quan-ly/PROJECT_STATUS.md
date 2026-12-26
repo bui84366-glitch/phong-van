@@ -1,4 +1,8 @@
-# Tiến độ 0.43.92 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.93 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.93 · 26/12/2026
+
+Đã sửa một đường ghép lộ trên mây phía sau người thứ năm ở trang thử tài nguyên. Chọn So năm người, ẩn tên và bỏ màu để đối chiếu. Chưa kiểm trên màn hình điện thoại thật.
 
 ## 0.43.92 · 26/12/2026
 

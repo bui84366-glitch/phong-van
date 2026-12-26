@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.92
+# Lỗi và trở ngại · 0.43.93
+
+## 0.43.93 · 26/12/2026
+
+Sân HTML, So năm người, nhóm 01–05. Trước sửa, một ô nền che mây sau Thanh Trúc và một phần hàng rào. Lớp che mộc nhân cũ rộng quá vùng cần thay. Đã giới hạn theo dấu chọn, thanh máu, bia và bóng. So lại với B18 gốc, thử cả chế độ tập có mộc nhân.
 
 ## 0.43.92 · 26/12/2026
 

@@ -219,11 +219,33 @@ function effect(e){
  else {c.moveTo(X-60,-62);c.lineTo(X,-66)}
  c.stroke();c.restore()
 }
+// Khi thay mộc nhân bằng một người, giữ mây, bụi cây và hai cột rào gốc.
+// Chỉ phủ dấu chọn, thanh máu, bia và bóng dưới chân ở tọa độ ảnh B18.
+let dummyCover
+function hideDummy(){
+ if(!dummyCover){
+  // Lưu lớp hiển thị một lần. Mép mờ tránh tạo viền chữ nhật trên mây.
+  dummyCover=document.createElement('canvas')
+  dummyCover.width=130;dummyCover.height=189
+  const layer=dummyCover.getContext('2d')
+  layer.translate(-1202,-489)
+  const area=new Path2D('M1250 493H1282V516H1310V537H1291V570H1316V604H1292V646H1315V664H1218V646H1240V604H1217V570H1240V537H1220V516H1250Z')
+  layer.lineJoin='round'
+  layer.lineWidth=6
+  layer.shadowBlur=10
+  layer.shadowColor='black'
+  layer.fill(area);layer.stroke(area)
+  layer.globalCompositeOperation='source-in'
+  // Lấy khoảng trống giữa hai cột, giữ nguyên độ cao của hàng rào.
+  layer.drawImage(plate,504,14,112,189,1202,489,130,189)
+ }
+ c.drawImage(dummyCover,1202,489)
+}
 function render(){
  c.drawImage(base,0,0)
  if(mode!==4){
   c.drawImage(plate,326,475)
-  if(enemy.id||mode===3)c.drawImage(plate,393,0,166,203,1186,475,166,203)
+  if(enemy.id||mode===3)hideDummy()
   if(mode===3){
    let first=Math.floor((player.id-1)/5)*5+1
    for(let j=0;j<5;j++){let a=actor(first+j,375+j*227);draw(a)}
