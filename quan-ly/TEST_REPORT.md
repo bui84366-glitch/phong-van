@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.68
+# Kiểm tra bàn giao · 0.43.69
+
+## 0.43.69
+
+Đọc lại ZIP, kiểm 57 lớp RGBA khác đường bao và PNG xem nhanh. Mở lại HTML nhúng bằng Chromium.
 
 ## 0.43.68
 

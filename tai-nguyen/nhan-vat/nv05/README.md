@@ -1,5 +1,9 @@
 # NV-05 · Ba bộ nam cho từng tộc
 
+![Bảng kiểm 54 bộ theo vai](54-bo.png)
+
+Mỗi ô dùng ba kiểu tóc chung để so vị trí cổ. Mỗi tộc có ba bộ, không tính biến thể tóc, màu, hướng hoặc ảnh phác thành bộ mới.
+
 [Mở bảng so dáng](index.html) sau khi giải nén cả kho. Chuyển giữa bộ cũ, bản phác và bản theo vai. Tải PNG 320 × 340 hoặc tọa độ JSON. Điểm cổ (160,136), chân (160,302), đạo cụ theo từng mẫu. Quay trái phản chiếu toàn bộ hình, cần duyệt lại tay thuận.
 
 Bản phác dùng 54 bộ trên ba bảng riêng. Hình mới do ImageGen dựng theo mẫu dự án, chờ duyệt. Bảng theo vai đầu tiên gồm Ảnh Sơn, Mộc Ngẫu và Kim Phong. Dấu tộc là lớp thử tùy chọn. Chưa đưa vào game.
@@ -34,3 +38,7 @@ Làng Lá dùng lại Ảnh Sơn từ bảng ba tộc. Năm tộc còn lại đ�
 Làng Cát dùng lại Mộc Ngẫu. [Bảng Cát và Sương Mù](vai-cat-suong.png) gồm 07, 09, 10, 11, 12. Quạt và giáp xương có mép trên cao hơn mốc cổ.
 
 Làng Đá dùng lại Kim Phong. [Bảng Mây và Đá](vai-may-da.png) gồm 13, 14, 15, 17, 18. Tổng cộng có 54 bộ theo vai trên bốn bảng. Ảnh phác và bộ cũ chỉ dùng so sánh, không cộng vào tổng.
+
+## Xuất gói
+
+Từ gốc kho chạy `python kiem-thu/goi-nv05.py /tmp/nv05` với Playwright và Chromium. Gói ZIP có 54 lớp thân, 3 lớp đầu tóc nam, hai bảng dấu và huy hiệu, cùng tọa độ JSON. Ghép hai lớp cùng gốc trên trái. Trang HTML riêng nhúng ảnh để mở ngoại tuyến. Cả hai đều tạo lại từ nguồn nên chỉ lưu mã xuất và bảng xem nhanh trong kho. Đạo cụ đang vẽ liền với dáng đứng. Mốc đạo cụ giúp căn vị trí, chưa phải lớp cử động độc lập.

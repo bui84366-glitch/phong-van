@@ -44,8 +44,14 @@ with sync_playwright() as w:
               }
               if(n<12500||bottom<296||bottom>307)throw Error('Chân '+[mode,id,j,t,n,bottom])
               if(mode===0&&t===0){
+                if(!a.prop)throw Error("Thiếu điểm gắn "+id)
+                const other=document.createElement("canvas")
+                other.width=320;other.height=340
+                const layer=other.getContext("2d")
+                paint(layer,id,j,-1,mode)
+                const body=layer.getImageData(0,0,320,340).data
                 let key=""
-                for(let y=144;y<307;y+=3)for(let x=0;x<320;x+=3)key+=px[4*(y*320+x)+3]>100?"1":"0"
+                for(let y=80;y<307;y+=3)for(let x=0;x<320;x+=3)key+=body[4*(y*320+x)+3]>100?"1":"0"
                 if(shapes.has(key))throw Error("Trùng dáng "+[id,j,shapes.get(key)])
                 shapes.set(key,[id,j])
               }

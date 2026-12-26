@@ -1,5 +1,7 @@
 # Chọn ngoại hình · Nhân vật nam trước
 
+[Bộ nam NV-05](nv05/README.md) · 54 bộ theo vai, 3 lớp đầu tóc và trang so dáng.
+
 **[Xem bộ phối thử năm làng, 18 tộc](san-50/PHOI.md)** · 15 phom, 54 bộ phối và 162 lựa chọn kể cả tóc. Đây là trang thử riêng, chưa đổi nhân vật trong game.
 
 [Kiểm nhân vật](README.md) · [Quyết định tạo nhân vật](../../game/QUYET-DINH.md) · [Ảnh gốc](DANH-SACH.md)

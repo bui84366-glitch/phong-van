@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.69
+
+Xuất 54 lớp thân, ba lớp đầu và bảng xem NV-05 ngoại tuyến.
+
 ## 0.43.68
 
 Đủ 54 bộ nam theo vai của 18 tộc sau khi ghép Mây và Đá.

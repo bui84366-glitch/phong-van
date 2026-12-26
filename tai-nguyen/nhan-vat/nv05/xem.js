@@ -49,6 +49,7 @@ function paint(c,id,j,t,mode,markers=false){
   const x=j===0?sx:427
   body(x,1120,(j===0?427:sx+w)-x,sy+h-1120)
  }else body(sx,sy,w,h)
+ if(t===-1){c.restore();return a}
  const [x,y,size]=heads[t]
  c.drawImage(images[materials[0]],t*256,0,256,256,x+32,y,size,size)
  if(el('mark').checked){
@@ -91,7 +92,7 @@ function download(data,ext){
  a.href=data;a.click()
 }
 Promise.all(files.map(async f=>{
- const i=images[f]=new Image();i.src=f;await i.decode()
+ const i=images[f]=new Image();i.src=window.embedded?.[f]||f;await i.decode()
 })).then(()=>{
  document.onchange=render
  el('save').onclick=()=>{

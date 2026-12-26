@@ -13,6 +13,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [check-enemies.js](../../kiem-thu/check-enemies.js) | Mã JavaScript |
 | [danh-muc.sha256](../../kiem-thu/danh-muc.sha256) | Mã đối chiếu |
 | [game-test-record.schema.json](../../kiem-thu/game-test-record.schema.json) | Dữ liệu |
+| [goi-nv05.py](../../kiem-thu/goi-nv05.py) | Công cụ Python |
 | [icons.py](../../kiem-thu/icons.py) | Công cụ Python |
 | [ket-qua-0.12.json](../../kiem-thu/ket-qua-0.12.json) | Dữ liệu |
 | [kiem-khung.py](../../kiem-thu/kiem-khung.py) | Công cụ Python |

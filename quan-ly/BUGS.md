@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.68
+# Lỗi và trở ngại · 0.43.69
+
+## 0.43.69
+
+Đạo cụ liền với dáng đứng. Dấu và tay thuận chờ duyệt, chưa ghép Godot.
 
 ## 0.43.68
 

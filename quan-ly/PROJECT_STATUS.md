@@ -1,4 +1,8 @@
-# Tiến độ 0.43.68 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.69 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.69
+
+Xuất 54 lớp thân, ba lớp đầu và bảng xem NV-05 ngoại tuyến.
 
 ## 0.43.68
 
