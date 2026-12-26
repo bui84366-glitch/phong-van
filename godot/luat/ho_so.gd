@@ -17,6 +17,7 @@ static var bang: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("r
 var ky_da_qua := 0
 var tran_truot := []
 var co_ban := []
+var cho_chon := []
 var thuat_muon := []
 var vu_khi_tap := ""
 
@@ -120,6 +121,8 @@ func ra() -> Dictionary:
 	if ky_da_qua or tran_truot or thuat_muon or vu_khi_tap or co_ban:
 		r.thi = {ky = ky_da_qua, truot = tran_truot.duplicate(), hoc = co_ban.duplicate(),
 			muon = thuat_muon.duplicate(), tap = vu_khi_tap}
+		if not cho_chon.is_empty():
+			r.thi.chon = cho_chon.duplicate()
 	return r
 
 static func _nguyen(x) -> bool:
@@ -149,7 +152,15 @@ static func vao(d) -> HoSo:
 				if not ma is String or ma.strip_edges().is_empty() or thay.has(ma): return null
 				thay[ma] = true
 		h.ky_da_qua = int(t.ky)
-		if t.hoc.size() > 10 or t.hoc.size() != maxi(0, 2*h.ky_da_qua-1): return null
+		var chon = t.get("chon", [])
+		if not chon is Array: return null
+		var so_thuat := maxi(0, 2*h.ky_da_qua-1)
+		if not chon.is_empty():
+			if h.ky_da_qua < 2 or chon.size() != 3 or not t.truot.is_empty(): return null
+			for ma in chon:
+				if not ma is String or ma.strip_edges().is_empty() or ma in t.hoc or ma in h.cho_chon: return null
+				h.cho_chon.append(ma)
+		if so_thuat > 10 or t.hoc.size() + (2 if not chon.is_empty() else 0) != so_thuat: return null
 		if h.ky_da_qua > 0 and (not t.muon.is_empty() or t.tap != ""): return null
 		h.tran_truot = t.truot.duplicate()
 		h.co_ban = t.hoc.duplicate()

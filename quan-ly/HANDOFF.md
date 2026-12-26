@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.74
+# Tiếp quản Phong Vân · 0.43.75
+
+## 0.43.75
+
+Đối chiếu phim, thi lại đúng kỳ, đấu phụ và lưu ba thuật để chọn hai. Chưa nối màn chơi và máy chủ. Mốc thuật thứ mười vẫn để ngỏ.
 
 ## 0.43.74
 

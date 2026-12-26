@@ -44,7 +44,12 @@ func kiem_tot_nghiep_mot_lan():
 func kiem_ba_nguoi_tru():
 	var nhom := _nhom()
 	var kq := Thi.xet_nhom(2, "A", nhom, TRU, DS, rng)
-	bang(kq.hoc.size(), 3, "Ba người đỗ")
+	bang(kq.cho_chon.size(), 3, "Ba người đỗ")
+	for id in TRU:
+		var de: Array = kq.cho_chon[id]
+		bang(de.size(), 3, "Mỗi người có ba lựa chọn")
+		dung("a" not in de, "Không đề cử thuật đã học")
+		dung(Thi.chon_thuat(nhom[id], 2, [de[2], de[0]]), "Chọn hai thuật trong ba")
 	bang(kq.truot.size(), 7, "Bảy người thi lại")
 	for id in nhom:
 		var h: HoSo = nhom[id]
@@ -63,11 +68,23 @@ func kiem_thi_lai_va_luu():
 	dung(HoSo.luu(nhom["0"],tep), "Ghi kết quả trượt")
 	var h: HoSo = HoSo.doc(tep).hs
 	dung(Thi.duoc_di_tiep(h,2) and not Thi.duoc_thi(h,3), "Tải lại vẫn còn quyền đi truyện và nợ kỳ hai")
+	var vuot := _nhom(3)
+	vuot["0"] = h
+	bang(Thi.xet_nhom(3,"vuot",vuot,TRU,DS,rng).ly_do,"khong-du-dieu-kien","Chưa thi lại không được vào kỳ ba")
 	var lai := _nhom()
 	lai["0"] = h
 	bang(Thi.xet_nhom(2,"A",lai,TRU,DS,rng).ly_do, "khong-du-dieu-kien", "Không dùng lại mã trận trượt")
+	Thi.xet_nhom(2,"truot-lan-hai",lai,TRU,DS,rng)
+	bang(Thi.xet_nhom(3,"vuot-lan-hai",vuot,TRU,DS,rng).ly_do,"khong-du-dieu-kien","Đã thi lại nhưng vẫn trượt thì vẫn bị chặn")
+	lai = _nhom()
+	lai["0"] = h
 	bang(Thi.xet_nhom(2,"B",lai,["0","2","9"],DS,rng).ly_do,"xong","Ghép lại với người cùng kỳ")
+	var bo := h.cho_chon.duplicate()
 	dung(HoSo.luu(h,tep), "Lưu sau khi đỗ")
+	h = HoSo.doc(tep).hs
+	bang(h.cho_chon, bo, "Không đổi danh sách khi vào lại")
+	dung(Thi.chon_thuat(h,2,bo.slice(0,2)), "Nhận thưởng sau khi tải")
+	dung(HoSo.luu(h,tep), "Lưu sau khi chọn")
 	h = HoSo.doc(tep).hs
 	dung(Thi.duoc_thi(h,3) and not Thi.duoc_thi(h,2), "Mở đúng kỳ tiếp theo")
 	bang(h.co_ban.size(),3,"Giữ ba thuật")
@@ -98,3 +115,44 @@ func kiem_cho_moc_muoi():
 	var d: Dictionary = nhom["7"].ra()
 	d.thi.hoc[1] = "a"
 	dung(HoSo.vao(d)==null,"Loại bản lưu trùng thuật")
+
+func kiem_chon_dung_hai():
+	var nhom := _nhom()
+	var kq := Thi.xet_nhom(2,"A",nhom,TRU,["a","b","b","c","d"],rng)
+	var h: HoSo = nhom["7"]
+	kq.cho_chon["7"].clear()
+	bang(h.cho_chon.size(),3,"Kết quả trả về không sửa được hồ sơ")
+	dung(Thi.duoc_di_tiep(h,2) and not Thi.duoc_thi(h,2), "Đã đỗ không thi lại để đổi thưởng")
+	for sai in [["b"],["b","b"],["b","x"],["a","b"],["b","c","d"]]:
+		dung(not Thi.chon_thuat(h,2,sai),"Từ chối lựa chọn sai")
+	dung(not Thi.chon_thuat(h,3,["b","d"]), "Sai kỳ")
+	bang(h.co_ban,["a"],"Không nhận lẻ")
+	var luu := h.ra()
+	luu.thi.chon[1] = luu.thi.chon[0]
+	dung(HoSo.vao(luu)==null,"Không đọc bộ chọn trùng")
+	dung(Thi.chon_thuat(h,2,["b","d"]), "Chọn hợp lệ")
+	dung(not Thi.chon_thuat(h,2,["b","c"]), "Không chọn lại")
+	bang(h.co_ban,["a","b","d"],"Đúng hai thuật đã chọn")
+
+func kiem_con_hai_tu_nhan():
+	var nhom := _nhom()
+	var kq := Thi.xet_nhom(2,"A",nhom,TRU,["a","b","b","c"],rng)
+	bang(kq.hoc.size(),3,"Ba người đỗ nhận ngay")
+	for id in TRU:
+		bang(nhom[id].co_ban,["a","b","c"],"Chỉ còn hai thuật hợp lệ")
+		dung(nhom[id].cho_chon.is_empty(), "Không bắt chọn lại")
+
+func kiem_dau_phu():
+	var nhom := _nhom()
+	var bon := ["4","5","6","7"]
+	var hai := ["4","7"]
+	var kq := Thi.xu_hoa(nhom,bon,hai,[])
+	bang(kq.thi,["5","6"],"Chỉ hai người bị loại đồng thời thi lại")
+	bang(kq.so_suat,1,"Tranh suất thứ ba")
+	for sai in [["0"],["4"],["5","6"]]:
+		dung(not Thi.xu_hoa(nhom,bon,hai,sai).has("con_tru"),"Không trao sai suất")
+	kq = Thi.xu_hoa(nhom,bon,hai,["6"])
+	bang(kq.con_tru,["4","7","6"],"Giữ hai người trụ")
+	var trao := Thi.xet_nhom(2,"phu",nhom,kq.con_tru,DS,rng)
+	bang(trao.cho_chon.size(),3,"Đúng ba người nhận lựa chọn")
+	dung("5" in trao.truot and "6" in trao.cho_chon,"Phân xử xong mới trao")

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.74
+# Việc tiếp theo · 0.43.75
+
+## 0.43.75
+
+Chưa nối màn chơi và máy chủ. Mốc thuật thứ mười vẫn để ngỏ.
 
 ## 0.43.74
 

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.74 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.75 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.75
+
+Đối chiếu phim, thi lại đúng kỳ, đấu phụ và lưu ba thuật để chọn hai.
 
 ## 0.43.74
 

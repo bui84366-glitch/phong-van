@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.74
+# Kiểm tra bàn giao · 0.43.75
+
+## 0.43.75
+
+Godot 4.7.2 đạt 90 bài. Kiểm trượt hai lần vẫn bị chặn, thi lại đỗ, lưu bộ chọn, chống nhận trùng và đấu phụ.
 
 ## 0.43.74
 

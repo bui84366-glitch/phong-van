@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.75
+
+Đối chiếu phim, thi lại đúng kỳ, đấu phụ và lưu ba thuật để chọn hai.
+
 ## 0.43.74
 
 Xét ba người trụ lại, lưu tiến độ và khóa đúng kỳ thi kế tiếp.

@@ -1,5 +1,9 @@
 # Nhật ký câu hỏi của Phong Vân
 
+## HV-03 · 26/12/2026 · Thi lại và phần thưởng
+
+Ba cách nhận thuật từng được nêu gồm A nhận ngẫu nhiên hai thuật, B tự chọn hai trong cả danh sách và C chọn hai trong ba thuật mới được đưa ra. Chủ dự án trả lời “Ok” sau đề nghị chọn C và nhấn mạnh phải thi lại kỳ hai mới thi kỳ ba. Áp dụng C, nếu chỉ còn hai thì nhận cả hai. [Yêu cầu](../input/CHAT-2026-12-23.md) · [Luật và căn cứ phim](../game/he-thong/THI-HOC-THUAT.md).
+
 ## HV-02 · 26/12/2026 · Thay phần xác suất ở HV-01
 
 - “Khi tốt nghiệp lần đầu, người chơi sẽ như thế nào?” A giữ ngoại hình, B bỏ vai và tạo lại, C giữ ngoại hình và gia tộc đã quay, mất thuật mượn và vũ khí tập. Chọn C. [Lời dặn](../input/CHAT-2026-12-23.md) bổ sung nguyên nhân trong cốt truyện.

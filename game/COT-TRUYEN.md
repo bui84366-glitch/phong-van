@@ -30,7 +30,7 @@ Chủ dự án định hướng “làm giống phim naruto”. Người chơi l
 
 ## Cảnh sau tốt nghiệp · Vết nứt trên chuông
 
-Cảnh gốc của Phong Vân, đặt giữa bài 8 và Đêm cuộn thuật cấm. Đã chốt biến cố bị đánh bại, chấn thương, mất vũ khí tập và không còn dùng được thuật mượn. Cây cầu, tiếng chuông, lời thoại và dấu vết dưới đây là bản viết thử. Chưa xác định danh tính kẻ ra tay.
+[Đối chiếu Naruto 1, 39 và 100](he-thong/THI-HOC-THUAT.md) về cuộn thuật, hạn chế năng lực và chấn thương. Cảnh gốc của Phong Vân, đặt giữa bài 8 và Đêm cuộn thuật cấm. Đã chốt biến cố bị đánh bại, chấn thương, mất vũ khí tập và không còn dùng được thuật mượn. Cây cầu, tiếng chuông, lời thoại và dấu vết dưới đây là bản viết thử. Chưa xác định danh tính kẻ ra tay.
 
 ### 1. Qua cầu
 
