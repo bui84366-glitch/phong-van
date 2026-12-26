@@ -20,6 +20,23 @@ Chạy `python3 kiem-thu/test-b18.py` với Playwright và Chromium như ở ph�
 
 Phép kiểm mở đủ 12 nhóm ảnh, so 50 tên và đường dẫn gốc, kiểm ẩn tên, bỏ màu, chiều ngang, lớp che mộc nhân và dấu chọn khi về chế độ tập. Mở [ảnh màu](bang-chung/b18-093-mau.png) và [ảnh nhỏ bỏ màu](bang-chung/b18-093-don-sac.png) để kiểm bằng mắt. Xem [kết quả và giới hạn](../quan-ly/TEST_REPORT.md#04393--26122026).
 
+## Lưu giữa buổi trên 36 hồ sơ thử
+
+Dùng Godot 4.7.2. Từ thư mục gốc trên Linux, chạy hai lệnh sau. Chỉ chạy dòng thứ hai khi nhập dự án không có lỗi.
+
+```sh
+godot --headless --path godot --import
+godot --headless --path godot --script "$PWD/kiem-thu/kiem-luu.gd"
+```
+
+Trên PowerShell, nếu lệnh Godot đã có trong PATH, thay đường dẫn tệp ở lệnh thứ hai bằng `(Resolve-Path .\kiem-thu\kiem-luu.gd).Path`. Chưa kiểm trên Windows.
+
+[Bài thử](kiem-luu.gd) dùng thư mục tạm riêng. Với mỗi tộc và lựa chọn nam, nữ, ghi rồi đọc lại sau hai bạn, báo thầy, chín đòn và hai lượt lưu sau khi cộng điểm. Kiểm khách không tính, nhận thưởng một lần, giới hạn mười đòn và không chi quá số dư. Kết quả mong đợi là 36 hồ sơ, 0 lỗi. Đây là kiểm tầng dữ liệu. [K04–K07](../quan-ly/ke-hoach/01-BUOI-HOC.md) còn cần người thao tác thật, thoát hẳn ứng dụng và thử lại.
+
+## Kiểm kế hoạch khi bàn giao
+
+Lệnh kiểm bàn giao bên dưới so bảng số lượng với các trang trong [kế hoạch](../quan-ly/ke-hoach/README.md). Kiểm mã liên tục, không trùng và khớp nguồn 38 mốc P cùng 19 mục D/B. Mục đã đánh dấu cần có liên kết tới mục báo cáo, ảnh kiểm hoặc đường dẫn ghi rõ “Bằng chứng”. Kiểm cả ảnh nhúng bằng thẻ HTML trong Markdown. Đối chiếu bằng mắt và trên thiết bị thật vẫn cần ghi riêng.
+
 ## Cập nhật mục lục GitHub trước khi lập danh mục bảo toàn
 
 Từ gốc kho, đưa đúng các tệp mới và thay đổi đã rà vào Git bằng git add. Chạy lần lượt các lệnh sau. Dừng nếu có lỗi.

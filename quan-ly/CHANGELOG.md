@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.94 · 26/12/2026
+
+Thêm bài kiểm lưu ở thư mục kiểm thử ngoài dự án Godot. Mở rộng kiểm bàn giao để so số mục và mã giữa các bảng, liên kết báo cáo đã đánh dấu, ảnh nhúng trong Markdown. Không sửa mã game, tệp hình hoặc hồ sơ người chơi.
+
 ## 0.43.93 · 26/12/2026
 
 Sửa riêng cách hiển thị lớp che ở [trang thử](../tai-nguyen/nhan-vat/san-50/san.js). Thêm [bài kiểm trình duyệt](../kiem-thu/test-b18.py) và hai ảnh đối chiếu. Giữ nguyên hình, nhịp đòn, sát thương, cỡ năm người và phần Godot.

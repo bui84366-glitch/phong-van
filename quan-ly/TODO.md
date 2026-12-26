@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.93
+# Việc tiếp theo · 0.43.94
+
+## 0.43.94 · 26/12/2026
+
+K01–K03 thử bốn lối vào trên Windows. K04–K07 dùng cùng tình huống của [bài kiểm lưu](../kiem-thu/kiem-luu.gd), lần này thoát hẳn và khởi động lại. K08–K10 kiểm khôi phục và trải nghiệm. Phần hình còn A03–A04, A06 và việc đối chiếu thầy theo từng làng.
 
 ## 0.43.93 · 26/12/2026
 

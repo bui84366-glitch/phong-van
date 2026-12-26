@@ -53,7 +53,11 @@ def check_links():
     for page in ROOT.rglob("*.md"):
         if ".git" in page.parts:
             continue
-        for href in re.findall(r"\]\(([^)\n]+)\)", read(page)):
+        text = read(page)
+        hrefs = re.findall(r"\]\(([^)\n]+)\)", text)
+        # Bảng nhân vật dùng thẻ ảnh HTML để giới hạn bề rộng trên GitHub.
+        hrefs += re.findall(r"""<(?:img|a)\b[^>]*?\s(?:src|href)=["']([^"']+)["']""", text, re.I)
+        for href in hrefs:
             url = urlsplit(href.strip("<>"))
             if url.scheme or url.netloc or not url.path:
                 continue
@@ -103,6 +107,48 @@ def check_series():
             require(url.startswith(item["source_en"] + "/list/") and url not in urls,
                     f"Sai nguồn hoặc trùng URL {title} tập {i}")
             urls.add(url)
+
+
+def check_plan():
+    """Ràng buộc số việc, mã truyện và liên kết bằng chứng với kế hoạch đang dùng."""
+    folder = ROOT / 'quan-ly/ke-hoach'
+    intro = read(folder / 'README.md')
+    listed = re.findall(r'^\| \[[^\]]+\]\((\d\d-[^)]+\.md)\) \| (\d+) \|', intro, re.M)
+    pages = {f.name for f in folder.glob('[0-9][0-9]-*.md')}
+    require(pages and len(listed) == len(pages) and {n for n, _ in listed} == pages,
+            'Danh sách phần việc khác các trang trong quan-ly/ke-hoach')
+    seen = set()
+    reports = read(folder.parent / 'TEST_REPORT.md')
+    anchors = {re.sub(r'[^\w -]', '', h.lower()).replace(' ', '-')
+               for h in re.findall(r'^## (.+)$', reports, re.M)}
+    for name, count in listed:
+        lines = [line for line in read(folder / name).splitlines() if line.startswith('- [')]
+        require(len(lines) == int(count), f'{name} có {len(lines)} mục, bảng ghi {count}')
+        for line in lines:
+            found = re.fullmatch(r'- \[([ xX])\] ([A-Z]\d{2}) · (.+)', line)
+            require(found, f'Sai định dạng mục trong {name} · {line}')
+            state, code, detail = found.groups()
+            require(code not in seen, f'Trùng mã {code} ở {name}')
+            seen.add(code)
+            if state != ' ':
+                evidence = re.findall(r'\[([^\]]+)\]\(([^)]+)\)', detail)
+                require(any('TEST_REPORT.md#' in link or 'bang-chung/' in link
+                            or 'bằng chứng' in label.lower() for label, link in evidence),
+                        f'{code} đã đánh dấu nhưng thiếu liên kết bằng chứng')
+                for _, link in evidence:
+                    if 'TEST_REPORT.md#' in link:
+                        require(unquote(urlsplit(link).fragment) in anchors,
+                                f'{code} trỏ sai mục báo cáo {link}')
+    require(f'{len(seen)} mục để theo dõi' in intro, 'Cần cập nhật tổng số mục kế hoạch')
+    for prefix in {code[0] for code in seen}:
+        actual = {code for code in seen if code[0] == prefix}
+        expected = {f'{prefix}{i:02}' for i in range(1, len(actual) + 1)}
+        require(actual == expected, f'Mã {prefix} không liên tục, thiếu {sorted(expected - actual)}')
+    for group, ref in [('P', 'tai-nguyen/am-thanh/38-CHANG.md'), ('DB', 'game/NGOAI-TRUYEN.md')]:
+        codes = re.findall(r'^\| ([' + group + r']\d\d) ', read(ROOT / ref), re.M)
+        planned = {code for code in seen if code[0] in group}
+        require(len(codes) == len(planned) and set(codes) == planned, f'Mã {group} lệch với {ref}')
+    return len(seen)
 
 
 def check_questions():
@@ -169,10 +215,11 @@ if __name__ == "__main__":
         check_files()
         check_skills()
         check_series()
+        tasks = check_plan()
         questions = check_questions()
         links = check_links()
         count = check_inventory(args.lap_danh_muc)
     except (subprocess.CalledProcessError, OSError, ValueError, TypeError, KeyError, AttributeError, struct.error) as error:
         raise SystemExit(f"FAIL — {error}")
     print(f"PASS — 6 báo cáo, 17 tệp bản thử, 4 ảnh dựng lại, 32 kỹ năng, "
-          f"38 phần truyện, 720 tập, {questions} câu hỏi, {links} liên kết nội bộ, {count} mã SHA-256")
+          f"{tasks} mục kế hoạch, 38 phần truyện, 720 tập, {questions} câu hỏi, {links} liên kết nội bộ, {count} mã SHA-256")

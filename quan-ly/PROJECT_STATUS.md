@@ -1,4 +1,8 @@
-# Tiến độ 0.43.93 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.94 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.94 · 26/12/2026
+
+Hai mục A01 và A02 đã có bằng chứng. Cả 36 hồ sơ mẫu đọc lại đúng tại các điểm thử. Không suy từ kết quả này ra số màn hoàn thành, kết quả Windows, thao tác cảm ứng hay đồng bộ máy chủ.
 
 ## 0.43.93 · 26/12/2026
 

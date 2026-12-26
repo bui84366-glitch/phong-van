@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.93
+# Tiếp quản Phong Vân · 0.43.94
+
+## 0.43.94 · 26/12/2026
+
+Đã xác minh e95c7c1 trên main. [Kiểm hồ sơ](../kiem-thu/README.md#lưu-giữa-buổi-trên-36-hồ-sơ-thử) và [kiểm kế hoạch](../kiem-thu/README.md#kiểm-kế-hoạch-khi-bàn-giao) có thể chạy lại. Phần Godot giữ nguyên. K04–K07 có bằng chứng kiểm dữ liệu, tiếp tục để trống đến khi thử trực tiếp.
 
 ## 0.43.93 · 26/12/2026
 

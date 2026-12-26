@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.93
+# Lỗi và trở ngại · 0.43.94
+
+## 0.43.94 · 26/12/2026
+
+Bộ kiểm trước bỏ qua thẻ ảnh HTML trong Markdown, mã việc trùng và ô hoàn thành thiếu bằng chứng. Đã bổ sung kiểm tương ứng. Không gặp lỗi nhân thưởng, sai tên bạn hoặc mất đòn thứ chín trong 36 hồ sơ thử. Chưa thử dừng tiến trình giữa khi ghi hoặc đổi máy ở lượt này.
 
 ## 0.43.93 · 26/12/2026
 

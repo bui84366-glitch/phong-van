@@ -6,6 +6,8 @@
 
 ## Kiểm ngay trên bản hiện có
 
+**Bằng chứng hỗ trợ cho K04–K07** · [36 hồ sơ thử](../../kiem-thu/README.md#lưu-giữa-buổi-trên-36-hồ-sơ-thử) đạt ở tầng dữ liệu Godot trên Linux. [Kết quả 0.43.94](../TEST_REPORT.md#04394--26122026). Giữ ô trống để kiểm trực tiếp trên Windows, gồm cả thoát hẳn và mở lại từ tệp lệnh.
+
 Người kiểm độc lập ghi phiên bản, máy, bước làm, ảnh trước và sau, kết quả mong đợi và thực tế. Claude xử lý lỗi đã xác nhận. Nếu lệch hồ sơ hoặc nhân đôi thưởng, dừng ghép phần phụ thuộc đến khi kiểm lại đạt.
 
 - [ ] K01 · Mở bản giải nén trên Windows với Godot. Thử cả bốn tệp chạy từ thư mục có dấu và khoảng trắng. Từng tệp mở đúng cảnh trong [bảng hướng dẫn](../../README.md).

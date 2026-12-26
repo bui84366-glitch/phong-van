@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.93
+# Kiểm tra bàn giao · 0.43.94
+
+## 0.43.94 · 26/12/2026
+
+Linux, Godot 4.7.2 không giao diện. Trên bản sạch e95c7c1 có thêm [bài thử](../kiem-thu/kiem-luu.gd) chạy từ ngoài thư mục Godot, 18 tộc × 2 lựa chọn thuộc 5 làng đều qua. Đúng hai bạn đã gặp, không đếm khách hoặc bạn lặp, không nhận thưởng lặp, mở lại đúng chín đòn, dừng ở mười, cộng điểm và kiểm giới hạn số dư. Thư mục tạm riêng. Kiểm lại 90 bài luật, 29 buổi học và 21 sân phân thân đều đạt. Sân 50, ba chế độ xem lớp và đổi trạng thái âm đều qua. Chưa thử máy Windows hay điện thoại thật.
+
+Kiểm bàn giao đọc đủ 201 mã. Thử sáu lỗi trên dữ liệu đọc giả lập gồm đánh dấu thiếu bằng chứng, trùng mã, sai đích báo cáo, lệch mốc P, lệch mục bổ trợ B và sai tổng một phần. Bộ kiểm từ chối cả sáu. Mục lục, mã tệp và liên kết nội bộ kiểm lại trên bản sao sạch.
 
 ## 0.43.93 · 26/12/2026
 
