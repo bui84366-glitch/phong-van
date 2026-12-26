@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.68 · Đủ 54 bộ nam theo vai của 18 tộc sau khi ghép Mây và Đá. Chưa duyệt tay thuận khi lật hình và chưa có động tác mới.
+
 0.43.67 · Bổ sung dáng riêng cho Cát và Sương Mù, giữ Mộc Ngẫu. Còn năm tộc Mây và Đá dùng bản phác.
 
 0.43.66 · Hoàn thiện bản thử sáu tộc Lá, dùng lại Ảnh Sơn. Còn mười tộc dùng bản phác.

@@ -32,3 +32,5 @@ Bản phác dùng 54 bộ trên ba bảng riêng. Hình mới do ImageGen dựng
 Làng Lá dùng lại Ảnh Sơn từ bảng ba tộc. Năm tộc còn lại đọc theo thứ tự 01, 03, 04, 05, 06 trong [bảng Làng Lá](vai-la.png). Kiểm hình bóng phần thân độc lập với màu và tóc bằng `python kiem-thu/test-nv05.py`.
 
 Làng Cát dùng lại Mộc Ngẫu. [Bảng Cát và Sương Mù](vai-cat-suong.png) gồm 07, 09, 10, 11, 12. Quạt và giáp xương có mép trên cao hơn mốc cổ.
+
+Làng Đá dùng lại Kim Phong. [Bảng Mây và Đá](vai-may-da.png) gồm 13, 14, 15, 17, 18. Tổng cộng có 54 bộ theo vai trên bốn bảng. Ảnh phác và bộ cũ chỉ dùng so sánh, không cộng vào tổng.

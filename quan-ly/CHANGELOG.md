@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.68
+
+Đủ 54 bộ nam theo vai của 18 tộc sau khi ghép Mây và Đá.
+
 ## 0.43.67
 
 Bổ sung dáng riêng cho Cát và Sương Mù, giữ Mộc Ngẫu.

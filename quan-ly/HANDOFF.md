@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.67
+# Tiếp quản Phong Vân · 0.43.68
+
+## 0.43.68
+
+Đủ 54 bộ nam theo vai của 18 tộc sau khi ghép Mây và Đá. Chưa duyệt tay thuận khi lật hình và chưa có động tác mới.
 
 ## 0.43.67
 

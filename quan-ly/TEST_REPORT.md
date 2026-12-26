@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.67
+# Kiểm tra bàn giao · 0.43.68
+
+## 0.43.68
+
+Kiểm 54 đường bao phần thân, 162 phối hai hướng, ba cỡ màn hình và PNG kèm tọa độ.
 
 ## 0.43.67
 

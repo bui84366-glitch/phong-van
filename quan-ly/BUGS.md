@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.67
+# Lỗi và trở ngại · 0.43.68
+
+## 0.43.68
+
+Chưa duyệt tay thuận khi lật hình và chưa có động tác mới.
 
 ## 0.43.67
 

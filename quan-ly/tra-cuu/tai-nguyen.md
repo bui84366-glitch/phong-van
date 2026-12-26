@@ -1330,6 +1330,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [neo.js](../../tai-nguyen/nhan-vat/nv05/neo.js) | Mã JavaScript |
 | [vai-cat-suong.png](../../tai-nguyen/nhan-vat/nv05/vai-cat-suong.png) | Ảnh |
 | [vai-la.png](../../tai-nguyen/nhan-vat/nv05/vai-la.png) | Ảnh |
+| [vai-may-da.png](../../tai-nguyen/nhan-vat/nv05/vai-may-da.png) | Ảnh |
 | [xem.js](../../tai-nguyen/nhan-vat/nv05/xem.js) | Mã JavaScript |
 
 ## tai-nguyen/nhan-vat/ra-soat
