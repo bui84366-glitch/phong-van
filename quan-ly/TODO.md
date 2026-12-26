@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.70
+# Việc tiếp theo · 0.43.71
+
+## 0.43.71
+
+Chưa chốt tỷ lệ thưởng sau lần đạt đầu. Chỉ mục chưa xác minh từng cảnh.
 
 ## 0.43.70
 

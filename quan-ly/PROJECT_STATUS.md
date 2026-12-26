@@ -1,4 +1,8 @@
-# Tiến độ 0.43.70 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.71 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.71
+
+Ghi luật thi học thuật, đồ tập và chỉ mục tra cứu hai loạt TV.
 
 ## 0.43.70
 

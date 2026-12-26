@@ -1,5 +1,7 @@
 # TH-01 · Nguồn gốc thuật, trang bị và giao dịch
 
+[HV-01 · Quyền mượn tại học viện và kỳ thi học tối đa 10 thuật cơ bản](THI-HOC-THUAT.md)
+
 26/12/2026 · [Nhật ký quyết định](../../tai-lieu/NHAT-KY-CAU-HOI.md) · [Luật đã chọn](../QUYET-DINH.md) · [Làng và gia tộc](../../tai-lieu/LANG-VA-GIA-TOC.md)
 
 ## Quyết định C · Đã chốt

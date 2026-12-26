@@ -1,5 +1,11 @@
 # Nhật ký câu hỏi của Phong Vân
 
+## HV-01 · 26/12/2026 · Học viện
+
+- Khi hai người quay trúng cùng một nhân vật, bạn muốn xử lý thế nào? Đã chọn “Cho trùng vai, dùng đồ tập tạm thời, bản gốc vẫn duy nhất”. Không chọn giới hạn mỗi vai một học viên hoặc một người toàn máy chủ.
+- Từ lần thi thứ hai, bạn muốn người chơi học thêm thuật cơ bản theo cách nào? Đã chọn “Chỉ lần đầu chắc chắn, các lần sau đạt mới có cơ hội nhận”. Không chọn bảo đảm thưởng mỗi bài mới hay mỗi lần đạt.
+- Nguồn là trao đổi với chủ dự án. [Quy định và phần còn mở](../game/he-thong/THI-HOC-THUAT.md).
+
 ## TH-01 · 26/12/2026 · Đã chốt C về nguồn gốc thuật
 
 **Câu hỏi** — “Theo phim, những thuật như Rasengan hay Chidori có thể được truyền dạy cho người khác. Nếu tất cả tuyệt kỹ chỉ có một người sử dụng thì sẽ hạn chế phần thầy trò và truyền thừa.”

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.71
+
+Ghi luật thi học thuật, đồ tập và chỉ mục tra cứu hai loạt TV.
+
 ## 0.43.70
 
 Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản.

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.70
+# Tiếp quản Phong Vân · 0.43.71
+
+## 0.43.71
+
+Ghi luật thi học thuật, đồ tập và chỉ mục tra cứu hai loạt TV. Chưa chốt tỷ lệ thưởng sau lần đạt đầu. Chỉ mục chưa xác minh từng cảnh.
 
 ## 0.43.70
 

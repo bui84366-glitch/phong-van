@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.71 · Ghi luật thi học thuật, đồ tập và chỉ mục tra cứu hai loạt TV. Chưa chốt tỷ lệ thưởng sau lần đạt đầu. Chỉ mục chưa xác minh từng cảnh.
+
 0.43.70 · Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản. Thông số giao dịch và các ngoại lệ trong ghi chú chưa chốt.
 
 0.43.69 · Xuất 54 lớp thân, ba lớp đầu và bảng xem NV-05 ngoại tuyến. Đạo cụ liền với dáng đứng. Dấu và tay thuận chờ duyệt, chưa ghép Godot.

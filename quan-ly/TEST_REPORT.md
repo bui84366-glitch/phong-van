@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.70
+# Kiểm tra bàn giao · 0.43.71
+
+## 0.43.71
+
+So đủ 101 tên cũ, 871 mã nguồn riêng và đường dẫn tập TV trong kho.
 
 ## 0.43.70
 

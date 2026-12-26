@@ -10,6 +10,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [BO-KY-NANG.md](../../tai-lieu/BO-KY-NANG.md) | 32 kỹ năng cho dự án ninja online |
 | [DOI-CHIEU-720.csv](../../tai-lieu/DOI-CHIEU-720.csv) | Bảng dữ liệu |
+| [DOI-CHIEU-THUAT-101.csv](../../tai-lieu/DOI-CHIEU-THUAT-101.csv) | Bảng dữ liệu |
 | [DOI-CHIEU.md](../../tai-lieu/DOI-CHIEU.md) | Phong Vân · Kiểm tra những gì đã chốt và những gì thực sự chạy |
 | [KET-NOI.md](../../tai-lieu/KET-NOI.md) | Kiểm tra kết nối · 24/12/2026 |
 | [KIEM-CHUNG-PHIM.md](../../tai-lieu/KIEM-CHUNG-PHIM.md) | Sau tốt nghiệp, tổ mới sẽ làm gì? |
@@ -28,6 +29,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [PHIM-VA-NGOAI-TRUYEN.md](../../tai-lieu/PHIM-VA-NGOAI-TRUYEN.md) | Naruto và Naruto Shippuden · Phim điện ảnh và ngoại truyện |
 | [QUY-TRINH.md](../../tai-lieu/QUY-TRINH.md) | Áp dụng quy trình vào Phong Vân |
 | [README.md](../../tai-lieu/README.md) | Tài liệu game |
+| [TRA-CUU-TV.csv](../../tai-lieu/TRA-CUU-TV.csv) | Bảng dữ liệu |
 | [YEU-CAU.md](../../tai-lieu/YEU-CAU.md) | Phong Vân · Yêu cầu sản phẩm |
 
 ## tai-lieu/anh-dung-lai

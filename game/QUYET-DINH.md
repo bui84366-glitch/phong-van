@@ -1,5 +1,7 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
+**[HV-01 · Thi học thuật](he-thong/THI-HOC-THUAT.md)** · Cho trùng vai, dùng đồ tập tạm thời. Lần đầu thi đạt chắc chắn nhận một thuật cơ bản. Những lần đạt sau có cơ hội nhận thêm, tối đa 10 thuật cơ bản.
+
 **[TH-01 · Phương án C đã chốt](he-thong/THUAT-VA-TRANG-BI.md)** · Xét theo nguồn gốc thuật. Vũ khí và quần áo nguyên bản có một bản mỗi món trên mỗi máy chủ.
 
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
