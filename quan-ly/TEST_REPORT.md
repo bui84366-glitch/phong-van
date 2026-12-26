@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.61
+# Kiểm tra bàn giao · 0.43.62
+
+## 0.43.62
+
+Chromium mô phỏng 320, 390 và 844 px. Kiểm bốn trang, chạm đánh, dừng, nhảy, đổi mẫu nữ và tải lại. Chạy lại test-san.py.
 
 ## 0.43.61
 

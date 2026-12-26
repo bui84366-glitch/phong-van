@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.61
+# Lỗi và trở ngại · 0.43.62
+
+## 0.43.62
+
+Chưa xác nhận trên thiết bị thật. Phom áo nữ riêng và mặt sau vẫn thiếu.
 
 ## 0.43.61
 

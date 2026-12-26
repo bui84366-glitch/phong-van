@@ -40,6 +40,8 @@ with sync_playwright() as w:
         assert p.evaluate('document.documentElement.scrollWidth')==390
         print(path,324)
     p.goto(url+'kiem.html')
+    p.evaluate("document.querySelectorAll('img').forEach(im=>im.loading='eager')")
+    p.wait_for_function("Array.from(document.images).every(im=>im.complete)")
     assert p.evaluate('Array.from(document.images).filter(im=>im.naturalWidth===256).length')==275
     p.goto(url)
     p.wait_for_function('ready')
@@ -91,6 +93,32 @@ with sync_playwright() as w:
     with p.expect_download() as f:
         p.click('#save')
     assert len(f.value.path().read_text().splitlines())==10
+    phone = browser.new_page(is_mobile=True,has_touch=True,viewport={'width':320,'height':640})
+    phone.on('pageerror',lambda e: errors.append(str(e)))
+    phone.set_default_timeout(5000)
+    for path in ['', 'phoi.html','kiem.html','../mau-51-60/duyet.html']:
+        phone.goto(url+path)
+        for width,height in [(320,640),(390,844),(844,390)]:
+            phone.set_viewport_size(dict(width=width,height=height))
+            measured=phone.evaluate('document.documentElement.scrollWidth')
+            assert measured<=width,(path,width,measured)
+        if path=='':
+            phone.wait_for_function('ready')
+            phone.tap('#hit')
+            phone.wait_for_function('count===1')
+            phone.tap('#pause')
+            assert phone.evaluate('paused')
+            phone.tap('#pause')
+            phone.tap('#jump')
+            phone.wait_for_function('player.y>0')
+        elif path=='phoi.html':
+            phone.wait_for_function('choice.textContent.includes("/324")')
+            phone.select_option('#body',index=1)
+            phone.locator('button').last.tap()
+            phone.reload()
+            phone.wait_for_function('choice.textContent.includes("169/324")')
+        print('Cảm ứng',path or 'sân')
+    phone.close()
     assert not errors, errors
     print('Sân đạt')
     browser.close()

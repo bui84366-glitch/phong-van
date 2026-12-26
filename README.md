@@ -2,7 +2,7 @@
 
 [Mở sân luyện B18 trong Godot](godot/SAN-LUYEN.md) · Cảnh riêng, giữ sân phân thân mặc định.
 
-**[Xem ba bộ của mỗi làng và tải bản phối đồ](tai-nguyen/nhan-vat/san-50/PHOI.md)** · 18 tộc, ba bộ mỗi tộc, ba kiểu tóc mỗi bộ.
+**[Xem ba bộ của mỗi làng và tải bản phối đồ](tai-nguyen/nhan-vat/san-50/PHOI.md)** · 18 tộc, ba bộ mỗi tộc, ba kiểu tóc nam và ba kiểu tóc nữ.
 
 **[Sân luyện 50 người](tai-nguyen/nhan-vat/san-50/README.md)** · [Xem hồ sơ](tai-nguyen/nhan-vat/san-50/HO-SO.md) · [Phối đồ](tai-nguyen/nhan-vat/san-50/PHOI.md) · [Duyệt mẫu 51–60](tai-nguyen/nhan-vat/mau-51-60/README.md). Bản trình duyệt thử riêng. Giữ nguyên B18 và các ảnh gốc.
 
@@ -10,7 +10,7 @@
 
 **[Nhóm 41–50 · So dáng, ảnh riêng và vai Naruto tương ứng](tai-nguyen/nhan-vat/mau-41-50/README.md)** · Bản để duyệt, có thêm năm dáng nghỉ 46–50.
 
-**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Sân HTML đã có bài thử kỹ năng 31–40.
 
 **[So sánh nhóm 31–40 trước và sau khi sửa](tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md)** · Có ảnh cỡ nhỏ và vai Naruto tương ứng. Bản sửa đang chờ duyệt.
 

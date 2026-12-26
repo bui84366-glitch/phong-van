@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.62 · Tối ưu sân ngang và tải dần ảnh đối chiếu trên điện thoại. Chưa xác nhận trên thiết bị thật. Phom áo nữ riêng và mặt sau vẫn thiếu.
+
 0.43.61 · Thêm phiếu so dáng và lưu nhận xét cho mẫu 51–60. Ảnh nền trắng chờ chủ dự án duyệt, chưa có khung chuyển động.
 
 0.43.60 · Cho chọn đủ 50 vai trên sân Godot. Chưa chuyển đấu đối kháng vào Godot.

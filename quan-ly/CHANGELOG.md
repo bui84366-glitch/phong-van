@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.62
+
+Tối ưu sân ngang và tải dần ảnh đối chiếu trên điện thoại.
+
 ## 0.43.61
 
 Thêm phiếu so dáng và lưu nhận xét cho mẫu 51–60.

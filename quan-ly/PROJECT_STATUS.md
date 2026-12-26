@@ -1,4 +1,8 @@
-# Tiến độ 0.43.61 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.62 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.62
+
+Tối ưu sân ngang và tải dần ảnh đối chiếu trên điện thoại.
 
 ## 0.43.61
 

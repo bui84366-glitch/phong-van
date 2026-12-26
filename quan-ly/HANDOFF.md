@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.61
+# Tiếp quản Phong Vân · 0.43.62
+
+## 0.43.62
+
+Tối ưu sân ngang và tải dần ảnh đối chiếu trên điện thoại. Chưa xác nhận trên thiết bị thật. Phom áo nữ riêng và mặt sau vẫn thiếu.
 
 ## 0.43.61
 

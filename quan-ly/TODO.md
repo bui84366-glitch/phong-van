@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.61
+# Việc tiếp theo · 0.43.62
+
+## 0.43.62
+
+Chưa xác nhận trên thiết bị thật. Phom áo nữ riêng và mặt sau vẫn thiếu.
 
 ## 0.43.61
 
