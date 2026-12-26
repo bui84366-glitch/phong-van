@@ -83,6 +83,14 @@ with sync_playwright() as w:
       }
       return true
     }""")
+    p.goto(url+'../mau-51-60/duyet.html')
+    assert p.evaluate('Array.from(document.images).filter(im=>im.naturalHeight===362).length')==10
+    p.select_option('article select',index=1)
+    p.reload()
+    assert p.locator('article select').first.input_value()=='Giữ'
+    with p.expect_download() as f:
+        p.click('#save')
+    assert len(f.value.path().read_text().splitlines())==10
     assert not errors, errors
     print('Sân đạt')
     browser.close()

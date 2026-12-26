@@ -1,0 +1,37 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phong Vân · Duyệt mẫu 51–60</title>
+<style>
+body{margin:0 auto;padding:12px;max-width:1120px;background:#102530;color:#fff;font:16px/1.5 system-ui}
+h1{font-size:24px}nav,footer{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+nav{background:#102530;position:sticky;top:0;z-index:1;padding:12px 0}label{padding:8px 0}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:16px 0}
+article{background:#1d404b;border-radius:12px;overflow:hidden}p,footer{margin:12px}
+img{display:block;width:100%;height:var(--h,164px);object-fit:contain;background:white}
+.mono img{filter:grayscale(1)}.flip img{transform:scaleX(-1)}.blind p{display:none}
+button,select{font:inherit;background:#ffcf85;border:0;padding:9px;border-radius:6px;min-height:44px}
+</style>
+<h1>Phong Vân · Mẫu 51–60</h1>
+<nav><label><input value="mono" type="checkbox">Đơn sắc</label><label><input value="flip" type="checkbox">Quay trái</label><label><input value="blind" type="checkbox">Ẩn hồ sơ</label><select aria-label="Chiều cao" id="size"><option>164</option><option>72</option><option>300</option></select></nav>
+So dáng và đạo cụ ở ba cỡ. Phiếu cá nhân lưu trên trình duyệt nếu được phép. Chọn tải để giữ bản riêng.
+<main></main><button id="save">Tải phiếu duyệt</button>
+<script>
+const data=[["51", "Mộc Khôi", "51-moc-khoi/51-moc-khoi.png", "Điều rối từ xa. Bàn tay đi trước, cáo gỗ bước theo nhịp giật dây."], ["52", "Bà Xuyến", "52-ba-xuyen/52-ba-xuyen.png", "Cố vấn cao tuổi. Đan dây điều khiển rối và dùng thuốc. Dáng khom và cuộn chỉ giúp phân biệt với Mộc Khôi."], ["53", "Bà Dung Hoa", "53-dung-hoa/53-dung-hoa.png", "Thủ lĩnh điềm tĩnh. Mở vỏ sò, đẩy màn sương theo vạt áo."], ["54", "Song Ngư", "54-song-ngu/54-song-ngu.png", "Kiếm khách trẻ hơi rụt rè. Khép song đao trước ngực rồi mở ra đỡ đòn."], ["55", "Vụ Đao", "55-vu-dao/55-vu-dao.png", "Đánh nặng trong sương. Bản thử dùng rìu neo thay đại đao, cần duyệt vũ khí trước khi làm động tác."], ["56", "Băng Nhi", "56-bang-nhi/56-bang-nhi.png", "Cậu bé điều khiển băng. Đầu ngón tay dựng tinh thể rồi nối các mặt gương."], ["57", "Ông Lôi Đình", "57-loi-dinh/57-loi-dinh.png", "Vai rộng, nắm tay lớn. Chạm hai găng rồi lao thẳng."], ["58", "Bát Âm", "58-bat-am/58-bat-am.png", "Đổi nhịp chân và gõ trống khi di chuyển. Trống là ý tưởng tạo hình, chưa thay luật chiến đấu."], ["59", "Ông Thạch Lão", "59-thach-lao/59-thach-lao.png", "Tuổi cao, lưng còng. Dồn trọng lượng vào gậy trước khi gọi đá."], ["60", "Cự Thạch", "60-cu-thach/60-cu-thach.png", "Vệ sĩ to lớn. Nâng nắm tay bọc đá che đồng đội và nặn hình nhân."]]
+let votes={}
+try{votes=JSON.parse(localStorage.getItem('pv.51-60')||'{}')||{}}catch{}
+for(const [id,name,path,desc] of data){
+ const row=document.createElement('article')
+ row.innerHTML='<img alt="Mẫu '+id+'" src="'+path+'"><p><b>'+name+'</b> · '+desc+'</p><footer>'+id+'<select aria-label="Mẫu '+id+'"><option>Chờ duyệt</option><option>Giữ</option><option>Sửa dáng</option><option>Sửa đạo cụ</option><option>Sửa nét mặt</option></select></footer>'
+ const sel=row.querySelector('select')
+ sel.selectedIndex=Array.from(sel.options).findIndex(o=>o.text===(votes[id]||'Chờ duyệt'))
+ sel.onchange=()=>{votes[id]=sel.value;try{localStorage.setItem('pv.51-60',JSON.stringify(votes))}catch{}}
+ document.querySelector('main').append(row)
+}
+document.querySelectorAll('input').forEach(el=>el.onchange=()=>document.body.classList.toggle(el.value,el.checked))
+document.querySelector('#size').onchange=e=>document.body.style.setProperty('--h',e.target.value+'px')
+document.querySelector('#save').onclick=()=>{
+ const link=document.createElement('a')
+ link.download='Phong-Van-51-60.txt'
+ link.href=URL.createObjectURL(new Blob([data.map(([id,name])=>id+' · '+name+' · '+(votes[id]||'Chờ duyệt')).join('\n')],{type:'text/plain;charset=utf-8'}))
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+</script></html>

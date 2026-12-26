@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.60
+# Tiếp quản Phong Vân · 0.43.61
+
+## 0.43.61
+
+Thêm phiếu so dáng và lưu nhận xét cho mẫu 51–60. Ảnh nền trắng chờ chủ dự án duyệt, chưa có khung chuyển động.
 
 ## 0.43.60
 

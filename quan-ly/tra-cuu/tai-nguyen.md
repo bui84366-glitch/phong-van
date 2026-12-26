@@ -1315,6 +1315,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-51-60/README.md) | Nhân vật 51–60 · Chờ duyệt |
+| [duyet.html](../../tai-nguyen/nhan-vat/mau-51-60/duyet.html) | Trang web |
 
 ## tai-nguyen/nhan-vat/ra-soat
 

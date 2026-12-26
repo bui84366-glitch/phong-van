@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.60
+# Việc tiếp theo · 0.43.61
+
+## 0.43.61
+
+Ảnh nền trắng chờ chủ dự án duyệt, chưa có khung chuyển động.
 
 ## 0.43.60
 

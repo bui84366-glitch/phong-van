@@ -1,5 +1,7 @@
 # Nhân vật 51–60 · Chờ duyệt
 
+[Mở phiếu so dáng, lật hướng và tải kết quả](duyet.html) sau khi giải nén. Phiếu lưu tại máy, không đổi trạng thái trong kho.
+
 ![Hai hàng từ Mộc Khôi tới Cự Thạch](51-60.png)
 
 Đọc mỗi hàng từ trái sang phải. Mười vai theo [thứ tự sổ dự án](../mau-41-50/README.md) và [luật nhân vật](../../../game/luat/nguoi.js). Đây là mẫu đề xuất để chọn, chưa ghép vào sân 50 người. Các tập dưới đây là mốc đối chiếu vai theo [danh mục phim](../../../tai-lieu/tap-phim.json), chưa kiểm từng cảnh. Đạo cụ và động tác mới thuộc phần thiết kế Phong Vân.

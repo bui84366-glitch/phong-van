@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.60
+# Kiểm tra bàn giao · 0.43.61
+
+## 0.43.61
+
+Chromium tải mười ảnh, giữ lựa chọn sau tải lại và xuất đủ mười dòng.
 
 ## 0.43.60
 
