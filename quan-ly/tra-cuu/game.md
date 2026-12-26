@@ -53,6 +53,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [DANH-NHAU.md](../../game/he-thong/DANH-NHAU.md) | Đánh nhau và di chuyển |
+| [THUAT-VA-TRANG-BI.md](../../game/he-thong/THUAT-VA-TRANG-BI.md) | TH-01 · Nguồn gốc thuật, trang bị và giao dịch |
 
 ## game/kiem-thu
 

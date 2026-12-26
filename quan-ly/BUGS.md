@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.69
+# Lỗi và trở ngại · 0.43.70
+
+## 0.43.70
+
+Thông số giao dịch và các ngoại lệ trong ghi chú chưa chốt.
 
 ## 0.43.69
 

@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.70 · Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản. Thông số giao dịch và các ngoại lệ trong ghi chú chưa chốt.
+
 0.43.69 · Xuất 54 lớp thân, ba lớp đầu và bảng xem NV-05 ngoại tuyến. Đạo cụ liền với dáng đứng. Dấu và tay thuận chờ duyệt, chưa ghép Godot.
 
 0.43.68 · Đủ 54 bộ nam theo vai của 18 tộc sau khi ghép Mây và Đá. Chưa duyệt tay thuận khi lật hình và chưa có động tác mới.

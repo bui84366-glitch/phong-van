@@ -1,5 +1,7 @@
 # Phong Vân
 
+[TH-01 · Phân loại thuật theo nguồn gốc, trang bị và giao dịch](game/he-thong/THUAT-VA-TRANG-BI.md) · Đã chốt phương án C.
+
 [NV-05 · So dáng theo vai và tải PNG](tai-nguyen/nhan-vat/nv05/README.md)
 
 [Mở sân luyện B18 trong Godot](godot/SAN-LUYEN.md) · Cảnh riêng, giữ sân phân thân mặc định.

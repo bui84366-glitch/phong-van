@@ -1,5 +1,15 @@
 # Nhật ký câu hỏi của Phong Vân
 
+## TH-01 · 26/12/2026 · Đã chốt C về nguồn gốc thuật
+
+**Câu hỏi** — “Theo phim, những thuật như Rasengan hay Chidori có thể được truyền dạy cho người khác. Nếu tất cả tuyệt kỹ chỉ có một người sử dụng thì sẽ hạn chế phần thầy trò và truyền thừa.”
+
+**Lựa chọn** — A. Độc nhất tuyệt đối. B. Độc nhất bản nguyên. C. Phân loại theo nguồn gốc trong phim.
+
+**Trả lời** — “C” (phần trả lời về thuật).
+
+**Nguồn và tác động** — Trao đổi trực tiếp với chủ dự án. [TH-01](../game/he-thong/THUAT-VA-TRANG-BI.md) lưu sáu nguyên tắc và các đề xuất trước khi chốt. Dùng để xét quyền học, kích hoạt và tính độc nhất. Chưa thay đổi mã game.
+
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](../game/CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
 
 [Đối chiếu NRO và Naruto · 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.

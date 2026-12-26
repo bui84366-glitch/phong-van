@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.69
+# Kiểm tra bàn giao · 0.43.70
+
+## 0.43.70
+
+Đối chiếu sáu nguyên tắc, 18 tộc và phạm vi tài liệu. Không đổi mã game.
 
 ## 0.43.69
 

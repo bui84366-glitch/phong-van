@@ -1,5 +1,7 @@
 # Điều chủ dự án đã chọn cho cách chơi
 
+**[TH-01 · Phương án C đã chốt](he-thong/THUAT-VA-TRANG-BI.md)** · Xét theo nguồn gốc thuật. Vũ khí và quần áo nguyên bản có một bản mỗi món trên mỗi máy chủ.
+
 **[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
 
 **[Hướng D · Phong Vân độc bản · 7 quy chuẩn đồ họa](PHONG-CACH-D.md)** · Đã chốt ngày 25/12/2026. Áp dụng khi vẽ mới hoặc chỉnh sửa, lấy nhóm 01–05 làm chuẩn nét vẽ.

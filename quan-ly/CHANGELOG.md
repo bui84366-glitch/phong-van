@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.70
+
+Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản.
+
 ## 0.43.69
 
 Xuất 54 lớp thân, ba lớp đầu và bảng xem NV-05 ngoại tuyến.

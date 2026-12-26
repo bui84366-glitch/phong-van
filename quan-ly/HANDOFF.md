@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.69
+# Tiếp quản Phong Vân · 0.43.70
+
+## 0.43.70
+
+Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản. Thông số giao dịch và các ngoại lệ trong ghi chú chưa chốt.
 
 ## 0.43.69
 

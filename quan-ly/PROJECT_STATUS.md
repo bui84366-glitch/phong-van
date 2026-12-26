@@ -1,4 +1,8 @@
-# Tiến độ 0.43.69 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.70 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.70
+
+Lưu TH-01 đến phương án C về nguồn gốc thuật và đồ nguyên bản.
 
 ## 0.43.69
 
