@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.100 · [LH01 và cách tái hiện](../kiem-thu/DU-LIEU-BUOI-DAU.md). Claude xử lý phần mã cảnh, Codex theo dõi X03.
+
 0.43.99 · [Phạm vi đã chốt và sáu rủi ro](../quan-ly/ke-hoach/08-CHOT-BO-SUNG.md). K01–K10 và M01–M04 dẫn đến V0.1.
 
 0.43.98 · [Lộ trình sản phẩm](../quan-ly/ke-hoach/TU-CO-BAN-DEN-NANG-CAO.md). V0.1 cần thử buổi học. Chưa đóng tập phim bằng dữ liệu gợi ý.

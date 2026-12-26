@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.99
+# Việc tiếp theo · 0.43.100
+
+## 0.43.100 · 26/12/2026
+
+Claude kiểm LH01 ở het_thoai và các nơi bỏ qua kết quả _luu, thử lại trước M05. Codex tiếp tục bảng X03. Kiểm Windows và web còn chờ.
 
 ## 0.43.99 · 26/12/2026
 

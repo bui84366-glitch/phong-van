@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.99
+# Kiểm tra bàn giao · 0.43.100
+
+## 0.43.100 · 26/12/2026
+
+Linux, Godot 4.7.2 không giao diện. Sau nhập sạch với thư mục riêng, [bài cảnh](../kiem-thu/kiem-tra-moc.gd) qua 9 → 10, báo hai lần chỉ nhận một thưởng 475 → 950. Với --loi-ghi, thoát 1 đúng ca LH01, RAM cong-diem và tệp tra-moc. Kiểm 36 hồ sơ không lỗi. Bài buoi.gd có cảnh báo tài nguyên khi thoát. Chưa thử Windows, web hoặc máy chủ.
+
+[Mô hình X02](../kiem-thu/kiem-du-lieu.py) chạy bằng Python SQLite trong RAM. Từ chối tám ca sai, hoàn tác lần chuyển đồ có người nhận sai, so bản khôi phục khớp dữ liệu ban đầu. Xem [sơ đồ và giới hạn](../kiem-thu/DU-LIEU-BUOI-DAU.md).
 
 ## 0.43.99 · 26/12/2026
 

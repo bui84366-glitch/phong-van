@@ -1,4 +1,8 @@
-# Tiến độ 0.43.99 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.100 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.100 · 26/12/2026
+
+Hoàn thành mô tả luồng và mô hình dữ liệu tạm. Kiểm trực tiếp hàm xử lý của cảnh phát hiện lỗi phản hồi khi không ghi được thưởng. Chưa ghép máy chủ.
 
 ## 0.43.99 · 26/12/2026
 

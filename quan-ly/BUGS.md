@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.99
+# Lỗi và trở ngại · 0.43.100
+
+## 0.43.100 · 26/12/2026
+
+LH01 · Chặn nghiệm thu V0.1. Khi không ghi được .moi lúc trả bài, thông báo thành công che cảnh báo và bước trong RAM khác tệp. [Tái hiện](../kiem-thu/DU-LIEU-BUOI-DAU.md). Chưa sửa mã game.
 
 ## 0.43.99 · 26/12/2026
 

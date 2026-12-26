@@ -8,6 +8,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
+| [DU-LIEU-BUOI-DAU.md](../../kiem-thu/DU-LIEU-BUOI-DAU.md) | V0.1 · Ai ghi tiến độ và khi nào được báo thưởng |
 | [LUU-GIT.md](../../kiem-thu/LUU-GIT.md) | Lưu từng mốc mà vẫn khôi phục được |
 | [README.md](../../kiem-thu/README.md) | Kiểm tra Phong Vân tại máy |
 
@@ -29,11 +30,13 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [goi-nv05.py](../../kiem-thu/goi-nv05.py) | Công cụ Python |
 | [icons.py](../../kiem-thu/icons.py) | Công cụ Python |
 | [ket-qua-0.12.json](../../kiem-thu/ket-qua-0.12.json) | Dữ liệu |
+| [kiem-du-lieu.py](../../kiem-thu/kiem-du-lieu.py) | Công cụ Python |
 | [kiem-khung.py](../../kiem-thu/kiem-khung.py) | Công cụ Python |
 | [kiem-luu.gd](../../kiem-thu/kiem-luu.gd) | Kiểm K04–K07 ở tầng hồ sơ. Chỉ dùng thư mục tạm của bài thử. |
 | [kiem-nguon.py](../../kiem-thu/kiem-nguon.py) | Công cụ Python |
 | [kiem-nhan-vat.py](../../kiem-thu/kiem-nhan-vat.py) | Công cụ Python |
 | [kiem-tra-ban-giao.py](../../kiem-thu/kiem-tra-ban-giao.py) | Công cụ Python |
+| [kiem-tra-moc.gd](../../kiem-thu/kiem-tra-moc.gd) | Thử đường lưu của chính cảnh, không tác động tới hồ sơ người chơi. |
 
 ## kiem-thu/luu-tru
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.99
+# Tiếp quản Phong Vân · 0.43.100
+
+## 0.43.100 · 26/12/2026
+
+Đã xác minh 3709dda. X01 và X02 đạt ở phạm vi sơ đồ và mô hình thử. [Chạy lại LH01](../kiem-thu/DU-LIEU-BUOI-DAU.md). Không nghiệm thu K07 hoặc V0.1 khi lỗi còn mở.
 
 ## 0.43.99 · 26/12/2026
 

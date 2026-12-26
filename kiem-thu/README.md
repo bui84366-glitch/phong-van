@@ -1,5 +1,7 @@
 # Kiểm tra Phong Vân tại máy
 
+[Luồng lưu thưởng X01, mô hình X02 và cách tái hiện LH01](DU-LIEU-BUOI-DAU.md)
+
 ## Đối chiếu nhân vật A01
 
 Chạy từ gốc dự án với Node.js và Python 3 có Pillow. Các lệnh này chỉ đọc dữ liệu.

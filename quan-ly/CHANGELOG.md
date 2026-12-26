@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.100 · 26/12/2026
+
+Thêm sơ đồ và hai bài kiểm độc lập đối với dữ liệu cùng cảnh trả bài. Đánh dấu X01–X02 theo phạm vi mô hình.
+
 ## 0.43.99 · 26/12/2026
 
 Lưu quyết định sản phẩm, trang kế hoạch 08, đường dẫn và phân bổ X01–X32 trong 12 giai đoạn. Giữ nguyên bảy danh sách trước, hình, luật và mã game.

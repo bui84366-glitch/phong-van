@@ -2,7 +2,7 @@
 
 [Toàn bộ kế hoạch](README.md) · [12 giai đoạn](TU-CO-BAN-DEN-NANG-CAO.md) · [Quyết định cụ thể](../../game/QUYET-DINH.md) · [Bằng chứng](../TEST_REPORT.md)
 
-Ngày 26/12/2026, chủ dự án chốt các đề xuất đã trao đổi. X01–X26 ghi phần bổ sung và cụ thể hóa các việc cũ. X27–X32 là sáu phép kiểm mới do Codex đề xuất sau khi rà, chưa phải quyết định thêm tính năng hay chi phí. Tất cả đang mở. Khi cùng kiểm một chức năng, dùng chung bằng chứng và ghi các mã liên quan.
+Ngày 26/12/2026, chủ dự án chốt các đề xuất đã trao đổi. X01–X26 ghi phần bổ sung và cụ thể hóa các việc cũ. X27–X32 là sáu phép kiểm mới do Codex đề xuất sau khi rà, chưa phải quyết định thêm tính năng hay chi phí. Khi cùng kiểm một chức năng, dùng chung bằng chứng và ghi các mã liên quan.
 
 **Trước mắt** · K01–K10 và M01–M04 vẫn dẫn tới V0.1. Làm X01–X03 trên dữ liệu buổi đầu. Kiểm X27 trước khi chia sẻ bản web. Để sản xuất thế giới và công cụ nâng cao theo các mốc tương ứng. Không chờ hoàn tất việc rà phim mới thử lớp học.
 
@@ -10,8 +10,8 @@ Ngày 26/12/2026, chủ dự án chốt các đề xuất đã trao đổi. X01�
 
 Claude phụ trách mã kỹ thuật, Codex giữ quy chuẩn, sổ tài nguyên, báo cáo và bản ghép. Người kiểm độc lập thử trên bản sạch. Chủ dự án duyệt chi phí, phạm vi mở và điều kiện phát hành.
 
-- [ ] X01 · Trước M05, vẽ luồng từ thao tác → luật → đổi trạng thái → lưu → phản hồi trên màn hình. Dùng đòn thứ chín và trả bài để kiểm. Ghi dữ liệu nào chỉ hiển thị, dữ liệu nào máy chủ xác nhận khi có mạng theo N01.
-- [ ] X02 · Cùng N03, lập sơ đồ quan hệ tài khoản, nhân vật, làng, tộc, nhiệm vụ, thuật, túi, vật phẩm độc bản, tổ và lịch sử giao dịch. Ghi khóa, chủ sở hữu, giá trị mặc định, phiên bản và thời hạn lưu. Thử từ chối món đồ không chủ, thưởng trùng và tham chiếu sai sau nâng cấp.
+- [x] X01 · Trước M05, vẽ luồng từ thao tác → luật → đổi trạng thái → lưu → phản hồi trên màn hình. Dùng đòn thứ chín và trả bài để kiểm. Ghi dữ liệu nào chỉ hiển thị, dữ liệu nào máy chủ xác nhận khi có mạng theo N01. [Kiểm thiết kế và mô hình](../TEST_REPORT.md#043100--26122026)
+- [x] X02 · Cùng N03, lập sơ đồ quan hệ tài khoản, nhân vật, làng, tộc, nhiệm vụ, thuật, túi, vật phẩm độc bản, tổ và lịch sử giao dịch. Ghi khóa, chủ sở hữu, giá trị mặc định, phiên bản và thời hạn lưu. Thử từ chối món đồ không chủ, thưởng trùng và tham chiếu sai sau nâng cấp. [Kiểm thiết kế và mô hình](../TEST_REPORT.md#043100--26122026)
 - [ ] X03 · Tạo bảng tiến độ lấy trực tiếp từ mã kế hoạch và sổ tệp. Lọc theo phiên bản, người phụ trách, lỗi, lý do chờ, nguồn và bằng chứng. Hiện số thiếu, nháp, thử, đã ghép và đã duyệt từng bộ. Không tính ô trống là đã xong. So mẫu với A03 và K06.
 - [ ] X04 · Trình quản lý nhân vật nối hồ sơ, biệt danh, làng, trang phục, tuổi, biểu cảm, lớp vũ khí và bộ động tác. Xem hai hướng ở cỡ chơi, báo sai tên, trùng tệp, viền đục và lệch chân. Thử 08 và 46 cùng năm mẫu chuẩn.
 - [ ] X05 · Trình quản lý thuật nối điều kiện học, cấp, kết ấn, chakra, nhịp, vùng trúng, động tác, hiệu ứng, âm, trạng thái và đối sách. Chạy lại một ca trúng, hụt, bị ngắt và đổi biến thể. So với luật và phòng nghe.
