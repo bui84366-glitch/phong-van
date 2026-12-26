@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.78
+# Tiếp quản Phong Vân · 0.43.79
+
+## 0.43.79
+
+[Nhóm 81–85 · Làng Sương Mù](../tai-nguyen/nhan-vat/mau-81-85/README.md) · Ảnh tách riêng và khung đứng, chờ duyệt.
 
 ## 0.43.78
 

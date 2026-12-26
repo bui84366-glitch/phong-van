@@ -1,5 +1,7 @@
 # Tiến độ
 
+[Nhóm 81–85 · Làng Sương Mù](../tai-nguyen/nhan-vat/mau-81-85/README.md)
+
 [Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
 
 [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.

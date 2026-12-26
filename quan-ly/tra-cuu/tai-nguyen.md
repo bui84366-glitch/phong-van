@@ -1520,6 +1520,58 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-71-80/README.md) | Nhân vật 71–80 · Chờ duyệt |
 
+## tai-nguyen/nhan-vat/mau-81-85
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [81-85.png](../../tai-nguyen/nhan-vat/mau-81-85/81-85.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-81-85/81-mi-suong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [81-mi-suong.png](../../tai-nguyen/nhan-vat/mau-81-85/81-mi-suong/81-mi-suong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-81-85/81-mi-suong/README.md) | 81 · Bác Rong Biển |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-81-85/81-mi-suong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-81-85/82-ren-suong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [82-ren-suong.png](../../tai-nguyen/nhan-vat/mau-81-85/82-ren-suong/82-ren-suong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-81-85/82-ren-suong/README.md) | 82 · Ông Thủy Lô |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-81-85/82-ren-suong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-81-85/83-y-si-suong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [83-y-si-suong.png](../../tai-nguyen/nhan-vat/mau-81-85/83-y-si-suong/83-y-si-suong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-81-85/83-y-si-suong/README.md) | 83 · Chị Bạch Liên |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-81-85/83-y-si-suong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-81-85/84-cho-suong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [84-cho-suong.png](../../tai-nguyen/nhan-vat/mau-81-85/84-cho-suong/84-cho-suong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-81-85/84-cho-suong/README.md) | 84 · Cô San Hô |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-81-85/84-cho-suong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-81-85/85-chim-suong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [85-chim-suong.png](../../tai-nguyen/nhan-vat/mau-81-85/85-chim-suong/85-chim-suong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-81-85/85-chim-suong/README.md) | 85 · Chú Hải Âu |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-81-85/85-chim-suong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-81-85
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-81-85/README.md) | Nhóm 81–85 · Làng Sương Mù · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/nv05
 
 | Mở tệp | Nội dung hoặc loại |

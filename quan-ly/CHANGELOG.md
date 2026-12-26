@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.79
+
+Thêm [Nhóm 81–85 · Làng Sương Mù](../tai-nguyen/nhan-vat/mau-81-85/README.md) từ Bác Rong Biển đến Chú Hải Âu. Giữ nguyên mã game.
+
 ## 0.43.78
 
 Sửa Xà Nhân, Trường Vũ, Nhất Lạc, Hồng Lô và Lô Hội. Cập nhật hồ sơ và ảnh xem trước.

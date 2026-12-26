@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.78
+# Lỗi và trở ngại · 0.43.79
+
+## 0.43.79
+
+Chưa có căn cứ xác nhận nguyên mẫu trực tiếp cho từng người ở Làng Sương Mù. Ghi rõ phần tự thiết kế trong hồ sơ.
 
 ## 0.43.78
 
