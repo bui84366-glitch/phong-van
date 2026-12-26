@@ -13,6 +13,13 @@ const KIEU_TOC := 3
 
 static var bang: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://du-lieu/lang.json"))
 
+# HV-02. Mốc thi tách khỏi bước truyện và quyền dùng tạm ở học viện.
+var ky_da_qua := 0
+var tran_truot := []
+var co_ban := []
+var thuat_muon := []
+var vu_khi_tap := ""
+
 var ten := ""
 var lang := ""
 var toc := ""
@@ -110,6 +117,9 @@ func ra() -> Dictionary:
 		danh = danh, sm = sm, tn = tn, cong = cong.duplicate(), thuong = thuong.duplicate()}
 	if so > 0:                                              # chưa từng lưu thì không có mục này, giống bản cũ
 		r.so = so
+	if ky_da_qua or tran_truot or thuat_muon or vu_khi_tap or co_ban:
+		r.thi = {ky = ky_da_qua, truot = tran_truot.duplicate(), hoc = co_ban.duplicate(),
+			muon = thuat_muon.duplicate(), tap = vu_khi_tap}
 	return r
 
 static func _nguyen(x) -> bool:
@@ -128,6 +138,23 @@ static func vao(d) -> HoSo:
 	if d.has("so") and not _nguyen(d.so): return null
 	var h := HoSo.new()
 	h.so = int(d.get("so", 0))
+	if d.has("thi"):
+		var t = d.thi
+		if not t is Dictionary or not _nguyen(t.get("ky")) or not t.get("tap") is String:
+			return null
+		for k in ["truot", "hoc", "muon"]:
+			if not t.get(k) is Array: return null
+			var thay := {}
+			for ma in t[k]:
+				if not ma is String or ma.strip_edges().is_empty() or thay.has(ma): return null
+				thay[ma] = true
+		h.ky_da_qua = int(t.ky)
+		if t.hoc.size() > 10 or t.hoc.size() != maxi(0, 2*h.ky_da_qua-1): return null
+		if h.ky_da_qua > 0 and (not t.muon.is_empty() or t.tap != ""): return null
+		h.tran_truot = t.truot.duplicate()
+		h.co_ban = t.hoc.duplicate()
+		h.thuat_muon = t.muon.duplicate()
+		h.vu_khi_tap = t.tap
 	h.ten = d.ten
 	h.lang = d.lang
 	h.toc = d.toc

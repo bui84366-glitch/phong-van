@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.73
+# Kiểm tra bàn giao · 0.43.74
+
+## 0.43.74
+
+Godot 4.7.2 đạt 87 bài gồm năm bài HV-02. Kiểm nhận thưởng, thi lại, trượt, lưu đọc hồ sơ và hủy kết quả thiếu người.
 
 ## 0.43.73
 

@@ -1,4 +1,4 @@
-# HV-01 · Vai học viện và thi học thuật cơ bản
+# HV-02 · Vai học viện và thi học thuật cơ bản
 
 26/12/2026 · Cập nhật HV-02. Thay quy tắc xét xác suất sau lần đầu của bản 0.43.72. Giữ [TH-01](THUAT-VA-TRANG-BI.md) về nguồn gốc thuật và bản độc quyền.
 
@@ -29,3 +29,9 @@ An và Bình quay cùng vai, cùng tốt nghiệp. Mỗi người giữ một th
 - [Chỉ mục hai loạt TV](../../tai-lieu/TRA-CUU-TV.csv) đối chiếu trường debut.anime từ [Dattebayo](https://dattebayo-api.onrender.com/characters?limit=2000) với [720 trang tập](../../tai-lieu/tap-phim.json). Từ 1.431 bản ghi nguồn phụ, giữ 867 có mốc tập và tách trạng thái ba mục chỉ nhắc tên, một mục chỉ nghe giọng. Không cộng 101 vào 871. Thứ tự tập là dữ liệu tra cứu, chưa xác nhận cảnh xuất hiện đầu tiên. Mã nguồn là mã bản ghi Dattebayo.
 - Hai bảng dùng tra cứu, không nạp vào trò chơi. Từ khóa tiếng Anh có thể lẫn giai đoạn hoặc nguồn phụ, cần đối chiếu cảnh trước khi chọn thuật. Không dùng Boruto. Chưa bao quát mọi vai vô danh, nhân vật chỉ có ở điện ảnh hoặc ngoài hai loạt TV.
 - Không suy ra mỗi mã là một người chơi được. Sakon và Ukon có chung hồ sơ nguồn. Pain cần đối chiếu với Nagato, Zetsu có nhiều thực thể. Một vũ khí chuyển tay như Samehada chỉ có một mã gốc, nhiều người từng giữ. Chỉ mục không chứa ảnh hoặc âm thanh từ phim.
+## Kiểm luật trong Godot
+
+- [Hồ sơ](../../godot/luat/ho_so.gd) lưu kỳ đã qua, mã trận trượt của kỳ còn thiếu, thuật tự học, thuật mượn và vũ khí tập. Hồ sơ cũ không có phần thi vẫn đọc được. Mã trận do trọng tài cấp cho từng lần đấu.
+- [Luật](../../godot/luat/thi_hoc_thuat.gd) dùng `tot_nghiep` cho kết quả kỳ đầu, trả mã cảnh khi đỗ lần đầu. `duoc_di_tiep` xét nhiệm vụ sau kỳ vừa dự. `duoc_thi` xét thứ tự kỳ. `xet_nhom` nhận mười hồ sơ theo mã người chơi và danh sách người còn trụ do trọng tài xác nhận. Chỉ chọn ngẫu nhiên tên thuật chưa có, không bốc thăm người đỗ.
+- Nếu chưa đủ hai thuật mới để cấp cho từng người đỗ, giữ nguyên nhóm để sửa dữ liệu. Nếu đã có chín thuật, trả trạng thái chờ quy định mốc mười. Không dùng kết quả tạm để phân thưởng. Đây là giới hạn bản thử, không ấn định số kỳ.
+- [Bài kiểm](../../godot/thu/thu_thi_hoc_thuat.gd) chạy bằng `godot --headless --path godot -s res://thu/chay.gd -- thi_hoc_thuat` sau khi nhập dự án. Kiểm hồ sơ mô phỏng, lưu và tải lại trên máy. Cảnh truyện mới ở dạng kịch bản. Chưa ghép vào màn chơi, ghép trận trực tuyến hay ghi đồng thời mười hồ sơ trên máy chủ.

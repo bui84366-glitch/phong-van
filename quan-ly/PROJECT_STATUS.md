@@ -1,4 +1,8 @@
-# Tiến độ 0.43.73 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.74 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.74
+
+Xét ba người trụ lại, lưu tiến độ và khóa đúng kỳ thi kế tiếp.
 
 ## 0.43.73
 

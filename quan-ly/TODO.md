@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.73
+# Việc tiếp theo · 0.43.74
+
+## 0.43.74
+
+Chưa nối trận online và cảnh sau tốt nghiệp. Mốc thuật thứ mười chờ chốt.
 
 ## 0.43.73
 

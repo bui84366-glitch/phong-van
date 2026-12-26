@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.73
+# Tiếp quản Phong Vân · 0.43.74
+
+## 0.43.74
+
+Xét ba người trụ lại, lưu tiến độ và khóa đúng kỳ thi kế tiếp. Chưa nối trận online và cảnh sau tốt nghiệp. Mốc thuật thứ mười chờ chốt.
 
 ## 0.43.73
 

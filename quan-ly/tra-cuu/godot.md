@@ -413,7 +413,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [so.gd.uid](../../godot/luat/so.gd.uid) | Mã nhận diện Godot |
 | [suc_manh.gd](../../godot/luat/suc_manh.gd) | Sức mạnh và nhịp chơi. Chuyển từ game/luat/suc-manh.js. |
 | [suc_manh.gd.uid](../../godot/luat/suc_manh.gd.uid) | Mã nhận diện Godot |
-| [thi_hoc_thuat.gd](../../godot/luat/thi_hoc_thuat.gd) | HV-01. Một hồ sơ cho mỗi học viên. Chỉ gọi với kết quả đã được trọng tài xác nhận. |
+| [thi_hoc_thuat.gd](../../godot/luat/thi_hoc_thuat.gd) | HV-02. Trọng tài gửi danh sách những người còn trụ, không bốc thăm người đỗ. |
 | [thi_hoc_thuat.gd.uid](../../godot/luat/thi_hoc_thuat.gd.uid) | Mã nhận diện Godot |
 | [thuat.gd](../../godot/luat/thuat.gd) | Sức và cấp của từng thuật. Chuyển từ game/luat/thuat.js. Tên, ấn, giá nằm ở du-lieu/bang.json. |
 | [thuat.gd.uid](../../godot/luat/thuat.gd.uid) | Mã nhận diện Godot |

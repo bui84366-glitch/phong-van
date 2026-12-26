@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.74
+
+Xét ba người trụ lại, lưu tiến độ và khóa đúng kỳ thi kế tiếp.
+
 ## 0.43.73
 
 Ghi HV-02 và viết cảnh Vết nứt trên chuông sau tốt nghiệp.

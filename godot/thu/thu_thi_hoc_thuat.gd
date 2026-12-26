@@ -1,37 +1,100 @@
 extends Bai
 
 const Thi = preload("res://luat/thi_hoc_thuat.gd")
+const DS := ["a","b","c","d","e","f","g","h","i","j"]
+const TRU := ["7","2","4"]
+var rng := RandomNumberGenerator.new()
 
-func kiem_truot_roi_dat():
-	var hs := {"muon": ["a"]}
-	var rng := RandomNumberGenerator.new()
-	bang(Thi.xet(hs, "1", false, ["a"], -1, rng).ly_do, "truot", "Trượt không được thuật")
-	bang(Thi.xet(hs, "2", true, [], -1, rng).ly_do, "thieu-thuat-moi", "Thiếu dữ liệu thì chưa ghi lượt")
-	bang(Thi.xet(hs, "2", true, ["a","a"], -1, rng).thuat, "a", "Đỗ lần đầu chắc chắn học")
-	bang(Thi.xet(hs, "2", true, ["b"], 0.5, rng).ly_do, "da-xet", "Không xét hai lần")
-	bang(Thi.xet(hs, "3", true, ["a"], 0.5, rng).ly_do, "thieu-thuat-moi", "Không học trùng")
-	bang(Thi.xet(hs, "3", true, ["b"], -1, rng).ly_do, "thieu-ti-le", "Không tự đặt tỷ lệ")
-	bang(hs.so_dat, 1, "Giữ số lần đỗ")
-	bang(hs.co_ban, ["a"], "Thuật mượn không cản việc học")
+func _moi() -> HoSo:
+	var h := HoSo.new()
+	h.ten = "Dạ Phong"
+	h.chon_lang("la")
+	h.toc = "nara"
+	h.kieu_toc = 2
+	h.thuat_muon = ["a","b"]
+	h.vu_khi_tap = "kiem-tap"
+	return h
 
-func kiem_co_hoi_va_gioi_han():
-	var rng := RandomNumberGenerator.new()
-	rng.seed = 47
-	var ds := []
-	for i in 12:
-		ds.append(str(i))
-	var hs := {}
-	var hut := 0
-	for i in 100:
-		var kq := Thi.xet(hs, str(i), true, ds, 0.5, rng)
-		if kq.ly_do == "dat-chua-nhan":
-			hut += 1
-		if i == 0:
-			bang(kq.ly_do, "hoc", "Bảo đảm lần đầu")
-	dung(hut > 0, "Có lần đỗ nhưng chưa nhận")
-	bang(hs.co_ban.size(), 10, "Dừng ở mười")
-	for ma in hs.co_ban:
-		bang(hs.co_ban.count(ma), 1, "Thuật không trùng")
-	bang(Thi.xet(hs, "101", true, ds, 0.5, rng).ly_do, "du-muoi", "Đủ mười vẫn được thi")
-	var khac := {}
-	bang(Thi.xet(khac, "101", true, ds, 0.5, rng).ly_do, "hoc", "Hai người chung trận có quyền riêng")
+func _nhom(ky := 2) -> Dictionary:
+	var nhom := {}
+	for i in 10:
+		var h := _moi()
+		Thi.tot_nghiep(h, "dau", true, ["a"], rng)
+		h.ky_da_qua = ky-1
+		h.co_ban = DS.slice(0, 2*h.ky_da_qua-1)
+		nhom[str(i)] = h
+	return nhom
+
+func kiem_tot_nghiep_mot_lan():
+	var h := _moi()
+	var cung_vai := _moi()
+	bang(Thi.tot_nghiep(h, "1", false, DS, rng).ly_do, "truot", "Trượt không có thưởng")
+	bang(h.vu_khi_tap, "kiem-tap", "Chưa mất đồ")
+	bang(Thi.tot_nghiep(h, "2", true, [], rng).ly_do, "thieu-thuat-moi", "Chưa tiêu lượt")
+	var kq := Thi.tot_nghiep(h, "2", true, ["a","a"], rng)
+	bang(kq.canh, "vet-nut-tren-chuong", "Gọi cảnh đúng lúc")
+	bang(h.toc, "nara", "Giữ gia tộc")
+	bang(h.kieu_toc, 2, "Giữ ngoại hình")
+	bang(h.vu_khi_tap, "", "Mất vũ khí tập")
+	bang(h.thuat_muon, [], "Hết thuật mượn")
+	bang(h.co_ban, ["a"], "Vẫn giữ thuật đã học cùng tên")
+	bang(cung_vai.thuat_muon, ["a","b"], "Không thu nhầm của bạn")
+	bang(Thi.tot_nghiep(h, "3", true, DS, rng).ly_do, "da-tot-nghiep", "Không nhận hai lần")
+
+func kiem_ba_nguoi_tru():
+	var nhom := _nhom()
+	var kq := Thi.xet_nhom(2, "A", nhom, TRU, DS, rng)
+	bang(kq.hoc.size(), 3, "Ba người đỗ")
+	bang(kq.truot.size(), 7, "Bảy người thi lại")
+	for id in nhom:
+		var h: HoSo = nhom[id]
+		dung(Thi.duoc_di_tiep(h, 2), "Được tiếp tục truyện")
+		bang(Thi.duoc_thi(h, 3), id in TRU, "Chặn đúng cửa kỳ ba")
+		bang(Thi.duoc_thi(h, 2), id not in TRU, "Chỉ người trượt được thi lại")
+		bang(h.co_ban.size(), 3 if id in TRU else 1, "Số thuật")
+		for ma in h.co_ban:
+			bang(h.co_ban.count(ma), 1, "Không trùng")
+	bang(Thi.xet_nhom(2, "A", nhom, TRU, DS, rng).ly_do, "khong-du-dieu-kien", "Không phát lại")
+
+func kiem_thi_lai_va_luu():
+	var nhom := _nhom()
+	Thi.xet_nhom(2, "A", nhom, TRU, DS, rng)
+	var tep := "user://thu-hv02-%d.json" % OS.get_process_id()
+	dung(HoSo.luu(nhom["0"],tep), "Ghi kết quả trượt")
+	var h: HoSo = HoSo.doc(tep).hs
+	dung(Thi.duoc_di_tiep(h,2) and not Thi.duoc_thi(h,3), "Tải lại vẫn còn quyền đi truyện và nợ kỳ hai")
+	var lai := _nhom()
+	lai["0"] = h
+	bang(Thi.xet_nhom(2,"A",lai,TRU,DS,rng).ly_do, "khong-du-dieu-kien", "Không dùng lại mã trận trượt")
+	bang(Thi.xet_nhom(2,"B",lai,["0","2","9"],DS,rng).ly_do,"xong","Ghép lại với người cùng kỳ")
+	dung(HoSo.luu(h,tep), "Lưu sau khi đỗ")
+	h = HoSo.doc(tep).hs
+	dung(Thi.duoc_thi(h,3) and not Thi.duoc_thi(h,2), "Mở đúng kỳ tiếp theo")
+	bang(h.co_ban.size(),3,"Giữ ba thuật")
+	var sau := _nhom(3)
+	sau["0"] = h
+	Thi.xet_nhom(3,"C",sau,TRU,DS,rng)
+	dung(Thi.duoc_di_tiep(h,3) and not Thi.duoc_thi(h,4), "Trượt kỳ ba vẫn đi truyện, chưa thi kỳ bốn")
+	for duoi in ["",".tam",".cu",".hong",".moi"]:
+		if FileAccess.file_exists(tep+duoi):
+			DirAccess.remove_absolute(tep+duoi)
+
+func kiem_nhom_thieu_va_hoa():
+	var nhom := _nhom()
+	for con in [["1","2"],["0","1","2","3"],["1","1","2"],["1","2","ngoai"]]:
+		dung(Thi.xet_nhom(2,"A",nhom,con,DS,rng).ly_do!="xong","Chưa đủ ba người hợp lệ")
+	bang(Thi.xet_nhom(2,"A",nhom,TRU,["a","b","b"],rng).ly_do,"thieu-thuat-moi","Không trao nửa suất")
+	nhom["9"] = nhom["8"]
+	bang(Thi.xet_nhom(2,"A",nhom,TRU,DS,rng).ly_do,"sai-danh-sach","Không dùng hai chỗ cho một hồ sơ")
+	nhom.erase("9")
+	bang(Thi.xet_nhom(2,"A",nhom,TRU,DS,rng).ly_do,"sai-tran","Thiếu người")
+	for h in nhom.values():
+		dung(h.co_ban==["a"] and h.tran_truot.is_empty(), "Không ghi dở trận")
+
+func kiem_cho_moc_muoi():
+	var nhom := _nhom(6)
+	bang(Thi.xet_nhom(6,"D",nhom,TRU,DS,rng).ly_do,"cho-quy-dinh-moc-muoi","Không tự cấp thêm")
+	bang(nhom["7"].co_ban.size(),9,"Giữ nguyên chín thuật")
+	var d: Dictionary = nhom["7"].ra()
+	d.thi.hoc[1] = "a"
+	dung(HoSo.vao(d)==null,"Loại bản lưu trùng thuật")

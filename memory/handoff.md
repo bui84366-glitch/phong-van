@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.74 · Xét ba người trụ lại, lưu tiến độ và khóa đúng kỳ thi kế tiếp. Chưa nối trận online và cảnh sau tốt nghiệp. Mốc thuật thứ mười chờ chốt.
+
 0.43.73 · Ghi HV-02 và viết cảnh Vết nứt trên chuông sau tốt nghiệp. Cốt truyện ở dạng kịch bản. Chưa quy định cách bù thuật thứ mười.
 
 0.43.72 · Thử luật nhận thuật cơ bản sau đối luyện trong Godot. Chưa nối trận đấu và lưu hồ sơ. Tỷ lệ các lần sau chưa chốt.
