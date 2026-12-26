@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.56
+# Kiểm tra bàn giao · 0.43.57
+
+## 0.43.57
+
+Chromium kiểm 324 kết quả khác nhau ở mỗi bản phối.
 
 ## 0.43.56
 

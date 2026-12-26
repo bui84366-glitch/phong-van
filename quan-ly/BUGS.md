@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.56
+# Lỗi và trở ngại · 0.43.57
+
+## 0.43.57
+
+Dùng chung phom áo, chưa có mặt sau và bộ nữ riêng.
 
 ## 0.43.56
 

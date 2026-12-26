@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.56
+# Tiếp quản Phong Vân · 0.43.57
+
+## 0.43.57
+
+Thêm mẫu nữ, chuyển hướng và dời dấu mắt ra phía thái dương. Dùng chung phom áo, chưa có mặt sau và bộ nữ riêng.
 
 ## 0.43.56
 

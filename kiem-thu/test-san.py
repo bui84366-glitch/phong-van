@@ -19,26 +19,26 @@ with sync_playwright() as w:
     p.set_default_timeout(5000)
     for path in ['phoi.html','tai-ve/Phoi-do-Phong-Van.html']:
         p.goto(url+path+'#c5-1')
-        p.wait_for_function("choice.textContent.includes('49/162')")
+        p.wait_for_function("choice.textContent.includes('49/324')")
         p.locator('button').last.click()
         p.select_option('#hair',index=2)
         assert p.url.endswith('#c5-2-2')
         p.reload()
-        p.wait_for_function("choice.textContent.includes('54/162')")
+        p.wait_for_function("choice.textContent.includes('54/324')")
         p.goto('about:blank')
         p.goto(url+path)
-        p.wait_for_function("choice.textContent.includes('54/162')")
+        p.wait_for_function("choice.textContent.includes('54/324')")
         assert p.evaluate("""()=>{
           let frames=new Set()
-          for(let i=0;i<18;i++)for(let j=0;j<3;j++)for(let t=0;t<3;t++){
-            $('v').value=clans[i][0];family(i);active=j;$('hair').selectedIndex=t;draw()
-            if(location.hash!=='#c'+i+'-'+j+'-'+t)return -1
+          for(let f=0;f<2;f++)for(let i=0;i<18;i++)for(let j=0;j<3;j++)for(let t=0;t<3;t++){
+            $('body').selectedIndex=f;$('v').value=clans[i][0];family(i);active=j;$('hair').selectedIndex=t;draw()
+            if(location.hash!=='#c'+i+'-'+j+'-'+t+(f?'-f':''))return -1
             frames.add(document.querySelector('button[aria-pressed=true] canvas').toDataURL())
           }
           return frames.size
-        }""")==162
+        }""")==324
         assert p.evaluate('document.documentElement.scrollWidth')==390
-        print(path,162)
+        print(path,324)
     p.goto(url+'kiem.html')
     assert p.evaluate('Array.from(document.images).filter(im=>im.naturalWidth===256).length')==275
     p.goto(url)

@@ -1,5 +1,7 @@
 # Phối đồ theo làng và gia tộc
 
+Hai hàng tóc gốc cho nam và nữ dùng chung 15 phom áo. Mỗi mẫu có 162 lựa chọn. Hậu tố `-f` mở mẫu nữ. Quay trái để đối chiếu, chưa có mặt sau.
+
 **[Bản tải về một tệp](tai-ve/Phoi-do-Phong-Van.html)** · Mở liên kết trên GitHub rồi bấm nút tải tệp gốc (Download raw file). Mở tệp vừa tải bằng trình duyệt.
 
 Ảnh theo thứ tự Lá, Cát, Sương Mù, Mây và Đá. Mỗi hàng minh họa một tộc.

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.56 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.57 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.57
+
+Thêm mẫu nữ, chuyển hướng và dời dấu mắt ra phía thái dương.
 
 ## 0.43.56
 
