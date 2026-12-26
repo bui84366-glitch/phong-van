@@ -1,12 +1,12 @@
 # Đối chiếu 101 vai với ảnh Phong Vân
 
-Theo [danh sách trong kho](../../tai-lieu/NHAN-VAT-101.csv), có 56 dòng nối được với mẫu tương ứng hoặc gợi ý và 45 dòng chưa tìm thấy mẫu riêng. Phạm vi gồm 101 dòng của tệp này, chưa bao quát toàn bộ phim.
+Theo [danh sách trong kho](../../tai-lieu/NHAN-VAT-101.csv), có 61 dòng nối được với mẫu tương ứng hoặc gợi ý và 40 dòng chưa tìm thấy mẫu riêng. Phạm vi gồm 101 dòng của tệp này, chưa bao quát toàn bộ phim.
 
 Dựa trên [hồ sơ 01–50](san-50/HO-SO.md), bảng 51–60 và từng hồ sơ sau đó. Không tính các tham khảo nghề, huy hiệu hay kỹ năng đơn lẻ. Trường Vũ điều khiển sáu thân. Mẫu thân đại diện được ghi riêng. Sakon và Ukon giữ hai dòng theo tệp nguồn, cần rà hồ sơ chung trước khi vẽ.
 
 **Thứ tự còn lại**
 
-Yugito → Roshi → Han → Utakata → Fu → Ao → Baki → Kimimaro → Tayuya → Kidomaru → Sakon → Ukon → Jirobo → Dosu → Zaku → Kin → Karin → Suigetsu → Jugo → Darui → C → Omoi → Karui → Samui → Kurotsuchi → Hanzo → Yahiko → Madara → Izuna → Kushina → Fugaku → Mikoto → Sakumo → Ebisu → Hayate → Genma → Ayame → Tazuna → Inari → Guren → Yukimaru → Sora → Hotaru → Dokku → Miina
+Ao → Baki → Kimimaro → Tayuya → Kidomaru → Sakon → Ukon → Jirobo → Dosu → Zaku → Kin → Karin → Suigetsu → Jugo → Darui → C → Omoi → Karui → Samui → Kurotsuchi → Hanzo → Yahiko → Madara → Izuna → Kushina → Fugaku → Mikoto → Sakumo → Ebisu → Hayate → Genma → Ayame → Tazuna → Inari → Guren → Yukimaru → Sora → Hotaru → Dokku → Miina
 
 | STT nguồn | Vai tham khảo | Mẫu Phong Vân |
 |---|---|---|
@@ -52,11 +52,11 @@ Yugito → Roshi → Han → Utakata → Fu → Ao → Baki → Kimimaro → Tay
 | 40 | Mei | [53 · Bà Dung Hoa](mau-51-60/53-dung-hoa/README.md) |
 | 41 | Gengetsu | [111 · Thủ lĩnh sương cũ](mau-108-112/111-ong-ngao/README.md) |
 | 42 | Yagura | [112 · Kính Quy](mau-108-112/112-kinh-quy/README.md) |
-| 43 | Yugito | Chưa tìm thấy mẫu riêng |
-| 44 | Roshi | Chưa tìm thấy mẫu riêng |
-| 45 | Han | Chưa tìm thấy mẫu riêng |
-| 46 | Utakata | Chưa tìm thấy mẫu riêng |
-| 47 | Fu | Chưa tìm thấy mẫu riêng |
+| 43 | Yugito | [113 · Lam Trảo](mau-113-117/113-lam-trao/README.md) |
+| 44 | Roshi | [114 · Nham Quyền](mau-113-117/114-nham-quyen/README.md) |
+| 45 | Han | [115 · Đồng Giáp](mau-113-117/115-dong-giap/README.md) |
+| 46 | Utakata | [116 · Hải Bào](mau-113-117/116-hai-bao/README.md) |
+| 47 | Fu | [117 · Diệp Phong](mau-113-117/117-diep-phong/README.md) |
 | 48 | Killer Bee | [58 · Bát Âm](mau-51-60/58-bat-am/README.md) |
 | 49 | Zabuza | [55 · Vụ Đao](mau-51-60/55-vu-dao/README.md) |
 | 50 | Haku | [56 · Băng Nhi](mau-51-60/56-bang-nhi/README.md) |

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.85
+
+Thêm [Mẫu 113–117](../tai-nguyen/nhan-vat/mau-113-117/README.md) và cập nhật thứ tự các vai còn thiếu. Giữ nguyên mã game.
+
 ## 0.43.84
 
 Thêm [Mẫu 108–112](../tai-nguyen/nhan-vat/mau-108-112/README.md) và cập nhật thứ tự các vai còn thiếu. Giữ nguyên mã game.

@@ -1056,6 +1056,58 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-108-112/README.md) | Mẫu 108–112 · Chờ duyệt |
 
+## tai-nguyen/nhan-vat/mau-113-117
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [113-117.png](../../tai-nguyen/nhan-vat/mau-113-117/113-117.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-113-117/113-lam-trao
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [113-lam-trao.png](../../tai-nguyen/nhan-vat/mau-113-117/113-lam-trao/113-lam-trao.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-113-117/113-lam-trao/README.md) | 113 · Lam Trảo |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-113-117/113-lam-trao/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-113-117/114-nham-quyen
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [114-nham-quyen.png](../../tai-nguyen/nhan-vat/mau-113-117/114-nham-quyen/114-nham-quyen.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-113-117/114-nham-quyen/README.md) | 114 · Nham Quyền |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-113-117/114-nham-quyen/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-113-117/115-dong-giap
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [115-dong-giap.png](../../tai-nguyen/nhan-vat/mau-113-117/115-dong-giap/115-dong-giap.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-113-117/115-dong-giap/README.md) | 115 · Đồng Giáp |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-113-117/115-dong-giap/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-113-117/116-hai-bao
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [116-hai-bao.png](../../tai-nguyen/nhan-vat/mau-113-117/116-hai-bao/116-hai-bao.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-113-117/116-hai-bao/README.md) | 116 · Hải Bào |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-113-117/116-hai-bao/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-113-117/117-diep-phong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [117-diep-phong.png](../../tai-nguyen/nhan-vat/mau-113-117/117-diep-phong/117-diep-phong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-113-117/117-diep-phong/README.md) | 117 · Diệp Phong |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-113-117/117-diep-phong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-113-117
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-113-117/README.md) | Mẫu 113–117 · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/mau-21-30
 
 | Mở tệp | Nội dung hoặc loại |

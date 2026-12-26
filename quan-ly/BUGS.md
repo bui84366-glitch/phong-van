@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.84
+# Lỗi và trở ngại · 0.43.85
+
+## 0.43.85
+
+Chỉ có dáng người, chưa tạo dạng biến hóa.
 
 ## 0.43.84
 
