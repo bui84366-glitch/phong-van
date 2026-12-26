@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.57
+# Việc tiếp theo · 0.43.58
+
+## 0.43.58
+
+Sân Godot mới tập với mộc nhân, chưa đấu người.
 
 ## 0.43.57
 

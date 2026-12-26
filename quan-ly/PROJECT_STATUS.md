@@ -1,4 +1,8 @@
-# Tiến độ 0.43.57 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.58 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.58
+
+Ghép năm vai vào sân luyện B18 độc lập trong Godot.
 
 ## 0.43.57
 

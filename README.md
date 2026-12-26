@@ -1,5 +1,7 @@
 # Phong Vân
 
+[Mở sân luyện B18 trong Godot](godot/SAN-LUYEN.md) · Cảnh riêng, giữ sân phân thân mặc định.
+
 **[Xem ba bộ của mỗi làng và tải bản phối đồ](tai-nguyen/nhan-vat/san-50/PHOI.md)** · 18 tộc, ba bộ mỗi tộc, ba kiểu tóc mỗi bộ.
 
 **[Sân luyện 50 người](tai-nguyen/nhan-vat/san-50/README.md)** · [Xem hồ sơ](tai-nguyen/nhan-vat/san-50/HO-SO.md) · [Phối đồ](tai-nguyen/nhan-vat/san-50/PHOI.md) · [Duyệt mẫu 51–60](tai-nguyen/nhan-vat/mau-51-60/README.md). Bản trình duyệt thử riêng. Giữ nguyên B18 và các ảnh gốc.

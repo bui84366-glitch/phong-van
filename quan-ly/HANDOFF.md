@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.57
+# Tiếp quản Phong Vân · 0.43.58
+
+## 0.43.58
+
+Ghép năm vai vào sân luyện B18 độc lập trong Godot. Sân Godot mới tập với mộc nhân, chưa đấu người.
 
 ## 0.43.57
 

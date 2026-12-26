@@ -13,6 +13,8 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [Choi.cmd](../../godot/Choi.cmd) | Lối mở Windows |
 | [Mo-Godot.cmd](../../godot/Mo-Godot.cmd) | Lối mở Windows |
 | [PHAN-THAN.md](../../godot/PHAN-THAN.md) | Kỹ năng phân thân · luật, kế hoạch, kết quả |
+| [SAN-LUYEN.md](../../godot/SAN-LUYEN.md) | Sân luyện B18 |
+| [San-luyen.cmd](../../godot/San-luyen.cmd) | Lối mở Windows |
 | [Xem-lop.cmd](../../godot/Xem-lop.cmd) | Lối mở Windows |
 
 ## godot/am
@@ -194,6 +196,9 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [san_am.gd](../../godot/canh/san_am.gd) | Sân kiểm tra âm thanh. Hình khối chỉ vị trí của đối tượng thật trong Tran. |
 | [san_am.gd.uid](../../godot/canh/san_am.gd.uid) | Mã nhận diện Godot |
 | [san_am.tscn](../../godot/canh/san_am.tscn) | Cảnh Godot |
+| [san_luyen.gd](../../godot/canh/san_luyen.gd) | Sân đối chiếu độc lập với luật phân thân. |
+| [san_luyen.gd.uid](../../godot/canh/san_luyen.gd.uid) | Mã nhận diện Godot |
+| [san_luyen.tscn](../../godot/canh/san_luyen.tscn) | Cảnh Godot |
 | [san_thu.gd](../../godot/canh/san_thu.gd) | Sân thử phân thân. Đọc phím và chuột đưa vào Tran, rồi vẽ lại theo Tran. Luật nằm hết trong thư mục luat. |
 | [san_thu.gd.uid](../../godot/canh/san_thu.gd.uid) | Mã nhận diện Godot |
 | [san_thu.tscn](../../godot/canh/san_thu.tscn) | Cảnh Godot |
@@ -368,6 +373,21 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [quy.png](../../godot/hinh/quai/quy.png) | Ảnh |
 | [quy.png.import](../../godot/hinh/quai/quy.png.import) | Thiết lập nhập tài nguyên |
 
+## godot/hinh/san
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [b18.png](../../godot/hinh/san/b18.png) | Ảnh |
+| [b18.png.import](../../godot/hinh/san/b18.png.import) | Thiết lập nhập tài nguyên |
+| [dong.webp](../../godot/hinh/san/dong.webp) | Tệp dự án |
+| [dong.webp.import](../../godot/hinh/san/dong.webp.import) | Thiết lập nhập tài nguyên |
+| [dung.webp](../../godot/hinh/san/dung.webp) | Tệp dự án |
+| [dung.webp.import](../../godot/hinh/san/dung.webp.import) | Thiết lập nhập tài nguyên |
+| [khoang-san.webp](../../godot/hinh/san/khoang-san.webp) | Tệp dự án |
+| [khoang-san.webp.import](../../godot/hinh/san/khoang-san.webp.import) | Thiết lập nhập tài nguyên |
+| [vai.webp](../../godot/hinh/san/vai.webp) | Tệp dự án |
+| [vai.webp.import](../../godot/hinh/san/vai.webp.import) | Thiết lập nhập tài nguyên |
+
 ## godot/hinh
 
 | Mở tệp | Nội dung hoặc loại |
@@ -430,6 +450,8 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [man.gd.uid](../../godot/thu/man.gd.uid) | Mã nhận diện Godot |
 | [mo_dong.gd](../../godot/thu/mo_dong.gd) | Mở cảnh chính thật, để chạy qua 10 khung vật lý rồi gửi yêu cầu đóng cửa sổ đúng luồng. |
 | [mo_dong.gd.uid](../../godot/thu/mo_dong.gd.uid) | Mã nhận diện Godot |
+| [san_luyen.gd](../../godot/thu/san_luyen.gd) | Mã Godot |
+| [san_luyen.gd.uid](../../godot/thu/san_luyen.gd.uid) | Mã nhận diện Godot |
 | [thu_bac_go.gd](../../godot/thu/thu_bac_go.gd) | Hai bậc gỗ ở sân thử (PHAN-THAN.md mục 4). Dùng đúng SAN của san_thu.gd, đi qua Tran thật như người chơi bấm phím. |
 | [thu_bac_go.gd.uid](../../godot/thu/thu_bac_go.gd.uid) | Mã nhận diện Godot |
 | [thu_bang_ghi.gd](../../godot/thu/thu_bang_ghi.gd) | Bản Godot phải ra đúng như bộ luật JS: cùng công thức, cùng vị trí, cùng sự kiện ở mọi mốc. |

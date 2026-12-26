@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.57
+# Kiểm tra bàn giao · 0.43.58
+
+## 0.43.58
+
+Godot 4.7.2 không đồ họa kiểm né, nhảy và ba lần đánh cho đủ năm vai.
 
 ## 0.43.57
 

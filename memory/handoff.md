@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.58 · Ghép năm vai vào sân luyện B18 độc lập trong Godot. Sân Godot mới tập với mộc nhân, chưa đấu người.
+
 0.43.57 · Thêm mẫu nữ, chuyển hướng và dời dấu mắt ra phía thái dương. Dùng chung phom áo, chưa có mặt sau và bộ nữ riêng.
 
 0.43.56 · Tách nhịp năm vai, ưu tiên trúng đòn và thêm nhịp tiếp đất. Tái dùng dáng gốc, chưa có ảnh ngã và đứng dậy riêng.

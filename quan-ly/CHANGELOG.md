@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.58
+
+Ghép năm vai vào sân luyện B18 độc lập trong Godot.
+
 ## 0.43.57
 
 Thêm mẫu nữ, chuyển hướng và dời dấu mắt ra phía thái dương.
