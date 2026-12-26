@@ -1,4 +1,8 @@
-# Tiến độ 0.43.91 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.92 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.92 · 26/12/2026
+
+Đã nối 83 hồ sơ luật với 117 mẫu theo tên và mã, đối chiếu thêm trùm, quái, bạn và khách. Sân luyện có 50 tên khớp. 107 khung đứng khác nhau, 10 mẫu 51–60 còn nền đục. Chưa xác nhận hình đã ghép đủ vào game.
 
 ## 0.43.91 · 26/12/2026
 

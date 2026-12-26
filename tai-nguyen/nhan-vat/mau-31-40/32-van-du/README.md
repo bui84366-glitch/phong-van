@@ -2,7 +2,7 @@
 
 **[Sân thử · 32](../../san-50/README.md)** · [Ảnh dùng thử nền trong](../../san-50/anh/32.png) · Mở sách (thử nghiệm)
 
-Nhóm tuổi theo hình, cần đối chiếu cốt truyện · Lớn tuổi. Làng · Đi nhiều nơi. Họ hoặc tộc trong tên · Chưa ghi.
+Nhóm tuổi theo hình, cần đối chiếu cốt truyện · Lớn tuổi. Nơi trong luật · Núi Cóc. Thầy đi nhiều nơi viết sách. Họ hoặc tộc trong tên · Chưa ghi.
 
 Jiraiya · [Naruto 96](https://naruto-official.com/en/anime/naruto1/list/01_320)
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.91
+# Tiếp quản Phong Vân · 0.43.92
+
+## 0.43.92 · 26/12/2026
+
+Đọc [mã nhân vật và tên lớp](../tai-nguyen/nhan-vat/README.md#cách-đọc-mã). A01 đạt ở mức đối chiếu dữ liệu, A02 cần kiểm nhìn ở cỡ chơi. Hình thầy trong buổi học là một ô chung cho năm làng. Chưa thay mã game.
 
 ## 0.43.91 · 26/12/2026
 

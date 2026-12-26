@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.92 · 26/12/2026
+
+Thêm cột tra mã ngay trong danh sách hiện có. Bổ sung [kiểm nhân vật](../kiem-thu/README.md#đối-chiếu-nhân-vật-a01), sửa ba nơi ghi địa điểm mẫu 32 và hướng dẫn K03. Ghi nhận A01. Không đổi tệp hình hay mã chạy game.
+
 ## 0.43.91 · 26/12/2026
 
 Bổ sung [kế hoạch](ke-hoach/README.md) gồm sáu danh sách. Tách 38 mốc truyện với 19 mục ngoại truyện và tham khảo, ghi rõ nhánh làm thầy đang hoãn. Liên kết trang chính, mục quản lý, bản đồ lỗi và thiết kế cũ. Không đổi dữ liệu hay cách chạy.

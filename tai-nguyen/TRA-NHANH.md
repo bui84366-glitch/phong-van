@@ -6,7 +6,7 @@
 
 | Bạn cần | Chọn |
 |---|---|
-| Tìm bằng tên hoặc số | [01–117, hồ sơ và PNG](nhan-vat/README.md) · [Lỗi cần sửa](nhan-vat/KIEM-01-117.md) |
+| Tìm bằng tên hoặc số | [01–117, mã, làng, hồ sơ và PNG](nhan-vat/README.md) · [Lỗi cần sửa](nhan-vat/KIEM-01-117.md) |
 | So với mẫu đã chốt | [Hướng D](../game/PHONG-CACH-D.md) · [Sân B18 và năm nhịp đánh](nhan-vat/kiem-b18/README.md) · [Mẫu 2 theo ảnh đầu vào](mau-2/README.md) |
 | So theo vai | [NV-05 và PNG](nhan-vat/nv05/README.md) · [Danh sách 50 vai](nhan-vat/san-50/HO-SO.md) · [Sân riêng trên trình duyệt](nhan-vat/san-50/README.md) |
 | Phối đồ | [18 huy hiệu, 18 dấu tộc và ba kiểu tóc nam](nhan-vat/NGOAI-HINH.md) · [Phối và tải lẻ](nhan-vat/san-50/PHOI.md), bản 0.43.53 chờ duyệt. Ba bộ mỗi tộc, ba kiểu tóc mỗi giới. |

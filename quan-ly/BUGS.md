@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.91
+# Lỗi và trở ngại · 0.43.92
+
+## 0.43.92 · 26/12/2026
+
+Đã sửa nơi của thầy Vân Du 32 thành Núi Cóc, giữ thông tin thầy đi nhiều nơi trong mô tả. Khi đổi làng, [buổi học](../godot/canh/buoi_hoc.gd) đổi tên thầy nhưng vẫn dùng ô ảnh thứ hai. Cần Claude kiểm ghép từng làng sau duyệt hình. Bốn tên bạn trong Godot khác 20 tên trong mô phỏng. Đã tách hai cách tra. Xà Nhân có hai mã đúng theo vai, tránh gộp mã.
 
 ## 0.43.91 · 26/12/2026
 

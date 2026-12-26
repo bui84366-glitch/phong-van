@@ -1,6 +1,6 @@
 # Hướng D · Phong Vân độc bản
 
-**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Chưa triển khai trong game.
+**[Cách đánh riêng của 10 nhân vật và kế hoạch thử 5 người trên sân B18](CHIEN-DAU-TUNG-NHAN-VAT.md)** · Đã duyệt thiết kế ngày 25/12/2026. Nhóm 31–40 có bài thử kỹ năng ở sân HTML. [Sân luyện Godot](../godot/SAN-LUYEN.md) kiểm riêng động tác cơ bản.
 
 [Đối chiếu NRO và Naruto · 31–40](../tai-nguyen/nhan-vat/mau-31-40/doi-chieu/README.md) · Mỗi nhân vật cần đối chiếu vai tương ứng trong Naruto hoặc Naruto Shippuden trước khi vẽ. Ghi tên, tập tham khảo và đặc điểm thể hiện qua dáng người, nét mặt hoặc thế đánh. Nếu chưa rõ vai tương ứng, ghi rõ để đối chiếu thêm. Xem ở cỡ nhỏ như NRO, che tên và kiểm tra xem còn phân biệt được từng người qua dáng hay không.
 

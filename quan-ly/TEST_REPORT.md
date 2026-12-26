@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.91
+# Kiểm tra bàn giao · 0.43.92
+
+## 0.43.92 · 26/12/2026
+
+Linux, Node 24.22.3, Python 3.12 và Pillow. Khớp 83 tên trong NGUOI, 9 trùm, 1 quái, 8 bạn và khách. Xà Nhân khớp hai bảng. 17 mẫu còn lại không khớp trong phạm vi này. Kiểm 117 hồ sơ và nguồn, 107 khung đứng riêng, 10 ảnh nền đục, 56 mã ảnh B18 và ba bảng 55, 40, 180 khung. Trên bản sao, thay sai mã, nơi, PNG và chiều cao. Cả bốn trường hợp bị phát hiện. Kiểm lại trên bản sạch.
+
+Trước thay đổi, Chromium trên Linux bị chặn kết nối nội bộ ở lần đầu. Chạy lại trong môi trường cho phép, đạt kiểm quái, NV-05, 32 biểu tượng, âm, buổi đầu web cũ ở 1366 × 768, 844 × 390, 390 × 844. Kết quả web cũ không thay cho Windows, web xuất từ Godot hoặc thiết bị thật.
 
 ## 0.43.91 · 26/12/2026
 

@@ -10,7 +10,7 @@ Người kiểm độc lập ghi phiên bản, máy, bước làm, ảnh trướ
 
 - [ ] K01 · Mở bản giải nén trên Windows với Godot. Thử cả bốn tệp chạy từ thư mục có dấu và khoảng trắng. Từng tệp mở đúng cảnh trong [bảng hướng dẫn](../../README.md).
 - [ ] K02 · Vào Buổi học. Đổi làng khi đã chọn tộc, hủy tạo mới rồi quay lại. Tộc không hợp lệ phải được bỏ chọn. Hồ sơ cũ còn nguyên.
-- [ ] K03 · Tạo hồ sơ thử, đi A/D, nhảy Space qua bậc, chọn dòng nhiệm vụ, bấm E với thầy Bạch Mộc. Chỉ dẫn trỏ đúng người và chuyển đến việc gặp bạn.
+- [ ] K03 · Tạo hồ sơ thử ở Làng Lá, đi A/D, nhảy Space qua bậc, chọn dòng nhiệm vụ, bấm E với thầy Bạch Mộc. Chỉ dẫn trỏ đúng người và chuyển đến việc gặp bạn. Khi thử làng khác, [đối chiếu tên thầy theo làng](../../tai-nguyen/nhan-vat/README.md#tên-trong-buổi-học-và-bản-mô-phỏng). Kiểm hình riêng với tên.
 - [ ] K04 · Gặp đúng hai bạn, thoát hẳn và mở lại. Còn đúng hai tên đã gặp. Nói lặp một người và chọn khách trong tranh đều không tăng số.
 - [ ] K05 · Gặp đủ Lá, Đấu, Kính, Bím, báo thầy hai lần và tải lại. Chỉ có một lần thưởng và mở đúng bài 2.
 - [ ] K06 · Bấm J ngoài tầm rồi đánh trúng mộc nhân chín đòn. Tải lại, kiểm số 9. Đòn hụt không tính, đòn thứ mười mới cho báo thầy.
@@ -23,7 +23,7 @@ Người kiểm độc lập ghi phiên bản, máy, bước làm, ảnh trướ
 
 Codex quản lý [thư viện](../../tai-nguyen/TRA-NHANH.md). Có thể làm song song K01–K10. Cần ghi nguồn, quyền dùng, người duyệt và kết quả xem trong sân. Mỗi lần sửa tạo bản mới để so. [Hướng D](../../game/PHONG-CACH-D.md), [B18](../../tai-nguyen/nhan-vat/kiem-b18/README.md) và [biên bản 117](../../tai-nguyen/nhan-vat/KIEM-01-117.md) là căn cứ.
 
-- [ ] A01 · Lập bảng nối mã trong [83 hồ sơ luật](../../game/luat/nguoi.js) với 117 mẫu, tên hiển thị và làng. Ghi rõ vai chưa có ảnh, ảnh chưa có vai và tên trùng. Không ghép theo số thứ tự.
+- [x] A01 · Lập bảng nối mã trong [83 hồ sơ luật](../../game/luat/nguoi.js) với 117 mẫu, tên hiển thị và làng. Ghi rõ vai chưa có ảnh, ảnh chưa có vai và tên trùng. Không ghép theo số thứ tự. [Bảng đối chiếu](../../tai-nguyen/nhan-vat/README.md#cách-đọc-mã) · [Kiểm 0.43.92](../TEST_REPORT.md#04392--26122026).
 - [ ] A02 · So năm dáng Hạ Phong B, Tiểu Mai, thầy Bạch Mộc, Chú Tín, Thanh Trúc ở cỡ chơi. Che tên vẫn phân biệt được. Giữ mức tăng 5% của năm người trên B18.
 - [ ] A03 · Kiểm riêng cổ tay Đấu 08 ở đứng, chạy và đấm. Duyệt dải so sánh trước khi thay khung có băng tay bị mất.
 - [ ] A04 · Kiểm râu và tuổi mặt thầy Mộc Vân 46 qua ba động tác. Chọn bản giữ diện mạo đã duyệt và xem lại trong sân.

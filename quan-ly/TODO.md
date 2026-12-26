@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.91
+# Việc tiếp theo · 0.43.92
+
+## 0.43.92 · 26/12/2026
+
+Tiếp tục A02 trên [bộ B18](../tai-nguyen/nhan-vat/kiem-b18/README.md). K01–K10 vẫn cần Windows. Khi rà K03, chọn Làng Lá để gặp thầy Bạch Mộc, đối chiếu riêng tên và ảnh thầy của bốn làng còn lại.
 
 ## 0.43.91 · 26/12/2026
 

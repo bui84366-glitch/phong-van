@@ -9,9 +9,10 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [LUU-GIT.md](../../kiem-thu/LUU-GIT.md) | Lưu từng mốc mà vẫn khôi phục được |
-| [README.md](../../kiem-thu/README.md) | Kiểm tra bản thử cũ tại máy |
+| [README.md](../../kiem-thu/README.md) | Kiểm tra Phong Vân tại máy |
 | [check-enemies.js](../../kiem-thu/check-enemies.js) | Mã JavaScript |
 | [danh-muc.sha256](../../kiem-thu/danh-muc.sha256) | Mã đối chiếu |
+| [doi-chieu-vai.cjs](../../kiem-thu/doi-chieu-vai.cjs) | Mã JavaScript |
 | [game-test-record.schema.json](../../kiem-thu/game-test-record.schema.json) | Dữ liệu |
 | [goi-nv05.py](../../kiem-thu/goi-nv05.py) | Công cụ Python |
 | [icons.py](../../kiem-thu/icons.py) | Công cụ Python |

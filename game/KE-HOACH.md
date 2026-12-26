@@ -28,7 +28,7 @@
 |---|---|---|
 | Sức mạnh, độ khó, nhịp 22 chặng | `suc-manh.js` | Xong |
 | Làng và gia tộc | `lang.js` | Xong: 5 làng, 18 gia tộc |
-| Nhân vật và tên riêng | `nguoi.js` | Có 83 người. Còn thiếu bạn học của bốn làng ngoài Làng Lá |
+| Nhân vật và tên riêng | `nguoi.js` | Có 83 người và [20 tên bạn học theo năm làng](../tai-nguyen/nhan-vat/README.md#tên-trong-buổi-học-và-bản-mô-phỏng). Còn phải kiểm hình và tên trong cảnh học |
 | Thuật | `thuat.js` | Xong: 128 thuật, mỗi thuật bảy cấp |
 | Quái và trùm | `quai.js` | Xong: 132 quái, 43 trùm, giờ ra bất ngờ |
 | Thú triệu hồi, vĩ thú | `thu.js` | Xong: 8 loài thú, 9 vĩ thú |

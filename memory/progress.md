@@ -118,3 +118,4 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.43.89 · Phông thử Bãi luyện chuông ven suối. Giữ nguyên B18 và dừng ở nhân vật 117.
 0.43.90 · Gom lối tra cứu, đủ 117 hồ sơ và ảnh. Giữ nguyên đường dẫn nguồn.
 0.43.91 · Kế hoạch 6 phần, 201 mã kiểm riêng. Bắt đầu bằng K01–K10. Chưa có bằng chứng thử thủ công trên Windows hoặc mạng thật.
+0.43.92 · A01 đã kiểm. Bổ sung mã vào 117 dòng, sửa nơi của thầy Vân Du, ghi riêng lớp và trùm.

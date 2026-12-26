@@ -1,6 +1,7 @@
 """Kiểm ảnh nhân vật bằng Python 3 và Pillow. Không ghi vào ảnh hoặc hồ sơ."""
 import hashlib
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
@@ -69,6 +70,51 @@ def inventory():
     return '\n'.join(header + lines) + '\n'
 
 
+def check_roster(originals):
+    """So danh sách tra nhanh với sổ nguồn độc lập và điểm ảnh thực tế."""
+    root = PAGE.parent
+
+    def rows(file):
+        text = (root / file).read_text(encoding='utf-8')
+        found = [line for line in text.splitlines() if re.match(r'^\| \d+ \|', line)]
+        if len(found) != 117:
+            raise ValueError(f'{file} có {len(found)}/117 dòng nhân vật')
+        return [[cell.strip() for cell in line.strip('|').split('|')] for line in found]
+
+    seen = {}
+    index, audit = rows('README.md'), rows('KIEM-01-117.md')
+    for i, (a, b) in enumerate(zip(index, audit), start=1):
+        tag = f'{i:02d}'
+        if a[0] != tag or a[:2] != b[:2]:
+            raise ValueError(f'Mẫu {tag} lệch số, tên hoặc đường dẫn hồ sơ')
+        source = re.fullmatch(r'\[(\d+) × (\d+)\]\(([^)]+)\)', b[2])
+        if not source:
+            raise ValueError(f'Mẫu {tag} thiếu thông tin ảnh nguồn')
+        width, height, filename = source.groups()
+        raw = read(root / filename)
+        if raw.size != (int(width), int(height)) or not raw.getchannel('A').getbbox():
+            raise ValueError(f'Ảnh nguồn sai kích thước hoặc rỗng ở {tag}')
+        if i <= 50 and (root / filename).relative_to(ROOT).as_posix() not in originals:
+            raise ValueError(f'Nguồn {tag} không có trong bộ B18 được giữ')
+        if 51 <= i <= 60:
+            if b[3] != '—' or a[2] != f'[PNG]({filename})' or raw.getchannel('A').getextrema() != (255, 255):
+                raise ValueError(f'Mẫu {tag} thay đổi trạng thái tách nền, cần kiểm lại sổ')
+            continue
+        frame = re.fullmatch(r'\[(?:Sân|Khung)\]\(([^)]+)\) · (\d+) px', b[3])
+        if not frame or a[2] != f'[PNG]({frame[1]})':
+            raise ValueError(f'Liên kết PNG của {tag} khác sổ kiểm')
+        image = read(root / frame[1])
+        size, foot = ((256, 192), 180) if i <= 50 else ((384, 320), 304)
+        box = image.getchannel('A').getbbox()
+        if image.size != size or not box or box[3] != foot or box[3] - box[1] != int(frame[2]):
+            raise ValueError(f'Mẫu {tag} sai khung, hàng chân hoặc chiều cao vùng có hình')
+        digest = hashlib.sha256(image.tobytes()).digest()
+        if digest in seen:
+            raise ValueError(f'Trùng khung đứng {tag} với {seen[digest]}')
+        seen[digest] = tag
+    print(f'{len(index)} hồ sơ và nguồn · {len(seen)} khung đứng riêng · 10 ảnh 51–60 còn nền đục')
+
+
 def check():
     locked = ROOT / 'tai-nguyen/nhan-vat/kiem-b18/mau-goc.json'
     originals = json.loads(locked.read_text(encoding='utf-8'))
@@ -78,6 +124,7 @@ def check():
         if hashlib.sha256((ROOT / path).read_bytes()).hexdigest() != expected:
             raise ValueError(f'Ảnh khác mẫu lưu. Cần đối chiếu quyết định trước khi thay {path}')
     print('B18, 50 mẫu và 5 dáng nghỉ giữ nguyên')
+    check_roster(originals)
     male = frames('godot/hinh/hoc-vien.png', 4, 4, 384, 320)
     if male[0] == male[12]:
         raise ValueError('Ô viết bài nam trùng ô đứng')

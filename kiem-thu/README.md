@@ -1,4 +1,18 @@
-# Kiểm tra bản thử cũ tại máy
+# Kiểm tra Phong Vân tại máy
+
+## Đối chiếu nhân vật A01
+
+Chạy từ gốc dự án với Node.js và Python 3 có Pillow. Các lệnh này chỉ đọc dữ liệu.
+
+```sh
+node kiem-thu/doi-chieu-vai.cjs
+python3 kiem-thu/kiem-nhan-vat.py
+python3 kiem-thu/kiem-khung.py
+```
+
+1. Kiểm tên, mã, nơi, tên thầy và bạn của năm làng, 50 tên sân HTML và Godot với [bảng 117 mẫu](../tai-nguyen/nhan-vat/README.md). Khi đổi luật có chủ ý, so nguồn rồi chạy `node kiem-thu/doi-chieu-vai.cjs --ghi` để cập nhật cột mã. Xem lại thay đổi trong Git, đặc biệt tên có nhiều vai.
+2. Kiểm bộ B18 đã lưu, hồ sơ, kích thước nguồn, PNG liên kết, khung đứng, hàng chân và trùng điểm ảnh. Mẫu 51–60 đang dùng nguồn nền đục. Khi duyệt bản tách nền mới, cập nhật [sổ kiểm](../tai-nguyen/nhan-vat/KIEM-01-117.md) và điều kiện kiểm cùng lần.
+3. So từng ô trong ba bảng ảnh sân luyện với các khung rời. Các phép kiểm này không xét độ đẹp, quyền phát hành hay chuyển động trong trận.
 
 ## Cập nhật mục lục GitHub trước khi lập danh mục bảo toàn
 
