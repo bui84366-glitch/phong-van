@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.85
+# Việc tiếp theo · 0.43.86
+
+## 0.43.86
+
+Chờ duyệt sau khi rà. Ưu tiên so 46 và 08, sau đó 51–60. Chưa vẽ mẫu 118.
 
 ## 0.43.85
 

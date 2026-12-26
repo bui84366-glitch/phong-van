@@ -1,5 +1,7 @@
 # 01 · Nhân vật Phong Vân
 
+[Rà nhân vật 01–117](KIEM-01-117.md)
+
 [Mẫu 113–117](mau-113-117/README.md) · [Tra 101 vai](DOI-CHIEU-101.md)
 
 [Mẫu 108–112](mau-108-112/README.md) · [Tra 101 vai](DOI-CHIEU-101.md)

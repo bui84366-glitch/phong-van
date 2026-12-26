@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.85
+# Lỗi và trở ngại · 0.43.86
+
+## 0.43.86
+
+Mở [Rà nhân vật 01–117](../tai-nguyen/nhan-vat/KIEM-01-117.md) để so phần râu của Mộc Vân và băng tay của Đấu khi chuyển tư thế. Nhóm 51–60 chưa có khung đứng nền trong.
 
 ## 0.43.85
 

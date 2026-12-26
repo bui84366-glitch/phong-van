@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[Rà nhân vật 01–117](../tai-nguyen/nhan-vat/KIEM-01-117.md)
+
 [Mẫu 113–117](../tai-nguyen/nhan-vat/mau-113-117/README.md)
 
 [Mẫu 108–112](../tai-nguyen/nhan-vat/mau-108-112/README.md)

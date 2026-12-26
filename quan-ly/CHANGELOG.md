@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.86
+
+Thêm [Rà nhân vật 01–117](../tai-nguyen/nhan-vat/KIEM-01-117.md) và chỉ mục theo số. Không thay tài nguyên nhân vật.
+
 ## 0.43.85
 
 Thêm [Mẫu 113–117](../tai-nguyen/nhan-vat/mau-113-117/README.md) và cập nhật thứ tự các vai còn thiếu. Giữ nguyên mã game.

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.85 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.86 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.86
+
+117 hồ sơ có ảnh riêng. 107 mẫu có khung đứng nền trong ở hai cỡ. Đã dừng vẽ.
 
 ## 0.43.85
 

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.85
+# Kiểm tra bàn giao · 0.43.86
+
+## 0.43.86
+
+Kiểm 449 PNG và bảng 101 vai. Chromium chạy test-san.py đạt sau khi được phép mở localhost. Hai tệp 60 và 117 bị ghi nhầm khi ghép bản xem tạm đã khôi phục từ f8b75c1. Kiểm Git, mã tệp và ảnh lại đạt. Chưa thử trên máy thật.
 
 ## 0.43.85
 

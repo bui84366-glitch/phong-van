@@ -732,6 +732,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [DANH-SACH.md](../../tai-nguyen/nhan-vat/DANH-SACH.md) | Tám nhóm ảnh nhân vật trong lần chọn đầu |
 | [DOI-CHIEU-101.md](../../tai-nguyen/nhan-vat/DOI-CHIEU-101.md) | Đối chiếu 101 vai với ảnh Phong Vân |
 | [DOI-CHIEU-61-80.md](../../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md) | Đối chiếu nhân vật 61–80 · 26/12/2026 |
+| [KIEM-01-117.md](../../tai-nguyen/nhan-vat/KIEM-01-117.md) | Rà 117 mẫu nhân vật · 26/12/2026 |
 | [NGHE-NAM-LANG.md](../../tai-nguyen/nhan-vat/NGHE-NAM-LANG.md) | 30 người làm nghề ở năm làng |
 | [NGOAI-HINH.md](../../tai-nguyen/nhan-vat/NGOAI-HINH.md) | Chọn ngoại hình · Nhân vật nam trước |
 | [README.md](../../tai-nguyen/nhan-vat/README.md) | 01 · Nhân vật Phong Vân |

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.85
+# Tiếp quản Phong Vân · 0.43.86
+
+## 0.43.86
+
+[Rà nhân vật 01–117](../tai-nguyen/nhan-vat/KIEM-01-117.md) · Dừng ở mẫu 117. Giữ nguyên hình, chờ duyệt.
 
 ## 0.43.85
 
