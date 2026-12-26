@@ -1,6 +1,8 @@
 # Phong Vân · Từ buổi học đầu tới bản chơi chung
 
-**[Mở kế hoạch 201 mục](ke-hoach/README.md)** · [Ghi kết quả buổi đầu](ke-hoach/01-BUOI-HOC.md) · [Tra từng mốc truyện](ke-hoach/04-HANH-TRINH.md)
+**[Mở kế hoạch 217 mục](ke-hoach/README.md)** · [Ghi kết quả buổi đầu](ke-hoach/01-BUOI-HOC.md) · [Tra từng mốc truyện](ke-hoach/04-HANH-TRINH.md)
+
+[10 mốc bàn giao](ke-hoach/README.md#từ-buổi-đầu-đến-vận-hành) · [16 việc bổ sung và căn cứ](ke-hoach/07-GHEP-BAN.md)
 
 Trang này tóm tắt các mục tiêu. Làm theo mã trong kế hoạch. Thử web trên thiết bị và đồng bộ hai máy từ sớm, sau đó kiểm lại khi mở rộng nội dung.
 

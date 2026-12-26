@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.95 · Xem [10 mốc](../quan-ly/ke-hoach/README.md) và [16 việc ghép bản](../quan-ly/ke-hoach/07-GHEP-BAN.md). Tiếp theo K01–K03. Tạm dừng sau lưu theo yêu cầu.
+
 0.43.94 · Đạt kiểm lưu 36 hồ sơ Godot trên Linux. K01–K10 còn cần Windows. Xem [bài thử](../kiem-thu/README.md#lưu-giữa-buổi-trên-36-hồ-sơ-thử) và [kế hoạch](../quan-ly/ke-hoach/README.md).
 
 0.43.93 · A01 và A02 đã kiểm trên dữ liệu và sân HTML. [Ảnh kiểm](../kiem-thu/README.md#kiểm-sân-b18-và-năm-mẫu-chuẩn-a02). Giữ nguyên B18 và mã Godot. Hai điểm tiếp theo ở mẫu 08 và 46.

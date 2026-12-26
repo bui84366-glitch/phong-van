@@ -1,4 +1,8 @@
-# Tiến độ 0.43.94 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.95 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.95 · 26/12/2026
+
+Có 217 mã, gồm 201 mã cũ và 16 việc ghép bản. A01–A02 có bằng chứng. Dữ liệu thử Linux chưa thay thế K trên Windows. Chưa nghiệm thu web, hai máy, toàn truyện hay phát hành.
 
 ## 0.43.94 · 26/12/2026
 

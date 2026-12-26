@@ -2,12 +2,12 @@
 
 [Trang chính](../../README.md) · [Tìm theo việc cần sửa](../BAN-DO.md)
 
-**2581 tệp** kể cả tệp ẩn và mục lục. Chọn một nhóm rồi tìm theo tên trong trang. Mỗi tên mở đúng bản gốc. Tệp ZIP được tính là một gói. Số tệp không đo tiến độ.
+**2582 tệp** kể cả tệp ẩn và mục lục. Chọn một nhóm rồi tìm theo tên trong trang. Mỗi tên mở đúng bản gốc. Tệp ZIP được tính là một gói. Số tệp không đo tiến độ.
 
 | Nhóm | Số tệp | Bên trong |
 |---|---:|---|
 | [goc](goc.md) | 6 | Trang chính và quy ước chung |
-| [quan-ly](quan-ly.md) | 33 | Kế hoạch, tiến độ, lỗi và báo cáo |
+| [quan-ly](quan-ly.md) | 34 | Kế hoạch, tiến độ, lỗi và báo cáo |
 | [memory](memory.md) | 5 | Bộ nhớ chung qua các phiên |
 | [input](input.md) | 10 | Đề bài và tư liệu ban đầu |
 | [tai-lieu](tai-lieu.md) | 30 | Yêu cầu, quyết định và nguồn đối chiếu |

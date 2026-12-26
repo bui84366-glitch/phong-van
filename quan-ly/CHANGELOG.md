@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.95 · 26/12/2026
+
+Thêm [16 việc và nguồn kỹ thuật](ke-hoach/07-GHEP-BAN.md), sắp 10 mốc có điều kiện bàn giao và gắn dải so sánh 08, 46 từ ảnh hiện có. Giữ nguyên mã game và tài nguyên.
+
 ## 0.43.94 · 26/12/2026
 
 Thêm bài kiểm lưu ở thư mục kiểm thử ngoài dự án Godot. Mở rộng kiểm bàn giao để so số mục và mã giữa các bảng, liên kết báo cáo đã đánh dấu, ảnh nhúng trong Markdown. Không sửa mã game, tệp hình hoặc hồ sơ người chơi.

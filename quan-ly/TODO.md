@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.94
+# Việc tiếp theo · 0.43.95
+
+## 0.43.95 · 26/12/2026
+
+K01–K03 trên Windows trước. Sau K01, ghép lối mở và xuất web M01–M02. K04–K10 tiếp tục độc lập. M03 kiểm lưu web, M04 bảo toàn dữ liệu trước đổi hồ sơ. Xem [lượt gần nhất](ke-hoach/README.md#lượt-làm-gần-nhất).
 
 ## 0.43.94 · 26/12/2026
 

@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.94
+# Tiếp quản Phong Vân · 0.43.95
+
+## 0.43.95 · 26/12/2026
+
+Đọc [10 mốc](ke-hoach/README.md) trước khi giao việc. [M01–M16](ke-hoach/07-GHEP-BAN.md) xen theo điều kiện của từng mốc. Đã xác minh 80df5c3 trước khi rà. Tạm dừng sau lưu.
 
 ## 0.43.94 · 26/12/2026
 

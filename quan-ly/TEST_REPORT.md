@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.94
+# Kiểm tra bàn giao · 0.43.95
+
+## 0.43.95 · 26/12/2026
+
+Linux, đối chiếu 80df5c3 với bảy danh sách. So tập mã cũ, mới và các khoảng mã trong phần từ hiện trạng đến hết bảng mốc. Bỏ tên sân B18 ngoài bảng khi đọc mã công việc. Giữ 201 mã, tổng 217, đủ đường tra. Đọc trực tiếp năm nguồn công khai tại [phần 07](ke-hoach/07-GHEP-BAN.md). Kiểm tên cảnh, cấu hình, dấu hiệu xuất và mạng trong tệp Git.
+
+Kiểm nhân vật và đối chiếu vai đạt 117 mẫu. Xem 11 ảnh nguồn của 08 và 46, so cách chọn khung trong san.js. Chưa duyệt lại trong sân. Không chạy lại game, thử thiết bị hay tải mạng trong lượt tài liệu này.
 
 ## 0.43.94 · 26/12/2026
 

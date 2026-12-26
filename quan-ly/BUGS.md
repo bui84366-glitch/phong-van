@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.94
+# Lỗi và trở ngại · 0.43.95
+
+## 0.43.95 · 26/12/2026
+
+Đã bỏ chỉ dẫn làm lại A01–A02 ở đầu kế hoạch. [A03–A04](../tai-nguyen/nhan-vat/KIEM-01-117.md#đối-chiếu-08-và-46) còn lệch băng cổ tay và độ đậm râu. Chưa thay ảnh. Cảnh mặc định là sân thử, cần tách lối vào bản người chơi.
 
 ## 0.43.94 · 26/12/2026
 
