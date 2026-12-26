@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.97 · Đọc [sổ nguồn](../tai-lieu/ra-soat/README.md) và [thứ tự làm tài nguyên](../tai-lieu/ra-soat/SAN-XUAT.md). Tiếp theo là kiểm sân đầu, giữ nguyên 117 mẫu.
+
 0.43.96 · Đã đồng bộ phòng nghe với hiệu ứng. Đang rà nguồn toàn game, giữ nguyên 117 mẫu.
 
 0.43.95 · Xem [10 mốc](../quan-ly/ke-hoach/README.md) và [16 việc ghép bản](../quan-ly/ke-hoach/07-GHEP-BAN.md). Tiếp theo K01–K03. Tạm dừng sau lưu theo yêu cầu.

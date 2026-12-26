@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.96
+# Lỗi và trở ngại · 0.43.97
+
+## 0.43.97 · 26/12/2026
+
+Nguồn cộng đồng trộn người, vật, tên phụ và nội dung ngoài hai loạt. 391 tập không có mốc ra mắt gợi ý, vẫn cần rà. Bảng thú chưa bao quát loài thiếu trường dữ liệu. Nguồn chưa xác nhận không dùng để tính tỷ lệ hoàn thành.
 
 ## 0.43.96 · 26/12/2026
 

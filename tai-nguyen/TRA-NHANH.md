@@ -1,5 +1,7 @@
 # Tra tài nguyên theo việc
 
+[Tra vai, thuật và thú theo tập](../tai-lieu/ra-soat/README.md) · [Bộ tài nguyên còn thiếu](../tai-lieu/ra-soat/SAN-XUAT.md)
+
 [Trang chính](../README.md) · [Các đợt tài nguyên](README.md) · [Tìm từng tệp](../quan-ly/tra-cuu/tai-nguyen.md) · [Gói đầu vào](../bo-tai-nguyen/)
 
 ## Tìm người và trang phục

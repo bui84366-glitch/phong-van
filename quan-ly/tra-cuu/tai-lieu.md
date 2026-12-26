@@ -47,4 +47,23 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [arcs.json](../../tai-lieu/arcs.json) | Dữ liệu |
+
+## tai-lieu/ra-soat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-lieu/ra-soat/README.md) | Từ tập phim đến tài nguyên Phong Vân |
+| [SAN-XUAT.md](../../tai-lieu/ra-soat/SAN-XUAT.md) | Những bộ cần hoàn thiện trước khi mở rộng |
+| [don-thu.csv](../../tai-lieu/ra-soat/don-thu.csv) | Bảng dữ liệu |
+| [hinh.csv](../../tai-lieu/ra-soat/hinh.csv) | Bảng dữ liệu |
+| [tap.csv](../../tai-lieu/ra-soat/tap.csv) | Bảng dữ liệu |
+| [thu.csv](../../tai-lieu/ra-soat/thu.csv) | Bảng dữ liệu |
+| [thuat-game.csv](../../tai-lieu/ra-soat/thuat-game.csv) | Bảng dữ liệu |
+| [thuat-tra.csv](../../tai-lieu/ra-soat/thuat-tra.csv) | Bảng dữ liệu |
+| [vai.csv](../../tai-lieu/ra-soat/vai.csv) | Bảng dữ liệu |
+
+## tai-lieu
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
 | [tap-phim.json](../../tai-lieu/tap-phim.json) | Dữ liệu |

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.97 · 26/12/2026
+
+Thêm [sổ nghiên cứu](../tai-lieu/ra-soat/README.md), [bộ kiểm ngoại tuyến](../kiem-thu/kiem-nguon.py) và đường dẫn từ trang chính, kế hoạch hệ thống, tài liệu và kho hình. Không thay mã chơi hoặc tạo ảnh mới.
+
 ## 0.43.96 · 26/12/2026
 
 Cập nhật [bảng phòng nghe](../tai-nguyen/am-thanh/nghe.js). Giữ WAV, ảnh, mã game và luật.

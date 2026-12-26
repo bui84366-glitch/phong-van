@@ -123,3 +123,4 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 0.43.94 · Bổ sung kiểm lưu K04–K07 trên 36 hồ sơ và kiểm toàn bộ 201 mã khi bàn giao.
 0.43.95 · 10 mốc bàn giao, giữ 201 mã và thêm 16 việc nối các phần. So khung 08 và 46.
 0.43.96 · Đồng bộ 112 liên kết hình chính trong phòng nghe.
+0.43.97 · Bảy bảng tra nguồn, 286 mã hình, 128 thuật và 32 kỹ năng thú. Chưa xác nhận đủ phim.

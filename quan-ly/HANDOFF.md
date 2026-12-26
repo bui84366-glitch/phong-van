@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.96
+# Tiếp quản Phong Vân · 0.43.97
+
+## 0.43.97 · 26/12/2026
+
+Đã xác minh c29cdc4 trên main. Tra [vai, thuật, thú](../tai-lieu/ra-soat/README.md) và [những bộ cần làm](../tai-lieu/ra-soat/SAN-XUAT.md). Chạy python3 kiem-thu/kiem-nguon.py trước khi bàn giao dữ liệu.
 
 ## 0.43.96 · 26/12/2026
 

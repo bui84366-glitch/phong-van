@@ -31,6 +31,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | [ket-qua-0.12.json](../../kiem-thu/ket-qua-0.12.json) | Dữ liệu |
 | [kiem-khung.py](../../kiem-thu/kiem-khung.py) | Công cụ Python |
 | [kiem-luu.gd](../../kiem-thu/kiem-luu.gd) | Kiểm K04–K07 ở tầng hồ sơ. Chỉ dùng thư mục tạm của bài thử. |
+| [kiem-nguon.py](../../kiem-thu/kiem-nguon.py) | Công cụ Python |
 | [kiem-nhan-vat.py](../../kiem-thu/kiem-nhan-vat.py) | Công cụ Python |
 | [kiem-tra-ban-giao.py](../../kiem-thu/kiem-tra-ban-giao.py) | Công cụ Python |
 

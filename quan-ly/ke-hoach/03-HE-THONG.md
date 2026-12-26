@@ -1,5 +1,7 @@
 # 03 · Từ sân tập tới thế giới có nhiệm vụ
 
+[Tra vai, thuật và thú theo tập](../../tai-lieu/ra-soat/README.md) · [Bộ tài nguyên còn thiếu](../../tai-lieu/ra-soat/SAN-XUAT.md)
+
 [Kế hoạch](README.md) · [Học viện](02-HOC-VIEN.md) · [14 hệ thống](../../game/KE-HOACH.md#mười-bốn-hệ-thống) · [Luật đã chọn](../../game/QUYET-DINH.md) · [Tiếp theo, truyện](04-HANH-TRINH.md)
 
 Chín tệp [mô phỏng JavaScript](../../game/luat/) cho kết quả để đối chiếu. Claude kiểm ca mẫu trên cả mô phỏng lẫn Godot rồi giải thích chênh lệch. Đồ, chế độ theo giờ, bản đồ và nhiệm vụ còn có phần mới nằm trên giấy. Hội nhóm và luật dùng chung kiểm tiếp ở [phần mạng](05-CHOI-CHUNG.md).

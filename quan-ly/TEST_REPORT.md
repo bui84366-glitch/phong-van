@@ -1,4 +1,10 @@
-# Kiểm tra bàn giao · 0.43.96
+# Kiểm tra bàn giao · 0.43.97
+
+## 0.43.97 · 26/12/2026
+
+Linux, Python 3.12 và Node 24.22.3. Đọc trang chính thức hai loạt và sáu trang tập, Google Play, hai trang Godot và hai danh mục Dattebayo theo [liên kết nguồn](../tai-lieu/ra-soat/README.md). Chỉ lưu bảng tra văn bản. Đường dẫn jutsus không có dữ liệu, lọc trường jutsu trong hồ sơ. Không tải ảnh hay nhạc phim.
+
+Bộ kiểm đối chiếu 720 tập, 953 hồ sơ, 93 dòng sinh vật, 1.153 từ khóa, 48 gợi ý nối mã, 286 mã hình, 128 thuật, 40 ô thú và 32 kỹ năng. Bài kiểm hình toàn game cần chạy trong tai-nguyen/toan-game, từ gốc lỗi đường dẫn, chạy đúng thư mục được 1.353 mục không lỗi. Kiểm 117 mẫu và đối chiếu vai đạt. Chưa xem trọn từng tập, kiểm trực tiếp các chiêu trong game hay duyệt quyền phát hành.
 
 ## 0.43.96 · 26/12/2026
 

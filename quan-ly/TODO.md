@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.96
+# Việc tiếp theo · 0.43.97
+
+## 0.43.97 · 26/12/2026
+
+Kiểm A03–A06, K03–K07 và M08 với mộc nhân. Sau đó rà sáu mã HV. Lấy N57 làm mẫu xác minh triệu hồi. Rà từng tập theo ba cột độc lập, giữ phim và OVA riêng. Không tự tạo thêm vai từ kết quả lọc.
 
 ## 0.43.96 · 26/12/2026
 

@@ -1,4 +1,8 @@
-# Tiến độ 0.43.96 · Giai đoạn 01 · 26/12/2026
+# Tiến độ 0.43.97 · Giai đoạn 01 · 26/12/2026
+
+## 0.43.97 · 26/12/2026
+
+Thêm bảy bảng theo dõi. 953 hồ sơ có 93 dòng sinh vật hoặc thực thể cần rà. 1.153 từ khóa thuật còn phải so ngữ cảnh. Kho game giữ 117 mẫu nhân vật, 128 mã thuật, 8 loài giao ước, 9 vĩ thú trong luật. Chưa có căn cứ chốt đủ toàn phim.
 
 ## 0.43.96 · 26/12/2026
 
