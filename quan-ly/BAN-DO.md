@@ -1,5 +1,7 @@
 # Có vấn đề ở đâu thì xem phần nào?
 
+[Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
+
 [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
 
 [TH-01 · Thuật, trang bị và giao dịch](../game/he-thong/THUAT-VA-TRANG-BI.md) · Phân biệt phương án C đã chốt với các đề xuất.

@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.76
+# Lỗi và trở ngại · 0.43.77
+
+## 0.43.77
+
+Chưa thử nhóm 71–80 trong cảnh chơi. Ở cỡ nhỏ, cần dựa vào màu và kích thước chim để phân biệt hai người đưa thư.
 
 ## 0.43.76
 

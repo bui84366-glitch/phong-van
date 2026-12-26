@@ -1,5 +1,7 @@
 # Tiến độ
 
+[Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
+
 [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) · Dáng đứng và hồ sơ từng người, chờ duyệt.
 
 [Phối đồ 0.43.53](../tai-nguyen/nhan-vat/san-50/PHOI.md) · Có bản tải lẻ, đang chờ duyệt.

@@ -1415,6 +1415,104 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-61-70/README.md) | Nhân vật 61–70 · Chờ duyệt |
 
+## tai-nguyen/nhan-vat/mau-71-80
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [71-75.png](../../tai-nguyen/nhan-vat/mau-71-80/71-75.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/71-y-si-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [71-y-si-la.png](../../tai-nguyen/nhan-vat/mau-71-80/71-y-si-la/71-y-si-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/71-y-si-la/README.md) | 71 · Chị Tịnh An |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/71-y-si-la/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/72-cho-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [72-cho-la.png](../../tai-nguyen/nhan-vat/mau-71-80/72-cho-la/72-cho-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/72-cho-la/README.md) | 72 · Cô Thiên Nhật |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/72-cho-la/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/73-chim-la
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [73-chim-la.png](../../tai-nguyen/nhan-vat/mau-71-80/73-chim-la/73-chim-la.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/73-chim-la/README.md) | 73 · Chú Cát Cánh |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/73-chim-la/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/74-ban-viec-cat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [74-ban-viec-cat.png](../../tai-nguyen/nhan-vat/mau-71-80/74-ban-viec-cat/74-ban-viec-cat.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/74-ban-viec-cat/README.md) | 74 · Chú Sa Bàn |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/74-ban-viec-cat/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/75-mi-cat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [75-mi-cat.png](../../tai-nguyen/nhan-vat/mau-71-80/75-mi-cat/75-mi-cat.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/75-mi-cat/README.md) | 75 · Bác Hạt Kê |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/75-mi-cat/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [76-80.png](../../tai-nguyen/nhan-vat/mau-71-80/76-80.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/76-ren-cat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [76-ren-cat.png](../../tai-nguyen/nhan-vat/mau-71-80/76-ren-cat/76-ren-cat.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/76-ren-cat/README.md) | 76 · Ông Đồng Lô |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/76-ren-cat/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/77-y-si-cat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [77-y-si-cat.png](../../tai-nguyen/nhan-vat/mau-71-80/77-y-si-cat/77-y-si-cat.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/77-y-si-cat/README.md) | 77 · Chị Lô Hội |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/77-y-si-cat/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/78-cho-cat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [78-cho-cat.png](../../tai-nguyen/nhan-vat/mau-71-80/78-cho-cat/78-cho-cat.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/78-cho-cat/README.md) | 78 · Cô Hổ Phách |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/78-cho-cat/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/79-chim-cat
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [79-chim-cat.png](../../tai-nguyen/nhan-vat/mau-71-80/79-chim-cat/79-chim-cat.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/79-chim-cat/README.md) | 79 · Chú Ưng Sa |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/79-chim-cat/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80/80-ban-viec-suong
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [80-ban-viec-suong.png](../../tai-nguyen/nhan-vat/mau-71-80/80-ban-viec-suong/80-ban-viec-suong.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/80-ban-viec-suong/README.md) | 80 · Chú Hải Đăng |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-71-80/80-ban-viec-suong/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-71-80
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-71-80/README.md) | Nhân vật 71–80 · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/nv05
 
 | Mở tệp | Nội dung hoặc loại |

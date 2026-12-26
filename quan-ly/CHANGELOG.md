@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.77
+
+Thêm [Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md) từ Chị Tịnh An đến Chú Hải Đăng, hai bảng gốc, ảnh từng người, khung đứng và hồ sơ. Không sửa mã game.
+
 ## 0.43.76
 
 Thêm [Mẫu 61–70](../tai-nguyen/nhan-vat/mau-61-70/README.md) từ Xà Nhân đến Ông Hồng Lô, hai bảng gốc, ảnh từng người, khung đứng và hồ sơ. Không sửa mã game.

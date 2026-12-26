@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.76
+# Việc tiếp theo · 0.43.77
+
+## 0.43.77
+
+Chờ duyệt [Mẫu 71–80](../tai-nguyen/nhan-vat/mau-71-80/README.md). Sổ cũ còn 17 vai theo nghề, bắt đầu từ Bác Rong Biển.
 
 ## 0.43.76
 
