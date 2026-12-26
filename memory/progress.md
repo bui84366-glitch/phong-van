@@ -114,3 +114,4 @@ Sân kiểm hình web 01 · game/san-thu, ba cảnh độc lập với Godot.
 
 0.42.19 · Hẻm bão cát lúc chiều tà.
 0.43.87 · Phông thử Thung lũng Sấm. Giữ nguyên B18 và dừng ở nhân vật 117.
+0.43.88 · Phông thử Lò gốm trong lòng núi. Giữ nguyên B18 và dừng ở nhân vật 117.

@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.88 · 26/12/2026
+
+Lò gốm trong lòng núi. Lò đất và tinh thể đánh dấu hai đầu đường tìm cuộn thuật. Không sửa sân B18 hay mã game.
+
 ## 0.43.87 · 26/12/2026
 
 Thung lũng Sấm. Tháp trên biển mây, trống báo động và cờ chỉ gió ở hai mép. Không sửa sân B18 hay mã game.

@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.87
+# Kiểm tra bàn giao · 0.43.88
+
+## 0.43.88 · 26/12/2026
+
+So 5 dáng ở 640 × 360. Kiểm ảnh, mã làng, đường chân y = 636 và danh mục.
 
 ## 0.43.87 · 26/12/2026
 

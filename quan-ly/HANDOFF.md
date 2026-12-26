@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.87
+# Tiếp quản Phong Vân · 0.43.88
+
+## 0.43.88 · 26/12/2026
+
+Giữ mốc duyệt [117 nhân vật](../tai-nguyen/nhan-vat/KIEM-01-117.md). Thêm [phông Lò gốm trong lòng núi](../tai-nguyen/mau-2/ban-do/lo-gom.png) riêng.
 
 ## 0.43.87 · 26/12/2026
 
