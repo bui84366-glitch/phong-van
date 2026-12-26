@@ -1,5 +1,7 @@
 # Tiến độ
 
+[Nhóm 92–97 · Làng Đá](../tai-nguyen/nhan-vat/mau-92-97/README.md)
+
 [Nhóm 86–91 · Làng Mây](../tai-nguyen/nhan-vat/mau-86-91/README.md)
 
 [Nhóm 81–85 · Làng Sương Mù](../tai-nguyen/nhan-vat/mau-81-85/README.md)

@@ -731,6 +731,7 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [DANH-SACH.md](../../tai-nguyen/nhan-vat/DANH-SACH.md) | Tám nhóm ảnh nhân vật trong lần chọn đầu |
 | [DOI-CHIEU-61-80.md](../../tai-nguyen/nhan-vat/DOI-CHIEU-61-80.md) | Đối chiếu nhân vật 61–80 · 26/12/2026 |
+| [NGHE-NAM-LANG.md](../../tai-nguyen/nhan-vat/NGHE-NAM-LANG.md) | 30 người làm nghề ở năm làng |
 | [NGOAI-HINH.md](../../tai-nguyen/nhan-vat/NGOAI-HINH.md) | Chọn ngoại hình · Nhân vật nam trước |
 | [README.md](../../tai-nguyen/nhan-vat/README.md) | 01 · Nhân vật Phong Vân |
 
@@ -1631,6 +1632,66 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 | Mở tệp | Nội dung hoặc loại |
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-86-91/README.md) | Nhóm 86–91 · Làng Mây · Chờ duyệt |
+
+## tai-nguyen/nhan-vat/mau-92-97
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [92-97.png](../../tai-nguyen/nhan-vat/mau-92-97/92-97.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97/92-ban-viec-da
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [92-ban-viec-da.png](../../tai-nguyen/nhan-vat/mau-92-97/92-ban-viec-da/92-ban-viec-da.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/92-ban-viec-da/README.md) | 92 · Chú Bàn Thạch |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-92-97/92-ban-viec-da/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97/93-mi-da
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [93-mi-da.png](../../tai-nguyen/nhan-vat/mau-92-97/93-mi-da/93-mi-da.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/93-mi-da/README.md) | 93 · Bác Khoai Lang |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-92-97/93-mi-da/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97/94-ren-da
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [94-ren-da.png](../../tai-nguyen/nhan-vat/mau-92-97/94-ren-da/94-ren-da.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/94-ren-da/README.md) | 94 · Ông Thạch Lô |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-92-97/94-ren-da/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97/95-y-si-da
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [95-y-si-da.png](../../tai-nguyen/nhan-vat/mau-92-97/95-y-si-da/95-y-si-da.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/95-y-si-da/README.md) | 95 · Chị Địa Hoàng |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-92-97/95-y-si-da/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97/96-cho-da
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [96-cho-da.png](../../tai-nguyen/nhan-vat/mau-92-97/96-cho-da/96-cho-da.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/96-cho-da/README.md) | 96 · Cô Cẩm Thạch |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-92-97/96-cho-da/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97/97-chim-da
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [97-chim-da.png](../../tai-nguyen/nhan-vat/mau-92-97/97-chim-da/97-chim-da.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/97-chim-da/README.md) | 97 · Chú Dơi Núi |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-92-97/97-chim-da/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-92-97
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-92-97/README.md) | Nhóm 92–97 · Làng Đá · Chờ duyệt |
 
 ## tai-nguyen/nhan-vat/nv05
 

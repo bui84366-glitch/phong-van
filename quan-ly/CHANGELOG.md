@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.81
+
+Thêm [Nhóm 92–97 · Làng Đá](../tai-nguyen/nhan-vat/mau-92-97/README.md) từ Chú Bàn Thạch đến Chú Dơi Núi. Giữ nguyên mã game.
+
 ## 0.43.80
 
 Thêm [Nhóm 86–91 · Làng Mây](../tai-nguyen/nhan-vat/mau-86-91/README.md) từ Chú Vân Đài đến Chú Vân Yến. Giữ nguyên mã game.

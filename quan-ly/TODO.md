@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.80
+# Việc tiếp theo · 0.43.81
+
+## 0.43.81
+
+Đã có mẫu cho cả 30 vai nghề nghiệp. Chờ duyệt hình.
 
 ## 0.43.80
 

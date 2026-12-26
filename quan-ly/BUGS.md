@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.80
+# Lỗi và trở ngại · 0.43.81
+
+## 0.43.81
+
+Chưa có căn cứ xác nhận nguyên mẫu trực tiếp cho từng người ở Làng Đá. Ghi rõ phần tự thiết kế trong hồ sơ.
 
 ## 0.43.80
 

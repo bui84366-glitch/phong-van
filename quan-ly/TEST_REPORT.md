@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.80
+# Kiểm tra bàn giao · 0.43.81
+
+## 0.43.81
+
+Đã kiểm 6 mã vai, nền trong, khung 384 × 320 và vị trí chân bằng Node.js và ImageMagick. Đã xem bóng lật và ảnh nhỏ trên nền tối. Chưa thử trên điện thoại. Bản sao đầu thiếu bảng nghề. Đã bổ sung bảng và bỏ các mục báo cáo lặp trước khi kiểm lại.
 
 ## 0.43.80
 

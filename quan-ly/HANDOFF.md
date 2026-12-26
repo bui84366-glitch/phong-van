@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.80
+# Tiếp quản Phong Vân · 0.43.81
+
+## 0.43.81
+
+[Nhóm 92–97 · Làng Đá](../tai-nguyen/nhan-vat/mau-92-97/README.md) · Ảnh tách riêng và khung đứng, chờ duyệt.
 
 ## 0.43.80
 

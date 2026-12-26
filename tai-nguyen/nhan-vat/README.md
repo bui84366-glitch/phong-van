@@ -1,5 +1,9 @@
 # 01 · Nhân vật Phong Vân
 
+[Tra 30 nhân vật theo nghề và làng](NGHE-NAM-LANG.md)
+
+[Nhóm 92–97 · Làng Đá](mau-92-97/README.md) · Chờ duyệt.
+
 [Nhóm 86–91 · Làng Mây](mau-86-91/README.md) · Chờ duyệt.
 
 [Nhóm 81–85 · Làng Sương Mù](mau-81-85/README.md) · Chờ duyệt.
