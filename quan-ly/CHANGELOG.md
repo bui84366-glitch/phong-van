@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.67
+
+Bổ sung dáng riêng cho Cát và Sương Mù, giữ Mộc Ngẫu.
+
 ## 0.43.66
 
 Hoàn thiện bản thử sáu tộc Lá, dùng lại Ảnh Sơn.

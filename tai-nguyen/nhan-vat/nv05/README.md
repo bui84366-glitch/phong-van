@@ -30,3 +30,5 @@ Bản phác dùng 54 bộ trên ba bảng riêng. Hình mới do ImageGen dựng
 | 18 · Trọng Nham | [Naruto Shippuden 204](https://naruto-official.com/en/anime/naruto2/list/01_648) | Ōnoki, kỹ thuật của người đứng đầu làng | Phiến vai nặng và chân trụ thấp theo vai đỡ đòn trong game |
 
 Làng Lá dùng lại Ảnh Sơn từ bảng ba tộc. Năm tộc còn lại đọc theo thứ tự 01, 03, 04, 05, 06 trong [bảng Làng Lá](vai-la.png). Kiểm hình bóng phần thân độc lập với màu và tóc bằng `python kiem-thu/test-nv05.py`.
+
+Làng Cát dùng lại Mộc Ngẫu. [Bảng Cát và Sương Mù](vai-cat-suong.png) gồm 07, 09, 10, 11, 12. Quạt và giáp xương có mép trên cao hơn mốc cổ.

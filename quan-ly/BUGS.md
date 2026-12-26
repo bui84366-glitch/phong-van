@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.66
+# Lỗi và trở ngại · 0.43.67
+
+## 0.43.67
+
+Còn năm tộc Mây và Đá dùng bản phác.
 
 ## 0.43.66
 

@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.66
+# Việc tiếp theo · 0.43.67
+
+## 0.43.67
+
+Còn năm tộc Mây và Đá dùng bản phác.
 
 ## 0.43.66
 

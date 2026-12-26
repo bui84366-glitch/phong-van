@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.66
+# Kiểm tra bàn giao · 0.43.67
+
+## 0.43.67
+
+So 15 mẫu với ba kiểu tóc, kiểm hướng trái phải, chân và đường bao. Quạt và giáp vai không bị cắt ngang cổ.
 
 ## 0.43.66
 

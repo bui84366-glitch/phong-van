@@ -32,7 +32,8 @@ function info(id,j,mode){
  }
  const k=166/(foot-top),cx=s.neck[j]
  const point=(x,y)=>[160+(x-cx)*k,302+(y-foot)*k]
- const crop=[s.x[j],top-6,s.x[j+1]-s.x[j],foot-top+12]
+ const start=s.start??top-6
+ const crop=[s.x[j],start,s.x[j+1]-s.x[j],foot-start+6]
  return {id,outfit:j+1,file:s.file,crop,k,origin:point(crop[0],crop[1]),neck:[160,136],foot:[160,302],prop:s.prop?point(...s.prop[j]):null,role:s.role}
 }
 function paint(c,id,j,t,mode,markers=false){

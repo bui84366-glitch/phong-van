@@ -1,4 +1,8 @@
-# Tiến độ 0.43.66 · Giai đoạn 01 · 25/12/2026
+# Tiến độ 0.43.67 · Giai đoạn 01 · 25/12/2026
+
+## 0.43.67
+
+Bổ sung dáng riêng cho Cát và Sương Mù, giữ Mộc Ngẫu.
 
 ## 0.43.66
 

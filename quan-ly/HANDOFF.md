@@ -1,4 +1,8 @@
-# Tiếp quản Phong Vân · 0.43.66
+# Tiếp quản Phong Vân · 0.43.67
+
+## 0.43.67
+
+Bổ sung dáng riêng cho Cát và Sương Mù, giữ Mộc Ngẫu. Còn năm tộc Mây và Đá dùng bản phác.
 
 ## 0.43.66
 

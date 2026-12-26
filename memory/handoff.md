@@ -1,5 +1,7 @@
 # Tiếp quản Phong Vân
 
+0.43.67 · Bổ sung dáng riêng cho Cát và Sương Mù, giữ Mộc Ngẫu. Còn năm tộc Mây và Đá dùng bản phác.
+
 0.43.66 · Hoàn thiện bản thử sáu tộc Lá, dùng lại Ảnh Sơn. Còn mười tộc dùng bản phác.
 
 0.43.65 · Thử ba tộc trên B18, thêm 54 bộ phác và xuất PNG cùng điểm gắn. Ba tộc có dáng theo vai, 15 tộc còn dùng phác.
