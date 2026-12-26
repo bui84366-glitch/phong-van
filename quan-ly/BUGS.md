@@ -1,4 +1,8 @@
-# Lỗi và trở ngại · 0.43.79
+# Lỗi và trở ngại · 0.43.80
+
+## 0.43.80
+
+Chưa có căn cứ xác nhận nguyên mẫu trực tiếp cho từng người ở Làng Mây. Ghi rõ phần tự thiết kế trong hồ sơ.
 
 ## 0.43.79
 

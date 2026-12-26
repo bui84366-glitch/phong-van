@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## 0.43.80
+
+Thêm [Nhóm 86–91 · Làng Mây](../tai-nguyen/nhan-vat/mau-86-91/README.md) từ Chú Vân Đài đến Chú Vân Yến. Giữ nguyên mã game.
+
 ## 0.43.79
 
 Thêm [Nhóm 81–85 · Làng Sương Mù](../tai-nguyen/nhan-vat/mau-81-85/README.md) từ Bác Rong Biển đến Chú Hải Âu. Giữ nguyên mã game.

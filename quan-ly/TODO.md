@@ -1,4 +1,8 @@
-# Việc tiếp theo · 0.43.79
+# Việc tiếp theo · 0.43.80
+
+## 0.43.80
+
+Còn 6 vai theo nghề trong sổ. Chờ duyệt hình.
 
 ## 0.43.79
 

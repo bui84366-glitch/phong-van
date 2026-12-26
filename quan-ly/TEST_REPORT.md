@@ -1,4 +1,8 @@
-# Kiểm tra bàn giao · 0.43.79
+# Kiểm tra bàn giao · 0.43.80
+
+## 0.43.80
+
+Đã kiểm 6 mã vai, nền trong, khung 384 × 320 và vị trí chân bằng Node.js và ImageMagick. Đã xem bóng lật và ảnh nhỏ trên nền tối. Chưa thử trên điện thoại.
 
 ## 0.43.79
 

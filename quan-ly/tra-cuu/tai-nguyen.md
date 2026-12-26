@@ -1572,6 +1572,66 @@ Trang tạo tự động. Sửa ghi chú ở tài liệu gốc rồi lập lại
 |---|---|
 | [README.md](../../tai-nguyen/nhan-vat/mau-81-85/README.md) | Nhóm 81–85 · Làng Sương Mù · Chờ duyệt |
 
+## tai-nguyen/nhan-vat/mau-86-91
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [86-91.png](../../tai-nguyen/nhan-vat/mau-86-91/86-91.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91/86-ban-viec-may
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [86-ban-viec-may.png](../../tai-nguyen/nhan-vat/mau-86-91/86-ban-viec-may/86-ban-viec-may.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/86-ban-viec-may/README.md) | 86 · Chú Vân Đài |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-86-91/86-ban-viec-may/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91/87-mi-may
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [87-mi-may.png](../../tai-nguyen/nhan-vat/mau-86-91/87-mi-may/87-mi-may.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/87-mi-may/README.md) | 87 · Bác Gạo Nương |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-86-91/87-mi-may/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91/88-ren-may
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [88-ren-may.png](../../tai-nguyen/nhan-vat/mau-86-91/88-ren-may/88-ren-may.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/88-ren-may/README.md) | 88 · Ông Lôi Lô |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-86-91/88-ren-may/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91/89-y-si-may
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [89-y-si-may.png](../../tai-nguyen/nhan-vat/mau-86-91/89-y-si-may/89-y-si-may.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/89-y-si-may/README.md) | 89 · Chị Tuyết Trà |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-86-91/89-y-si-may/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91/90-cho-may
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [90-cho-may.png](../../tai-nguyen/nhan-vat/mau-86-91/90-cho-may/90-cho-may.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/90-cho-may/README.md) | 90 · Cô Kim Ngân |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-86-91/90-cho-may/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91/91-chim-may
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [91-chim-may.png](../../tai-nguyen/nhan-vat/mau-86-91/91-chim-may/91-chim-may.png) | Ảnh |
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/91-chim-may/README.md) | 91 · Chú Vân Yến |
+| [dung.png](../../tai-nguyen/nhan-vat/mau-86-91/91-chim-may/dung.png) | Ảnh |
+
+## tai-nguyen/nhan-vat/mau-86-91
+
+| Mở tệp | Nội dung hoặc loại |
+|---|---|
+| [README.md](../../tai-nguyen/nhan-vat/mau-86-91/README.md) | Nhóm 86–91 · Làng Mây · Chờ duyệt |
+
 ## tai-nguyen/nhan-vat/nv05
 
 | Mở tệp | Nội dung hoặc loại |
